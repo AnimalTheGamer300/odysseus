@@ -115,6 +115,21 @@ def test_agent_loop_sink_captures_tools_on_early_close(monkeypatch):
             [{"role": "user", "content": "run ls"}],
             max_rounds=2,
             relevant_tools={"bash"},
+            # (2026-11-08) API-model turns only execute tools that were actually
+            # offered (the unoffered-native-call gate). Declare bash so the
+            # model's call is a legitimate offered call, not a hallucination.
+            external_tool_schemas=[{
+                "type": "function",
+                "function": {
+                    "name": "bash",
+                    "description": "Run a shell command.",
+                    "parameters": {
+                        "type": "object",
+                        "properties": {"command": {"type": "string"}},
+                        "required": ["command"],
+                    },
+                },
+            }],
             partial_sink=sink,
         )
         saw_tool_output = False

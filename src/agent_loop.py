@@ -25443,6 +25443,16 @@ async def stream_agent_loop(
     time_to_first_token = None
     first_token_received = False
     round_texts = []   # Cleaned text per round for history reload
+    if partial_sink is not None:
+        # Live handles for the route's stop/checkpoint paths. Both lists are
+        # mutated in place for the whole run, so publishing the references
+        # once keeps the sink current — a force-stopped turn can then persist
+        # the tool calls that already executed instead of dropping them
+        # (2026-10-11 defenestration fix; hunk lost in reconciliation,
+        # restored 2026-11-09 — test_agent_loop_sink_captures_tools_on_early_close).
+        partial_sink["tool_events"] = tool_events
+        partial_sink["round_texts"] = round_texts
+        partial_sink["current_round_text"] = ""
     round_models = []  # Actual model for each corresponding round
     round_finish_reasons: list = []  # Per-round finish_reason (voluntary stop vs token-cap cut)
     _intent_without_action = False  # (2026-10-31) passive promise-guard flag
@@ -38671,6 +38681,7 @@ async def stream_agent_loop(
         full_response = _linkify_calendar_titles_from_tool_events(full_response, tool_events)
         if round_texts and full_response.strip():
             _decision = "none"
+            _reconcile_matched = False
             for _idx in range(len(round_texts) - 1, -1, -1):
                 if _visible_response_text(str(round_texts[_idx] or "")):
                     # (2026-11-06) Prefix-aware sync: when an earlier round's
@@ -38682,24 +38693,26 @@ async def stream_agent_loop(
                         str(t or "") for _j, t in enumerate(round_texts) if _j < _idx
                     ).strip()
                     _fr = full_response.strip()
-                    _decision = "split"
                     if _earlier_join and _fr.startswith(_earlier_join):
                         round_texts[_idx] = _fr[len(_earlier_join):].strip()
+                        _decision = "split"
                     elif not _earlier_join:
                         # Single-round turn: the full response IS this round's
                         # text (post-linkify) — safe to sync.
                         _decision = "full-sync"
                         round_texts[_idx] = _fr
-                    # else (2026-11-07): multi-round with a mismatched prefix —
-                    # a dropped/modified earlier round's text still sits in
-                    # full_response, so the join can't match. Overwriting the
-                    # last round with the FULL response smushed every earlier
-                    # round's prose into the final block (session 8c03ca56:
-                    # six rounds streamed 172+353+198+82+95+1851 = 2751ch, the
-                    # last entry became the whole accumulation). Leave the
-                    # round's own text — the linkify decoration is cosmetic;
-                    # the smushing was not.
-                    _decision = "left-unchanged"
+                    else:
+                        # (2026-11-07): multi-round with a mismatched prefix —
+                        # a dropped/modified earlier round's text still sits in
+                        # full_response, so the join can't match. Overwriting the
+                        # last round with the FULL response smushed every earlier
+                        # round's prose into the final block (session 8c03ca56:
+                        # six rounds streamed 172+353+198+82+95+1851 = 2751ch, the
+                        # last entry became the whole accumulation). Leave the
+                        # round's own text — the linkify decoration is cosmetic;
+                        # the smushing was not.
+                        _decision = "left-unchanged"
+                    _reconcile_matched = True
                     logger.info(
                         "[agent-round-reconcile] idx=%s earlier_join=%sch fr=%sch "
                         "decision=%s round_texts_after=%s",
@@ -38707,12 +38720,17 @@ async def stream_agent_loop(
                         [len(t or "") for t in round_texts],
                     )
                     break
-            logger.info(
-                "[agent-round-reconcile] idx=%s earlier_join=%sch fr=%sch "
-                "decision=%s round_texts_after=%s",
-                _idx, len(_earlier_join), len(_fr), _decision,
-                [len(t or "") for t in round_texts],
-            )
+            if not _reconcile_matched:
+                # (2026-11-08) Every round text was empty/dropped — the loop
+                # never bound _idx/_earlier_join/_fr, and the unconditional
+                # log below crashed the whole turn with an UnboundLocalError
+                # (12 test_agent_rounds_exhausted failures). Log the no-match
+                # case with loop-safe values instead.
+                logger.info(
+                    "[agent-round-reconcile] no non-empty round text; "
+                    "decision=none round_texts_after=%s",
+                    [len(t or "") for t in round_texts],
+                )
 
     if (
         not _preemptive_calendar_final_emitted

@@ -4510,6 +4510,17 @@ def setup_chat_routes(
                 _actual_route = _requested_route
                 _actual_candidate_index = 0
                 _chat_terminal_saved = False
+                def _chat_provenance_extra() -> dict:
+                    # (2026-11-08) Partial saves (disconnect / no-DONE / stream
+                    # error) carry the same route provenance the completed-turn
+                    # metrics path writes — a fallback that answered a cancelled
+                    # turn must not lose its endpoint identity.
+                    return {
+                        "requested_endpoint_id": _requested_route.get("endpoint_id"),
+                        "requested_endpoint_label": _requested_route.get("endpoint_label"),
+                        "endpoint_id": _actual_route.get("endpoint_id"),
+                        "endpoint_label": _actual_route.get("endpoint_label"),
+                    }
                 def _commit_chat_compaction(candidate_index: int) -> bool:
                     return apply_compaction_state(
                         sess,
@@ -4918,7 +4929,7 @@ def setup_chat_routes(
                                 sess, session_manager, session, full_response, thinking_response,
                                 model=_actual_model or _answered_by or _requested_model,
                                 requested_model=_requested_model,
-                                extra={"stream_error": "stream ended without completion"},
+                                extra={"stream_error": "stream ended without completion", **_chat_provenance_extra()},
                                 continue_assistant=continue_prefill, draft_id=_draft_id,
                             )
                         except Exception as _persist_err:
@@ -4936,6 +4947,7 @@ def setup_chat_routes(
                                 sess, session_manager, session, full_response, thinking_response,
                                 model=_actual_model or _answered_by or _requested_model,
                                 requested_model=_requested_model,
+                                extra=_chat_provenance_extra(),
                                 continue_assistant=continue_prefill, draft_id=_draft_id,
                             )
                         except Exception as _persist_err:
@@ -4953,7 +4965,7 @@ def setup_chat_routes(
                                 sess, session_manager, session, full_response, thinking_response,
                                 model=_actual_model or _answered_by or _requested_model,
                                 requested_model=_requested_model,
-                                extra={"stream_error": str(_upstream_err)[:300]},
+                                extra={"stream_error": str(_upstream_err)[:300], **_chat_provenance_extra()},
                                 continue_assistant=continue_prefill, draft_id=_draft_id,
                             )
                         except Exception as _persist_err:
@@ -4974,6 +4986,20 @@ def setup_chat_routes(
                 _agent_round_models = {1: _requested_model}
                 _agent_round_endpoint_ids = {1: _agent_actual_endpoint_id}
                 _agent_round_endpoint_labels = {1: _agent_actual_endpoint_label}
+                def _agent_provenance_extra() -> dict:
+                    # (2026-11-08) Partial saves carry the same round-route
+                    # provenance the completed-turn metrics path writes — a
+                    # fallback that answered a cancelled turn keeps its identity.
+                    _rounds = sorted(_agent_round_models)
+                    return {
+                        "requested_endpoint_id": _agent_requested_route.get("endpoint_id"),
+                        "requested_endpoint_label": _agent_requested_route.get("endpoint_label"),
+                        "endpoint_id": _agent_actual_endpoint_id,
+                        "endpoint_label": _agent_actual_endpoint_label,
+                        "round_models": [_agent_round_models[r] for r in _rounds],
+                        "round_endpoint_ids": [_agent_round_endpoint_ids.get(r) for r in _rounds],
+                        "round_endpoint_labels": [_agent_round_endpoint_labels.get(r) for r in _rounds],
+                    }
                 _terminal_saved = False
                 try:
                     from src.settings import get_setting
@@ -5466,7 +5492,7 @@ def setup_chat_routes(
                                 sess, session_manager, session, full_response, thinking_response,
                                 model=_actual_model or _answered_by or _requested_model,
                                 requested_model=_requested_model,
-                                extra={"stream_error": "stream ended without completion"},
+                                extra={"stream_error": "stream ended without completion", **_agent_provenance_extra()},
                                 continue_assistant=continue_prefill, draft_id=_draft_id,
                                 tool_events=_ev,
                                 round_texts=_rt,
@@ -5491,6 +5517,7 @@ def setup_chat_routes(
                                 sess, session_manager, session, full_response, thinking_response,
                                 model=_actual_model or _answered_by or _requested_model,
                                 requested_model=_requested_model,
+                                extra=_agent_provenance_extra(),
                                 continue_assistant=continue_prefill, draft_id=_draft_id,
                                 tool_events=_ev,
                                 round_texts=_rt,
@@ -5512,7 +5539,7 @@ def setup_chat_routes(
                                 sess, session_manager, session, full_response, thinking_response,
                                 model=_actual_model or _answered_by or _requested_model,
                                 requested_model=_requested_model,
-                                extra={"stream_error": str(_upstream_err)[:300]},
+                                extra={"stream_error": str(_upstream_err)[:300], **_agent_provenance_extra()},
                                 continue_assistant=continue_prefill, draft_id=_draft_id,
                                 tool_events=_ev,
                                 round_texts=_rt,

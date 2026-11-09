@@ -15,6 +15,7 @@ import src.llm_core as llm_core
 import routes.chat_routes as chat_routes
 import routes.chat_helpers as chat_helpers
 import routes.prefs_routes as prefs_routes
+from src.model_context import DEFAULT_CONTEXT
 from src.request_models import ChatRequest
 from src.tool_capabilities import ToolGateDecision
 from src.tool_approvals import document_content_digest
@@ -1335,7 +1336,7 @@ async def test_nonstream_chat_opt_in_advances_only_on_eligible_failure(monkeypat
         "endpoint_label": "backup",
         "requested_endpoint_id": None,
         "requested_endpoint_label": "Selected route",
-        "context_length": 128000,
+        "context_length": DEFAULT_CONTEXT,
         "context_trimmed": False,
     }
 
@@ -2946,25 +2947,40 @@ def test_reasoning_only_agent_error_emits_terminal_history(monkeypatch):
     assert "data: [DONE]\n\n" not in chunks
 
 
-def test_toolless_multi_round_agent_persists_round_route_provenance(monkeypatch):
+def test_multi_round_agent_fallback_persists_round_route_provenance(monkeypatch):
+    # (2026-11-08) The original "toolless multi-round" scenario relied on the
+    # intent-without-action nudge to force a second round — retired by
+    # d14e07b2 ("the stream is the truth"). Multi-round now requires an
+    # executed tool call between rounds, so round 1 emits one; the round-route
+    # provenance assertions (the point of this test) are unchanged.
     calls = 0
     primary = ("https://selected.example/v1", "selected-model", {})
     backup = ("https://backup.example/v1", "backup-model", {})
     monkeypatch.setattr(agent_loop, "get_setting", lambda key, default=None: default)
     monkeypatch.setattr(agent_loop, "get_mcp_manager", lambda: None)
     monkeypatch.setattr(agent_loop, "estimate_tokens", lambda *args, **kwargs: 10)
+    monkeypatch.setattr(agent_loop, "blocked_tools_for_owner", lambda owner: set())
 
     async def fake_stream(candidates, messages, **kwargs):
         nonlocal calls
         calls += 1
         if calls == 1:
-            yield 'data: {"delta": "Let me check that now"}\n\n'
+            yield 'data: {"delta": "Pulling the logs for the anomaly check."}\n\n'
+            tool_call = {
+                "name": "bash",
+                "arguments": json.dumps({"command": "printf check"}),
+            }
+            yield f'data: {json.dumps({"type": "tool_calls", "calls": [tool_call]})}\n\n'
         else:
             yield 'data: {"type": "fallback", "selected_model": "selected-model", "answered_by": "backup-model", "candidate_index": 1, "selected_endpoint_id": "selected-ep", "selected_endpoint_label": "Selected endpoint", "selected_endpoint_cost_tracked": false, "answered_by_endpoint_id": "backup-ep", "answered_by_endpoint_label": "Backup endpoint", "answered_by_endpoint_cost_tracked": true}\n\n'
             yield 'data: {"delta": "final answer"}\n\n'
         yield "data: [DONE]\n\n"
 
+    async def fake_execute(block, *args, **kwargs):
+        return "bash", {"output": "ok", "exit_code": 0}
+
     monkeypatch.setattr(agent_loop, "stream_llm_with_fallback", fake_stream)
+    monkeypatch.setattr(agent_loop, "execute_tool_block", fake_execute)
 
     chunks = _collect(agent_loop.stream_agent_loop(
         primary[0],
@@ -2972,7 +2988,8 @@ def test_toolless_multi_round_agent_persists_round_route_provenance(monkeypatch)
         [{"role": "user", "content": "Please investigate."}],
         headers=primary[2],
         max_rounds=3,
-        relevant_tools=set(),
+        relevant_tools={"bash"},
+        workspace="/workspace",
         fallbacks=[backup],
         route_descriptors=[
             {"endpoint_id": "selected-ep", "endpoint_label": "Selected endpoint", "endpoint_cost_tracked": False},
@@ -2986,13 +3003,13 @@ def test_toolless_multi_round_agent_persists_round_route_provenance(monkeypatch)
     metrics = json.loads(next(
         chunk for chunk in chunks if '"type": "metrics"' in chunk
     )[6:])["data"]
-    assert metrics["round_texts"] == ["Let me check that now", "final answer"]
+    assert metrics["round_texts"] == ["Pulling the logs for the anomaly check.", "final answer"]
     assert metrics["round_models"] == ["selected-model", "backup-model"]
     assert metrics["round_endpoint_ids"] == ["selected-ep", "backup-ep"]
     assert metrics["endpoint_id"] == "backup-ep"
     assert metrics["requested_endpoint_id"] == "selected-ep"
     assert metrics["endpoint_cost_tracked"] is True
-    assert "tool_events" not in metrics
+    assert metrics["tool_events"][0]["tool"] == "bash"
 
 
 def test_agent_metrics_attribute_usage_to_each_answering_route(monkeypatch):
@@ -3140,8 +3157,12 @@ def test_agent_round_ignores_malformed_usage_and_uses_estimate(
         ("Recovered final answer.", "Recovered final answer."),
         (
             "",
-            "I gathered some search results but couldn't pull a clean answer together. "
-            "Want me to try a more specific question, or summarize what I did find?",
+            # (2026-11-08) Empty synthesis on a bash-only turn gets the honest
+            # snag line (2026-11-06 honesty fix) — no web tools ran, so the old
+            # "I gathered some search results" claim was a lie.
+            "I hit a snag writing the final answer — everything gathered is in "
+            "context, but the reply came back empty. Resend the request and "
+            "I'll take another pass at it.",
         ),
     ],
 )
