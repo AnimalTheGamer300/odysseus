@@ -38786,6 +38786,14 @@ async def stream_agent_loop(
             "(If no tools were meant to run this turn, this warning can be safely ignored.)"
         )
         full_response = (full_response or "").strip() + _tool_claim_note
+        # (2026-11-08) The route saves the LAST round_texts entry as the final
+        # bubble (not the accumulated full_response), and metrics["round_texts"]
+        # aliases this list — the metrics event yields below — so the note must
+        # land on the last round too or it vanishes from the persisted bubble.
+        if round_texts:
+            round_texts[-1] = ((round_texts[-1] or "").rstrip() + _tool_claim_note).strip()
+        else:
+            round_texts.append(_tool_claim_note.strip())
         # Typed delta: the completion-gate wrapper buffers untyped answer
         # deltas and may drop them when it replaces the answer; typed control
         # events are replayed instead (see agent_runtime/completion.py).

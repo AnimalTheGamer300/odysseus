@@ -5343,10 +5343,21 @@ def setup_chat_routes(
                                     "",
                                 )
                                 _visible_full_response = _visible_response_text_for_save(full_response)
+                                # (2026-11-08) Multi-round agent turns stream every round's
+                                # deltas through one _AgentRenderState accumulator, and the
+                                # common text→tools→text turn emits no final_response event
+                                # between rounds — so full_response here is ALL rounds
+                                # concatenated (AAA+BBB+CCC). Saving it slammed the whole
+                                # round history into the final bubble (session 8c03ca56),
+                                # and the round_texts rewrite below then polluted the
+                                # metadata too. The last round's own text is the answer;
+                                # earlier rounds already live in round_texts for the
+                                # multi-bubble reload. Mirror the chat-branch preference:
+                                # when tools ran, the final round text wins.
                                 _response_to_save = (
-                                    _visible_full_response
-                                    or _final_round_text
-                                    or "Done."
+                                    _final_round_text
+                                    if _has_tool_events and _final_round_text
+                                    else (_visible_full_response or _final_round_text or "Done.")
                                 )
                                 if _response_to_save and _round_texts:
                                     for _idx in range(len(_round_texts) - 1, -1, -1):
