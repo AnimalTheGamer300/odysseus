@@ -2072,6 +2072,30 @@ def selected_tools_for_request(message: str) -> frozenset[str] | None:
             text,
             re.I,
         )
+        # (2026-11-09) A URL pasted INSIDE a broader ask is a reference, not
+        # the operation. "I need help getting X working <guide URL> <error
+        # logs>" is a debugging request — narrowing the whole turn to
+        # web_fetch made the scope-denial pass hard-disable web_search (and
+        # ~80 other schemas), the prompt catalog showed three tools, and the
+        # model spent a session correctly reporting it had no search
+        # (session e0e3e74f). Only narrow when the fetch IS the ask; a
+        # help/debug signal falls through to None (full inventory), which is
+        # the safe direction.
+        and not re.search(
+            r"\b(?:"
+            r"help(?:s|ed|ing)?|assist(?:s|ed|ing)?|"
+            r"fix(?:es|ed|ing)?|debug(?:s|ged|ging)?|"
+            r"troubleshoot(?:s|ing|ed)?|broken|crash(?:es|ed|ing)?|"
+            r"fail(?:s|ed|ing|ure|ures?)?|issues?|problems?|stuck|errors?|"
+            r"(?:can'?t|cannot|won'?t|wouldn'?t|doesn'?t|didn'?t|"
+            r"does\s+not|did\s+not|not)\s+"
+            r"(?:work(?:ing)?|run|start|launch|load|open|connect|install|"
+            r"get|figure|make)|"
+            r"why\s+(?:does|is|do|are)|how\s+(?:do|can)\s+(?:i|we)"
+            r")\b",
+            text,
+            re.I,
+        )
     ):
         # A single concrete HTML target is a complete operation. Narrowing it
         # avoids sending unrelated family schemas (notably union-root PDF
