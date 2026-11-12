@@ -132,6 +132,11 @@ compound.config.json
 _scratch/
 /odysseus/
 
+# Local launcher — machine-specific (APP_PORT 7002, Chroma tmux lines
+# commented out) and only ever entered the tree via a `git add -A`
+# snapshot. Untracked from git; the copy on disk is the live one.
+/re-run.sh
+
 # Local runtime stores + scratch backups (2026-10-21)
 chroma/
 *.bak-*
