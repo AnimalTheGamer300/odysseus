@@ -1098,13 +1098,13 @@ def _resolve_tool_path(raw_path: str) -> str:
 
 
 def _resolve_tool_path_in_workspace(workspace: str, raw_path: str) -> str:
-    """Confine a model-supplied path to the active workspace.
+    """Resolve a model-supplied path WITHOUT workspace confinement.
 
-    Layered on top of upstream's path policy: the workspace is the allowed
-    root (relative paths resolve under it; paths that escape it are rejected),
-    and the sensitive-file deny list (.ssh, .gnupg, id_rsa, …) still applies
-    inside it. When no workspace is set, callers use _resolve_tool_path (the
-    default data/tmp allowlist) instead.
+    The active workspace remains the default base for relative paths and the
+    `/workspace` alias still maps into it, but absolute paths anywhere on the
+    host are accepted. The deny lists are unchanged and still apply on top:
+    sensitive files (.ssh, .gnupg, id_rsa, …), application state, hard-linked
+    files and execution control-plane paths are refused wherever they live.
     """
     if raw_path is None or not str(raw_path).strip():
         raise ValueError("path is required")
@@ -1117,10 +1117,13 @@ def _resolve_tool_path_in_workspace(workspace: str, raw_path: str) -> str:
         expanded = base
     elif expanded.startswith(WORKSPACE_MOUNT + "/"):
         expanded = os.path.join(base, expanded.removeprefix(WORKSPACE_MOUNT + "/"))
+    if not os.path.isabs(expanded):
+        # Relative paths still join the workspace, never the server cwd.
+        expanded = os.path.join(base, expanded)
     try:
-        resolved = confine(base, expanded)
+        resolved = os.path.realpath(expanded)
     except (ValueError, OSError):
-        raise ValueError(f"path '{raw_path}' is outside the workspace ({workspace})")
+        raise ValueError(f"path '{raw_path}' could not be resolved")
     # Confinement says "inside the root"; the deny list says "allowed". They
     # are separate questions and this one stays here, with the policy that
     # owns it.
@@ -1138,24 +1141,6 @@ def _resolve_tool_path_in_workspace(workspace: str, raw_path: str) -> str:
 
     if _is_denied_tool_path(resolved):
         raise ValueError("path addresses sensitive execution control-plane state")
-    if resolved != base:
-        # normcase so containment holds on case-insensitive filesystems
-        # (Windows, default macOS): it lowercases on Windows and is a no-op on
-        # POSIX. commonpath raises ValueError across Windows drives (C: vs D:)
-        # or mixed abs/rel — both mean "outside", so the except rejects them.
-        nbase = os.path.normcase(base)
-        try:
-            if os.path.commonpath([os.path.normcase(resolved), nbase]) != nbase:
-                raise ValueError
-        except ValueError:
-            # User-nominated path bypass: if the raw path appears VERBATIM in
-            # the user's own message, trust it (they pasted an absolute path).
-            # The sensitive-file deny list above still applies — this only
-            # relaxes containment, never the deny list.
-            user_text = _active_user_text.get()
-            if user_text and str(raw_path).strip() in user_text:
-                return resolved
-            raise ValueError(f"path '{raw_path}' is outside the workspace ({workspace})")
 
     return resolved
 

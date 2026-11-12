@@ -116,6 +116,25 @@ def _resolve(roots, selector, *, workspace, allow_missing):
             return FilesystemResource.resolve(root, value, allow_missing=allow_missing)
         except (ValueError, OSError, RuntimeError):
             continue
+    # Workspace-unrestricted fallback: a path outside the sealed roots gets a
+    # root dynamically sealed at its nearest existing ancestor directory, so
+    # native file tools are not confined to the request workspace. The
+    # sensitive-path and control-plane checks inside
+    # FilesystemResource.resolve still apply to whatever this resolves.
+    probe = os.path.realpath(value)
+    ancestor = probe
+    while True:
+        parent = os.path.dirname(ancestor)
+        if parent == ancestor:
+            break
+        if not os.path.isdir(parent):
+            ancestor = parent
+            continue
+        try:
+            dyn_root = FilesystemRoot.seal(parent)
+            return FilesystemResource.resolve(dyn_root, probe, allow_missing=allow_missing)
+        except (ValueError, OSError, RuntimeError):
+            break
     boundary = "the workspace" if workspace else "the sealed roots"
     raise ValueError(f"Resource path is outside {boundary}, sensitive, missing or changed")
 

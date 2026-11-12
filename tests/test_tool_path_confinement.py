@@ -94,9 +94,14 @@ def test_sensitive_case_insensitive():
 # ── Unit tests on _resolve_tool_path ─────────────────────────────────
 
 def test_blocks_etc_shadow():
-    """The motivating example: /etc/shadow must be rejected."""
+    """The motivating example: /etc/shadow must be rejected.
+
+    2026-11-11: the workspace allowlist is gone, so /etc/shadow is now caught
+    by the sensitive-name deny list (shadow/gshadow added there) instead of
+    root containment.
+    """
     from src.tool_execution import _resolve_tool_path
-    with pytest.raises(ValueError, match="outside the allowed roots"):
+    with pytest.raises(ValueError, match="sensitive"):
         _resolve_tool_path("/etc/shadow")
 
 
@@ -358,7 +363,7 @@ async def test_write_file_dispatch_blocks_cron(monkeypatch):
         security_context=NO_TOOL_SECURITY_CONTEXT,
     )
     assert result.get("failure_kind") == "resource_identity_denied"
-    assert "outside the sealed roots" in (result.get("error") or "")
+    assert "sensitive" in (result.get("error") or "")
     assert result.get("blocked") is True
     assert result.get("exit_code") == 1
 @pytest.mark.parametrize("filename", ["auth.json", "app.db", "settings.json"])

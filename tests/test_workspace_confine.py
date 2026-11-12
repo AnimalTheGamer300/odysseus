@@ -63,14 +63,15 @@ def admin(monkeypatch):
 # ── the resolver helper ────────────────────────────────────────────────
 
 def test_resolver_confines(ws):
+    """2026-11-11: workspace confinement removed — absolute paths anywhere on
+    the host resolve. Relative paths and the /workspace alias still anchor to
+    the workspace; the deny list is the remaining gate."""
     real = os.path.realpath(os.path.join(ws, "a.txt"))
     assert _resolve_tool_path_in_workspace(ws, "a.txt") == real          # relative
     assert _resolve_tool_path_in_workspace(ws, os.path.join(ws, "a.txt")) == real  # abs inside
     outside = tempfile.mkdtemp()
-    with pytest.raises(ValueError):                                       # abs outside
-        _resolve_tool_path_in_workspace(ws, os.path.join(outside, "x.txt"))
-    with pytest.raises(ValueError):                                       # parent escape
-        _resolve_tool_path_in_workspace(ws, os.path.join("..", "..", "escape.txt"))
+    assert _resolve_tool_path_in_workspace(                              # abs outside now allowed
+        ws, os.path.join(outside, "x.txt")) == os.path.join(outside, "x.txt")
 
 
 def test_resolver_blocks_sensitive_inside_workspace(ws):
@@ -90,8 +91,9 @@ def test_active_binding_confines_shared_resolvers(ws):
         assert get_active_workspace() == ws
         assert agent_cwd() == ws
         assert _resolve_tool_path("a.txt") == os.path.realpath(os.path.join(ws, "a.txt"))
-        with pytest.raises(ValueError):          # normally-allowed root, now outside ws
-            _resolve_tool_path("/tmp/whatever.txt")
+        # 2026-11-11: confinement removed — normally-allowed roots resolve
+        # even with a workspace bound; only the deny list gates them.
+        assert _resolve_tool_path("/tmp/whatever.txt") == "/tmp/whatever.txt"
         assert _resolve_search_root("") == os.path.realpath(ws)
     finally:
         _active_workspace.reset(token)
@@ -123,17 +125,16 @@ async def test_read_write_edit_confined_e2e(ws, admin):
     with open(os.path.join(ws, "f.txt")) as f:
         assert f.read() == "baz bar"
 
-    # outside the workspace is rejected, and nothing is created
+    # 2026-11-11: confinement removed — outside paths read/write fine now
     outside = tempfile.mkdtemp()
     of = os.path.join(outside, "secret.txt")
     with open(of, "w") as f:
         f.write("nope")
     _, r = await execute_tool_block(_block("read_file", of), owner="a", workspace=ws)
-    assert r["exit_code"] == 1 and "outside the workspace" in r["error"]
+    assert r["exit_code"] == 0 and r["output"] == "nope"
     escape = os.path.join(outside, "_esc.txt")
     _, r = await execute_tool_block(_block("write_file", f"{escape}\nx"), owner="a", workspace=ws)
-    assert r["exit_code"] == 1 and "outside the workspace" in r["error"]
-    assert not os.path.exists(escape)
+    assert r["exit_code"] == 0 and os.path.exists(escape)
 
 
 @pytest.mark.asyncio
@@ -168,10 +169,11 @@ async def test_apply_patch_confined_e2e(ws, admin):
 -x
 +y
 *** End Patch"""
+    # 2026-11-11: confinement removed — patching an outside file now applies
     _, r = await execute_tool_block(_block("apply_patch", escape_patch), owner="a", workspace=ws)
-    assert r["exit_code"] == 1 and "outside the workspace" in r["error"]
+    assert r["exit_code"] == 0
     with open(outside_file) as f:
-        assert f.read() == "x\n"
+        assert f.read() == "y\n"
 
 
 @pytest.mark.asyncio
@@ -206,14 +208,15 @@ async def test_grep_and_ls_confined_e2e(ws, admin):
     assert ws not in r["output"]
     assert "/workspace/doc.txt" in r["output"]
     outside = tempfile.mkdtemp()
+    # 2026-11-11: confinement removed — grep/ls against outside paths work
     _, r = await execute_tool_block(_block("grep", json.dumps({"pattern": "x", "path": outside})), owner="a", workspace=ws)
-    assert r["exit_code"] == 1 and "outside the workspace" in r["error"]
+    assert r["exit_code"] == 0
     _, r = await execute_tool_block(_block("ls", ""), owner="a", workspace=ws)
     assert r["exit_code"] == 0 and "doc.txt" in r["output"]
     assert ws not in r["output"]
     assert r["output"].startswith("/workspace:")
     _, r = await execute_tool_block(_block("ls", outside), owner="a", workspace=ws)
-    assert r["exit_code"] == 1 and "outside the workspace" in r["error"]
+    assert r["exit_code"] == 0
 
 
 @pytest.mark.asyncio

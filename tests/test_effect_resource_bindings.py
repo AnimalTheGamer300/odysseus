@@ -210,11 +210,19 @@ def test_mid_write_failure_unsettles_but_refusal_preserves(run, ws, monkeypatch)
 
 
 def test_refused_operation_creates_no_claim(run, tmp_path):
+    """2026-11-11: outside-workspace paths now resolve (confinement removed),
+    so the refused-op case is exercised with a sensitive path instead."""
     outside = tmp_path / "outside.txt"
     description, _ = run("write_file", {"path": str(outside), "content": "x"})
+    assert "BLOCKED" not in description
+    assert outside.exists()
+    claims_after_success = run.journal.effects.history().claims
+    denied = tmp_path / ".ssh" / "authorized_keys"
+    description, _ = run("write_file", {"path": str(denied), "content": "x"})
     assert "BLOCKED" in description
-    assert run.journal.effects.history().claims == ()
-    assert not outside.exists()
+    # the refused operation adds no claim of its own
+    assert run.journal.effects.history().claims == claims_after_success
+    assert not denied.exists()
 
 
 def test_forged_producer_fields_do_not_verify(run, monkeypatch):
