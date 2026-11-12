@@ -30,7 +30,9 @@ def setup_preset_routes(preset_manager) -> APIRouter:
 
     @router.get("/api/presets")
     async def get_presets() -> Dict[str, Any]:
-        return preset_manager.presets
+        # Hydrated, not the raw dict — file-backed personas resolve their
+        # prompt from disk here so the textarea shows the live prompt.
+        return preset_manager.get_all()
 
     @router.post("/api/presets/custom")
     async def update_custom_preset(preset_update: PresetUpdateRequest, _admin: None = Depends(require_admin)) -> Dict[str, Any]:

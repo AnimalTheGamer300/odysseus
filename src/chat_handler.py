@@ -93,7 +93,10 @@ class ChatHandler:
         persona_memory_schema = "general"
 
         if preset_id and preset_id in self.preset_manager.presets:
-            preset = self.preset_manager.presets[preset_id]
+            # .get() not .presets[] — file-backed personas resolve their
+            # prompt_text from disk here, and the raw dict now holds only
+            # the pointer.
+            preset = self.preset_manager.get(preset_id)
             if preset.get("enabled") is False:
                 logger.info(f"Preset {preset_id} is disabled, using defaults")
                 return temperature, max_tokens, preset_system_prompt, character_name, persona_memory, persona_memory_schema
