@@ -313,14 +313,26 @@ def _bwrap_available() -> bool:
     try:
         # Binary installation says nothing about namespace permissions (notably
         # under Docker's normal security profile). Only trusted probe code runs.
+        #
+        # The probe runs the launch argv itself, not a hand-written stand-in: a
+        # probe that binds a different shape than the launch can report
+        # "available" for a namespace the real spawn cannot build, or refuse a
+        # host that would have worked. The old `--ro-bind / /` form did both --
+        # it recursively bound every mount on the host, so an autofs or fuse
+        # submount that refuses a read-only remount took bash down on a host
+        # where the actual launch (tmpfs root, selective binds) runs fine.
+        # /tmp is the probe workspace: always present on POSIX, and binding it
+        # costs nothing.
+        probe_spec = agent_spec(
+            "/tmp", {"PATH": os.environ.get("PATH", "/usr/bin")}, 5,
+        )
         probe = subprocess.run(
-            [executable, "--die-with-parent", "--unshare-pid", "--ro-bind", "/", "/",
-             "--proc", "/proc", "--dev", "/dev", "/bin/true"],
+            _bwrap_prefix(probe_spec) + ["/bin/true"],
             stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-            timeout=3, check=False,
+            timeout=10, check=False,
         )
         return probe.returncode == 0
-    except (OSError, subprocess.SubprocessError):
+    except (OSError, subprocess.SubprocessError, ValueError, RuntimeError):
         return False
 
 
