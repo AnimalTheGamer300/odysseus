@@ -3231,34 +3231,14 @@ def _session_find_query_capture(value: str) -> str | None:
     return remainder.group(1) if remainder is not None else None
 
 
-def _parse_qwen_explicit_session_find(text: str) -> Optional[tuple[str, str]]:
-    """Map obvious chat lookup requests to list_sessions with a filter."""
-    value = str(text or "").strip()
-    if not re.search(r"\b(?:find|search|list|show)\b", value, re.IGNORECASE):
-        return None
-    if not re.search(r"\b(?:chats?|sessions?|conversations?)\b", value, re.IGNORECASE):
-        return None
-    if re.search(
-        r"\b(?:search|find)\b.{0,40}\b(?:prior|past|previous)\s+"
-        r"(?:chats?|sessions?|conversations?)\b",
-        value,
-        re.IGNORECASE,
-    ):
-        return None
-    if re.search(
-        r"\b(?:list|show|view)\b.{0,30}\b(?:my\s++)?(?:recent|latest|all)?\s*+(?:chats?|sessions?|conversations?)\b"
-        r"|\b(?:recent|latest|all)\s+(?:chats?|sessions?|conversations?)\b",
-        value,
-        re.IGNORECASE,
-    ):
-        return "list_sessions", ""
-    captured_query = _session_find_query_capture(value)
-    if captured_query is None:
-        return None
-    query = captured_query.strip(" \t\r\n\"'`.")
-    query = re.sub(r"\bscratch\b", "", query, flags=re.IGNORECASE).strip()
-    query = re.sub(r"\s+", " ", query).strip()
-    return "list_sessions", query or value
+
+def _parse_qwen_explicit_session_find(*args, **kwargs) -> None:
+    """RETIRED. 2026-11-11, Sir's call ('put em in the electric chair'), after IRIS reproduced the hijack against this exact commit. Two bare words fired it: any of find/search/list/show plus any of chat/session/conversation. Reproduced benign casualties: 'find the bug in the session handler' -> list_sessions filter 'bug in the'; 'find the file that logs session titles in odysseus' -> list_sessions filter 'file that logs'; 'can you find where chat messages get persisted' -> list_sessions filter 'where'. Live incident: the turn '...and find out why IRIS bugged out...probably because I had the audacity to say "mem0ry"<newline>chat: `<id>`' was pre-empted into list_sessions with the prose between 'find' and 'chat' as the title filter, 45ms after entry, zero LLM calls. Leet-speak never matched the regex, which is exactly why Sir speaks in 1337. The model already has list_sessions in its toolset and routes real chat lookups fine; this bypass only ever stole turns, so the whole family check (session_action/create/send, create_request, admin, cookbook, email uid/search/topic-bulk, pipeline) came back clean on 15 cross-domain prompts and stays.
+
+    Re-enable only on Sir's explicit call; the commit log owns
+    that decision. Returns None so no call site silently revives
+    the pre-LLM bypass."""
+    return None
 
 
 def _parse_qwen_explicit_chat_transcript_search(text: str) -> Optional[tuple[str, str]]:
@@ -27266,11 +27246,17 @@ async def stream_agent_loop(
                     _finalize_round_usage()
                     logger.info("[agent] completed preemptive calendar ask_user")
                     break
-            _preemptive_calendar_request = _parse_simple_calendar_tool_request(
-                _last_user,
-                messages,
-                history_session,
-            )
+            # Calendar lookup is no longer pre-empted before the model.
+            # 2026-11-11: IRIS reproduced this parser firing on 4 of 11
+            # benign prompts ("find the file that shows the calendar sync",
+            # "find the bug in the calendar handler", "find where chat
+            # messages and calendar events get merged", "check whether the
+            # calendar module parses RRULEs" -> all became manage_calendar
+            # list_events). It is ALSO correct on genuine reads ("what's on
+            # my calendar today"), so it is NOT retired -- it stays on the
+            # model-informed path at the _explicit_calendar_request site and
+            # only loses its pre-LLM bypass here.
+            _preemptive_calendar_request = None
             _preemptive_calendar_action = ""
             _preemptive_calendar_args = None
             if _preemptive_calendar_request:
@@ -27446,7 +27432,7 @@ async def stream_agent_loop(
                 or _parse_explicit_email_search_tool(_last_user)
                 or _parse_qwen_explicit_create_request(_last_user)
                 or _parse_qwen_explicit_chat_transcript_search(_last_user)
-                or _parse_qwen_explicit_session_find(_last_user)
+                or None
                 or _parse_qwen_explicit_admin_request(_last_user)
             )
             if (
@@ -29091,7 +29077,7 @@ async def stream_agent_loop(
         _explicit_admin_request = _parse_qwen_explicit_admin_request(_last_user)
         _explicit_session_create = _parse_qwen_explicit_session_create(_last_user)
         _explicit_chat_transcript_search = _parse_qwen_explicit_chat_transcript_search(_last_user)
-        _explicit_session_find = _parse_qwen_explicit_session_find(_last_user)
+        _explicit_session_find = None  # retired 2026-11-11; see parser docstring
         _explicit_session_action = _parse_qwen_explicit_session_action(_last_user, messages)
         _explicit_private_browser_inspection = _parse_explicit_private_browser_inspection(_last_user)
         _explicit_teacher_request = _parse_explicit_teacher_request(_last_user)

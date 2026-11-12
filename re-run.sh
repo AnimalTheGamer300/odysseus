@@ -17,9 +17,9 @@ cd "$(dirname "$0")"
 # ---- 1. Start Docker dependencies (chromadb, searxng, ntfy) ----
 # log_info "Starting Docker services (chromadb, searxng, ntfy)..."
 # docker compose up -d chromadb searxng ntfy
-tmux kill-session -t chroma 2>/dev/null
-log_info "Chroma Chroma-ing"
-tmux new-session -d -s chroma "chroma run --port 8100"
+# tmux kill-session -t chroma 2>/dev/null
+# log_info "Chroma Chroma-ing"
+# tmux new-session -d -s chroma "chroma run --port 8100"
 
 # ---- 2. Wait for ChromaDB to be ready ----
 log_info "Waiting for ChromaDB on localhost:8100..."
@@ -85,8 +85,8 @@ handle_interruption() {
     exec "$0" "$@"
 }
 trap handle_interruption SIGINT
-log_info "Activating venv and starting Odysseus on 127.0.0.1:7001..."
+log_info "Activating venv and starting Odysseus on 127.0.0.1:7002..."
 source venv/bin/activate
-export APP_PORT=7001
+export APP_PORT=7002
 python -m uvicorn app:app --host 127.0.0.1 --port "$APP_PORT"
 log_info "-- END LOG --"
