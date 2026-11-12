@@ -65,6 +65,8 @@ SIBLINGS_STILL_WIRED = [
     "_parse_simple_calendar_tool_request",
 ]
 
+from functools import lru_cache
+
 RETIRED_PARSER = "_parse_qwen_explicit_session_find"
 
 # Parsers allowed to mention ``list_sessions``. Anything else that routes raw
@@ -81,10 +83,12 @@ LISTS_SESSIONS_ALLOWED = {
 }
 
 
+@lru_cache(maxsize=1)
 def _source() -> str:
     return AGENT_LOOP.read_text(encoding="utf-8")
 
 
+@lru_cache(maxsize=1)
 def _functions() -> dict[str, ast.AST]:
     tree = ast.parse(_source())
     return {
@@ -121,14 +125,19 @@ class TestRetiredChatTitleParser:
 
     def test_no_unexpected_parser_routes_text_to_list_sessions(self) -> None:
         """The hijack must not survive via a different, un-audited parser."""
-        for name in _functions():
+        # Hoisted: _functions()/_source() each re-parse the whole 31k-line
+        # module, so calling them per-iteration made this test O(n^2) and it
+        # hung forever instead of failing loudly. Cache once, iterate cheap.
+        functions = _functions()
+        source = _source()
+        for name in functions:
             if name in LISTS_SESSIONS_ALLOWED or name == RETIRED_PARSER:
                 continue
-            node = _functions()[name]
+            node = functions[name]
             arg_names = [a.arg for a in node.args.args]
             if not any(a in arg_names for a in ("text", "value", "raw")):
                 continue  # not a raw-text intent parser
-            if "list_sessions" in (ast.get_source_segment(_source(), node) or ""):
+            if "list_sessions" in (ast.get_source_segment(source, node) or ""):
                 pytest.fail(
                     f"{name} routes raw text to list_sessions and is not on the "
                     "swept allowlist; audit it before trusting it"
