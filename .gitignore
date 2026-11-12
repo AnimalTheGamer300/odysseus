@@ -120,6 +120,12 @@ dev-docs/
 # Windows-port working docs (local only, not for public repo)
 docs/windows-port/
 
+# Generated tool reference — src/tools_doc.py rewrites this on every agent
+# request (hash-guarded), so it churns constantly and only ever entered the
+# tree via a `git add -A` snapshot (19f4be6b). The copy the agent actually
+# reads is data/TOOLS.md, already ignored via data/. Upstream never tracks it.
+docs/TOOLS.md
+
 # Local config
 compound.config.json
 *.error.log
