@@ -109,19 +109,26 @@ class TestWritesGoToTheFile:
         assert ok
         # The file got the new prompt...
         assert prompt_file.read_text(encoding="utf-8") == "NEW PROMPT TEXT"
-        # ...and presets.json holds only the pointer, no stale second copy.
+        # ...and the index slot is THIN (option B): dir pointer + external
+        # prompt_file, with no config and no prompt text at all.
         stored = pm.presets["custom"]
-        assert stored["system_prompt"] == ""
-        assert stored["prompt_file"] == str(prompt_file)
-        assert stored["character_name"] == "I.R.I.S."
+        assert stored == {
+            "dir": "personas/custom",
+            "prompt_file": str(prompt_file),
+        }
         # And a read still resolves it straight from disk.
         assert pm.get("custom")["system_prompt"] == "NEW PROMPT TEXT"
 
-    def test_update_custom_keeps_embedded_when_not_file_backed(self, pm, tmp_path):
+    def test_update_custom_without_external_pointer_uses_the_dir_file(self, pm, tmp_path):
         pm.presets["custom"] = {"name": "Custom", "system_prompt": "OLD", "enabled": True}
         assert pm.update_custom(0.4, 32768, "NEW", name="", enabled=True)
-        assert pm.presets["custom"]["system_prompt"] == "NEW"
-        assert pm.presets["custom"].get("prompt_file") or "" == ""
+        # Option B: no external prompt_file means the prompt lives in the
+        # persona directory, and the index slot stays thin.
+        stored = pm.presets["custom"]
+        assert stored["dir"] == "personas/custom"
+        dir_prompt = Path(pm.data_dir) / "personas" / "custom" / "system_prompt.md"
+        assert dir_prompt.read_text(encoding="utf-8") == "NEW"
+        assert pm.get("custom")["system_prompt"] == "NEW"
 
     def test_write_prompt_file_refuses_non_file_backed(self, pm, tmp_path):
         pm.presets["custom"] = {"name": "Custom", "enabled": True}
@@ -147,12 +154,15 @@ class TestWritesGoToTheFile:
         })
         assert ok
         assert prompt_file.read_text(encoding="utf-8") == "NEW TEMPLATE"
-        # The RAW stored slot holds only the pointer and no stale copy...
+        # The RAW stored slot is thin (option B): id + dir + external pointer.
         stored_raw = pm.presets["user_templates"][0]
-        assert stored_raw["system_prompt"] == ""
-        assert stored_raw["prompt_file"] == str(prompt_file)
-        # ...while the hydrated view (what the UI and chat path see) shows
-        # the file's content, which is the whole point.
+        assert stored_raw == {
+            "id": "user-abc",
+            "dir": "personas/user-abc",
+            "prompt_file": str(prompt_file),
+        }
+        # The hydrated view (what the UI and chat path see) shows the file's
+        # content, which is the whole point.
         assert pm.get_user_templates()[0]["system_prompt"] == "NEW TEMPLATE"
 
 
@@ -212,3 +222,126 @@ class TestIrisPromptFileTarget:
         assert str(presets["custom"].get("prompt_file") or "") == str(target)
         # And the single-copy invariant: nothing stale left embedded.
         assert (presets["custom"].get("system_prompt") or "") == ""
+
+
+class TestOptionBPersonaDirs:
+    """Option B: every persona lives in data/personas/<id>/ — persona.json
+    (config), system_prompt.md (prompt), persona_memory.md (continuity
+    notes) — and presets.json keeps only thin pointer slots."""
+
+    def _isolated_manager(self, tmp_path, custom, mutate=None):
+        """Manager over a seeded presets.json with IRIS_PROMPT_FILE pointed
+        at a throwaway path.
+
+        The load()-time heal re-points a seeded custom persona (embedded
+        text, no pointer) at the real IRIS_PROMPT_FILE — and a test that
+        then saves that persona writes straight into Sir's live prompt
+        file. That is exactly how the file got clobbered to "CURRENT
+        PROMPT" on 2026-11-12. Every manager in this class must go through
+        this helper so the heal can only ever reach a throwaway path.
+        """
+        module = _load_module()
+        original = module.PresetManager.IRIS_PROMPT_FILE
+        module.PresetManager.IRIS_PROMPT_FILE = str(tmp_path / "heal-target.md")
+        try:
+            _seed(tmp_path, custom)
+            if mutate:
+                mutate(tmp_path)
+            return module.PresetManager(str(tmp_path))
+        finally:
+            module.PresetManager.IRIS_PROMPT_FILE = original
+
+    def test_migration_spills_templates_and_thins_the_index(self, tmp_path):
+        def _add_template(data_dir):
+            presets = json.loads((data_dir / "presets.json").read_text(encoding="utf-8"))
+            presets["user_templates"] = [{
+                "id": "user-abc", "name": "Kankichi", "temperature": 0.5,
+                "system_prompt": "KANKICHI PROMPT", "persona_memory": "KANKICHI NOTES",
+            }]
+            (data_dir / "presets.json").write_text(json.dumps(presets), encoding="utf-8")
+
+        (tmp_path / "iris.md").write_text("IRIS PROMPT", encoding="utf-8")
+        pm = self._isolated_manager(
+            tmp_path,
+            {"name": "I.R.I.S.", "system_prompt": "", "enabled": True,
+             "prompt_file": str(tmp_path / "iris.md")},
+            mutate=_add_template,
+        )
+
+        # The template was spilled into its own directory...
+        tdir = tmp_path / "personas" / "user-abc"
+        assert (tdir / "persona.json").exists()
+        assert (tdir / "system_prompt.md").read_text(encoding="utf-8") == "KANKICHI PROMPT"
+        assert (tdir / "persona_memory.md").read_text(encoding="utf-8") == "KANKICHI NOTES"
+        # ...the index slot is thin (id preserved — it is the join key)...
+        assert pm.presets["user_templates"][0] == {
+            "id": "user-abc", "dir": "personas/user-abc", "prompt_file": "",
+        }
+        # ...and hydration serves everything from the directory.
+        hydrated = pm.get_user_templates()[0]
+        assert hydrated["system_prompt"] == "KANKICHI PROMPT"
+        assert hydrated["persona_memory"] == "KANKICHI NOTES"
+        assert hydrated["temperature"] == 0.5
+
+    def test_custom_keeps_its_external_pointer_and_is_never_duplicated(self, tmp_path):
+        iris_file = tmp_path / "iris.md"
+        iris_file.write_text("IRIS PROMPT", encoding="utf-8")
+        pm = self._isolated_manager(
+            tmp_path,
+            {"name": "I.R.I.S.", "character_name": "I.R.I.S.",
+             "system_prompt": "STALE", "enabled": True,
+             "prompt_file": str(iris_file)},
+        )
+        # The prompt was NOT copied into the persona dir...
+        assert not (tmp_path / "personas" / "custom" / "system_prompt.md").exists()
+        # ...and reads still come from the external file.
+        assert pm.get("custom")["system_prompt"] == "IRIS PROMPT"
+
+    def test_persona_memory_round_trips_through_the_file(self, tmp_path):
+        pm = self._isolated_manager(
+            tmp_path,
+            {"name": "I.R.I.S.", "character_name": "I.R.I.S.",
+             "system_prompt": "P", "enabled": True},
+        )
+        assert pm.update_persona_memory("I.R.I.S.", "REMEMBERS THE THING")
+        memory_file = tmp_path / "personas" / "custom" / "persona_memory.md"
+        assert memory_file.read_text(encoding="utf-8") == "REMEMBERS THE THING"
+        assert pm.get("custom")["persona_memory"] == "REMEMBERS THE THING"
+        # Clearing the notes removes the file (old embedded-"" semantics).
+        assert pm.update_persona_memory("I.R.I.S.", "")
+        assert not memory_file.exists()
+
+    def test_delete_user_template_removes_its_directory(self, tmp_path):
+        pm = self._isolated_manager(
+            tmp_path,
+            {"name": "I.R.I.S.", "system_prompt": "P", "enabled": True},
+        )
+        pm.save_user_template({"id": "user-abc", "name": "Kankichi", "system_prompt": "T"})
+        assert (tmp_path / "personas" / "user-abc").is_dir()
+        assert pm.delete_user_template("user-abc")
+        assert not (tmp_path / "personas" / "user-abc").exists()
+        assert pm.presets["user_templates"] == []
+
+    def test_resync_makes_directories_win_over_restored_text(self, tmp_path):
+        pm = self._isolated_manager(
+            tmp_path,
+            {"name": "I.R.I.S.", "character_name": "I.R.I.S.",
+             "system_prompt": "P", "enabled": True},
+        )
+        pm.update_custom(0.4, 1000, "CURRENT PROMPT", name="I.R.I.S.", enabled=True)
+        # A restore drops a stale full slot back over the thin one.
+        pm.presets["custom"] = {"name": "I.R.I.S.", "character_name": "I.R.I.S.",
+                                "system_prompt": "RESTORED STALE", "enabled": True}
+        assert pm.resync()
+        # The directory won: no stale text left in the index...
+        assert (pm.presets["custom"].get("system_prompt") or "") == ""
+        # ...and reads serve the file, not the restore.
+        assert pm.get("custom")["system_prompt"] == "CURRENT PROMPT"
+
+    def test_crafted_dir_paths_cannot_escape_the_personas_root(self, tmp_path):
+        pm = self._isolated_manager(
+            tmp_path,
+            {"name": "I.R.I.S.", "system_prompt": "P", "enabled": True},
+        )
+        assert pm._abs_persona_dir("../../Sandbox") is None
+        assert pm._abs_persona_dir("personas/custom") is not None

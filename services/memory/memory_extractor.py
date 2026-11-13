@@ -904,7 +904,9 @@ async def update_persona_memory(
 
         custom = {}
         try:
-            custom = preset_manager.presets.get("custom", {}) if isinstance(preset_manager.presets, dict) else {}
+            # Hydrated read (option B): persona_memory lives in the persona
+            # directory now, so the raw index slot would always look empty.
+            custom = preset_manager.get("custom") or {}
         except Exception:
             custom = {}
         existing_memory = ""

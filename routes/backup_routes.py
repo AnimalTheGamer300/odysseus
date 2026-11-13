@@ -189,6 +189,9 @@ def setup_backup_routes(memory_manager, preset_manager, skills_manager) -> APIRo
                 elif isinstance(value, list):
                     current[key] = value
             preset_manager.save(current)
+            # Option B: persona directories are authoritative — a restored
+            # index must not shadow or drift from the files on disk.
+            preset_manager.resync()
             imported.append("presets")
 
         # ── Settings ──
