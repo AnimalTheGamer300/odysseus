@@ -25,8 +25,13 @@ def test_the_canned_refusal_strings_are_gone():
 
 def test_the_blockers_and_reply_helpers_are_gone():
     agent = AGENT_LOOP.read_text(encoding="utf-8")
-    assert "_blocks_before_inference" not in agent
-    assert "_spec_unavailable_reply" not in agent
+    # Pin by definition and call site, not by prose: the nuke comments in
+    # agent_loop.py legitimately mention the deleted names when documenting
+    # what used to live there.
+    assert "def _blocks_before_inference" not in agent
+    assert "def _spec_unavailable_reply" not in agent
+    assert "_blocks_before_inference(" not in agent
+    assert "_spec_unavailable_reply(" not in agent
     assert "The tool needed for this request is unavailable in this chat" not in agent
 
 
