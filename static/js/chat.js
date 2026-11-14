@@ -8408,6 +8408,18 @@ function _dbRowCountBefore(box, element) {
     // agent turn from its tail bubble was impossible.
     if (aiMsgElement.classList.contains('msg-continuation')) {
       for (let i = aiIndex - 1; i >= 0; i--) {
+        // [SIR] (2026-11-14) A continuation's main bubble must live in the
+        // SAME turn. If a user message comes first, the walk-back has
+        // crossed a turn boundary and any "main" it finds belongs to an
+        // earlier exchange — the 2026-11-12 mem0ry-dump incident: regen on
+        // the dump's tail bubble walked back to the 09:45 PM turn, the
+        // orphan guard passed (it only checks for intervening AI bubbles),
+        // and the confirm offered to delete five rows including the prompt
+        // the user actually wanted re-answered. Refuse instead of guessing.
+        if (allMsgs[i].classList.contains('msg-user')) {
+          if (uiModule) uiModule.showError("Can't regenerate — this response's main bubble couldn't be found before the preceding user message. Refresh the page and try again.");
+          return;
+        }
         if (allMsgs[i].classList.contains('msg-ai') && !allMsgs[i].classList.contains('msg-continuation')) {
           aiMsgElement = allMsgs[i];
           aiIndex = i;
@@ -8461,7 +8473,18 @@ function _dbRowCountBefore(box, element) {
     // Everything strictly after the AI reply being regenerated would also
     // be destroyed — that's the part a click on "Regenerate from here"
     // doesn't expect to lose.
-    const extraCount = allMsgs.length - aiIndex - 1;
+    // [SIR] (2026-11-14) Count what the backend will actually delete: DB
+    // rows after the clicked response, not DOM bubbles. Continuation and
+    // tool bubbles are render artifacts of one response row — the
+    // 2026-11-12 mem0ry-dump incident had this dialog claim "14 messages"
+    // for a truncate that touches a single row. Unique stamped ids after
+    // the response = the rows the keep_through_id cut will remove.
+    const _rowIdsAfter = new Set();
+    for (let i = aiIndex + 1; i < allMsgs.length; i++) {
+      const _dbId = allMsgs[i].dataset && allMsgs[i].dataset.dbId;
+      if (_dbId) _rowIdsAfter.add(_dbId);
+    }
+    const extraCount = _rowIdsAfter.size;
     const choice = await _confirmTruncateIfDestructive(extraCount, 'regenerate');
     if (!choice) return;
 
