@@ -6,6 +6,7 @@ model nor recovery code may turn a selection into a new permission grant.
 from __future__ import annotations
 
 import json
+import logging
 import re
 from contextlib import aclosing, contextmanager
 from contextvars import ContextVar
@@ -18,6 +19,8 @@ from typing import Iterable, Mapping
 from src.action_intents import classify_tool_intent
 from src.tool_policy import ToolPolicy
 from src.text_scanning import has_prefixed_token_match
+
+logger = logging.getLogger(__name__)
 
 
 FAMILY_TOOLS = {
@@ -6499,13 +6502,30 @@ def resolve_turn_contract(*, capabilities: Iterable[str], schemas: Iterable[dict
                                if f not in FAMILY_TOOLS or (
                                    f not in _REQUIRED_TOOLS
                                    and not FAMILY_TOOLS[f] & offered_canonical)})
-    if unavailable:
+    # (2026-11-14) The only behavioral change: an operation-less turn whose
+    # sole unavailability is a family-capability miss caused by policy-blocked
+    # family tools (e.g. email tools disabled while continuation context
+    # carried an 'email' capability) no longer voids the whole contract — the
+    # model used to get zero schemas, narrate tool actions it could not take,
+    # and trip the tool-hallucination guard (session 4c73e3b0, 2026-11-13
+    # 23:42 / 2026-11-14 00:12). The surviving executable selection is
+    # offered and the miss is logged and audited. Everything else keeps the
+    # baseline fail-closed semantics exactly: an explicitly required tool
+    # that is missing or policy-denied still voids the contract (deliberate
+    # anti-substitution guarantee), and sealed-read-operation turns keep the
+    # baseline blanket so an op turn never silently runs on a wounded
+    # surface.
+    _required_misses = required_names - offered_canonical
+    if _required_misses or (operation is not None and unavailable):
         offered = frozenset()
         if operation is not None:
-            # The contract as a whole cannot run; retain the sealed operation
-            # but explicitly mark it unavailable along with the blocking tools.
-            unavailable |= {canonical_tool(operation.tool)}
-    elif operation is not None:
+            unavailable = frozenset(unavailable | {canonical_tool(operation.tool)})
+    elif unavailable and offered:
+        logger.warning(
+            "[turn-contract] policy-blocked capability degraded, not voiding turn: %s",
+            sorted(unavailable),
+        )
+    if operation is not None and offered:
         operation = replace(operation, tool=next(n for n in offered
                             if canonical_tool(n) == canonical_tool(operation.tool)))
     required = frozenset(n for n in offered if canonical_tool(n) in required_names)
