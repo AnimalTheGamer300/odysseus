@@ -6568,19 +6568,35 @@ def resolve_turn_contract(*, capabilities: Iterable[str], schemas: Iterable[dict
     # anti-substitution guarantee), and sealed-read-operation turns keep the
     # baseline blanket so an op turn never silently runs on a wounded
     # surface.
+    # [SIR] (2026-11-14, "nuke that mechanism") A required-but-unavailable
+    # tool is audit information, never a reason to hand the model an empty
+    # menu. Voiding the surface here is what produced the canned "I can't
+    # perform this request..." refusals (capability:memory, then
+    # capability:cookbook_admin/ui with list_models/ui_control) while the
+    # LLM sat out the turn entirely. The core agent tool floor guarantees a
+    # non-empty surface downstream, so the model always gets a real toolset
+    # and answers; the miss stays on the contract for the audit trail.
     _required_misses = required_names - offered_canonical
     if _required_misses or (operation is not None and unavailable):
-        offered = frozenset()
-        if operation is not None:
-            unavailable = frozenset(unavailable | {canonical_tool(operation.tool)})
+        logger.warning(
+            "[turn-contract] required tools unavailable, degrading not voiding: %s",
+            sorted(unavailable | _required_misses),
+        )
     elif unavailable and offered:
         logger.warning(
             "[turn-contract] policy-blocked capability degraded, not voiding turn: %s",
             sorted(unavailable),
         )
-    if operation is not None and offered:
-        operation = replace(operation, tool=next(n for n in offered
-                            if canonical_tool(n) == canonical_tool(operation.tool)))
+    if operation is not None:
+        _op_offered = next((n for n in offered
+                            if canonical_tool(n) == canonical_tool(operation.tool)), None)
+        if _op_offered is not None:
+            operation = replace(operation, tool=_op_offered)
+        else:
+            # The sealed read's tool is unavailable — drop the operation
+            # instead of voiding the turn: the model answers with the
+            # surviving surface and the miss stays on the audit.
+            operation = None
     required = frozenset(n for n in offered if canonical_tool(n) in required_names)
     return TurnContract(families, required, offered, executable, unavailable,
                         tuple(json.dumps(inventory[n], sort_keys=True) for n in sorted(offered)),

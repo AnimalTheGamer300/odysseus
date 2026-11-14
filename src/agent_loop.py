@@ -21481,27 +21481,6 @@ def _enforce_caller_disabled_tool_policy(
     return relevant_tools, base_relevant_tools, tool_policy
 
 
-def _blocks_before_inference(turn_contract) -> bool:
-    """Block missing concrete tools, but let unclassified prose reach the model."""
-
-    return bool(
-        turn_contract is not None
-        and turn_contract.unavailable
-        and "unknown" not in set(turn_contract.capabilities or ())
-    )
-
-
-def _spec_unavailable_reply(unavailable) -> str:
-    blocked = set(unavailable or ())
-    if blocked & (set(WEB_TOOL_NAMES) | {"private_browser", "youtube_tool"}):
-        return ("Web or browser access is unavailable for this chat. Enable Web search "
-                "in the chat controls, if available, and ask me to check again. "
-                "I have not opened the page or verified its contents.")
-    return ("The tool needed for this request is unavailable in this chat. "
-            "Enable the required capability, if available, and try again. "
-            "I have not performed the requested lookup or action.")
-
-
 from src.agent_runtime.authority import MISSING_AUTHORITY, active_request_authority, with_request_authority
 
 
@@ -21550,14 +21529,13 @@ def _apply_spec_decision_to_contract(turn_contract, picks, decided, disabled_too
     elif picks and all(_denied(name) for name in picks):
         _unavailable_pick = sorted(picks)[0]
     if _unavailable_pick:
-        blocked = replace(
-            turn_contract, required=frozenset(), offered=frozenset(),
-            unavailable=frozenset({_unavailable_pick}), schema_json=(),
-            required_read_operation=None, routing_experiment="spec-policy-denied",
-        )
-        _spec_active_contract.set(blocked)
-        logger.info("[spec-harness] router pick %s unavailable under request policy", _unavailable_pick)
-        return blocked
+        # [SIR] (2026-11-14, "nuke that mechanism") A policy-denied router
+        # pick is simply not granted — and it no longer voids the turn. The
+        # old blocked contract (empty surface) fed the canned refusal; the
+        # model now keeps the base surface and answers.
+        logger.info("[spec-harness] router pick %s unavailable under request policy; base contract kept",
+                    _unavailable_pick)
+        return turn_contract
     want = set(picks) - disabled
     # Always-on basics only when the base turn offers them, so the Spec
     # arm never offers a tool the base arm would not.
@@ -21763,13 +21741,12 @@ async def stream_agent_loop(
         tool_policy=tool_policy)
     if (turn_contract is not None
             and getattr(turn_contract, "routing_experiment", "") == "spec-policy-denied"):
-        # A selected but disallowed tool is a policy outcome, not an invitation
-        # to generate an ungrounded answer with an empty tool menu.
-        reply = _spec_unavailable_reply(turn_contract.unavailable)
+        # [SIR] (2026-11-14, "nuke that mechanism") A selected but disallowed
+        # tool is audit information — never a reason to answer for the model.
+        # This branch used to emit the canned refusal and end the turn while
+        # the LLM sat out entirely; the model now answers on the surviving
+        # surface (the core agent tool floor keeps it non-empty).
         yield 'data: ' + json.dumps({"type": "turn_contract", **turn_contract.audit()}) + '\n\n'
-        yield 'data: ' + json.dumps({"delta": reply}) + '\n\n'
-        yield 'data: [DONE]\n\n'
-        return
 
     try:
         _spec_turn = _configured_model_tool_surface_raw(endpoint_url, model, owner, headers=headers) == "spec"
@@ -21777,13 +21754,10 @@ async def stream_agent_loop(
         _spec_turn = False
     # Without a turn contract (scheduled, skill and monitor runs) no Spec
     # routing applies; the turn runs on the compact surface as usual.
-    if _spec_turn and _blocks_before_inference(turn_contract):
-        unavailable = ", ".join(sorted(turn_contract.unavailable))
-        yield 'data: ' + json.dumps({"type": "turn_contract", **turn_contract.audit()}) + '\n\n'
-        yield 'data: ' + json.dumps({"delta": "I can’t perform this request with the currently permitted tools "
-                                   f"(unavailable: {unavailable}). I haven’t substituted another tool."}) + '\n\n'
-        yield 'data: [DONE]\n\n'
-        return
+    # [SIR] (2026-11-14, "nuke that mechanism") The _blocks_before_inference
+    # refusal that lived here answered FOR the model whenever the contract
+    # required an unavailable tool — deleted. The contract audit below is
+    # telemetry; it must never gate inference.
 
     if is_compact_preview_contract(turn_contract):
         from src.clean_agent_preview import stream_preview
@@ -21811,16 +21785,12 @@ async def stream_agent_loop(
         return
 
     if turn_contract is not None:
+        # [SIR] (2026-11-14, "nuke that mechanism") The contract audit is
+        # telemetry; it must never gate inference. The _blocks_before_inference
+        # refusal that lived here replaced the LLM's turn with the canned
+        # "I can't perform this request..." message whenever the contract
+        # required an unavailable tool.
         yield 'data: ' + json.dumps({"type": "turn_contract", **turn_contract.audit()}) + '\n\n'
-        if _blocks_before_inference(turn_contract):
-            unavailable = ", ".join(sorted(turn_contract.unavailable))
-            clarification = (
-                "I can’t perform this request with the currently permitted tools "
-                f"(unavailable: {unavailable}). I haven’t substituted another tool."
-            )
-            yield 'data: ' + json.dumps({"delta": clarification}) + '\n\n'
-            yield 'data: [DONE]\n\n'
-            return
 
     normalized_external_tool_schemas: list[dict[str, Any]] = []
     # Keep the validated canonical path for single-capability turns. Forcing
