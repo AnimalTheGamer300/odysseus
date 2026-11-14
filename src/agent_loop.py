@@ -95,7 +95,11 @@ from src.text_scanning import (
     iter_markdown_links,
     replace_markdown_links_with_labels,
 )
-from src.turn_contract import selected_tools_for_request, with_turn_contract
+from src.turn_contract import (
+    memory_request_shape as _memory_request_shape,
+    selected_tools_for_request,
+    with_turn_contract,
+)
 from src.agent_runtime.journal import propose_action, execute_action
 from src.agent_runtime.completion import with_completion_gate
 from src.agent_runtime.runtime_selection import is_compact_preview_contract
@@ -7431,42 +7435,11 @@ _DOMAIN_RULES = {
 - Do not use shell, curl, or `app_api` to reach a user's connected integration when `api_call` is available.""",
 }
 
-# (2026-11-12, Sir's call) Mentioning the memory system must not arm
-# manage_memory. "the user-memory bit seems a bit too much" armed the tool
-# via the memory domain AND the keyword fallback, the model called list, and
-# the reply was the entire memory index. Arm it only when the message is an
-# actual memory request: an action verb near the memory noun, or one of the
-# canonical ask/remember phrasings. Meta-discussion ("the memory system is
-# buggy", "the user-memory bit seems too much") matches neither.
-_MEMORY_REQUEST_SHAPE = re.compile(
-    r"\bwhat\s+do\s+you\s+remember\b"
-    r"|\bremember\s+(?:this|that)\b"
-    r"|\bwhat(?:'s|\s+is|\s+are)\s+(?:(?:in|inside)\s+)?(?:my|your|the|all|these|those)\b[^.!?;]{0,30}\bmemor(?:y|ies)\b"
-    r"|\b(?:show|list|find|search|look(?:\s+up)?|view|open|read|"
-    r"add|save|store|remember|forget|delete|remove|edit|update|change|fix|"
-    r"clean(?:\s*up)?|clear|prune|export|import|browse)\b[^.!?;]{0,60}\bmemor(?:y|ies)\b"
-    r"|\bmemor(?:y|ies)\b[^.!?;]{0,60}\b(?:show|list|find|search|look(?:\s+up)?|view|open|read|"
-    r"add|save|store|forget|delete|remove|edit|update|change|fix|"
-    r"clean(?:\s*up)?|clear|prune|export|import|browse)\b",
-    re.IGNORECASE,
-)
-
-
-def _memory_request_shape(text: str) -> bool:
-    """True when the message is an actual memory request, not a mention of
-    the memory system. Requires a memory noun (or a canonical remember
-    phrasing) AND an action verb near it, so domain/keyword routing can arm
-    manage_memory without turning every meta-discussion of the memory feature
-    into a full index dump."""
-    value = str(text or "")
-    if not re.search(
-        r"\bmemor(?:y|ies)\b|\bwhat\s+do\s+you\s+remember\b|\bremember\s+(?:this|that)\b",
-        value,
-        re.IGNORECASE,
-    ):
-        return False
-    return bool(_MEMORY_REQUEST_SHAPE.search(value))
-
+# [SIR] (2026-11-14) The memory request-shape gate moved to
+# src/turn_contract.py (memory_request_shape) so the turn contract's
+# required-read parsers and this tool-arming gate share one definition —
+# the fuzzy inventory parser was sealing manage_memory reads off the weak
+# verb "see" independently of this file's gate.
 
 _DOMAIN_TOOL_MAP = {
     "web": set(WEB_TOOL_NAMES),
@@ -24653,6 +24626,17 @@ async def stream_agent_loop(
             _base_relevant_tools.difference_update(_DOMAIN_TOOL_MAP["files"])
 
     if _relevant_tools is not None:
+        # [SIR] (2026-11-14) Re-assert the memory-arming gate after every
+        # later enrichment site: the junction discard upstream was silently
+        # undone somewhere between there and this log — the 2026-11-12 mem0ry
+        # message still shipped manage_memory in selected_tools on
+        # 2026-11-14 10:39/10:56 (domains=['files', 'memory'], shape=False).
+        # Whatever re-arms it, the final surface must honor the request shape.
+        if (
+            "memory" in (_intent.get("domains") or set())
+            and not _memory_request_shape(_last_user)
+        ):
+            _relevant_tools.discard("manage_memory")
         logger.info("[agent-intent] selected_tools=%s", sorted(_relevant_tools)[:50])
 
     prep_timings["tool_selection"] = time.time() - _t1

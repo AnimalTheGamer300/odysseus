@@ -23,6 +23,48 @@ from src.text_scanning import has_prefixed_token_match
 logger = logging.getLogger(__name__)
 
 
+# [SIR] (2026-11-12/14) Mentioning the memory system must not arm
+# manage_memory or seal a manage_memory read. "the user-memory bit seems a
+# bit too much" armed the tool via the memory domain AND the keyword
+# fallback, the model called list, and the reply was the entire memory
+# index; the fuzzy inventory parser seals the same read off the weak verb
+# "see" ("so we can see *why* it did what it did"). A message counts as an
+# actual memory request only when an action verb sits near the memory noun,
+# or one of the canonical ask/remember phrasings is present. Meta-discussion
+# ("the memory system is buggy", "the user-memory bit seems too much")
+# matches neither. Lives here (not agent_loop) so the tool-arming gate and
+# the required-read parsers share one definition.
+MEMORY_REQUEST_SHAPE = re.compile(
+    r"\bwhat\s+do\s+you\s+remember\b"
+    r"|\bremember\s+(?:this|that)\b"
+    r"|\bwhat(?:'s|\s+is|\s+are)\s+(?:(?:in|inside)\s+)?(?:my|your|the|all|these|those)\b[^.!?;]{0,30}\bmemor(?:y|ies)\b"
+    r"|\b(?:show|list|find|search|look(?:\s+up)?|view|open|read|glance|peek|pull(?:\s+up)?|gimme|rundown|relist|"
+    r"add|save|store|remember|forget|delete|remove|edit|update|change|fix|"
+    r"clean(?:\s*up)?|clear|prune|export|import|browse)\b[^.!?;]{0,60}\bmemor(?:y|ies)\b"
+    r"|\bmemor(?:y|ies)\b[^.!?;]{0,60}\b(?:show|list|find|search|look(?:\s+up)?|view|open|read|glance|peek|pull(?:\s+up)?|gimme|rundown|relist|"
+    r"add|save|store|forget|delete|remove|edit|update|change|fix|"
+    r"clean(?:\s*up)?|clear|prune|export|import|browse)\b",
+    re.IGNORECASE,
+)
+
+
+def memory_request_shape(text: str) -> bool:
+    """True when the message is an actual memory request, not a mention of
+    the memory system. Requires a memory noun (or a canonical remember
+    phrasing) AND an action verb near it, so domain/keyword routing and the
+    required-read parsers can act on manage_memory without turning every
+    meta-discussion of the memory feature into a full index dump (or a
+    canned refusal when the tool is disabled)."""
+    value = str(text or "")
+    if not re.search(
+        r"\bmemor(?:y|ies)\b|\bwhat\s+do\s+you\s+remember\b|\bremember\s+(?:this|that)\b",
+        value,
+        re.IGNORECASE,
+    ):
+        return False
+    return bool(MEMORY_REQUEST_SHAPE.search(value))
+
+
 FAMILY_TOOLS = {
     "calendar": frozenset({"manage_calendar"}),
     "notes": frozenset({"manage_notes"}),
@@ -3018,6 +3060,17 @@ def _natural_safe_inventory_operation(message: str, maximum: int | None = None) 
         if re.search(_FAMILY_WORDS[candidate], positive, re.I)
     }
     if len(named) > 1:
+        return None
+
+    # [SIR] (2026-11-14) The memory family must clear the request-shape gate
+    # before a fuzzy read signal ("see", "look") seals a manage_memory read.
+    # "so we can see *why* it did what it did ... the user-memory bit seems a
+    # bit too much" has a weak read verb and an incidental family noun: the
+    # sealed op either executed the dump as the whole response (manage_memory
+    # enabled) or voided the contract into the canned refusal (disabled).
+    # Other families keep their behavior; memory is the one with three live
+    # incidents (2026-11-12, 2026-11-14 10:39, 2026-11-14 10:56).
+    if family == "memory" and not memory_request_shape(message):
         return None
 
     tool, action = _FUZZY_SAFE_READS[family]
