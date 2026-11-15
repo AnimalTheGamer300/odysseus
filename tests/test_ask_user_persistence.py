@@ -87,6 +87,65 @@ def test_ask_user_is_emitted_last_and_persisted(monkeypatch):
     assert metrics["tool_events"][0]["ask_user"] == payload
 
 
+def test_ask_user_final_response_keeps_streamed_preamble(monkeypatch):
+    """Text streamed before the ask_user call must survive everywhere.
+
+    The live final_response content and the last persisted round_texts entry
+    (which the route saves as the message) must both keep the preamble plus
+    the question — not collapse to the question alone.
+    """
+    payload = {
+        "question": "Pick a lane",
+        "options": [{"label": "A"}, {"label": "B"}],
+        "multi": False,
+    }
+    preamble = "Here is what I found so far, and why I need your call."
+
+    monkeypatch.setattr(agent_loop, "get_setting", lambda key, default=None: default, raising=False)
+    monkeypatch.setattr(agent_loop, "get_mcp_manager", lambda: None, raising=False)
+    monkeypatch.setattr(agent_loop, "estimate_tokens", lambda *args, **kwargs: 10, raising=False)
+
+    async def fake_stream(_candidates, messages, **kwargs):
+        yield f'data: {json.dumps({"delta": preamble})}\n\n'
+        call = {"name": "ask_user", "arguments": json.dumps(payload, ensure_ascii=False)}
+        yield f'data: {json.dumps({"type": "tool_calls", "calls": [call]})}\n\n'
+        yield "data: [DONE]\n\n"
+
+    async def fake_execute(block, *args, **kwargs):
+        parsed = json.loads(block.content)
+        return (
+            "ask_user",
+            {
+                "ask_user": parsed,
+                "output": "Awaiting their selection.",
+                "exit_code": 0,
+            },
+        )
+
+    monkeypatch.setattr(agent_loop, "stream_llm_with_fallback", fake_stream, raising=False)
+    monkeypatch.setattr(agent_loop, "execute_tool_block", fake_execute, raising=False)
+
+    chunks = _collect(
+        agent_loop.stream_agent_loop(
+            "https://api.openai.com/v1",
+            "gpt-4o",
+            [{"role": "user", "content": "I have two candidate analysis projects for the reviews dataset and need help deciding which one to start first."}],
+            relevant_tools={"ask_user"},
+            _is_teacher_run=True,
+        )
+    )
+    events = _events(chunks)
+
+    final = next(e for e in events if e.get("type") == "final_response")
+    assert preamble in final["content"]
+    assert payload["question"] in final["content"]
+
+    metrics = next(e["data"] for e in events if e.get("type") == "metrics")
+    assert metrics.get("round_texts"), "expected round_texts in metrics"
+    assert preamble in metrics["round_texts"][-1]
+    assert payload["question"] in metrics["round_texts"][-1]
+
+
 def test_frontend_uses_one_renderer_for_live_and_restored_cards():
     chat = (ROOT / "static" / "js" / "chat.js").read_text(encoding="utf-8")
     renderer = (ROOT / "static" / "js" / "chatRenderer.js").read_text(encoding="utf-8")

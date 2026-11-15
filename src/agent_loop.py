@@ -35525,12 +35525,38 @@ async def stream_agent_loop(
             if _pending_ask_user_event:
                 _ask_question = str(_pending_ask_user_event.get("question") or "").strip()
                 if _ask_question:
-                    full_response = _ask_question
-                    if round_texts:
-                        round_texts[-1] = _ask_question
+                    # The question was already appended to full_response (deduped)
+                    # and streamed as a delta when the tool result arrived. Do NOT
+                    # clobber full_response/round_texts[-1] down to the question:
+                    # the live frontend renders final_response as the canonical
+                    # round text (replacing the streamed preamble), and the route
+                    # saves the LAST non-empty round_texts entry as the message —
+                    # so replacing here erased everything the model said before
+                    # the tool call, live and after reload (2026-11-14 bug
+                    # report). Mirror the question into the round text instead so
+                    # the saved assistant content still carries it for next-turn
+                    # model replay (tool-event metadata is dropped there), and
+                    # emit a final_response carrying that SAME text so the live
+                    # bubble settles to preamble + question, not question alone.
+                    _ask_round_text = (
+                        str(round_texts[-1] or "").strip() if round_texts else ""
+                    )
+                    if _ask_question not in _ask_round_text:
+                        _ask_round_text = (
+                            f"{_ask_round_text}\n\n{_ask_question}"
+                            if _ask_round_text
+                            else _ask_question
+                        )
+                        if round_texts:
+                            round_texts[-1] = _ask_round_text
+                        else:
+                            round_texts.append(_ask_round_text)
                     yield (
                         "data: "
-                        + json.dumps({"type": "final_response", "content": _ask_question})
+                        + json.dumps({
+                            "type": "final_response",
+                            "content": _ask_round_text or _ask_question,
+                        })
                         + "\n\n"
                     )
                 yield (
@@ -37973,6 +37999,7 @@ async def stream_agent_loop(
     )
     if (
         _unattended_native_runtime
+        and not _awaiting_user
         and tool_events
         and (
             _exhausted_rounds
