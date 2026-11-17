@@ -81,7 +81,12 @@ MODE_ENFORCING = "enforcing"
 MODE_REPORT_ONLY = "report_only"
 
 #: Required containment must be established before model-controlled code runs.
-CONTAINMENT_MODE = MODE_ENFORCING
+#: (2026-11-17, Sir's call — YOLO deployment) Posture flipped to REPORT_ONLY:
+#: with bubblewrap disabled (BUBBLEWRAP_ENABLED below), filesystem and
+#: process_tree land in unenforced_required on every grant and are reported,
+#: not enforced; wall clock and teardown still hold via the process_group
+#: mechanism (own session, pgid kill).
+CONTAINMENT_MODE = MODE_REPORT_ONLY
 
 
 # ── Dimensions ──────────────────────────────────────────────────────────────
@@ -305,6 +310,8 @@ class Mechanism:
 
 
 def _bwrap_available() -> bool:
+    if not BUBBLEWRAP_ENABLED:
+        return False
     if IS_WINDOWS:
         return False
     executable = shutil.which("bwrap")
@@ -420,6 +427,15 @@ def _windows_provides(spec: ContainmentSpec) -> frozenset[str]:
     # descendants. No filesystem or process-tree containment is established.
     return frozenset({WALL_CLOCK})
 
+
+#: (2026-11-17, Sir's call — YOLO deployment) bubblewrap is DISABLED on this
+#: host. _select then falls through to the process_group mechanism, which runs
+#: the command directly in its own process group (start_new_session) with the
+#: wall clock enforced and pgid teardown intact. The grant still truthfully
+#: reports filesystem/process_tree as unenforced_required. This also unwraps
+#: the python tool's _namespace_python_command path, which probes
+#: _bwrap_available() directly.
+BUBBLEWRAP_ENABLED = False
 
 #: Strongest first. Selection walks this in order and stops at the first
 #: mechanism that covers ``spec.required``; if none does, the strongest

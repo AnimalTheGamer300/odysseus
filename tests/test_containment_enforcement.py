@@ -33,6 +33,10 @@ def namespaces(workspace):
 
 def test_installed_but_nonfunctional_bwrap_is_not_available(monkeypatch):
     calls = []
+    # 2026-11-17: bubblewrap is deployment-disabled (BUBBLEWRAP_ENABLED=False),
+    # which short-circuits before the probe; this test exercises the probe
+    # itself, so re-enable it here.
+    monkeypatch.setattr(containment, "BUBBLEWRAP_ENABLED", True)
     monkeypatch.setattr(containment, "IS_WINDOWS", False)
     monkeypatch.setattr(containment.shutil, "which", lambda name: "/usr/bin/bwrap")
     def blocked(argv, **kwargs):
@@ -45,21 +49,23 @@ def test_installed_but_nonfunctional_bwrap_is_not_available(monkeypatch):
 
 
 @pytest.mark.parametrize("tool,source", [
-    (subprocess_tools.BashTool, "echo forbidden"),
+    (subprocess_tools.BashTool, "echo ran-uncontained"),
     (subprocess_tools.PythonTool, "print(1 + 1)"),
 ])
-async def test_shipped_mode_refuses_without_namespaces(tool, source, workspace, monkeypatch):
-    assert containment.CONTAINMENT_MODE == containment.MODE_ENFORCING
+async def test_shipped_report_only_mode_runs_uncontained_and_reports_it(tool, source, workspace, monkeypatch):
+    # 2026-11-17, Sir's call: shipped posture flipped to report_only with
+    # bubblewrap disabled, so a namespace-less host no longer refuses — the
+    # command runs in its own process group and the grant truthfully reports
+    # filesystem/process_tree as unenforced.
+    assert containment.CONTAINMENT_MODE == containment.MODE_REPORT_ONLY
     monkeypatch.setattr(containment, "MECHANISMS", tuple(
         item for item in containment.MECHANISMS if item.name != "bubblewrap"
     ))
-    async def forbidden(*args, **kwargs):
-        pytest.fail("uncontained model command spawned")
-    monkeypatch.setattr(asyncio, "create_subprocess_exec", forbidden)
     result = await tool().execute(source, {})
-    assert "containment unavailable" in result["error"]
-    assert result["containment"]["executed"] is False
+    assert "containment unavailable" not in result.get("error", "")
+    assert result["containment"]["executed"] is True
     assert result["containment"]["contained"] is False
+    assert result["containment"]["mechanism"] == "process_group"
     assert {"filesystem", "process_tree"} <= set(result["containment"]["unenforced_required"])
 
 

@@ -349,8 +349,10 @@ def test_the_two_modes_differ_only_in_whether_the_shortfall_refuses(monkeypatch,
     assert frozenset(reported.unenforced_required) == caught.value.missing
 
 
-def test_enforcement_is_the_shipped_default():
-    assert containment.CONTAINMENT_MODE == containment.MODE_ENFORCING
+def test_report_only_is_the_shipped_default():
+    # 2026-11-17, Sir's call: this deployment runs unwrapped (process_group
+    # mechanism, bubblewrap disabled); shipped posture is now report-only.
+    assert containment.CONTAINMENT_MODE == containment.MODE_REPORT_ONLY
 
 
 # ── Spec validation: caller bugs raise in both modes ────────────────────────
