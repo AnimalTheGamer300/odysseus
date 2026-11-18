@@ -4,7 +4,7 @@
 
 ## `install_builtin_skills` — function, line 36
 - **called from:**
-- `app.py:1380`
+- `app.py:1400`
 - `tests/test_builtin_skills.py:75`
 - `tests/test_builtin_skills.py:85`
 - `tests/test_builtin_skills.py:86`

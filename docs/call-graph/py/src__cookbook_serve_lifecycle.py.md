@@ -48,4 +48,4 @@
 
 ## `cookbook_serve_lifecycle_loop` — function (async), line 191
 - **called from:**
-- `app.py:1443`
+- `app.py:1463`

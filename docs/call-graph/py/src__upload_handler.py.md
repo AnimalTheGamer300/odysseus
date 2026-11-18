@@ -147,10 +147,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -158,7 +158,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -213,7 +213,7 @@
 - **called from:**
 - `routes/chat_routes.py:2046`
 - `routes/upload_routes.py:264`
-- `src/chat_handler.py:236`
+- `src/chat_handler.py:239`
 - `src/clean_agent_preview.py:4070`
 - `src/document_processor.py:825`
 - `src/tools/image.py:122`
@@ -231,7 +231,7 @@
 
 ## `UploadHandler.is_video_file` — method, line 425
 - **called from:**
-- `src/chat_handler.py:231`
+- `src/chat_handler.py:234`
 - `src/document_processor.py:858`
 - `src/upload_handler.py:1338`
 - `tests/test_gif_video_frames.py:159`
@@ -400,7 +400,7 @@
 - `routes/document/document_helpers.py:152`
 - `src/agent_runtime/owned_resources.py:89`
 - `src/agent_tools/media_tools.py:454`
-- `src/chat_handler.py:187`
+- `src/chat_handler.py:190`
 - `src/clean_agent_preview.py:4062`
 - `src/document_processor.py:805`
 - `src/tools/image.py:121`

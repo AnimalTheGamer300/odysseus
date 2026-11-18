@@ -10,10 +10,10 @@
 
 ## `open` — function, line 48
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -44,8 +44,8 @@
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -70,16 +70,16 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `close` — function, line 58
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -196,10 +196,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:7399`
 - `static/js/chat.js:7476`
 - `static/js/chat.js:7493`
-- `static/js/chat.js:8918`
-- `static/js/chat.js:8932`
-- `static/js/chat.js:8948`
-- `static/js/chat.js:9235`
+- `static/js/chat.js:8941`
+- `static/js/chat.js:8955`
+- `static/js/chat.js:8971`
+- `static/js/chat.js:9258`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
 - `static/js/compare/stream.js:217`

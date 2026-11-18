@@ -191,6 +191,7 @@
 - `src/llm_core.py:4572`
 - `src/llm_core.py:4770`
 - `src/llm_core.py:5130`
+- `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
 - `src/task_scheduler.py:581`
@@ -223,8 +224,7 @@
 - `tests/test_companion_pairing.py:28`
 - `tests/test_context_cache_per_endpoint.py:17`
 - `tests/test_context_resolution_route.py:90`
-- `tests/test_editor_generation_model_routing.py:242`
-- … +196 more (grep the name in repo)
+- … +197 more (grep the name in repo)
 
 ## `undo` — method?, line 261
 - **called from:**
@@ -312,10 +312,10 @@
 - `src/agent_tools/web_tools.py:115`
 - `src/agent_tools/web_tools_prewave3.py:119`
 - `src/bg_jobs.py:162`
-- `src/containment.py:475`
-- `src/containment.py:1096`
-- `src/containment.py:1127`
-- `src/containment.py:1254`
+- `src/containment.py:503`
+- `src/containment.py:1124`
+- `src/containment.py:1155`
+- `src/containment.py:1282`
 - `src/process_lifecycle.py:122`
 - `tests/test_ai_interaction_owner_scope.py:52`
 - `tests/test_ai_interaction_owner_scope.py:57`
@@ -343,12 +343,12 @@
 
 ## `close` — arrow, line 425
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -423,12 +423,12 @@
 
 ## `close` — arrow, line 488
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`

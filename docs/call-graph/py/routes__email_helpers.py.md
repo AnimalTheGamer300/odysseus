@@ -174,7 +174,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:75`
 - `routes/codex_routes.py:96`
 - `routes/codex_routes.py:110`
-- `routes/history/history_routes.py:968`
+- `routes/history/history_routes.py:931`
 - `routes/memory/memory_routes.py:241`
 - `routes/note/note_routes.py:598`
 - `routes/note/note_routes.py:852`
@@ -391,8 +391,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/tts/tts_service.py:66`
 - `services/tts/tts_service.py:200`
 - `services/tts/tts_service.py:254`
-- `src/agent_loop.py:2759`
-- `src/agent_loop.py:2993`
+- `src/agent_loop.py:2758`
+- `src/agent_loop.py:2992`
 - `src/builtin_actions.py:3298`
 - `tests/test_carddav_password_encryption.py:39`
 - `tests/test_carddav_password_encryption.py:145`

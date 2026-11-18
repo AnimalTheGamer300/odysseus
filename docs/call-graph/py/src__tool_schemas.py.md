@@ -61,7 +61,7 @@
 
 ## `slim_tool_schemas` — function, line 3242
 - **called from:**
-- `src/agent_loop.py:25862`
+- `src/agent_loop.py:25849`
 
 ## `_decode_loose_json_string` — function, line 3250
 - **called from:**
@@ -78,7 +78,7 @@
 ## `function_call_to_tool_block` — function, line 3369
 - **called from:**
 - `scripts/eval_qwen_tool_groups_stream.py:45`
-- `src/agent_loop.py:15745`
+- `src/agent_loop.py:15756`
 - `src/clean_agent_preview.py:7155`
 - `src/clean_agent_preview.py:7841`
 - `src/tool_parsing.py:739`

@@ -479,10 +479,10 @@
 - `static/app.js:1689`
 - `static/app.js:1987`
 - `static/app.js:2008`
+- `static/app.js:2164`
 - `static/app.js:2165`
-- `static/app.js:2166`
-- `static/app.js:2192`
-- … +1230 more (grep the name in repo)
+- `static/app.js:2191`
+- … +1231 more (grep the name in repo)
 
 ## `_animateEmailCardRemoval` — function, line 1251
 - **called from:**
@@ -652,11 +652,11 @@
 - `core/database.py:524`
 - `core/database.py:2010`
 - `core/platform_compat.py:205`
-- `core/session_manager.py:416`
-- `core/session_manager.py:478`
-- `core/session_manager.py:807`
-- `core/session_manager.py:856`
-- `core/session_manager.py:1053`
+- `core/session_manager.py:404`
+- `core/session_manager.py:466`
+- `core/session_manager.py:771`
+- `core/session_manager.py:820`
+- `core/session_manager.py:1000`
 - `mcp_servers/email_server.py:552`
 - `mcp_servers/email_server.py:1665`
 - `mcp_servers/email_server.py:1706`
@@ -708,7 +708,7 @@
 - `routes/email_helpers.py:1732`
 - `routes/email_helpers.py:1868`
 - `routes/email_pollers.py:810`
-- … +1237 more (grep the name in repo)
+- … +1230 more (grep the name in repo)
 
 ## `_dedupeUnsubscribeCandidatesForDisplay` — function, line 1423
 - **called from:**
@@ -784,23 +784,23 @@
 - `core/database.py:2674`
 - `core/session_manager.py:68`
 - `core/session_manager.py:178`
-- `core/session_manager.py:442`
-- `core/session_manager.py:582`
-- `core/session_manager.py:654`
-- `core/session_manager.py:689`
-- `core/session_manager.py:760`
-- `core/session_manager.py:880`
-- `core/session_manager.py:984`
-- `core/session_manager.py:1014`
-- `core/session_manager.py:1028`
-- `core/session_manager.py:1074`
-- `core/session_manager.py:1118`
-- `core/session_manager.py:1149`
-- `core/session_manager.py:1173`
-- `core/session_manager.py:1209`
-- `core/session_manager.py:1233`
-- `core/session_manager.py:1253`
-- … +763 more (grep the name in repo)
+- `core/session_manager.py:430`
+- `core/session_manager.py:570`
+- `core/session_manager.py:641`
+- `core/session_manager.py:676`
+- `core/session_manager.py:724`
+- `core/session_manager.py:844`
+- `core/session_manager.py:931`
+- `core/session_manager.py:961`
+- `core/session_manager.py:975`
+- `core/session_manager.py:1021`
+- `core/session_manager.py:1065`
+- `core/session_manager.py:1096`
+- `core/session_manager.py:1120`
+- `core/session_manager.py:1156`
+- `core/session_manager.py:1180`
+- `core/session_manager.py:1200`
+- … +759 more (grep the name in repo)
 
 ## `_rememberedEmailAccountId` — function, line 1778
 - **called from:**
@@ -936,16 +936,16 @@
 
 ## `setPull` — function, line 2049
 - **called from:**
-- `static/app.js:4397`
-- `static/app.js:4410`
-- `static/app.js:4414`
-- `static/app.js:4417`
-- `static/app.js:4431`
-- `static/app.js:4442`
-- `static/app.js:4449`
-- `static/app.js:4454`
-- `static/app.js:4462`
-- `static/app.js:4467`
+- `static/app.js:4396`
+- `static/app.js:4409`
+- `static/app.js:4413`
+- `static/app.js:4416`
+- `static/app.js:4430`
+- `static/app.js:4441`
+- `static/app.js:4448`
+- `static/app.js:4453`
+- `static/app.js:4461`
+- `static/app.js:4466`
 - `static/js/emailLibrary.js:2049`
 - `static/js/emailLibrary.js:2062`
 - `static/js/emailLibrary.js:2069`
@@ -957,8 +957,8 @@
 
 ## `runRefresh` — function, line 2059
 - **called from:**
-- `static/app.js:4407`
-- `static/app.js:4461`
+- `static/app.js:4406`
+- `static/app.js:4460`
 - `static/js/emailLibrary.js:2059`
 - `static/js/emailLibrary.js:2098`
 
@@ -1157,20 +1157,20 @@
 - `core/auth.py:640`
 - `core/auth.py:650`
 - `core/auth.py:663`
-- `core/session_manager.py:237`
-- `core/session_manager.py:347`
-- `core/session_manager.py:355`
-- `core/session_manager.py:373`
-- `core/session_manager.py:464`
-- `core/session_manager.py:527`
-- `core/session_manager.py:607`
-- `core/session_manager.py:609`
-- `core/session_manager.py:610`
-- `core/session_manager.py:617`
-- `core/session_manager.py:679`
-- `core/session_manager.py:1103`
-- `core/session_manager.py:1137`
-- `core/session_manager.py:1141`
+- `core/session_manager.py:225`
+- `core/session_manager.py:335`
+- `core/session_manager.py:343`
+- `core/session_manager.py:361`
+- `core/session_manager.py:452`
+- `core/session_manager.py:515`
+- `core/session_manager.py:595`
+- `core/session_manager.py:597`
+- `core/session_manager.py:598`
+- `core/session_manager.py:605`
+- `core/session_manager.py:666`
+- `core/session_manager.py:1050`
+- `core/session_manager.py:1084`
+- `core/session_manager.py:1088`
 - `mcp_servers/email_server.py:2457`
 - `routes/auth_routes.py:468`
 - `routes/calendar_routes.py:827`
@@ -1204,7 +1204,7 @@
 - `routes/email_routes.py:1621`
 - `routes/email_routes.py:1633`
 - `routes/email_routes.py:1650`
-- … +375 more (grep the name in repo)
+- … +374 more (grep the name in repo)
 
 ## `onEnd` — arrow, line 2989
 - **called from:**
@@ -1712,11 +1712,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:524`
 - `core/database.py:2010`
 - `core/platform_compat.py:205`
-- `core/session_manager.py:416`
-- `core/session_manager.py:478`
-- `core/session_manager.py:807`
-- `core/session_manager.py:856`
-- `core/session_manager.py:1053`
+- `core/session_manager.py:404`
+- `core/session_manager.py:466`
+- `core/session_manager.py:771`
+- `core/session_manager.py:820`
+- `core/session_manager.py:1000`
 - `mcp_servers/email_server.py:552`
 - `mcp_servers/email_server.py:1665`
 - `mcp_servers/email_server.py:1706`
@@ -1768,7 +1768,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email_helpers.py:1732`
 - `routes/email_helpers.py:1868`
 - `routes/email_pollers.py:810`
-- … +1237 more (grep the name in repo)
+- … +1230 more (grep the name in repo)
 
 ## `addIncoming` — arrow, line 4354
 - **called from:**
@@ -1843,23 +1843,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:2674`
 - `core/session_manager.py:68`
 - `core/session_manager.py:178`
-- `core/session_manager.py:442`
-- `core/session_manager.py:582`
-- `core/session_manager.py:654`
-- `core/session_manager.py:689`
-- `core/session_manager.py:760`
-- `core/session_manager.py:880`
-- `core/session_manager.py:984`
-- `core/session_manager.py:1014`
-- `core/session_manager.py:1028`
-- `core/session_manager.py:1074`
-- `core/session_manager.py:1118`
-- `core/session_manager.py:1149`
-- `core/session_manager.py:1173`
-- `core/session_manager.py:1209`
-- `core/session_manager.py:1233`
-- `core/session_manager.py:1253`
-- … +763 more (grep the name in repo)
+- `core/session_manager.py:430`
+- `core/session_manager.py:570`
+- `core/session_manager.py:641`
+- `core/session_manager.py:676`
+- `core/session_manager.py:724`
+- `core/session_manager.py:844`
+- `core/session_manager.py:931`
+- `core/session_manager.py:961`
+- `core/session_manager.py:975`
+- `core/session_manager.py:1021`
+- `core/session_manager.py:1065`
+- `core/session_manager.py:1096`
+- `core/session_manager.py:1120`
+- `core/session_manager.py:1156`
+- `core/session_manager.py:1180`
+- `core/session_manager.py:1200`
+- … +759 more (grep the name in repo)
 
 ## `open` — arrow, line 4534
 - **called from:**
@@ -1923,7 +1923,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/add_hwfit_models.py:189`
 - `scripts/add_hwfit_models.py:364`
 - `scripts/add_hwfit_models.py:405`
-- … +311 more (grep the name in repo)
+- … +307 more (grep the name in repo)
 
 ## `_renderEmailLoading` — function, line 4562
 - **called from:**
@@ -2250,8 +2250,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:1603`
 - `static/app.js:1645`
 - `static/app.js:1674`
-- `static/app.js:3425`
-- `static/app.js:3428`
+- `static/app.js:3424`
+- `static/app.js:3427`
 - `static/js/admin.js:149`
 - `static/js/admin.js:178`
 - `static/js/admin.js:187`
@@ -2268,32 +2268,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:281`
 - `static/js/chat.js:1391`
 - `static/js/chat.js:1445`
-- `static/js/chat.js:2060`
-- `static/js/chat.js:2175`
-- `static/js/chat.js:2193`
-- `static/js/chat.js:6528`
-- `static/js/chat.js:6532`
-- `static/js/chat.js:6539`
-- `static/js/chat.js:6566`
-- `static/js/chat.js:6626`
-- `static/js/chat.js:6655`
-- `static/js/chat.js:6668`
-- `static/js/chat.js:6702`
-- `static/js/chat.js:6732`
-- `static/js/chat.js:6745`
-- `static/js/chat.js:6786`
-- `static/js/chat.js:6799`
-- `static/js/chat.js:6825`
-- `static/js/chat.js:6857`
-- `static/js/chat.js:7026`
-- `static/js/chat.js:7401`
-- `static/js/chat.js:7426`
-- `static/js/chat.js:7482`
-- `static/js/chat.js:7485`
-- `static/js/chat.js:7537`
-- `static/js/chat.js:7556`
-- `static/js/chat.js:7698`
-- `static/js/chat.js:7803`
+- `static/js/chat.js:2057`
+- `static/js/chat.js:2172`
+- `static/js/chat.js:2190`
+- `static/js/chat.js:6511`
+- `static/js/chat.js:6536`
+- `static/js/chat.js:6596`
+- `static/js/chat.js:6610`
+- `static/js/chat.js:6644`
+- `static/js/chat.js:6674`
+- `static/js/chat.js:6687`
+- `static/js/chat.js:6728`
+- `static/js/chat.js:6741`
+- `static/js/chat.js:6794`
+- `static/js/chat.js:6963`
+- `static/js/chat.js:7339`
+- `static/js/chat.js:7395`
+- `static/js/chat.js:7425`
+- `static/js/chat.js:7444`
+- `static/js/chat.js:7586`
+- `static/js/chat.js:7691`
 - `static/js/chatRenderer.js:351`
 - `static/js/chatRenderer.js:376`
 - `static/js/chatRenderer.js:1272`
@@ -2302,7 +2296,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/compare/index.js:877`
 - `static/js/compare/index.js:1007`
 - `static/js/compare/index.js:1434`
-- … +218 more (grep the name in repo)
+- `static/js/compare/stream.js:96`
+- `static/js/compare/stream.js:149`
+- `static/js/cookbook-hwfit.js:1767`
+- `static/js/cookbook-hwfit.js:1771`
+- `static/js/cookbook-hwfit.js:1810`
+- `static/js/cookbook-hwfit.js:1824`
+- … +212 more (grep the name in repo)
 
 ## `loadDirect` — arrow, line 5962
 - **called from:**
@@ -2382,15 +2382,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3241`
-- `src/llm_core.py:3259`
-- `src/llm_core.py:3518`
-- `src/llm_core.py:3760`
+- `src/llm_core.py:3209`
+- `src/llm_core.py:3227`
+- `src/llm_core.py:3486`
+- `src/llm_core.py:3728`
 - `src/task_scheduler.py:2616`
 - `src/upload_handler.py:745`
 - `tests/test_atomic_io.py:101`
 - `tests/test_launcher.py:24`
-- `static/js/chat.js:2840`
+- `static/js/chat.js:2836`
 - `static/js/emailLibrary.js:6387`
 - `static/js/emailLibrary.js:6393`
 - `static/js/emailLibrary.js:6398`
@@ -2528,8 +2528,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_hwfit_gpu_count_nonnumeric.py:27`
 - `tests/test_hwfit_gpu_count_nonnumeric.py:37`
 - `static/app.js:384`
-- `static/app.js:3877`
-- `static/js/chat.js:4020`
+- `static/app.js:3876`
+- `static/js/chat.js:4016`
 - `static/js/chatRenderer.js:1743`
 - `static/js/chatRenderer.js:1750`
 - `static/js/chatRenderer.js:1759`
@@ -2718,7 +2718,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `on` — class, line 7972
 - **called from:**
-- `static/js/chat.js:2034`
+- `static/js/chat.js:2031`
 - `static/js/compare/index.js:937`
 - `static/js/cookbook-hwfit.js:2477`
 - `static/js/gallery.js:2509`
@@ -2939,23 +2939,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:2674`
 - `core/session_manager.py:68`
 - `core/session_manager.py:178`
-- `core/session_manager.py:442`
-- `core/session_manager.py:582`
-- `core/session_manager.py:654`
-- `core/session_manager.py:689`
-- `core/session_manager.py:760`
-- `core/session_manager.py:880`
-- `core/session_manager.py:984`
-- `core/session_manager.py:1014`
-- `core/session_manager.py:1028`
-- `core/session_manager.py:1074`
-- `core/session_manager.py:1118`
-- `core/session_manager.py:1149`
-- `core/session_manager.py:1173`
-- `core/session_manager.py:1209`
-- `core/session_manager.py:1233`
-- `core/session_manager.py:1253`
-- … +763 more (grep the name in repo)
+- `core/session_manager.py:430`
+- `core/session_manager.py:570`
+- `core/session_manager.py:641`
+- `core/session_manager.py:676`
+- `core/session_manager.py:724`
+- `core/session_manager.py:844`
+- `core/session_manager.py:931`
+- `core/session_manager.py:961`
+- `core/session_manager.py:975`
+- `core/session_manager.py:1021`
+- `core/session_manager.py:1065`
+- `core/session_manager.py:1096`
+- `core/session_manager.py:1120`
+- `core/session_manager.py:1156`
+- `core/session_manager.py:1180`
+- `core/session_manager.py:1200`
+- … +759 more (grep the name in repo)
 
 ## `_createEmailReplyReminder` — function, line 8704
 - **called from:**

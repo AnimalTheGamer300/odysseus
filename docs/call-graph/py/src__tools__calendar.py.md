@@ -33,7 +33,7 @@
 - `routes/email/email_pollers.py:1168`
 - `routes/email/email_pollers.py:1260`
 - `src/email_calendar_import.py:159`
-- `src/tool_execution.py:2418`
+- `src/tool_execution.py:2403`
 - `src/tools/calendar.py:135`
 - `tests/test_calendar_batch_events.py:51`
 - `tests/test_calendar_batch_events.py:76`

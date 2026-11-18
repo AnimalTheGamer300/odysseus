@@ -1,6 +1,6 @@
 # `routes/chat_routes.py` — definitions & call sites
 
-101 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
+103 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
 ## `_append_internal_chat_context` — function, line 112
 - **called from:**
@@ -55,7 +55,7 @@
 ## `_AgentRenderState` — class, line 189
 - **called from:**
 - `routes/chat_routes.py:4290`
-- `tests/test_foreground_model_routing.py:48`
+- `tests/test_foreground_model_routing.py:49`
 - `tests/test_runtime_evidence_contract.py:205`
 
 ## `_AgentRenderState.__init__` — method, line 192
@@ -64,10 +64,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -75,7 +75,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -104,7 +104,7 @@
 ## `_AgentRenderState.consume` — method, line 197
 - **called from:**
 - `routes/chat_routes.py:3074`
-- `routes/chat_routes.py:5106`
+- `routes/chat_routes.py:5132`
 - `routes/skills_routes.py:700`
 - `services/skills/agent_runner.py:146`
 - `services/skills/agent_runner.py:277`
@@ -126,10 +126,10 @@
 - `tests/test_agent_render_ownership.py:74`
 - `tests/test_agent_render_ownership.py:80`
 - `tests/test_agent_render_ownership.py:81`
-- `tests/test_agent_rounds_exhausted.py:3779`
+- `tests/test_agent_rounds_exhausted.py:3587`
 - `tests/test_exact_approval_ungranted_process.py:33`
 - `tests/test_external_context_tool_gate.py:1345`
-- `tests/test_foreground_model_routing.py:49`
+- `tests/test_foreground_model_routing.py:50`
 - `tests/test_local_mcp_capabilities.py:531`
 - `tests/test_owned_resource_identity.py:49`
 - `tests/test_remote_resource_identity.py:39`
@@ -162,9 +162,9 @@
 ## `_AgentRenderState.metadata` — method, line 222
 - **called from:**
 - `routes/chat_routes.py:230`
-- `routes/chat_routes.py:5205`
-- `routes/chat_routes.py:5249`
-- `routes/chat_routes.py:5335`
+- `routes/chat_routes.py:5231`
+- `routes/chat_routes.py:5275`
+- `routes/chat_routes.py:5361`
 - `tests/test_agent_render_ownership.py:26`
 - `tests/test_agent_render_ownership.py:36`
 - `tests/test_agent_render_ownership.py:52`
@@ -187,9 +187,9 @@
 
 ## `_AgentRenderState.message_saved` — method, line 229
 - **called from:**
-- `routes/chat_routes.py:5246`
-- `routes/chat_routes.py:5306`
-- `routes/chat_routes.py:5369`
+- `routes/chat_routes.py:5272`
+- `routes/chat_routes.py:5332`
+- `routes/chat_routes.py:5406`
 - `tests/test_agent_render_ownership.py:27`
 - `tests/test_agent_render_ownership.py:39`
 - `tests/test_agent_render_ownership.py:40`
@@ -199,20 +199,20 @@
 
 ## `_visible_response_text_for_save` — function, line 233
 - **called from:**
-- `routes/chat_routes.py:4819`
-- `routes/chat_routes.py:4821`
-- `routes/chat_routes.py:4828`
-- `routes/chat_routes.py:5272`
-- `routes/chat_routes.py:5274`
-- `routes/chat_routes.py:5279`
-- `routes/chat_routes.py:5339`
-- `routes/chat_routes.py:5341`
-- `routes/chat_routes.py:5345`
-- `routes/chat_routes.py:5353`
-- `tests/test_foreground_model_routing.py:38`
+- `routes/chat_routes.py:4830`
+- `routes/chat_routes.py:4832`
+- `routes/chat_routes.py:4839`
+- `routes/chat_routes.py:5298`
+- `routes/chat_routes.py:5300`
+- `routes/chat_routes.py:5305`
+- `routes/chat_routes.py:5365`
+- `routes/chat_routes.py:5367`
+- `routes/chat_routes.py:5371`
+- `routes/chat_routes.py:5390`
 - `tests/test_foreground_model_routing.py:39`
 - `tests/test_foreground_model_routing.py:40`
-- `tests/test_foreground_model_routing.py:42`
+- `tests/test_foreground_model_routing.py:41`
+- `tests/test_foreground_model_routing.py:43`
 
 ## `_is_personal_data_search_without_web_target` — function, line 244
 - **called from:**
@@ -270,7 +270,7 @@
 ## `_mentions_pdf_url` — function, line 338
 - **called from:**
 - `routes/chat_routes.py:358`
-- `src/agent_loop.py:7624`
+- `src/agent_loop.py:7635`
 - `tests/test_redos_core_parsers.py:259`
 - `tests/test_redos_residual_python.py:121`
 
@@ -368,29 +368,29 @@
 
 ## `_external_execution_bridge` — function, line 811
 - **called from:**
-- `routes/chat_routes.py:5055`
+- `routes/chat_routes.py:5081`
 - `tests/test_remote_resource_identity.py:282`
 
 ## `route_tool` — function (async), line 826
 - **called from:**
-- `src/tool_execution.py:2215`
+- `src/tool_execution.py:2200`
 
 ## `_stream_agent_with_execution_bridge` — function (async), line 857
 - **called from:**
-- `routes/chat_routes.py:5054`
+- `routes/chat_routes.py:5080`
 - `tests/test_turn_contract_integration.py:120`
 - `tests/test_turn_contract_integration.py:161`
 
 ## `_should_detach_chat_stream` — function, line 868
 - **called from:**
-- `routes/chat_routes.py:5535`
+- `routes/chat_routes.py:5580`
 - `tests/test_compare_stop_disconnect_poll.py:485`
 
 ## `_post_response_extraction_allowed` — function, line 894
 - **called from:**
-- `routes/chat_routes.py:4853`
-- `routes/chat_routes.py:5320`
-- `routes/chat_routes.py:5385`
+- `routes/chat_routes.py:4864`
+- `routes/chat_routes.py:5346`
+- `routes/chat_routes.py:5422`
 - `tests/test_compare_stop_disconnect_poll.py:518`
 
 ## `_client_runtime_context_system_message` — function, line 920
@@ -413,14 +413,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_agent_turn_cwd` — function, line 1139
 - **called from:**
-- `routes/chat_routes.py:5087`
+- `routes/chat_routes.py:5113`
 - `tests/test_client_tool_routing.py:605`
 - `tests/test_client_tool_routing.py:611`
 - `tests/test_client_tool_routing.py:612`
 
 ## `_effective_agent_rounds` — function, line 1159
 - **called from:**
-- `routes/chat_routes.py:4991`
+- `routes/chat_routes.py:5017`
 - `tests/test_client_tool_routing.py:1017`
 - `tests/test_client_tool_routing.py:1018`
 - `tests/test_client_tool_routing.py:1019`
@@ -436,7 +436,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_effective_native_output_tokens` — function, line 1222
 - **called from:**
-- `routes/chat_routes.py:4998`
+- `routes/chat_routes.py:5024`
 - `tests/test_tui_round_cap.py:151`
 - `tests/test_tui_round_cap.py:152`
 - `tests/test_tui_round_cap.py:155`
@@ -444,13 +444,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_annotate_chat_cost` — function, line 1255
 - **called from:**
-- `routes/chat_routes.py:4663`
-- `routes/chat_routes.py:4811`
+- `routes/chat_routes.py:4674`
+- `routes/chat_routes.py:4822`
 
 ## `_stream_failure_status` — function, line 1283
 - **called from:**
-- `routes/chat_routes.py:4673`
-- `tests/test_foreground_model_routing.py:136`
+- `routes/chat_routes.py:4684`
+- `tests/test_foreground_model_routing.py:137`
 
 ## `_reject_delegated_tool_approval` — function, line 1297
 - **called from:**
@@ -544,25 +544,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_stream_set` — function, line 1432
 - **called from:**
 - `routes/chat_routes.py:4268`
-- `routes/chat_routes.py:4566`
-- `routes/chat_routes.py:4756`
-- `routes/chat_routes.py:4763`
-- `routes/chat_routes.py:4897`
-- `routes/chat_routes.py:4906`
-- `routes/chat_routes.py:5127`
-- `routes/chat_routes.py:5137`
-- `routes/chat_routes.py:5244`
-- `routes/chat_routes.py:5427`
-- `routes/chat_routes.py:5436`
+- `routes/chat_routes.py:4577`
+- `routes/chat_routes.py:4767`
+- `routes/chat_routes.py:4774`
+- `routes/chat_routes.py:4908`
+- `routes/chat_routes.py:4917`
+- `routes/chat_routes.py:5153`
+- `routes/chat_routes.py:5163`
+- `routes/chat_routes.py:5270`
+- `routes/chat_routes.py:5471`
+- `routes/chat_routes.py:5480`
 
 ## `_persist_stream_partial` — function, line 1445
 - **called from:**
-- `routes/chat_routes.py:4917`
-- `routes/chat_routes.py:4935`
-- `routes/chat_routes.py:4952`
-- `routes/chat_routes.py:5447`
-- `routes/chat_routes.py:5472`
-- `routes/chat_routes.py:5493`
+- `routes/chat_routes.py:4928`
+- `routes/chat_routes.py:4946`
+- `routes/chat_routes.py:4964`
+- `routes/chat_routes.py:5491`
+- `routes/chat_routes.py:5516`
+- `routes/chat_routes.py:5538`
 - `tests/test_partial_tool_events.py:59`
 - `tests/test_partial_tool_events.py:73`
 
@@ -573,9 +573,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_sink_tool_state` — function, line 1556
 - **called from:**
 - `routes/chat_routes.py:4342`
-- `routes/chat_routes.py:5445`
-- `routes/chat_routes.py:5466`
-- `routes/chat_routes.py:5488`
+- `routes/chat_routes.py:5489`
+- `routes/chat_routes.py:5510`
+- `routes/chat_routes.py:5533`
 - `tests/test_partial_tool_events.py:34`
 - `tests/test_partial_tool_events.py:35`
 - `tests/test_partial_tool_events.py:44`
@@ -650,18 +650,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `routes/chat_routes.py:1872`
 - `routes/chat_routes.py:2743`
-- `tests/test_workspace_confine.py:588`
-- `tests/test_workspace_confine.py:589`
-- `tests/test_workspace_confine.py:593`
-- `tests/test_workspace_confine.py:594`
-- `tests/test_workspace_confine.py:612`
+- `tests/test_workspace_confine.py:591`
+- `tests/test_workspace_confine.py:592`
+- `tests/test_workspace_confine.py:596`
+- `tests/test_workspace_confine.py:597`
+- `tests/test_workspace_confine.py:615`
 
 ## `_resolve_persisted_session_workspace` — function, line 1865
 - **called from:**
 - `routes/chat_routes.py:3016`
-- `tests/test_workspace_confine.py:627`
-- `tests/test_workspace_confine.py:649`
-- `tests/test_workspace_confine.py:655`
+- `tests/test_workspace_confine.py:630`
+- `tests/test_workspace_confine.py:652`
+- `tests/test_workspace_confine.py:658`
 
 ## `_resolve_workspace_from_message_path` — function, line 1884
 - **called from:**
@@ -746,11 +746,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_chat_routes` — function, line 2395
 - **called from:**
-- `app.py:781`
+- `app.py:801`
 - `tests/test_api_token_tool_authority.py:563`
 - `tests/test_chat_document_owner_context.py:76`
-- `tests/test_foreground_model_routing.py:288`
-- `tests/test_foreground_model_routing.py:1211`
+- `tests/test_foreground_model_routing.py:289`
+- `tests/test_foreground_model_routing.py:1212`
 - `tests/test_history_display_model_hydration.py:513`
 - `tests/test_session_load_404s.py:68`
 
@@ -768,7 +768,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `stream_with_save` — function (async), line 4090
 - **called from:**
-- `routes/chat_routes.py:5512`
+- `routes/chat_routes.py:5557`
 
 ## `_on_research_done` — function, line 4182
 - **called from:**
@@ -776,75 +776,87 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_checkpoint` — function, line 4312
 - **called from:**
-- `routes/chat_routes.py:4903`
-- `routes/chat_routes.py:5433`
+- `routes/chat_routes.py:4914`
+- `routes/chat_routes.py:5477`
 
 ## `_image_progress_callback` — function (async), line 4427
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_commit_chat_compaction` — function, line 4513
+## `_chat_provenance_extra` — function, line 4513
 - **called from:**
-- `routes/chat_routes.py:4545`
-- `routes/chat_routes.py:4578`
-- `routes/chat_routes.py:4587`
-- `routes/chat_routes.py:4601`
-- `routes/chat_routes.py:4743`
-- `routes/chat_routes.py:4814`
+- `routes/chat_routes.py:4932`
+- `routes/chat_routes.py:4950`
+- `routes/chat_routes.py:4968`
 
-## `_safe_stream` — function (async), line 5508
+## `_commit_chat_compaction` — function, line 4524
 - **called from:**
-- `routes/chat_routes.py:5539`
-- `routes/chat_routes.py:5544`
+- `routes/chat_routes.py:4556`
+- `routes/chat_routes.py:4589`
+- `routes/chat_routes.py:4598`
+- `routes/chat_routes.py:4612`
+- `routes/chat_routes.py:4754`
+- `routes/chat_routes.py:4825`
 
-## `chat_resume` — function (async), line 5560
+## `_agent_provenance_extra` — function, line 4989
+- **called from:**
+- `routes/chat_routes.py:5495`
+- `routes/chat_routes.py:5520`
+- `routes/chat_routes.py:5542`
+
+## `_safe_stream` — function (async), line 5553
+- **called from:**
+- `routes/chat_routes.py:5584`
+- `routes/chat_routes.py:5589`
+
+## `chat_resume` — function (async), line 5605
 - **route:** `GET /api/chat/resume/{session_id}`
 - decorator: `router.get("/api/chat/resume/{session_id}")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `chat_stop` — function (async), line 5580
+## `chat_stop` — function (async), line 5625
 - **route:** `POST /api/chat/stop/{session_id}`
 - decorator: `router.post("/api/chat/stop/{session_id}")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `chat_finish` — function (async), line 5587
+## `chat_finish` — function (async), line 5632
 - **route:** `POST /api/chat/finish/{session_id}`
 - decorator: `router.post("/api/chat/finish/{session_id}")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `chat_stream_status` — function (async), line 5598
+## `chat_stream_status` — function (async), line 5643
 - **route:** `GET /api/chat/stream_status/{session_id}`
 - decorator: `router.get("/api/chat/stream_status/{session_id}")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `inject_context` — function (async), line 5621
+## `inject_context` — function (async), line 5666
 - **route:** `POST /api/inject_context/{session_id}`
 - decorator: `router.post("/api/inject_context/{session_id}")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `search_messages` — function (async), line 5636
+## `search_messages` — function (async), line 5681
 - **route:** `GET /api/search`
 - decorator: `router.get("/api/search")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `reasoning_control` — function (async), line 5660
+## `reasoning_control` — function (async), line 5705
 - **route:** `GET /api/chat/reasoning-control`
 - decorator: `router.get("/api/chat/reasoning-control")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `rewrite_message` — function (async), line 5706
+## `rewrite_message` — function (async), line 5751
 - **route:** `POST /api/rewrite`
 - decorator: `router.post("/api/rewrite")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `stream_rewrite` — function (async), line 5743
+## `stream_rewrite` — function (async), line 5788
 - **called from:**
-- `routes/chat_routes.py:5817`
+- `routes/chat_routes.py:5862`

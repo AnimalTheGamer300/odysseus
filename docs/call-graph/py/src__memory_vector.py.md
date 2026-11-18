@@ -21,10 +21,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -32,7 +32,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -112,13 +112,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/eval_odysseus_tool_use.py:1238`
 - `scripts/run_sft_overnight_fixture_flows.py:281`
 - `scripts/run_sft_overnight_fixture_flows.py:622`
-- `src/agent_loop.py:10697`
-- `src/agent_loop.py:14503`
-- `src/agent_loop.py:19520`
-- `src/agent_loop.py:19520`
-- `src/agent_loop.py:19520`
-- `src/agent_loop.py:26513`
-- `src/agent_loop.py:30782`
+- `src/agent_loop.py:10708`
+- `src/agent_loop.py:14514`
+- `src/agent_loop.py:19524`
+- `src/agent_loop.py:19524`
+- `src/agent_loop.py:19524`
+- `src/agent_loop.py:26500`
+- `src/agent_loop.py:30758`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
@@ -133,7 +133,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:518`
 - `src/agent_tools/web_tools_prewave3.py:522`
 - `src/app_initializer.py:109`
-- … +315 more (grep the name in repo)
+- … +316 more (grep the name in repo)
 
 ## `MemoryVectorStore._collections_for_delete` — method, line 74
 - **called from:**
@@ -204,7 +204,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `MemoryVectorStore.add` — method, line 104
 - **called from:**
@@ -268,7 +268,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `MemoryVectorStore.remove` — method, line 122
 - **called from:**
@@ -304,6 +304,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:3998`
 - `src/memory_provider.py:251`
 - `src/personal_docs.py:322`
+- `src/preset_manager.py:454`
+- `src/preset_manager.py:521`
+- `src/preset_manager.py:601`
 - `src/readiness.py:50`
 - `src/tools/image.py:188`
 - `src/upload_handler.py:719`
@@ -329,13 +332,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- `static/app.js:568`
-- `static/app.js:603`
-- `static/app.js:615`
-- … +1518 more (grep the name in repo)
+- … +1521 more (grep the name in repo)
 
 ## `MemoryVectorStore.search` — method, line 132
 - **called from:**
+- `app.py:140`
 - `mcp_servers/email_server.py:63`
 - `mcp_servers/email_server.py:457`
 - `mcp_servers/email_server.py:463`
@@ -395,8 +396,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- `routes/cookbook_routes.py:1717`
-- … +2629 more (grep the name in repo)
+- … +2626 more (grep the name in repo)
 
 ## `MemoryVectorStore.find_similar` — method, line 165
 - **called from:**
@@ -404,7 +404,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `MemoryVectorStore.rebuild` — method, line 188
 - **called from:**
-- `services/memory/memory_extractor.py:1148`
+- `services/memory/memory_extractor.py:1150`
 - `src/app_initializer.py:112`
 - `tests/test_embedding_lanes_memory.py:122`
 - `tests/test_embedding_lanes_memory.py:183`

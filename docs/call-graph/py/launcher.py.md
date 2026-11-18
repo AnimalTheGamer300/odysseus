@@ -23,8 +23,8 @@
 - `routes/codex_routes.py:951`
 - `routes/cookbook_routes.py:751`
 - `routes/cookbook_routes.py:752`
-- `routes/email/email_helpers.py:1639`
-- `routes/email/email_helpers.py:1767`
+- `routes/email/email_helpers.py:1649`
+- `routes/email/email_helpers.py:1777`
 - `routes/email/email_routes.py:4199`
 - `routes/email/email_routes.py:5663`
 - `routes/email/email_routes.py:5687`
@@ -70,7 +70,7 @@
 - `scripts/repair_email_sft_with_kimi.py:234`
 - `scripts/repair_sft_corpus_with_kimi.py:228`
 - `scripts/repair_sft_corpus_with_kimi.py:231`
-- … +118 more (grep the name in repo)
+- … +119 more (grep the name in repo)
 
 ## `NullWriter.flush` — method, line 28
 - **called from:**

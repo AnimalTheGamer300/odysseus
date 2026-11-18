@@ -11,8 +11,8 @@
 
 ## `is_local_endpoint` — function, line 119
 - **called from:**
-- `src/agent_loop.py:15638`
-- `src/agent_loop.py:24991`
+- `src/agent_loop.py:15649`
+- `src/agent_loop.py:24983`
 - `src/agent_runtime/context_resolution.py:430`
 - `src/llm_core.py:35`
 - `src/llm_core.py:121`
@@ -55,8 +55,8 @@
 ## `estimate_cost_usd` — function, line 168
 - **called from:**
 - `routes/chat_routes.py:1270`
-- `src/agent_loop.py:16674`
-- `src/agent_loop.py:23034`
+- `src/agent_loop.py:16689`
+- `src/agent_loop.py:23006`
 - `tests/test_cost_tracking.py:35`
 - `tests/test_cost_tracking.py:39`
 - `tests/test_cost_tracking.py:40`

@@ -158,25 +158,24 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_browser_resource_identity.py:126`
 - `tests/test_chatgpt_subscription_device_flow_multi_account.py:177`
 - `tests/test_chatgpt_zero_native_tools.py:196`
-- `tests/test_containment_enforcement.py:57`
-- `tests/test_containment_enforcement.py:80`
-- `tests/test_containment_enforcement.py:182`
-- `tests/test_containment_enforcement.py:186`
+- `tests/test_containment_enforcement.py:86`
+- `tests/test_containment_enforcement.py:188`
+- `tests/test_containment_enforcement.py:192`
 - `tests/test_cookbook_cache_scan_isolation.py:58`
 - `tests/test_cookbook_docker_access.py:108`
 - `tests/test_editor_layer_scoped_actions_browser.py:17`
-- `tests/test_effect_resource_bindings.py:315`
+- `tests/test_effect_resource_bindings.py:323`
 - `tests/test_email_task_intent.py:139`
-- `tests/test_foreground_model_routing.py:1137`
-- `tests/test_foreground_model_routing.py:1230`
-- `tests/test_foreground_model_routing.py:1695`
-- `tests/test_foreground_model_routing.py:1918`
-- `tests/test_foreground_model_routing.py:2067`
-- `tests/test_foreground_model_routing.py:2072`
-- `tests/test_foreground_model_routing.py:2096`
-- `tests/test_foreground_model_routing.py:2142`
-- `tests/test_foreground_model_routing.py:2174`
-- `tests/test_foreground_model_routing.py:2290`
+- `tests/test_foreground_model_routing.py:1138`
+- `tests/test_foreground_model_routing.py:1231`
+- `tests/test_foreground_model_routing.py:1696`
+- `tests/test_foreground_model_routing.py:1919`
+- `tests/test_foreground_model_routing.py:2068`
+- `tests/test_foreground_model_routing.py:2073`
+- `tests/test_foreground_model_routing.py:2097`
+- `tests/test_foreground_model_routing.py:2143`
+- `tests/test_foreground_model_routing.py:2175`
+- `tests/test_foreground_model_routing.py:2291`
 - `tests/test_image_creation_routing.py:139`
 - `tests/test_llm_core_fallback.py:1631`
 - `tests/test_native_execution_containment.py:51`
@@ -191,6 +190,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_orphan_reaping.py:351`
 - `tests/test_pdf_cmyk_image_analysis.py:83`
 - `tests/test_personal_upload_privilege.py:68`
+- `tests/test_preemptive_find_guard.py:141`
 - `tests/test_preview_drafting_recovery.py:77`
 - … +51 more (grep the name in repo)
 

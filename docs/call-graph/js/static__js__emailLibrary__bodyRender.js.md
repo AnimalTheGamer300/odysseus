@@ -116,24 +116,24 @@
 - `static/js/chat.js:8333`
 - `static/js/chat.js:8346`
 - `static/js/chat.js:8392`
-- `static/js/chat.js:8443`
-- `static/js/chat.js:8456`
-- `static/js/chat.js:8499`
-- `static/js/chat.js:8511`
-- `static/js/chat.js:8524`
-- `static/js/chat.js:8537`
-- `static/js/chat.js:8599`
-- `static/js/chat.js:8758`
-- `static/js/chat.js:9102`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9188`
-- `static/js/chat.js:9207`
-- `static/js/chat.js:9349`
-- `static/js/chat.js:9454`
+- `static/js/chat.js:8420`
+- `static/js/chat.js:8455`
+- `static/js/chat.js:8468`
+- `static/js/chat.js:8522`
+- `static/js/chat.js:8534`
+- `static/js/chat.js:8547`
+- `static/js/chat.js:8560`
+- `static/js/chat.js:8622`
+- `static/js/chat.js:8781`
+- `static/js/chat.js:9125`
+- `static/js/chat.js:9181`
+- `static/js/chat.js:9211`
+- `static/js/chat.js:9230`
+- `static/js/chat.js:9372`
+- `static/js/chat.js:9477`
 - `static/js/chatRenderer.js:749`
 - `static/js/chatRenderer.js:774`
-- `static/js/chatRenderer.js:1740`
-- … +246 more (grep the name in repo)
+- … +247 more (grep the name in repo)
 
 ## `loadDirect` — arrow, line 311
 - **called from:**

@@ -60,7 +60,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_resolve` — function, line 583
 - **called from:**
-- `src/agent_runtime/resource_binding.py:144`
+- `src/agent_runtime/resource_binding.py:163`
 - `src/agent_tools/admin_tools.py:664`
 - `src/agent_tools/admin_tools.py:677`
 - `src/agent_tools/admin_tools.py:710`

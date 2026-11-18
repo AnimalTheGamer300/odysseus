@@ -23,7 +23,7 @@
 ## `ActionReceipt.normalize` — method, line 37
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34918`
+- `src/agent_loop.py:34566`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -52,7 +52,7 @@
 - `src/tool_approvals.py:410`
 - `src/tool_approvals.py:467`
 - `src/tool_capabilities.py:1028`
-- `src/tool_execution.py:1766`
+- `src/tool_execution.py:1751`
 - `src/upload_handler.py:23`
 - `tests/process_resource_helpers.py:17`
 - `tests/process_resource_helpers.py:50`
@@ -86,17 +86,17 @@
 
 ## `ActionReceipt.finish` — method, line 44
 - **called from:**
-- `src/agent_loop.py:33038`
-- `src/agent_loop.py:33051`
-- `src/agent_loop.py:33059`
-- `src/agent_loop.py:34919`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
-- `src/containment.py:1512`
-- `src/containment.py:1518`
-- `src/containment.py:1527`
-- `src/containment.py:1542`
-- `src/containment.py:1545`
+- `src/containment.py:1540`
+- `src/containment.py:1546`
+- `src/containment.py:1555`
+- `src/containment.py:1570`
+- `src/containment.py:1573`
 - `src/pdf_forms.py:338`
 - `tests/test_effect_verification_adapters.py:55`
 - `tests/test_effect_verification_adapters.py:121`
@@ -151,34 +151,33 @@
 ## `ActionReceipt.to_dict` — method, line 60
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -210,7 +209,8 @@
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `ActionJournal` — class, line 65
 - decorator: `dataclass`
@@ -254,7 +254,7 @@
 
 ## `ActionJournal.to_list` — method, line 132
 - **called from:**
-- `src/agent_loop.py:38957`
+- `src/agent_loop.py:38675`
 - `src/agent_runtime/completion.py:388`
 - `src/agent_runtime/completion.py:389`
 - `tests/test_agent_evidence.py:850`
@@ -283,7 +283,7 @@
 - `src/agent_runtime/completion.py:242`
 - `tests/test_browser_resource_identity.py:127`
 - `tests/test_effect_resource_bindings.py:40`
-- `tests/test_effect_resource_bindings.py:459`
+- `tests/test_effect_resource_bindings.py:467`
 - `tests/test_image_creation_routing.py:145`
 - `tests/test_nested_invocation_ownership.py:183`
 - `tests/test_request_authority.py:589`
@@ -338,43 +338,48 @@
 
 ## `propose_action` — function, line 165
 - **called from:**
-- `src/agent_loop.py:33020`
+- `src/agent_loop.py:32668`
 - `src/agent_runtime/journal.py:247`
 - `tests/test_runtime_evidence_contract.py:274`
 
 ## `mark_authorized` — function, line 170
 - **called from:**
 - `src/agent_runtime/journal.py:189`
-- `src/tool_execution.py:2201`
+- `src/tool_execution.py:2186`
 
 ## `mark_dispatch` — function, line 176
 - **called from:**
 - `src/agent_runtime/journal.py:197`
-- `src/tool_execution.py:2252`
+- `src/tool_execution.py:2237`
 - `tests/runtime_evidence_helpers.py:53`
 - `tests/test_runtime_evidence_contract.py:226`
 
 ## `dispatched` — function (async), line 194
 - **called from:**
-- `src/tool_execution.py:2215`
-- `src/tool_execution.py:2242`
-- `src/tool_execution.py:2286`
-- `src/tool_execution.py:2299`
-- `src/tool_execution.py:2309`
-- `src/tool_execution.py:2315`
+- `src/tool_execution.py:2200`
+- `src/tool_execution.py:2227`
+- `src/tool_execution.py:2271`
+- `src/tool_execution.py:2284`
+- `src/tool_execution.py:2294`
+- `src/tool_execution.py:2300`
+- `src/tool_execution.py:2305`
+- `src/tool_execution.py:2316`
 - `src/tool_execution.py:2320`
-- `src/tool_execution.py:2331`
-- `src/tool_execution.py:2335`
-- `src/tool_execution.py:2340`
-- `src/tool_execution.py:2345`
-- `src/tool_execution.py:2361`
-- `src/tool_execution.py:2369`
-- `src/tool_execution.py:2393`
-- `src/tool_execution.py:2397`
+- `src/tool_execution.py:2325`
+- `src/tool_execution.py:2330`
+- `src/tool_execution.py:2346`
+- `src/tool_execution.py:2354`
+- `src/tool_execution.py:2378`
+- `src/tool_execution.py:2382`
+- `src/tool_execution.py:2385`
+- `src/tool_execution.py:2388`
+- `src/tool_execution.py:2392`
+- `src/tool_execution.py:2396`
 - `src/tool_execution.py:2400`
 - `src/tool_execution.py:2403`
-- `src/tool_execution.py:2407`
-- `src/tool_execution.py:2411`
+- `src/tool_execution.py:2406`
+- `src/tool_execution.py:2409`
+- `src/tool_execution.py:2412`
 - `src/tool_execution.py:2415`
 - `src/tool_execution.py:2418`
 - `src/tool_execution.py:2421`
@@ -387,23 +392,18 @@
 - `src/tool_execution.py:2442`
 - `src/tool_execution.py:2445`
 - `src/tool_execution.py:2448`
-- `src/tool_execution.py:2451`
-- `src/tool_execution.py:2454`
-- `src/tool_execution.py:2457`
-- `src/tool_execution.py:2460`
-- `src/tool_execution.py:2463`
+- `src/tool_execution.py:2453`
+- `src/tool_execution.py:2455`
+- `src/tool_execution.py:2459`
+- `src/tool_execution.py:2462`
+- `src/tool_execution.py:2465`
 - `src/tool_execution.py:2468`
-- `src/tool_execution.py:2470`
+- `src/tool_execution.py:2471`
 - `src/tool_execution.py:2474`
 - `src/tool_execution.py:2477`
-- `src/tool_execution.py:2480`
-- `src/tool_execution.py:2483`
-- `src/tool_execution.py:2486`
-- `src/tool_execution.py:2489`
-- `src/tool_execution.py:2492`
-- `src/tool_execution.py:2539`
-- `src/tool_execution.py:2562`
-- `src/tool_execution.py:2573`
+- `src/tool_execution.py:2524`
+- `src/tool_execution.py:2547`
+- `src/tool_execution.py:2558`
 
 ## `_settle` — function, line 206
 - **called from:**
@@ -412,7 +412,7 @@
 
 ## `mark_operation_started` — function, line 222
 - **called from:**
-- `src/containment.py:1099`
+- `src/containment.py:1127`
 - `tests/test_nested_invocation_ownership.py:38`
 - `tests/test_nested_invocation_ownership.py:150`
 - `tests/test_nested_invocation_ownership.py:180`
@@ -421,7 +421,7 @@
 
 ## `execute_action` — function (async), line 229
 - **called from:**
-- `src/agent_loop.py:34333`
+- `src/agent_loop.py:33981`
 - `tests/test_nested_invocation_ownership.py:184`
 - `tests/test_runtime_evidence_contract.py:275`
 

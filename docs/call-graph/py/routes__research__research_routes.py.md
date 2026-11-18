@@ -103,7 +103,7 @@
 
 ## `setup_research_routes` — function, line 211
 - **called from:**
-- `app.py:791`
+- `app.py:811`
 - `tests/test_auth_regressions.py:183`
 - `tests/test_auth_regressions.py:206`
 - `tests/test_auth_regressions.py:224`

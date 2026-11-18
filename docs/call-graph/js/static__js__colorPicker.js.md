@@ -179,17 +179,17 @@
 
 ## `finish` — arrow, line 228
 - **called from:**
-- `src/agent_loop.py:33038`
-- `src/agent_loop.py:33051`
-- `src/agent_loop.py:33059`
-- `src/agent_loop.py:34919`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
-- `src/containment.py:1512`
-- `src/containment.py:1518`
-- `src/containment.py:1527`
-- `src/containment.py:1542`
-- `src/containment.py:1545`
+- `src/containment.py:1540`
+- `src/containment.py:1546`
+- `src/containment.py:1555`
+- `src/containment.py:1570`
+- `src/containment.py:1573`
 - `src/pdf_forms.py:338`
 - `tests/test_effect_verification_adapters.py:55`
 - `tests/test_effect_verification_adapters.py:121`
@@ -316,10 +316,10 @@
 
 ## `open` — function, line 433
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -350,8 +350,8 @@
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -376,16 +376,16 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `close` — function, line 489
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`

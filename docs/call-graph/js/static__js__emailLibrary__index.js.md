@@ -447,6 +447,9 @@
 - `src/clean_agent_preview.py:3998`
 - `src/memory_provider.py:251`
 - `src/personal_docs.py:322`
+- `src/preset_manager.py:454`
+- `src/preset_manager.py:521`
+- `src/preset_manager.py:601`
 - `src/readiness.py:50`
 - `src/tools/image.py:188`
 - `src/upload_handler.py:719`
@@ -472,10 +475,7 @@
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- `static/app.js:568`
-- `static/app.js:603`
-- `static/app.js:615`
-- … +1518 more (grep the name in repo)
+- … +1521 more (grep the name in repo)
 
 ## `_animateEmailCardRemoval` — function, line 1062
 - **called from:**
@@ -1223,9 +1223,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:4414`
 - `routes/chat_routes.py:4419`
 - `routes/chat_routes.py:4502`
-- `routes/chat_routes.py:4963`
-- `routes/chat_routes.py:5506`
-- `routes/chat_routes.py:5517`
+- `routes/chat_routes.py:4975`
+- `routes/chat_routes.py:5551`
+- `routes/chat_routes.py:5562`
 - `routes/codex_routes.py:696`
 - `routes/codex_routes.py:698`
 - `routes/cookbook_routes.py:468`
@@ -1250,7 +1250,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:2059`
 - `routes/email/email_pollers.py:529`
 - `routes/email/email_routes.py:206`
-- … +685 more (grep the name in repo)
+- … +658 more (grep the name in repo)
 
 ## `onEnd` — arrow, line 2894
 - **called from:**
@@ -1955,7 +1955,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `addIncoming` — arrow, line 4574
 - **called from:**
@@ -2081,10 +2081,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `open` — arrow, line 4784
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -2115,8 +2115,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -2141,7 +2141,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `_renderFilterPickerCurrent` — function, line 4812
 - **called from:**
@@ -2181,10 +2181,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `open` — arrow, line 4861
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -2215,8 +2215,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -2241,7 +2241,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `_renderEmailLoading` — function, line 4888
 - **called from:**

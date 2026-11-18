@@ -4,8 +4,8 @@
 
 ## `_load_or_create_key` — function, line 37
 - **called from:**
-- `routes/email/email_helpers.py:83`
-- `routes/email/email_helpers.py:98`
+- `routes/email/email_helpers.py:95`
+- `routes/email/email_helpers.py:110`
 - `src/secret_storage.py:53`
 - `src/tool_approval_scopes.py:39`
 

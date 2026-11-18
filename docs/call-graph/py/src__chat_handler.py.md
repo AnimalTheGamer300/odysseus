@@ -4,9 +4,9 @@
 
 ## `_sync_upload_vision_to_gallery` — function, line 32
 - **called from:**
-- `src/chat_handler.py:259`
-- `src/chat_handler.py:279`
-- `src/chat_handler.py:291`
+- `src/chat_handler.py:262`
+- `src/chat_handler.py:282`
+- `src/chat_handler.py:294`
 
 ## `ChatHandler` — class, line 60
 - **called from:**
@@ -21,10 +21,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -32,7 +32,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -62,25 +62,25 @@
 - **called from:**
 - `routes/chat_helpers.py:839`
 
-## `ChatHandler.enhance_message_if_needed` — method, line 120
+## `ChatHandler.enhance_message_if_needed` — method, line 123
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `ChatHandler.preprocess_message` — method (async), line 128
+## `ChatHandler.preprocess_message` — method (async), line 131
 - **called from:**
 - `routes/chat_helpers.py:858`
 - `tests/test_chat_preprocess_tool_policy.py:42`
 - `tests/test_security_regressions.py:418`
 - `tests/test_vision_description_provenance.py:61`
 
-## `ChatHandler.update_session_name_if_needed` — method, line 346
+## `ChatHandler.update_session_name_if_needed` — method, line 349
 - **called from:**
 - `routes/chat_helpers.py:953`
 
-## `ChatHandler.trim_history_if_needed` — method, line 351
+## `ChatHandler.trim_history_if_needed` — method, line 354
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `ChatHandler.handle_memory_command` — method (async), line 355
+## `ChatHandler.handle_memory_command` — method (async), line 358
 - **called from:**
 - `routes/chat_routes.py:2504`

@@ -105,7 +105,7 @@
 
 ## `setup_chatgpt_subscription_routes` — function, line 408
 - **called from:**
-- `app.py:832`
+- `app.py:852`
 - `tests/test_chatgpt_subscription_device_flow_multi_account.py:200`
 - `tests/test_chatgpt_subscription_usage.py:337`
 

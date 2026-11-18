@@ -35,7 +35,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_note_routes` — function, line 581
 - **called from:**
-- `app.py:942`
+- `app.py:962`
 - `tests/test_note_reminder_fire_scope.py:67`
 - `tests/test_notes_clear_optional_fields.py:24`
 - `tests/test_notes_fail_closed_auth.py:87`

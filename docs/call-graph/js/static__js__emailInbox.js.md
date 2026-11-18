@@ -558,6 +558,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:3998`
 - `src/memory_provider.py:251`
 - `src/personal_docs.py:322`
+- `src/preset_manager.py:454`
+- `src/preset_manager.py:521`
+- `src/preset_manager.py:601`
 - `src/readiness.py:50`
 - `src/tools/image.py:188`
 - `src/upload_handler.py:719`
@@ -583,10 +586,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- `static/app.js:568`
-- `static/app.js:603`
-- `static/app.js:615`
-- … +1518 more (grep the name in repo)
+- … +1521 more (grep the name in repo)
 
 ## `_toggleDone` — function, line 1386
 - **called from:**

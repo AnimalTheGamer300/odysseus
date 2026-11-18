@@ -9,7 +9,7 @@
 
 ## `setup_search_routes` — function, line 42
 - **called from:**
-- `app.py:800`
+- `app.py:820`
 - `tests/test_codeql_python_residual_closure.py:527`
 - `tests/test_codeql_python_residual_security.py:29`
 

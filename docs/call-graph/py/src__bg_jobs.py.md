@@ -33,8 +33,8 @@
 - `tests/test_bg_job_tools.py:55`
 - `tests/test_bg_jobs_store.py:11`
 - `tests/test_bg_jobs_store.py:28`
-- `tests/test_foreground_model_routing.py:2105`
-- `tests/test_foreground_model_routing.py:2186`
+- `tests/test_foreground_model_routing.py:2106`
+- `tests/test_foreground_model_routing.py:2187`
 - `tests/test_gpu_compose_standalone.py:74`
 - `tests/test_gpu_compose_standalone.py:81`
 - `tests/test_gpu_compose_standalone.py:82`
@@ -112,7 +112,7 @@
 ## `launch` — function, line 82
 - decorator: `store_transaction(lambda: _STORE)`
 - **called from:**
-- `src/tool_execution.py:2255`
+- `src/tool_execution.py:2240`
 - `tests/markdown_browser_check.py:66`
 - `tests/markdown_screenshot.py:80`
 - `tests/process_resource_helpers.py:25`
@@ -138,8 +138,8 @@
 ## `_prune` — function, line 212
 - **called from:**
 - `src/bg_jobs.py:310`
-- `src/containment.py:470`
-- `src/containment.py:518`
+- `src/containment.py:498`
+- `src/containment.py:546`
 - `tests/test_caldav_sync_prune_local_events.py:82`
 - `tests/test_caldav_sync_prune_local_events.py:96`
 - `tests/test_wave3_launch_cost_lifecycle.py:114`
@@ -247,9 +247,9 @@
 - `tests/process_resource_helpers.py:31`
 - `tests/test_background_resource_identity.py:122`
 - `tests/test_external_context_tool_gate.py:1340`
-- `tests/test_foreground_model_routing.py:356`
-- `tests/test_foreground_model_routing.py:432`
-- `tests/test_foreground_model_routing.py:460`
+- `tests/test_foreground_model_routing.py:357`
+- `tests/test_foreground_model_routing.py:433`
+- `tests/test_foreground_model_routing.py:461`
 - `tests/test_runtime_resource_integration.py:238`
 - `tests/test_runtime_resource_integration.py:252`
 - `tests/test_scheduler_prompt_cache_time.py:119`
@@ -278,52 +278,52 @@
 
 ## `get` — function, line 390
 - **called from:**
-- `app.py:400`
-- `app.py:424`
-- `app.py:430`
-- `app.py:457`
-- `app.py:469`
-- `app.py:511`
-- `app.py:620`
-- `app.py:553`
-- `app.py:673`
-- `app.py:976`
-- `app.py:988`
-- `app.py:992`
-- `app.py:1000`
-- `app.py:1004`
+- `app.py:420`
+- `app.py:444`
+- `app.py:450`
+- `app.py:477`
+- `app.py:489`
+- `app.py:531`
+- `app.py:640`
+- `app.py:573`
+- `app.py:693`
+- `app.py:996`
 - `app.py:1008`
 - `app.py:1012`
-- `app.py:1016`
 - `app.py:1020`
 - `app.py:1024`
-- `app.py:1029`
-- `app.py:1035`
-- `app.py:1045`
-- `app.py:1054`
-- `app.py:1066`
-- `app.py:1067`
-- `app.py:1068`
-- `app.py:1068`
-- `app.py:1070`
-- `app.py:1070`
+- `app.py:1028`
+- `app.py:1032`
+- `app.py:1036`
+- `app.py:1040`
+- `app.py:1044`
+- `app.py:1049`
+- `app.py:1055`
+- `app.py:1065`
 - `app.py:1074`
-- `app.py:1095`
 - `app.py:1086`
-- `app.py:1097`
-- `app.py:1270`
-- `app.py:1273`
-- `app.py:1273`
-- `app.py:1274`
-- `app.py:1275`
-- `app.py:1280`
-- `app.py:1280`
-- `app.py:1301`
-- `app.py:1335`
-- `app.py:1349`
-- `app.py:1390`
-- `app.py:1393`
-- `app.py:1408`
+- `app.py:1087`
+- `app.py:1088`
+- `app.py:1088`
+- `app.py:1090`
+- `app.py:1090`
+- `app.py:1094`
+- `app.py:1115`
+- `app.py:1106`
+- `app.py:1117`
+- `app.py:1290`
+- `app.py:1293`
+- `app.py:1293`
+- `app.py:1294`
+- `app.py:1295`
+- `app.py:1300`
+- `app.py:1300`
+- `app.py:1321`
+- `app.py:1355`
+- `app.py:1369`
+- `app.py:1410`
+- `app.py:1413`
+- `app.py:1428`
 - `companion/pairing.py:116`
 - `companion/pairing.py:126`
 - `companion/pairing.py:173`
@@ -338,7 +338,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16892 more (grep the name in repo)
+- … +16950 more (grep the name in repo)
 
 ## `kill` — function, line 408
 - decorator: `store_transaction(lambda: _STORE)`
@@ -383,8 +383,8 @@
 - `tests/test_bg_job_tools.py:89`
 - `tests/test_bg_job_tools.py:94`
 - `tests/test_bg_job_tools.py:101`
-- `tests/test_containment_enforcement.py:147`
-- `tests/test_containment_enforcement.py:173`
+- `tests/test_containment_enforcement.py:153`
+- `tests/test_containment_enforcement.py:179`
 - `tests/test_containment_process_tree.py:178`
 - `tests/test_containment_process_tree.py:198`
 - `tests/test_containment_process_tree.py:227`

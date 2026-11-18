@@ -28,11 +28,11 @@
 ## `_is_casual_low_signal` — function, line 142
 - **called from:**
 - `routes/chat_helpers.py:1326`
-- `src/agent_loop.py:10971`
-- `src/agent_loop.py:11147`
-- `src/agent_loop.py:12757`
-- `src/agent_loop.py:17857`
-- `src/agent_loop.py:22453`
+- `src/agent_loop.py:10982`
+- `src/agent_loop.py:11158`
+- `src/agent_loop.py:12768`
+- `src/agent_loop.py:17861`
+- `src/agent_loop.py:22425`
 
 ## `_truthy_request_flag` — function, line 158
 - **called from:**
@@ -297,8 +297,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `accumulate_token_usage` — function, line 1628
 - **called from:**
 - `routes/chat_helpers.py:2178`
-- `routes/chat_routes.py:4754`
-- `routes/chat_routes.py:5243`
+- `routes/chat_routes.py:4765`
+- `routes/chat_routes.py:5269`
 - `tests/test_cost_tracking.py:155`
 - `tests/test_cost_tracking.py:156`
 - `tests/test_cost_tracking.py:172`
@@ -330,13 +330,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `save_assistant_response` — function, line 1868
 - **called from:**
-- `routes/chat_routes.py:4744`
-- `routes/chat_routes.py:4832`
-- `routes/chat_routes.py:4883`
-- `routes/chat_routes.py:5230`
-- `routes/chat_routes.py:5292`
-- `routes/chat_routes.py:5359`
-- `routes/chat_routes.py:5415`
+- `routes/chat_routes.py:4755`
+- `routes/chat_routes.py:4843`
+- `routes/chat_routes.py:4894`
+- `routes/chat_routes.py:5256`
+- `routes/chat_routes.py:5318`
+- `routes/chat_routes.py:5396`
+- `routes/chat_routes.py:5459`
 - `tests/test_chat_helpers.py:440`
 
 ## `_model_value` — function, line 1893
@@ -358,7 +358,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `run_post_response_tasks` — function, line 2049
 - **called from:**
 - `routes/chat_routes.py:2632`
-- `routes/chat_routes.py:4846`
-- `routes/chat_routes.py:5307`
-- `routes/chat_routes.py:5371`
+- `routes/chat_routes.py:4857`
+- `routes/chat_routes.py:5333`
+- `routes/chat_routes.py:5408`
 - `tests/test_kv_cache_invalidation_2927.py:325`

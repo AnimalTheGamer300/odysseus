@@ -4,14 +4,14 @@
 
 ## `begin_image_op` — function, line 20
 - **called from:**
-- `app.py:260`
+- `app.py:280`
 - `src/activity.py:39`
 - `tests/test_activity.py:7`
 - `tests/test_activity.py:8`
 
 ## `end_image_op` — function, line 27
 - **called from:**
-- `app.py:273`
+- `app.py:293`
 - `src/activity.py:43`
 - `tests/test_activity.py:10`
 - `tests/test_activity.py:12`
@@ -25,13 +25,13 @@
 
 ## `activity` — function, line 46
 - **called from:**
-- `app.py:1051`
+- `app.py:1071`
 - `tests/test_activity.py:23`
 - `tests/test_activity.py:27`
 
 ## `heavy_image_ops_active` — function, line 55
 - **called from:**
-- `app.py:1050`
+- `app.py:1070`
 - `src/activity.py:61`
 - `tests/test_activity.py:6`
 - `tests/test_activity.py:9`

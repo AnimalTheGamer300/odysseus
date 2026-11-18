@@ -25,9 +25,9 @@
 - `src/mcp_manager.py:639`
 - `src/task_scheduler.py:1628`
 - `src/task_scheduler.py:2436`
-- `src/tool_execution.py:1501`
-- `src/tool_execution.py:2539`
-- `src/tool_execution.py:2562`
+- `src/tool_execution.py:1486`
+- `src/tool_execution.py:2524`
+- `src/tool_execution.py:2547`
 - `tests/test_browser_lifecycle.py:332`
 - `tests/test_email_search_folder_contract.py:24`
 - `tests/test_generated_image_ownership.py:480`
@@ -61,8 +61,8 @@
 
 ## `run` — function (async), line 186
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -121,4 +121,4 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)

@@ -853,23 +853,8 @@ def test_emits_loop_breaker_triggered_when_loop_breaker_trips(monkeypatch):
     assert guard is not None, events
     assert guard["reason"] in {
         "consecutive_tool_failures",
-        "loop_breaker_stall",
         "unchanged_tool_results",
     }
-
-
-def test_stall_loop_breaker_is_bounded_after_forced_answer(monkeypatch):
-    _patch_common(monkeypatch)
-
-    events = _run_loop(
-        monkeypatch,
-        '```update_plan\n{"plan":"- [ ] keep going"}\n```',
-        max_rounds=8,
-    )
-
-    guards = [e for e in events if e.get("type") == "loop_breaker_triggered"]
-    assert guards, events
-    assert len(guards) <= 2, events
 
 
 def test_status_only_shell_detector_is_narrow():
@@ -1034,45 +1019,6 @@ def test_detached_host_shell_forces_poll_instead_of_substitute_command(monkeypat
 
     assert [tool for tool, _content in seen_tools] == ["host_shell", "host_shell"]
     assert json.loads(seen_tools[1][1]) == {"job_id": "job-1"}
-
-
-def test_read_only_inspection_tool_round_requires_only_safe_tools():
-    class Block:
-        def __init__(self, tool_type, content):
-            self.tool_type = tool_type
-            self.content = content
-
-    assert al._read_only_inspection_tool_round(
-        [Block("host_shell", "pwd && ip route")]
-    )
-    assert not al._read_only_inspection_tool_round(
-        [Block("host_shell", "make test")]
-    )
-    assert not al._read_only_inspection_tool_round(
-        [Block("apply_patch", "update app.py")]
-    )
-
-
-def test_blocked_status_round_requires_a_blocked_claim_and_status_commands():
-    class Block:
-        tool_type = "bash"
-        content = "echo 'cannot proceed'"
-
-    assert al._blocked_status_tool_round([Block()], "The task is blocked; no source is available.")
-    assert not al._blocked_status_tool_round([Block()], "The task is not blocked; continue.")
-
-
-def test_blocked_status_loop_breaker_forces_convergence(monkeypatch):
-    _patch_common(monkeypatch)
-    events = _run_loop(
-        monkeypatch,
-        "The task is blocked; I cannot proceed.\n```bash\necho 'blocked'\n```",
-        max_rounds=5,
-    )
-
-    guard = next((e for e in events if e.get("type") == "loop_breaker_triggered"), None)
-    assert guard is not None, events
-    assert guard["detail"] == "repeating blocked-task status commands without new progress"
 
 
 def test_eval_workspace_prompt_uses_host_tool_then_answers(monkeypatch):
@@ -2615,81 +2561,6 @@ def test_terminal_write_file_uses_exact_required_artifact_path(monkeypatch):
     assert executed[0].content.startswith("/workspace/meta_analysis.csv\n")
 
 
-def test_terminal_stall_with_missing_artifact_enters_mutation_recovery(monkeypatch):
-    _patch_common(monkeypatch)
-    requests = []
-    executed = []
-
-    async def _fake_exec(block, *args, **kwargs):
-        executed.append(block.content)
-        return (
-            "host_shell",
-            {"output": f"evidence-{len(executed)}", "exit_code": 0},
-        )
-
-    async def _fake_stream(_candidates, messages, **kwargs):
-        requests.append(messages)
-        recovering = any(
-            "Artifact recovery mode is active" in str(message.get("content") or "")
-            for message in messages
-        )
-        command = (
-            "printf '%s\\n' complete > /tmp_workspace/report.md"
-            if recovering
-            else "python3 -c 'print(\"inspect\")'"
-        )
-        yield "data: " + json.dumps({
-            "type": "tool_calls",
-            "calls": [{
-                "id": f"call-{len(requests)}",
-                "name": "host_shell",
-                "arguments": json.dumps({"command": command}),
-            }],
-        }) + "\n\n"
-        yield "data: [DONE]\n\n"
-
-    monkeypatch.setattr(al, "execute_tool_block", _fake_exec, raising=False)
-    monkeypatch.setattr(al, "stream_llm_with_fallback", _fake_stream, raising=False)
-    monkeypatch.setattr(al, "_tool_result_signature", lambda records: repr(records))
-
-    events = _types(_collect(al.stream_agent_loop(
-        "https://api.openai.com/v1",
-        "gpt-4o",
-        [{"role": "user", "content": "Inspect the workspace."}],
-        max_rounds=9,
-        relevant_tools={"host_shell"},
-        forced_tools={"host_shell"},
-        workspace="/tmp_workspace",
-        owner="admin",
-        client_runtime_context={
-            "surface": "odysseus-tui",
-            "terminal_agent": True,
-            "session_cwd": "/tmp_workspace",
-            "host_shell_bridge": {
-                "url": "http://host.docker.internal:17654/run",
-                "token": "x",
-            },
-            "runtime_execution_contract": {
-                "local_workspace_tasks": "use_host_shell_bridge",
-            },
-            "local_capability_contract": {
-                "routing": {"local_workspace_first": True},
-            },
-            "completion_requirements": {
-                "required_artifacts": ["/tmp_workspace/report.md"],
-            },
-        },
-    )))
-
-    assert any("report.md" in command and ">" in command for command in executed)
-    assert any(
-        event.get("type") == "completion_blocked"
-        and event.get("reason") == "artifact_mutation_required"
-        for event in events
-    )
-    assert not any(event.get("type") == "loop_breaker_triggered" for event in events)
-
-
 def test_blocked_ad_hoc_http_without_exit_code_enters_artifact_recovery(monkeypatch):
     _patch_common(monkeypatch)
     requests = []
@@ -3628,55 +3499,6 @@ def test_csv_write_uses_resolved_pdf_extract_value_locks():
             ),
         )
     ]
-
-
-def test_eval_varied_read_only_inspections_converge_before_round_cap(monkeypatch):
-    _patch_common(monkeypatch)
-    rounds = []
-
-    async def _fake_exec(block, *args, **kwargs):
-        return ("host_shell", {"output": f"status round {len(rounds)}", "exit_code": 0})
-
-    async def _fake_stream(_candidates, messages, **kwargs):
-        rounds.append(messages)
-        n = len(rounds)
-        yield "data: " + json.dumps({
-            "type": "tool_calls",
-            "calls": [{
-                "id": f"read-only-{n}",
-                "name": "host_shell",
-                "arguments": json.dumps({"command": f"pwd && ls -la probe-{n}"}),
-            }],
-        }) + "\n\n"
-        yield "data: [DONE]\n\n"
-
-    monkeypatch.setattr(al, "execute_tool_block", _fake_exec, raising=False)
-    monkeypatch.setattr(al, "stream_llm_with_fallback", _fake_stream, raising=False)
-    monkeypatch.setattr(al, "_tool_result_signature", lambda records: repr(records))
-
-    events = _types(_collect(al.stream_agent_loop(
-        "https://api.openai.com/v1", "gpt-4o",
-        [{"role": "user", "content": "Fix the parser and run its test."}],
-        max_rounds=12,
-        relevant_tools={"host_shell"},
-        workspace="/home/tester/project",
-        owner="admin",
-        client_runtime_context={
-            "surface": "odysseus-tui",
-            "session_cwd": "/home/tester/project",
-            "host_shell_bridge": {"url": "http://host.docker.internal:17654/run", "token": "x"},
-            "runtime_execution_contract": {
-                "local_workspace_tasks": "use_host_shell_bridge",
-            },
-            "local_capability_contract": {
-                "routing": {"local_workspace_first": True},
-            },
-        },
-    )))
-
-    guard = next(e for e in events if e.get("type") == "loop_breaker_triggered")
-    assert guard["detail"] == "repeated read-only inspections without a mutation or new answer"
-    assert len(rounds) < 12
 
 
 def test_web_fetch_pagination_signature_ignores_page_args():

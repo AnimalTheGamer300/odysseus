@@ -12,10 +12,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -23,7 +23,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -75,16 +75,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `PipeTqdm.update` — method, line 55
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -113,10 +113,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -163,14 +163,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/owned_resources.py:443`
 - `src/agent_runtime/process_resources.py:351`
 - `src/agent_runtime/remote_resources.py:238`
-- `src/agent_runtime/resource_binding.py:218`
+- `src/agent_runtime/resource_binding.py:237`
 - `src/agent_tools/web_tools_prewave3.py:2677`
 - `src/browser_identity.py:609`
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2029`
-- `src/turn_contract.py:6506`
+- `src/tool_execution.py:2014`
+- `src/turn_contract.py:6619`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
 - `tests/test_agent_state_dir_confinement.py:508`
@@ -275,12 +275,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `PipeTqdm.close` — method, line 111
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -366,6 +366,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/llm_core.py:4572`
 - `src/llm_core.py:4770`
 - `src/llm_core.py:5130`
+- `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
 - `src/task_scheduler.py:581`
@@ -398,8 +399,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_companion_pairing.py:28`
 - `tests/test_context_cache_per_endpoint.py:17`
 - `tests/test_context_resolution_route.py:90`
-- `tests/test_editor_generation_model_routing.py:242`
-- … +196 more (grep the name in repo)
+- … +197 more (grep the name in repo)
 
 ## `PipeTqdm.display` — method, line 117
 - **called from:**

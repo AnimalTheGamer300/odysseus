@@ -4,7 +4,7 @@
 
 ## `set_session_manager_instance` — function, line 25
 - **called from:**
-- `app.py:670`
+- `app.py:690`
 - `src/ai_interaction.py:51`
 
 ## `get_session_manager_instance` — function, line 31
@@ -29,7 +29,7 @@
 - `routes/chat_routes.py:2625`
 - `routes/chat_routes.py:4197`
 - `routes/chat_routes.py:4498`
-- `routes/chat_routes.py:5626`
+- `routes/chat_routes.py:5671`
 - `routes/history/history_routes.py:403`
 - `routes/history/history_routes.py:674`
 - `routes/history/history_routes.py:1127`
@@ -45,8 +45,8 @@
 - `src/agent_tools/session_tools.py:251`
 - `src/background_tool_jobs.py:179`
 - `src/bg_monitor.py:199`
-- `src/chat_handler.py:367`
-- `src/chat_handler.py:369`
+- `src/chat_handler.py:370`
+- `src/chat_handler.py:372`
 - `src/context_compactor.py:983`
 - `src/task_scheduler.py:1935`
 - `src/task_scheduler.py:1943`
@@ -84,34 +84,33 @@
 ## `ChatMessage.to_dict` — method, line 85
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -143,56 +142,57 @@
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `ChatMessage.get` — method, line 92
 - **called from:**
-- `app.py:400`
-- `app.py:424`
-- `app.py:430`
-- `app.py:457`
-- `app.py:469`
-- `app.py:511`
-- `app.py:620`
-- `app.py:553`
-- `app.py:673`
-- `app.py:976`
-- `app.py:988`
-- `app.py:992`
-- `app.py:1000`
-- `app.py:1004`
+- `app.py:420`
+- `app.py:444`
+- `app.py:450`
+- `app.py:477`
+- `app.py:489`
+- `app.py:531`
+- `app.py:640`
+- `app.py:573`
+- `app.py:693`
+- `app.py:996`
 - `app.py:1008`
 - `app.py:1012`
-- `app.py:1016`
 - `app.py:1020`
 - `app.py:1024`
-- `app.py:1029`
-- `app.py:1035`
-- `app.py:1045`
-- `app.py:1054`
-- `app.py:1066`
-- `app.py:1067`
-- `app.py:1068`
-- `app.py:1068`
-- `app.py:1070`
-- `app.py:1070`
+- `app.py:1028`
+- `app.py:1032`
+- `app.py:1036`
+- `app.py:1040`
+- `app.py:1044`
+- `app.py:1049`
+- `app.py:1055`
+- `app.py:1065`
 - `app.py:1074`
-- `app.py:1095`
 - `app.py:1086`
-- `app.py:1097`
-- `app.py:1270`
-- `app.py:1273`
-- `app.py:1273`
-- `app.py:1274`
-- `app.py:1275`
-- `app.py:1280`
-- `app.py:1280`
-- `app.py:1301`
-- `app.py:1335`
-- `app.py:1349`
-- `app.py:1390`
-- `app.py:1393`
-- `app.py:1408`
+- `app.py:1087`
+- `app.py:1088`
+- `app.py:1088`
+- `app.py:1090`
+- `app.py:1090`
+- `app.py:1094`
+- `app.py:1115`
+- `app.py:1106`
+- `app.py:1117`
+- `app.py:1290`
+- `app.py:1293`
+- `app.py:1293`
+- `app.py:1294`
+- `app.py:1295`
+- `app.py:1300`
+- `app.py:1300`
+- `app.py:1321`
+- `app.py:1355`
+- `app.py:1369`
+- `app.py:1410`
+- `app.py:1413`
+- `app.py:1428`
 - `companion/pairing.py:116`
 - `companion/pairing.py:126`
 - `companion/pairing.py:173`
@@ -207,7 +207,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16892 more (grep the name in repo)
+- … +16950 more (grep the name in repo)
 
 ## `Session` — class, line 98
 - decorator: `dataclass`
@@ -298,7 +298,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:2625`
 - `routes/chat_routes.py:4197`
 - `routes/chat_routes.py:4498`
-- `routes/chat_routes.py:5626`
+- `routes/chat_routes.py:5671`
 - `routes/history/history_routes.py:675`
 - `routes/history/history_routes.py:1127`
 - `routes/research/research_routes.py:882`
@@ -310,8 +310,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/session_tools.py:251`
 - `src/agent_tools/session_tools.py:475`
 - `src/bg_monitor.py:199`
-- `src/chat_handler.py:367`
-- `src/chat_handler.py:368`
+- `src/chat_handler.py:370`
+- `src/chat_handler.py:371`
 - `src/task_scheduler.py:1914`
 - `src/task_scheduler.py:1922`
 - `tests/test_database_test_isolation.py:45`
@@ -356,10 +356,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/history/history_routes.py:1639`
 - `routes/memory/memory_routes.py:258`
 - `services/memory/memory_extractor.py:606`
-- `services/memory/memory_extractor.py:914`
+- `services/memory/memory_extractor.py:916`
 - `services/memory/skill_extractor.py:155`
 - `src/agent_jobs.py:315`
-- `src/agent_loop.py:25298`
+- `src/agent_loop.py:25290`
 - `src/agent_tools/session_tools.py:221`
 - `src/agent_tools/session_tools.py:469`
 - `src/bg_monitor.py:183`
@@ -386,52 +386,52 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `Session.get` — method, line 215
 - **called from:**
-- `app.py:400`
-- `app.py:424`
-- `app.py:430`
-- `app.py:457`
-- `app.py:469`
-- `app.py:511`
-- `app.py:620`
-- `app.py:553`
-- `app.py:673`
-- `app.py:976`
-- `app.py:988`
-- `app.py:992`
-- `app.py:1000`
-- `app.py:1004`
+- `app.py:420`
+- `app.py:444`
+- `app.py:450`
+- `app.py:477`
+- `app.py:489`
+- `app.py:531`
+- `app.py:640`
+- `app.py:573`
+- `app.py:693`
+- `app.py:996`
 - `app.py:1008`
 - `app.py:1012`
-- `app.py:1016`
 - `app.py:1020`
 - `app.py:1024`
-- `app.py:1029`
-- `app.py:1035`
-- `app.py:1045`
-- `app.py:1054`
-- `app.py:1066`
-- `app.py:1067`
-- `app.py:1068`
-- `app.py:1068`
-- `app.py:1070`
-- `app.py:1070`
+- `app.py:1028`
+- `app.py:1032`
+- `app.py:1036`
+- `app.py:1040`
+- `app.py:1044`
+- `app.py:1049`
+- `app.py:1055`
+- `app.py:1065`
 - `app.py:1074`
-- `app.py:1095`
 - `app.py:1086`
-- `app.py:1097`
-- `app.py:1270`
-- `app.py:1273`
-- `app.py:1273`
-- `app.py:1274`
-- `app.py:1275`
-- `app.py:1280`
-- `app.py:1280`
-- `app.py:1301`
-- `app.py:1335`
-- `app.py:1349`
-- `app.py:1390`
-- `app.py:1393`
-- `app.py:1408`
+- `app.py:1087`
+- `app.py:1088`
+- `app.py:1088`
+- `app.py:1090`
+- `app.py:1090`
+- `app.py:1094`
+- `app.py:1115`
+- `app.py:1106`
+- `app.py:1117`
+- `app.py:1290`
+- `app.py:1293`
+- `app.py:1293`
+- `app.py:1294`
+- `app.py:1295`
+- `app.py:1300`
+- `app.py:1300`
+- `app.py:1321`
+- `app.py:1355`
+- `app.py:1369`
+- `app.py:1410`
+- `app.py:1413`
+- `app.py:1428`
 - `companion/pairing.py:116`
 - `companion/pairing.py:126`
 - `companion/pairing.py:173`
@@ -446,7 +446,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16892 more (grep the name in repo)
+- … +16950 more (grep the name in repo)
 
 ## `Session.__getitem__` — method, line 219
 - **called from:**

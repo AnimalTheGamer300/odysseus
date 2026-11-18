@@ -38,7 +38,7 @@
 
 ## `setup_personal_routes` — function, line 126
 - **called from:**
-- `app.py:816`
+- `app.py:836`
 - `tests/test_add_directory_event_loop.py:95`
 - `tests/test_personal_delete_file_confinement.py:26`
 - `tests/test_personal_upload_privilege.py:12`

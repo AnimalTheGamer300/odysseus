@@ -2,31 +2,31 @@
 
 74 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
-## `_is_protected_writable_destination` — function, line 143
+## `_is_protected_writable_destination` — function, line 148
 - **called from:**
-- `src/containment.py:595`
+- `src/containment.py:623`
 
-## `ContainmentUnavailable` — class, line 157
+## `ContainmentUnavailable` — class, line 162
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:419`
-- `src/containment.py:732`
-- `src/containment.py:850`
-- `src/containment.py:1036`
-- `src/containment.py:1121`
-- `src/containment.py:1134`
-- `src/containment.py:1190`
-- `src/containment.py:1260`
+- `src/containment.py:760`
+- `src/containment.py:878`
+- `src/containment.py:1064`
+- `src/containment.py:1149`
+- `src/containment.py:1162`
+- `src/containment.py:1218`
+- `src/containment.py:1288`
 
-## `ContainmentUnavailable.__init__` — method, line 166
+## `ContainmentUnavailable.__init__` — method, line 171
 - **called from:**
 - `core/exceptions.py:8`
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -34,7 +34,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -60,23 +60,23 @@
 - `tests/test_upload_multifile.py:154`
 - `static/js/cookbookDownload.js:155`
 
-## `ContainmentSpec` — class, line 178
+## `ContainmentSpec` — class, line 183
 - decorator: `dataclass(frozen=True)`
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:493`
-- `src/containment.py:613`
-- `src/containment.py:1563`
+- `src/containment.py:641`
+- `src/containment.py:1591`
 - `src/containment_worker.py:29`
 - `src/process_reaper.py:245`
 - `tests/test_containment_contract.py:72`
 - `tests/test_containment_contract.py:259`
-- `tests/test_containment_contract.py:390`
-- `tests/test_containment_contract.py:400`
-- `tests/test_containment_enforcement.py:127`
-- `tests/test_containment_enforcement.py:157`
-- `tests/test_containment_enforcement.py:178`
-- `tests/test_containment_enforcement.py:377`
-- `tests/test_containment_enforcement.py:398`
+- `tests/test_containment_contract.py:392`
+- `tests/test_containment_contract.py:402`
+- `tests/test_containment_enforcement.py:133`
+- `tests/test_containment_enforcement.py:163`
+- `tests/test_containment_enforcement.py:184`
+- `tests/test_containment_enforcement.py:383`
+- `tests/test_containment_enforcement.py:404`
 - `tests/test_containment_process_tree.py:62`
 - `tests/test_containment_process_tree.py:310`
 - `tests/test_containment_process_tree.py:340`
@@ -87,63 +87,62 @@
 - `tests/test_native_execution_containment.py:160`
 - `tests/test_orphan_reaping.py:217`
 
-## `ContainmentSpec.__post_init__` — method, line 197
+## `ContainmentSpec.__post_init__` — method, line 202
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `ContainmentSpec.requested` — method, line 207
+## `ContainmentSpec.requested` — method, line 212
 - decorator: `property`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `ContainmentGrant` — class, line 225
+## `ContainmentGrant` — class, line 230
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/containment.py:735`
-- `src/containment.py:775`
-- `src/containment.py:1569`
+- `src/containment.py:763`
+- `src/containment.py:803`
+- `src/containment.py:1597`
 - `src/containment_worker.py:31`
 - `src/process_reaper.py:247`
 - `tests/test_containment_contract.py:184`
-- `tests/test_containment_enforcement.py:74`
+- `tests/test_containment_enforcement.py:80`
 - `tests/test_orphan_reaping.py:220`
 
-## `ContainmentGrant.contained` — method, line 248
+## `ContainmentGrant.contained` — method, line 253
 - decorator: `property`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `ContainmentGrant.to_dict` — method, line 252
+## `ContainmentGrant.to_dict` — method, line 257
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -175,72 +174,73 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
-## `ContainmentResult` — class, line 277
+## `ContainmentResult` — class, line 282
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/containment.py:1203`
+- `src/containment.py:1231`
 
-## `Mechanism` — class, line 294
+## `Mechanism` — class, line 299
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/containment.py:418`
-- `src/containment.py:419`
-- `src/containment.py:420`
+- `src/containment.py:446`
+- `src/containment.py:447`
+- `src/containment.py:448`
 - `tests/test_containment_contract.py:49`
 - `tests/test_containment_contract.py:279`
-- `tests/test_containment_enforcement.py:338`
+- `tests/test_containment_enforcement.py:344`
 - `tests/test_native_execution_containment.py:125`
 
-## `_bwrap_available` — function, line 307
+## `_bwrap_available` — function, line 312
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:460`
 - `tests/test_containment_enforcement.py:29`
-- `tests/test_containment_enforcement.py:42`
+- `tests/test_containment_enforcement.py:46`
 - `tests/test_workspace_artifact_tool_floor.py:2217`
 
-## `_posix_group_available` — function, line 327
+## `_posix_group_available` — function, line 346
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_windows_available` — function, line 331
+## `_windows_available` — function, line 350
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_rlimit_fits` — function, line 343
+## `_rlimit_fits` — function, line 362
 - **called from:**
-- `src/containment.py:376`
-- `src/containment.py:382`
+- `src/containment.py:395`
+- `src/containment.py:401`
 
-## `_rlimit_dimensions` — function, line 364
+## `_rlimit_dimensions` — function, line 383
 - **called from:**
-- `src/containment.py:394`
-- `src/containment.py:403`
+- `src/containment.py:413`
+- `src/containment.py:422`
 
-## `_bwrap_provides` — function, line 388
+## `_bwrap_provides` — function, line 407
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_posix_group_provides` — function, line 400
+## `_posix_group_provides` — function, line 419
 - **called from:**
-- `tests/test_containment_enforcement.py:68`
+- `tests/test_containment_enforcement.py:74`
 
-## `_windows_provides` — function, line 406
+## `_windows_provides` — function, line 425
 - **called from:**
-- `tests/test_containment_enforcement.py:69`
+- `tests/test_containment_enforcement.py:75`
 
-## `_store_path` — function, line 425
+## `_store_path` — function, line 453
 - **called from:**
 - `src/agent_runtime/process_resources.py:390`
 - `src/agent_runtime/process_resources.py:466`
 - `src/agent_runtime/resources.py:101`
 - `src/bg_jobs.py:118`
-- `src/containment.py:431`
-- `src/containment.py:450`
-- `src/containment.py:468`
-- `src/containment.py:500`
-- `src/containment.py:523`
+- `src/containment.py:459`
+- `src/containment.py:478`
+- `src/containment.py:496`
+- `src/containment.py:528`
+- `src/containment.py:551`
 - `tests/process_resource_helpers.py:63`
 - `tests/test_background_containment.py:69`
 - `tests/test_background_resource_identity.py:92`
@@ -251,7 +251,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_wave3_launch_cost_lifecycle.py:186`
 - `tests/test_wave3_launch_cost_lifecycle.py:195`
 
-## `_load_records` — function, line 429
+## `_load_records` — function, line 457
 - **called from:**
 - `src/agent_runtime/process_resources.py:141`
 - `src/agent_runtime/process_resources.py:502`
@@ -259,13 +259,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/subprocess_tools.py:568`
 - `src/bg_jobs.py:328`
 - `src/bg_jobs.py:340`
-- `src/containment.py:470`
-- `src/containment.py:502`
-- `src/containment.py:518`
-- `src/containment.py:526`
-- `src/containment.py:1028`
-- `src/containment.py:1405`
-- `src/containment.py:1483`
+- `src/containment.py:498`
+- `src/containment.py:530`
+- `src/containment.py:546`
+- `src/containment.py:554`
+- `src/containment.py:1056`
+- `src/containment.py:1433`
+- `src/containment.py:1511`
 - `src/containment_worker.py:58`
 - `src/containment_worker.py:94`
 - `src/containment_worker.py:97`
@@ -277,66 +277,66 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_wave3_launch_cost_lifecycle.py:152`
 - `tests/test_wave3_launch_cost_lifecycle.py:178`
 
-## `_save_records` — function, line 448
+## `_save_records` — function, line 476
 - **called from:**
-- `src/containment.py:497`
-- `src/containment.py:508`
-- `src/containment.py:528`
+- `src/containment.py:525`
+- `src/containment.py:536`
+- `src/containment.py:556`
 - `tests/test_orphan_reaping.py:71`
 - `tests/test_runtime_resource_integration.py:368`
 - `tests/test_runtime_resource_integration.py:401`
 - `tests/test_runtime_resource_integration.py:473`
 
-## `_prune` — function, line 457
+## `_prune` — function, line 485
 - **called from:**
 - `src/bg_jobs.py:310`
-- `src/containment.py:470`
-- `src/containment.py:518`
+- `src/containment.py:498`
+- `src/containment.py:546`
 - `tests/test_caldav_sync_prune_local_events.py:82`
 - `tests/test_caldav_sync_prune_local_events.py:96`
 - `tests/test_wave3_launch_cost_lifecycle.py:114`
 
-## `_write_record` — function, line 469
+## `_write_record` — function, line 497
 - decorator: `store_transaction(lambda: _store_path())`
 - **called from:**
-- `src/containment.py:757`
-- `src/containment.py:792`
+- `src/containment.py:785`
+- `src/containment.py:820`
 - `src/process_reaper.py:253`
 
-## `_update_record` — function, line 501
+## `_update_record` — function, line 529
 - decorator: `store_transaction(lambda: _store_path())`
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:540`
 - `src/bg_jobs.py:173`
-- `src/containment.py:1095`
-- `src/containment.py:1127`
-- `src/containment.py:1128`
-- `src/containment.py:1136`
-- `src/containment.py:1201`
-- `src/containment.py:1646`
-- `src/containment.py:1689`
-- `src/containment.py:1694`
+- `src/containment.py:1123`
+- `src/containment.py:1155`
+- `src/containment.py:1156`
+- `src/containment.py:1164`
+- `src/containment.py:1229`
+- `src/containment.py:1674`
+- `src/containment.py:1717`
+- `src/containment.py:1722`
 - `src/process_reaper.py:254`
-- `tests/test_containment_enforcement.py:160`
+- `tests/test_containment_enforcement.py:166`
 
-## `active_grants` — function, line 511
+## `active_grants` — function, line 539
 - **called from:**
 - `src/process_reaper.py:61`
 - `tests/test_agent_tmux_retirement.py:133`
 - `tests/test_background_containment.py:83`
-- `tests/test_containment_contract.py:434`
-- `tests/test_containment_contract.py:452`
-- `tests/test_containment_contract.py:460`
-- `tests/test_containment_contract.py:488`
-- `tests/test_containment_enforcement.py:143`
-- `tests/test_containment_enforcement.py:163`
-- `tests/test_containment_enforcement.py:170`
-- `tests/test_containment_enforcement.py:290`
-- `tests/test_containment_enforcement.py:303`
-- `tests/test_containment_enforcement.py:333`
-- `tests/test_containment_enforcement.py:359`
-- `tests/test_containment_enforcement.py:389`
-- `tests/test_containment_enforcement.py:413`
+- `tests/test_containment_contract.py:436`
+- `tests/test_containment_contract.py:454`
+- `tests/test_containment_contract.py:462`
+- `tests/test_containment_contract.py:490`
+- `tests/test_containment_enforcement.py:149`
+- `tests/test_containment_enforcement.py:169`
+- `tests/test_containment_enforcement.py:176`
+- `tests/test_containment_enforcement.py:296`
+- `tests/test_containment_enforcement.py:309`
+- `tests/test_containment_enforcement.py:339`
+- `tests/test_containment_enforcement.py:365`
+- `tests/test_containment_enforcement.py:395`
+- `tests/test_containment_enforcement.py:419`
 - `tests/test_containment_process_tree.py:223`
 - `tests/test_containment_process_tree.py:258`
 - `tests/test_execution_filesystem_boundary.py:254`
@@ -352,7 +352,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_runtime_resource_integration.py:162`
 - `tests/test_runtime_resource_integration.py:219`
 
-## `forget` — function, line 524
+## `forget` — function, line 552
 - decorator: `store_transaction(lambda: _store_path())`
 - **called from:**
 - `src/agent_tools/web_tools.py:2703`
@@ -362,24 +362,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/process_reaper.py:97`
 - `src/process_reaper.py:106`
 - `src/process_reaper.py:126`
-- `tests/test_containment_contract.py:459`
+- `tests/test_containment_contract.py:461`
 
-## `_validate_abs_path` — function, line 532
+## `_validate_abs_path` — function, line 560
 - **called from:**
-- `src/containment.py:582`
-- `src/containment.py:586`
-- `src/containment.py:589`
+- `src/containment.py:610`
+- `src/containment.py:614`
+- `src/containment.py:617`
 
-## `_validate_spec` — function, line 543
+## `_validate_spec` — function, line 571
 - **called from:**
-- `src/containment.py:689`
-- `src/containment.py:722`
-- `src/containment.py:774`
+- `src/containment.py:717`
+- `src/containment.py:750`
+- `src/containment.py:802`
 
-## `agent_spec` — function, line 600
+## `agent_spec` — function, line 628
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:318`
 - `src/agent_tools/subprocess_tools.py:513`
+- `src/containment.py:333`
 - `src/tool_execution.py:385`
 - `tests/test_agent_tmux_retirement.py:106`
 - `tests/test_background_containment.py:66`
@@ -394,24 +395,24 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_containment_contract.py:321`
 - `tests/test_containment_contract.py:332`
 - `tests/test_containment_contract.py:340`
-- `tests/test_containment_contract.py:431`
-- `tests/test_containment_contract.py:447`
-- `tests/test_containment_contract.py:458`
-- `tests/test_containment_contract.py:478`
-- `tests/test_containment_contract.py:487`
-- `tests/test_containment_contract.py:496`
-- `tests/test_containment_enforcement.py:67`
+- `tests/test_containment_contract.py:433`
+- `tests/test_containment_contract.py:449`
+- `tests/test_containment_contract.py:460`
+- `tests/test_containment_contract.py:480`
+- `tests/test_containment_contract.py:489`
+- `tests/test_containment_contract.py:498`
 - `tests/test_containment_enforcement.py:73`
+- `tests/test_containment_enforcement.py:79`
 - `tests/test_execution_filesystem_boundary.py:250`
 - `tests/test_execution_filesystem_boundary.py:262`
 - `tests/test_execution_filesystem_boundary.py:272`
 - `tests/test_execution_filesystem_boundary.py:286`
 - `tests/test_production_external_bridge.py:171`
 
-## `_select` — function, line 623
+## `_select` — function, line 651
 - **called from:**
-- `src/containment.py:690`
-- `src/containment.py:724`
+- `src/containment.py:718`
+- `src/containment.py:752`
 - `tests/test_null_owner_gates.py:298`
 - `tests/test_null_owner_gates.py:304`
 - `tests/test_null_owner_gates.py:312`
@@ -419,24 +420,24 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_null_owner_gates.py:325`
 - `tests/test_null_owner_gates.py:332`
 
-## `ContainmentProbe` — class, line 650
+## `ContainmentProbe` — class, line 678
 - decorator: `dataclass(frozen=True)`
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:337`
-- `src/containment.py:693`
+- `src/containment.py:721`
 - `tests/test_execution_filesystem_boundary.py:211`
 
-## `ContainmentProbe.contained` — method, line 671
+## `ContainmentProbe.contained` — method, line 699
 - decorator: `property`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `ContainmentProbe.refuses` — method, line 675
+## `ContainmentProbe.refuses` — method, line 703
 - decorator: `property`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `probe` — function, line 680
+## `probe` — function, line 708
 - **called from:**
 - `scripts/probe_browser_budget.py:100`
 - `scripts/probe_empty_search_recovery.py:76`
@@ -452,7 +453,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/cookbookRunning.js:4150`
 - `static/js/cookbookServe.js:3113`
 
-## `acquire` — function, line 702
+## `acquire` — function, line 730
 - **called from:**
 - `routes/contacts/contacts_routes.py:453`
 - `src/agent_tools/subprocess_tools.py:536`
@@ -480,25 +481,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_containment_contract.py:332`
 - `tests/test_containment_contract.py:343`
 - `tests/test_containment_contract.py:347`
-- `tests/test_containment_contract.py:381`
-- `tests/test_containment_contract.py:394`
-- `tests/test_containment_contract.py:402`
-- `tests/test_containment_contract.py:408`
-- `tests/test_containment_contract.py:416`
-- `tests/test_containment_contract.py:432`
-- `tests/test_containment_contract.py:447`
-- `tests/test_containment_contract.py:458`
-- `tests/test_containment_contract.py:478`
-- `tests/test_containment_contract.py:487`
-- `tests/test_containment_contract.py:535`
-- `tests/test_containment_contract.py:541`
-- `tests/test_containment_enforcement.py:128`
-- `tests/test_containment_enforcement.py:158`
-- `tests/test_containment_enforcement.py:179`
-- `tests/test_containment_enforcement.py:298`
-- `tests/test_containment_enforcement.py:325`
-- `tests/test_containment_enforcement.py:379`
-- `tests/test_containment_enforcement.py:400`
+- `tests/test_containment_contract.py:383`
+- `tests/test_containment_contract.py:396`
+- `tests/test_containment_contract.py:404`
+- `tests/test_containment_contract.py:410`
+- `tests/test_containment_contract.py:418`
+- `tests/test_containment_contract.py:434`
+- `tests/test_containment_contract.py:449`
+- `tests/test_containment_contract.py:460`
+- `tests/test_containment_contract.py:480`
+- `tests/test_containment_contract.py:489`
+- `tests/test_containment_contract.py:537`
+- `tests/test_containment_contract.py:543`
+- `tests/test_containment_enforcement.py:134`
+- `tests/test_containment_enforcement.py:164`
+- `tests/test_containment_enforcement.py:185`
+- `tests/test_containment_enforcement.py:304`
+- `tests/test_containment_enforcement.py:331`
+- `tests/test_containment_enforcement.py:385`
+- `tests/test_containment_enforcement.py:406`
 - `tests/test_containment_process_tree.py:102`
 - `tests/test_containment_process_tree.py:117`
 - `tests/test_containment_process_tree.py:136`
@@ -516,54 +517,55 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_containment_process_tree.py:377`
 - … +7 more (grep the name in repo)
 
-## `declare_external_bridge` — function, line 761
+## `declare_external_bridge` — function, line 789
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:711`
 - `src/tool_execution.py:386`
-- `tests/test_containment_contract.py:497`
+- `tests/test_containment_contract.py:499`
 - `tests/test_production_external_bridge.py:172`
 
-## `unavailable_tool_result` — function, line 796
+## `unavailable_tool_result` — function, line 824
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:551`
 - `src/containment_worker.py:105`
-- `src/tool_execution.py:2257`
+- `src/tool_execution.py:2242`
 - `tests/test_containment_contract.py:132`
 
-## `_dir_chain` — function, line 819
+## `_dir_chain` — function, line 847
 - **called from:**
-- `src/containment.py:866`
-- `src/containment.py:875`
+- `src/containment.py:894`
+- `src/containment.py:903`
 
-## `_bwrap_prefix` — function, line 839
+## `_bwrap_prefix` — function, line 867
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:497`
-- `src/containment.py:945`
-- `tests/test_containment_enforcement.py:94`
+- `src/containment.py:337`
+- `src/containment.py:973`
+- `tests/test_containment_enforcement.py:100`
 
-## `_rlimit_preexec` — function, line 883
+## `_rlimit_preexec` — function, line 911
 - **called from:**
-- `src/containment.py:959`
+- `src/containment.py:987`
 
-## `_apply` — function, line 904
+## `_apply` — function, line 932
 - **called from:**
 - `static/js/markdown.js:1806`
 - `static/js/markdown.js:1810`
 - `static/js/theme.js:775`
 
-## `_launch_argv` — function, line 913
+## `_launch_argv` — function, line 941
 - **called from:**
-- `src/containment.py:1045`
+- `src/containment.py:1073`
 
-## `_spawn_kwargs` — function, line 949
+## `_spawn_kwargs` — function, line 977
 - **called from:**
-- `src/containment.py:1046`
+- `src/containment.py:1074`
 
-## `_drain` — function (async), line 965
+## `_drain` — function (async), line 993
 - **called from:**
 - `src/agent_runs.py:213`
-- `src/containment.py:1109`
-- `src/containment.py:1140`
+- `src/containment.py:1137`
+- `src/containment.py:1168`
 - `src/llm_core.py:380`
 - `src/llm_core.py:383`
 - `tests/test_kv_cache_invalidation_2927.py:407`
@@ -574,21 +576,21 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_model_routes.py:1169`
 - `tests/test_model_routes.py:1206`
 
-## `emit` — function, line 979
+## `emit` — function, line 1007
 - **called from:**
 - `scripts/eval_exact_file_routing.py:170`
 - `scripts/eval_exact_file_routing.py:184`
-- `src/containment.py:992`
-- `src/containment.py:998`
+- `src/containment.py:1020`
+- `src/containment.py:1026`
 - `src/email_reply_stream.py:26`
 - `src/email_reply_stream.py:42`
 - `src/email_reply_stream.py:48`
 - `static/js/editor/brush-engine.js:24`
 
-## `run` — function (async), line 1004
+## `run` — function (async), line 1032
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -647,105 +649,105 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)
 
-## `_wait` — function (async), line 1112
+## `_wait` — function (async), line 1140
 - **called from:**
-- `src/containment.py:1187`
+- `src/containment.py:1215`
 
-## `_progress` — function (async), line 1154
+## `_progress` — function (async), line 1182
 - **called from:**
-- `src/containment.py:1164`
+- `src/containment.py:1192`
 - `src/deep_research.py:1829`
 - `src/research_navigator.py:211`
 
-## `_finish` — function (async), line 1167
+## `_finish` — function (async), line 1195
 - **called from:**
 - `routes/gallery/gallery_routes.py:2091`
 - `routes/gallery/gallery_routes.py:2095`
 - `routes/gallery/gallery_routes.py:2097`
-- `src/containment.py:1199`
+- `src/containment.py:1227`
 
-## `_complete_cleanup` — function (async), line 1214
+## `_complete_cleanup` — function (async), line 1242
 - **called from:**
-- `src/containment.py:1064`
-- `src/containment.py:1073`
+- `src/containment.py:1092`
 - `src/containment.py:1101`
-- `src/containment.py:1199`
+- `src/containment.py:1129`
+- `src/containment.py:1227`
 
-## `_capture_namespace_identity` — function (async), line 1231
+## `_capture_namespace_identity` — function (async), line 1259
 - **called from:**
-- `src/containment.py:1122`
-- `src/containment.py:1637`
+- `src/containment.py:1150`
+- `src/containment.py:1665`
 
-## `_own_pgid` — function, line 1273
+## `_own_pgid` — function, line 1301
 - **called from:**
-- `src/containment.py:1290`
-- `src/containment.py:1295`
+- `src/containment.py:1318`
+- `src/containment.py:1323`
 
-## `_pgid_of` — function, line 1277
+## `_pgid_of` — function, line 1305
 - **called from:**
 - `src/process_reaper.py:251`
 
-## `_group_present` — function, line 1283
+## `_group_present` — function, line 1311
 - **called from:**
-- `src/containment.py:1308`
-- `src/containment.py:1362`
-- `src/containment.py:1510`
+- `src/containment.py:1336`
+- `src/containment.py:1390`
+- `src/containment.py:1538`
 - `src/process_reaper.py:91`
 - `tests/test_containment_process_tree.py:123`
 - `tests/test_containment_process_tree.py:246`
 - `tests/test_native_execution_containment.py:103`
 
-## `_signal_tree` — function, line 1293
+## `_signal_tree` — function, line 1321
 - **called from:**
-- `src/containment.py:1508`
-- `src/containment.py:1669`
-- `src/containment.py:1673`
+- `src/containment.py:1536`
+- `src/containment.py:1697`
+- `src/containment.py:1701`
 - `tests/test_containment_process_tree.py:240`
 
-## `_reap_if_child` — function, line 1298
+## `_reap_if_child` — function, line 1326
 - **called from:**
-- `src/containment.py:1307`
+- `src/containment.py:1335`
 
-## `_tree_gone` — function, line 1305
+## `_tree_gone` — function, line 1333
 - **called from:**
-- `src/containment.py:1503`
-- `src/containment.py:1663`
+- `src/containment.py:1531`
+- `src/containment.py:1691`
 
-## `_outcome_for` — function, line 1311
+## `_outcome_for` — function, line 1339
 - **called from:**
-- `src/containment.py:1364`
-- `src/containment.py:1511`
-- `src/containment.py:1526`
+- `src/containment.py:1392`
+- `src/containment.py:1539`
+- `src/containment.py:1554`
+- `src/containment.py:1572`
+- `src/containment.py:1708`
+
+## `_ownership_gate` — function, line 1359
+- **called from:**
 - `src/containment.py:1544`
-- `src/containment.py:1680`
+- `src/containment.py:1562`
 
-## `_ownership_gate` — function, line 1331
-- **called from:**
-- `src/containment.py:1516`
-- `src/containment.py:1534`
-
-## `release` — function, line 1402
+## `release` — function, line 1430
 - **called from:**
 - `routes/contacts/contacts_routes.py:481`
 - `src/agent_tools/subprocess_tools.py:556`
 - `src/agent_tools/web_tools_prewave3.py:2676`
 - `src/bg_jobs.py:138`
 - `src/bg_jobs.py:193`
-- `src/containment.py:1066`
-- `src/containment.py:1077`
-- `src/containment.py:1587`
-- `src/containment.py:1633`
+- `src/containment.py:1094`
+- `src/containment.py:1105`
+- `src/containment.py:1615`
+- `src/containment.py:1661`
 - `src/containment_worker.py:96`
 - `src/llm_core.py:180`
 - `src/process_reaper.py:261`
 - `tests/test_agent_tmux_retirement.py:109`
 - `tests/test_browser_identity_transport.py:77`
-- `tests/test_containment_contract.py:448`
-- `tests/test_containment_enforcement.py:149`
-- `tests/test_containment_enforcement.py:180`
-- `tests/test_containment_enforcement.py:184`
+- `tests/test_containment_contract.py:450`
+- `tests/test_containment_enforcement.py:155`
+- `tests/test_containment_enforcement.py:186`
+- `tests/test_containment_enforcement.py:190`
 - `tests/test_containment_process_tree.py:171`
 - `tests/test_containment_process_tree.py:192`
 - `tests/test_containment_process_tree.py:219`
@@ -776,24 +778,24 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/windowDrag.js:291`
 - `static/js/windowDrag.js:292`
 
-## `_release_owner` — function, line 1456
+## `_release_owner` — function, line 1484
 - **called from:**
-- `src/containment.py:1415`
-- `src/containment.py:1440`
+- `src/containment.py:1443`
+- `src/containment.py:1468`
 
-## `finish` — function, line 1471
+## `finish` — function, line 1499
 - **called from:**
-- `src/agent_loop.py:33038`
-- `src/agent_loop.py:33051`
-- `src/agent_loop.py:33059`
-- `src/agent_loop.py:34919`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
-- `src/containment.py:1512`
-- `src/containment.py:1518`
-- `src/containment.py:1527`
-- `src/containment.py:1542`
-- `src/containment.py:1545`
+- `src/containment.py:1540`
+- `src/containment.py:1546`
+- `src/containment.py:1555`
+- `src/containment.py:1570`
+- `src/containment.py:1573`
 - `src/pdf_forms.py:338`
 - `tests/test_effect_verification_adapters.py:55`
 - `tests/test_effect_verification_adapters.py:121`
@@ -845,7 +847,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/galleryEditor.js:4659`
 - … +4 more (grep the name in repo)
 
-## `gone` — function, line 1500
+## `gone` — function, line 1528
 - **called from:**
 - `src/process_lifecycle.py:470`
 - `src/process_lifecycle.py:481`
@@ -860,7 +862,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chatRenderer.js:2334`
 - `static/js/cookbook.js:3186`
 
-## `send` — function, line 1504
+## `send` — function, line 1532
 - **called from:**
 - `src/process_lifecycle.py:478`
 - `src/process_lifecycle.py:516`
@@ -874,22 +876,22 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:168`
 - `static/app.js:4199`
 - `static/js/chat.js:2615`
-- `static/js/chat.js:8620`
+- `static/js/chat.js:8643`
 - `static/js/chatRenderer.js:3147`
 - `static/js/chatRenderer.js:3172`
 - `static/js/chatRenderer.js:3174`
 - `static/js/document.js:3663`
 
-## `regate` — function, line 1530
+## `regate` — function, line 1558
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `reap_record` — function, line 1549
+## `reap_record` — function, line 1577
 - **called from:**
 - `src/bg_jobs.py:330`
 - `src/bg_jobs.py:342`
 - `src/process_reaper.py:120`
-- `tests/test_containment_enforcement.py:163`
+- `tests/test_containment_enforcement.py:169`
 - `tests/test_orphan_reaping.py:100`
 - `tests/test_orphan_reaping.py:124`
 - `tests/test_orphan_reaping.py:138`
@@ -898,28 +900,28 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_orphan_reaping.py:188`
 - `tests/test_orphan_reaping.py:240`
 
-## `_release_awaited` — function (async), line 1590
+## `_release_awaited` — function (async), line 1618
 - **called from:**
-- `src/containment.py:1073`
 - `src/containment.py:1101`
-- `src/containment.py:1169`
-- `tests/test_containment_enforcement.py:139`
+- `src/containment.py:1129`
+- `src/containment.py:1197`
+- `tests/test_containment_enforcement.py:145`
 
-## `_close_process_handles` — function, line 1601
+## `_close_process_handles` — function, line 1629
 - **called from:**
-- `src/containment.py:1184`
-- `src/containment.py:1598`
+- `src/containment.py:1212`
+- `src/containment.py:1626`
 
-## `_release_awaited_impl` — function (async), line 1609
+## `_release_awaited_impl` — function (async), line 1637
 - **called from:**
-- `src/containment.py:1596`
+- `src/containment.py:1624`
 
-## `namespace_gone` — function, line 1647
+## `namespace_gone` — function, line 1675
 - **called from:**
-- `src/containment.py:1664`
-- `src/containment.py:1681`
+- `src/containment.py:1692`
+- `src/containment.py:1709`
 
-## `gone` — function, line 1657
+## `gone` — function, line 1685
 - **called from:**
 - `src/process_lifecycle.py:470`
 - `src/process_lifecycle.py:481`
@@ -934,7 +936,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chatRenderer.js:2334`
 - `static/js/cookbook.js:3186`
 
-## `send` — function, line 1665
+## `send` — function, line 1693
 - **called from:**
 - `src/process_lifecycle.py:478`
 - `src/process_lifecycle.py:516`
@@ -948,15 +950,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:168`
 - `static/app.js:4199`
 - `static/js/chat.js:2615`
-- `static/js/chat.js:8620`
+- `static/js/chat.js:8643`
 - `static/js/chatRenderer.js:3147`
 - `static/js/chatRenderer.js:3172`
 - `static/js/chatRenderer.js:3174`
 - `static/js/document.js:3663`
 
-## `_finish_release` — function, line 1687
+## `_finish_release` — function, line 1715
 - **called from:**
-- `src/containment.py:1452`
-- `src/containment.py:1473`
-- `src/containment.py:1683`
-- `tests/test_containment_enforcement.py:351`
+- `src/containment.py:1480`
+- `src/containment.py:1501`
+- `src/containment.py:1711`
+- `tests/test_containment_enforcement.py:357`

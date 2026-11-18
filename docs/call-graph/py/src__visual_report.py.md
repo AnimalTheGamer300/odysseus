@@ -100,8 +100,8 @@
 
 ## `replace` — function, line 2547
 - **called from:**
-- `app.py:1066`
-- `app.py:1074`
+- `app.py:1086`
+- `app.py:1094`
 - `core/atomic_io.py:78`
 - `core/atomic_io.py:99`
 - `core/database.py:25`
@@ -184,8 +184,8 @@
 
 ## `replace` — function, line 2719
 - **called from:**
-- `app.py:1066`
-- `app.py:1074`
+- `app.py:1086`
+- `app.py:1094`
 - `core/atomic_io.py:78`
 - `core/atomic_io.py:99`
 - `core/database.py:25`

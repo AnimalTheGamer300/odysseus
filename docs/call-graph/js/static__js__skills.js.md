@@ -229,7 +229,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:7991`
 - `static/js/chat.js:7991`
 - `static/js/chat.js:8152`
-- `static/js/chat.js:9126`
+- `static/js/chat.js:9149`
 - `static/js/chatRenderer.js:786`
 - `static/js/chatRenderer.js:798`
 - `static/js/chatRenderer.js:2112`
@@ -387,7 +387,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/build_odysseus_v61_app_route_web_rows.py:65`
 - `scripts/migrate_searxng_settings.py:47`
 - `services/memory/memory_extractor.py:568`
-- `services/memory/memory_extractor.py:1069`
+- `services/memory/memory_extractor.py:1071`
 - `services/memory/skill_extractor.py:89`
 - `services/memory/skill_extractor.py:98`
 - `services/memory/skill_format.py:166`
@@ -412,25 +412,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/skills/publication.py:187`
 - `services/skills/publication.py:187`
 - `services/skills/publication.py:197`
-- `src/agent_loop.py:2286`
-- `src/agent_loop.py:2626`
-- `src/agent_loop.py:2637`
-- `src/agent_loop.py:2642`
-- `src/agent_loop.py:4872`
-- `src/agent_loop.py:5265`
-- `src/agent_loop.py:5266`
-- `src/agent_loop.py:5273`
-- `src/agent_loop.py:5281`
-- `src/agent_loop.py:5284`
-- `src/agent_loop.py:5356`
-- `src/agent_loop.py:5359`
-- `src/agent_loop.py:5362`
-- `src/agent_loop.py:5410`
-- `src/agent_loop.py:5423`
-- `src/agent_loop.py:5435`
-- `src/agent_loop.py:5442`
-- `src/agent_loop.py:5534`
-- `src/agent_loop.py:5543`
+- `src/agent_loop.py:2311`
+- `src/agent_loop.py:2651`
+- `src/agent_loop.py:2662`
+- `src/agent_loop.py:2667`
+- `src/agent_loop.py:4877`
+- `src/agent_loop.py:5270`
+- `src/agent_loop.py:5271`
+- `src/agent_loop.py:5278`
+- `src/agent_loop.py:5286`
+- `src/agent_loop.py:5289`
+- `src/agent_loop.py:5361`
+- `src/agent_loop.py:5364`
+- `src/agent_loop.py:5367`
+- `src/agent_loop.py:5415`
+- `src/agent_loop.py:5428`
+- `src/agent_loop.py:5440`
+- `src/agent_loop.py:5447`
+- `src/agent_loop.py:5539`
+- `src/agent_loop.py:5548`
 - … +618 more (grep the name in repo)
 
 ## `unite` — arrow, line 391
@@ -729,7 +729,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `decide` — arrow, line 1434
 - **called from:**
@@ -779,12 +779,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`

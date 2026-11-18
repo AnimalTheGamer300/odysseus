@@ -333,7 +333,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_calendar_routes` — function, line 954
 - **called from:**
-- `app.py:879`
+- `app.py:899`
 - `tests/test_caldav_test_connection_ssl.py:41`
 - `tests/test_caldav_writeback_route.py:60`
 - `tests/test_calendar_default_transaction.py:71`

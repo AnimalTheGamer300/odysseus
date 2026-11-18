@@ -114,8 +114,8 @@
 
 ## `connect_outbound_tcp` — function, line 226
 - **called from:**
-- `routes/email/email_helpers.py:210`
-- `routes/email/email_helpers.py:237`
+- `routes/email/email_helpers.py:222`
+- `routes/email/email_helpers.py:249`
 - `tests/test_codeql_python_residual_closure.py:286`
 - `tests/test_codeql_python_residual_closure.py:339`
 - `tests/test_codeql_python_residual_closure.py:347`

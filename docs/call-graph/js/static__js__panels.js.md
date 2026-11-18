@@ -10,8 +10,8 @@
 
 ## `load` — function, line 27
 - **called from:**
-- `app.py:1335`
-- `app.py:1390`
+- `app.py:1355`
+- `app.py:1410`
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
@@ -61,7 +61,7 @@
 - `services/hwfit/models.py:273`
 - `services/memory/memory_extractor.py:58`
 - `services/memory/memory_extractor.py:96`
-- `services/memory/memory_extractor.py:992`
+- `services/memory/memory_extractor.py:994`
 - `services/memory/skill_extractor.py:263`
 - `services/memory/skills.py:114`
 - `services/memory/skills.py:309`

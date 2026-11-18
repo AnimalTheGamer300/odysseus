@@ -100,7 +100,7 @@
 
 ## `setup_codex_routes` — function, line 160
 - **called from:**
-- `app.py:955`
+- `app.py:975`
 - `tests/test_codex_chat_history.py:59`
 - `tests/test_codex_chat_history.py:80`
 - `tests/test_codex_chat_history.py:93`
@@ -396,7 +396,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_claude_routes` — function, line 928
 - **called from:**
-- `app.py:962`
+- `app.py:982`
 
 ## `plugin_zip` — function, line 938
 - **route:** `GET /plugin.zip`

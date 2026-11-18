@@ -109,8 +109,8 @@
 - **called from:**
 - `mcp_servers/email_server.py:435`
 - `mcp_servers/email_server.py:2560`
-- `routes/email/email_helpers.py:270`
-- `routes/email/email_helpers.py:1384`
+- `routes/email/email_helpers.py:282`
+- `routes/email/email_helpers.py:1394`
 - `routes/email/email_routes.py:7637`
 - `routes/email/email_routes.py:7701`
 - `scripts/demo_email/seed_demo_emails.py:60`

@@ -60,7 +60,7 @@
 - `routes/editor_draft_routes.py:166`
 - `routes/editor_draft_routes.py:198`
 - `routes/editor_draft_routes.py:230`
-- `routes/email/email_helpers.py:552`
+- `routes/email/email_helpers.py:564`
 - `routes/gallery/gallery_routes.py:869`
 - `routes/gallery/gallery_routes.py:943`
 - `routes/gallery/gallery_routes.py:988`
@@ -73,7 +73,7 @@
 
 ## `effective_user` — function, line 36
 - **called from:**
-- `app.py:567`
+- `app.py:587`
 - `routes/calendar_routes.py:960`
 - `routes/chat_helpers.py:487`
 - `routes/chat_helpers.py:509`
@@ -87,7 +87,7 @@
 - `routes/chat_routes.py:3264`
 - `routes/chat_routes.py:3301`
 - `routes/chat_routes.py:3700`
-- `routes/chat_routes.py:5644`
+- `routes/chat_routes.py:5689`
 - `routes/chatgpt_subscription_routes.py:231`
 - `routes/chatgpt_subscription_routes.py:316`
 - `routes/chatgpt_subscription_routes.py:396`
@@ -105,7 +105,7 @@
 - `routes/history/history_routes.py:1489`
 - `routes/model_routes.py:1458`
 - `routes/model_routes.py:1771`
-- `routes/preset_routes.py:111`
+- `routes/preset_routes.py:113`
 - `routes/session_routes.py:255`
 - `routes/session_routes.py:421`
 - `routes/session_routes.py:565`
@@ -181,7 +181,7 @@
 - `routes/document/document_routes.py:641`
 - `routes/editor_agent_routes.py:1292`
 - `routes/editor_agent_routes.py:1328`
-- `routes/email/email_helpers.py:555`
+- `routes/email/email_helpers.py:567`
 - `routes/gallery/gallery_helpers.py:134`
 - `routes/model_routes.py:1776`
 - `routes/research/research_routes.py:221`
@@ -275,9 +275,9 @@
 - `routes/task/task_routes.py:295`
 - `routes/webhook/webhook_routes.py:40`
 - `services/skills/model_selection.py:31`
-- `src/agent_loop.py:8689`
-- `src/agent_loop.py:8773`
-- `src/agent_loop.py:8781`
+- `src/agent_loop.py:8700`
+- `src/agent_loop.py:8784`
+- `src/agent_loop.py:8792`
 - `src/agent_tools/model_interaction_tools.py:196`
 - `src/agent_tools/spawn_agent_tools.py:88`
 - `src/ai_interaction.py:129`

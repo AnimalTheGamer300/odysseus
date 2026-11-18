@@ -158,34 +158,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `BrowserSessionObservation.to_dict` — method, line 201
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -217,7 +216,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `BrowserSessionObservation.from_dict` — method, line 205
 - decorator: `classmethod`
@@ -322,8 +322,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -350,45 +350,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `BrowserSessionResource.to_dict` — method, line 231
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -420,7 +419,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `BrowserSessionResource.from_dict` — method, line 235
 - decorator: `classmethod`
@@ -532,8 +532,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -560,45 +560,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `BrowserPageResource.to_dict` — method, line 268
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -630,7 +629,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `BrowserPageResource.from_dict` — method, line 272
 - decorator: `classmethod`
@@ -786,6 +786,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_runtime/authority.py:155`
 - `src/agent_runtime/owned_resources.py:92`
+- `src/agent_runtime/resource_binding.py:134`
 - `src/tool_approvals.py:433`
 - `src/tool_approvals.py:464`
 - `tests/process_resource_helpers.py:81`
@@ -841,8 +842,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -869,45 +870,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `FilesystemRoot.to_dict` — method, line 330
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -939,7 +939,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `FilesystemRoot.from_dict` — method, line 334
 - decorator: `classmethod`
@@ -1091,7 +1092,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/build_odysseus_web_teacher_sft.py:22`
 - `scripts/build_odysseus_web_v53_repair_sft.py:13`
 - `scripts/build_odysseus_web_v53_repair_sft.py:14`
-- … +1043 more (grep the name in repo)
+- … +1049 more (grep the name in repo)
 
 ## `FilesystemResource.validate` — method, line 413
 - **called from:**
@@ -1121,8 +1122,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -1149,45 +1150,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `FilesystemResource.to_dict` — method, line 420
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -1219,7 +1219,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `intersect_roots` — function, line 424
 - **called from:**
@@ -1270,8 +1271,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -1298,45 +1299,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `ProcessResource.to_dict` — method, line 479
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -1368,7 +1368,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `ProcessResource.from_dict` — method, line 485
 - decorator: `classmethod`
@@ -1476,8 +1477,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -1504,45 +1505,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `ProcessLaunchScope.to_dict` — method, line 522
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -1574,7 +1574,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `ProcessLaunchScope.from_dict` — method, line 528
 - decorator: `classmethod`
@@ -1679,8 +1680,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -1707,45 +1708,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `ProcessLaunchResource.to_dict` — method, line 562
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -1777,7 +1777,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `ProcessLaunchResource.from_dict` — method, line 567
 - decorator: `classmethod`
@@ -1858,34 +1859,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `BackgroundJobResource.to_dict` — method, line 600
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -1917,7 +1917,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `BackgroundJobResource.from_dict` — method, line 605
 - decorator: `classmethod`
@@ -2009,34 +2010,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `ExternalResource.to_dict` — method, line 629
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -2068,7 +2068,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `NativeBackendResource` — class, line 634
 - decorator: `dataclass(frozen=True)`
@@ -2112,34 +2113,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `NativeBackendResource.to_dict` — method, line 645
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -2171,7 +2171,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `backend_from_dict` — function, line 649
 - **called from:**
@@ -2207,34 +2208,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `OwnedResource.to_dict` — method, line 675
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -2266,7 +2266,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `OwnedScope` — class, line 680
 - decorator: `dataclass(frozen=True)`
@@ -2285,15 +2286,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `OwnedScope.permits` — method, line 697
 - **called from:**
 - `routes/chat_routes.py:4049`
-- `src/agent_loop.py:497`
-- `src/agent_loop.py:521`
-- `src/agent_loop.py:600`
-- `src/agent_loop.py:22032`
-- `src/agent_loop.py:22033`
-- `src/agent_loop.py:22066`
-- `src/agent_loop.py:23575`
-- `src/agent_loop.py:33125`
-- `src/agent_loop.py:33962`
+- `src/agent_loop.py:501`
+- `src/agent_loop.py:525`
+- `src/agent_loop.py:604`
+- `src/agent_loop.py:22004`
+- `src/agent_loop.py:22005`
+- `src/agent_loop.py:22038`
+- `src/agent_loop.py:23556`
+- `src/agent_loop.py:32773`
+- `src/agent_loop.py:33610`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -2311,9 +2312,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`
-- `src/tool_execution.py:1776`
-- `src/tool_execution.py:1797`
-- `src/tool_execution.py:2121`
+- `src/tool_execution.py:1761`
+- `src/tool_execution.py:1782`
+- `src/tool_execution.py:2106`
 - `tests/test_background_resource_identity.py:152`
 - `tests/test_chat_route_tool_policy.py:340`
 - `tests/test_chat_route_tool_policy.py:362`
@@ -2352,7 +2353,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:247`
 - `src/agent_runtime/authority.py:577`
 - `src/agent_runtime/authority.py:671`
-- `src/tool_execution.py:1764`
+- `src/tool_execution.py:1749`
 - `tests/test_background_resource_identity.py:130`
 - `tests/test_background_resource_identity.py:135`
 - `tests/test_browser_identity_transport.py:131`
@@ -2378,34 +2379,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `OwnedScope.to_dict` — method, line 711
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -2437,7 +2437,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `OwnedScope.from_dict` — method, line 716
 - decorator: `classmethod`

@@ -18,9 +18,9 @@
 
 ## `split` — arrow, line 23
 - **called from:**
-- `app.py:138`
-- `app.py:371`
-- `app.py:1170`
+- `app.py:158`
+- `app.py:391`
+- `app.py:1190`
 - `companion/pairing.py:48`
 - `companion/routes.py:62`
 - `mcp_servers/email_server.py:570`

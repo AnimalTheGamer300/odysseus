@@ -4,7 +4,7 @@
 
 ## `set_mcp_manager` — function, line 20
 - **called from:**
-- `app.py:919`
+- `app.py:939`
 - `scripts/ody_eval_email_fixture.py:61`
 - `scripts/ody_eval_email_fixture.py:65`
 - `tests/test_local_mcp_capabilities.py:72`
@@ -26,8 +26,8 @@
 - `routes/task/task_routes.py:1075`
 - `scripts/dump_agent_prompt.py:391`
 - `scripts/ody_eval_email_fixture.py:36`
-- `src/agent_loop.py:21466`
-- `src/agent_loop.py:21880`
+- `src/agent_loop.py:21447`
+- `src/agent_loop.py:21852`
 - `src/agent_runtime/authority.py:390`
 - `src/agent_runtime/authority.py:506`
 - `src/agent_runtime/remote_resources.py:134`
@@ -40,10 +40,10 @@
 - `src/task_scheduler.py:2388`
 - `src/tool_capabilities.py:382`
 - `src/tool_capabilities.py:389`
-- `src/tool_execution.py:1276`
-- `src/tool_execution.py:1488`
-- `src/tool_execution.py:2497`
-- `src/tool_execution.py:2544`
+- `src/tool_execution.py:1261`
+- `src/tool_execution.py:1473`
+- `src/tool_execution.py:2482`
+- `src/tool_execution.py:2529`
 - `tests/test_local_mcp_capabilities.py:228`
 - `tests/test_local_mcp_capabilities.py:410`
 - `tests/test_local_mcp_capabilities.py:436`
@@ -72,25 +72,25 @@
 
 ## `_truncate` — function, line 47
 - **called from:**
-- `src/agent_loop.py:22618`
-- `src/agent_loop.py:26272`
-- `src/agent_loop.py:26394`
-- `src/agent_loop.py:27274`
-- `src/agent_loop.py:27295`
-- `src/agent_loop.py:27474`
-- `src/agent_loop.py:27493`
-- `src/agent_loop.py:27597`
-- `src/agent_loop.py:27615`
-- `src/agent_loop.py:27906`
-- `src/agent_loop.py:27977`
-- `src/agent_loop.py:34665`
-- `src/agent_loop.py:34868`
-- `src/agent_loop.py:34872`
-- `src/agent_loop.py:34876`
-- `src/agent_loop.py:35990`
-- `src/agent_loop.py:36006`
-- `src/agent_loop.py:38394`
-- `src/agent_loop.py:38421`
+- `src/agent_loop.py:22590`
+- `src/agent_loop.py:26259`
+- `src/agent_loop.py:26381`
+- `src/agent_loop.py:27267`
+- `src/agent_loop.py:27288`
+- `src/agent_loop.py:27467`
+- `src/agent_loop.py:27486`
+- `src/agent_loop.py:27590`
+- `src/agent_loop.py:27608`
+- `src/agent_loop.py:27899`
+- `src/agent_loop.py:27970`
+- `src/agent_loop.py:34313`
+- `src/agent_loop.py:34516`
+- `src/agent_loop.py:34520`
+- `src/agent_loop.py:34524`
+- `src/agent_loop.py:35664`
+- `src/agent_loop.py:35680`
+- `src/agent_loop.py:38069`
+- `src/agent_loop.py:38096`
 - `src/agent_tools/filesystem_tools.py:838`
 - `src/agent_tools/filesystem_tools.py:945`
 - `src/agent_tools/filesystem_tools.py:1351`
@@ -103,8 +103,8 @@
 - `src/agent_tools/subprocess_tools.py:603`
 - `src/agent_tools/subprocess_tools.py:804`
 - `src/agent_tools/subprocess_tools.py:829`
-- `src/tool_execution.py:2656`
-- `src/tool_execution.py:2735`
+- `src/tool_execution.py:2641`
+- `src/tool_execution.py:2720`
 - `src/tool_utils.py:97`
 - `tests/test_agent_loop_tool_output_truncation.py:16`
 - `tests/test_agent_loop_tool_output_truncation.py:22`
@@ -124,9 +124,9 @@
 
 ## `truncate_tool_output` — function, line 75
 - **called from:**
-- `src/agent_loop.py:34878`
-- `src/agent_loop.py:34880`
-- `src/agent_loop.py:34894`
+- `src/agent_loop.py:34526`
+- `src/agent_loop.py:34528`
+- `src/agent_loop.py:34542`
 
 ## `_parse_tool_args` — function, line 106
 - **called from:**

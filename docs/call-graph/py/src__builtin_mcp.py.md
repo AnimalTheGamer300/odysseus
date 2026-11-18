@@ -35,7 +35,7 @@
 
 ## `register_builtin_servers` — function (async), line 163
 - **called from:**
-- `app.py:1251`
+- `app.py:1271`
 - `scripts/dump_agent_prompt.py:406`
 
 ## `_connect_python_server` — function (async), line 172

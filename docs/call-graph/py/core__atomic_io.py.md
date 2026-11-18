@@ -14,9 +14,9 @@
 - `src/bg_jobs.py:373`
 - `src/bg_jobs.py:407`
 - `src/bg_jobs.py:436`
-- `src/containment.py:468`
-- `src/containment.py:500`
-- `src/containment.py:523`
+- `src/containment.py:496`
+- `src/containment.py:528`
+- `src/containment.py:551`
 
 ## `decorate` — function, line 30
 - **called from:**
@@ -38,7 +38,7 @@
 - `routes/contacts/contacts_routes.py:138`
 - `routes/cookbook_routes.py:3383`
 - `routes/cookbook_routes.py:3769`
-- `routes/email/email_helpers.py:1146`
+- `routes/email/email_helpers.py:1158`
 - `routes/prefs_routes.py:27`
 - `scripts/odysseus_conversation_qa.py:1282`
 - `scripts/odysseus_conversation_qa.py:1480`
@@ -50,11 +50,11 @@
 - `src/agent_runtime/process_resources.py:521`
 - `src/bg_jobs.py:70`
 - `src/builtin_actions.py:3662`
-- `src/containment.py:450`
+- `src/containment.py:478`
 - `src/containment_worker.py:114`
 - `src/cookbook_serve_lifecycle.py:186`
 - `src/integrations.py:257`
-- `src/preset_manager.py:124`
+- `src/preset_manager.py:241`
 - `src/settings.py:291`
 - `src/settings.py:391`
 - `tests/process_resource_helpers.py:63`

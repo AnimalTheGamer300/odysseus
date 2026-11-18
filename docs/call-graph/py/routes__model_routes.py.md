@@ -652,7 +652,7 @@
 
 ## `setup_model_routes` — function, line 1490
 - **called from:**
-- `app.py:824`
+- `app.py:844`
 - `tests/test_chatgpt_subscription_routes.py:376`
 - `tests/test_chatgpt_subscription_routes.py:500`
 - `tests/test_chatgpt_subscription_routes.py:532`

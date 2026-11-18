@@ -13,7 +13,7 @@ exec "${ODYSSEUS_TEST_PYTHON:-python3}" -m pytest -q -p no:cacheprovider \
   tests/test_agent_evidence_loop.py tests/test_agent_render_ownership.py \
   tests/test_agent_runs_terminal_order.py tests/test_agent_loop.py \
   tests/test_tool_task_cancelled_on_disconnect.py tests/test_turn_contract.py \
-  tests/test_agent_turn_contract_boundaries.py tests/test_loop_breaker_runaway.py \
+  tests/test_agent_turn_contract_boundaries.py tests/test_tool_result_signature.py \
   tests/test_chat_route_tool_policy.py tests/test_agent_runtime_context.py \
   tests/test_external_context_tool_gate.py tests/test_workspace_confine.py \
   tests/test_private_browser_tool.py tests/test_bg_jobs_store.py tests/test_bg_job_tools.py \

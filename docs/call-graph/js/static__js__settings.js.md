@@ -391,7 +391,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/odysseus_domain_audit.py:343`
 - `scripts/odysseus_domain_audit.py:371`
 - `services/memory/memory_extractor.py:856`
-- `services/memory/memory_extractor.py:1138`
+- `services/memory/memory_extractor.py:1140`
 - `services/memory/service.py:123`
 - `src/agent_tools/editor_tools.py:307`
 - `src/agent_tools/editor_tools.py:569`
@@ -408,11 +408,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/ai_interaction.py:525`
 - `src/builtin_actions.py:858`
 - `src/caldav_writeback.py:156`
-- `src/chat_handler.py:365`
+- `src/chat_handler.py:368`
 - `src/clean_agent_preview.py:5463`
 - `src/document_processor.py:152`
 - `src/document_processor.py:491`
-- … +184 more (grep the name in repo)
+- … +187 more (grep the name in repo)
 
 ## `render` — function, line 275
 - **called from:**
@@ -1329,12 +1329,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -1413,8 +1413,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `openPanel` — method?, line 1913
 - **called from:**
 - `static/app.js:1221`
-- `static/js/chat.js:9407`
-- `static/js/chat.js:9448`
+- `static/js/chat.js:9430`
+- `static/js/chat.js:9471`
 - `static/js/document.js:7387`
 - `static/js/document.js:11837`
 - `static/js/document.js:12046`
@@ -1541,7 +1541,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/odysseus_domain_audit.py:343`
 - `scripts/odysseus_domain_audit.py:371`
 - `services/memory/memory_extractor.py:856`
-- `services/memory/memory_extractor.py:1138`
+- `services/memory/memory_extractor.py:1140`
 - `services/memory/service.py:123`
 - `src/agent_tools/editor_tools.py:307`
 - `src/agent_tools/editor_tools.py:569`
@@ -1558,11 +1558,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/ai_interaction.py:525`
 - `src/builtin_actions.py:858`
 - `src/caldav_writeback.py:156`
-- `src/chat_handler.py:365`
+- `src/chat_handler.py:368`
 - `src/clean_agent_preview.py:5463`
 - `src/document_processor.py:152`
 - `src/document_processor.py:491`
-- … +184 more (grep the name in repo)
+- … +187 more (grep the name in repo)
 
 ## `syncSynthesisDim` — function, line 2340
 - **called from:**
@@ -2374,8 +2374,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `commit` — arrow, line 4994
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -2468,10 +2468,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `open` — function, line 5350
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -2502,8 +2502,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -2528,16 +2528,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `close` — function, line 5351
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`

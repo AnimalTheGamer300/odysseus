@@ -4,7 +4,7 @@
 
 ## `check_readiness` — function, line 18
 - **called from:**
-- `app.py:1094`
+- `app.py:1114`
 - `tests/test_codeql_python_residual_security.py:97`
 - `tests/test_codeql_python_residual_security.py:111`
 - `tests/test_readiness.py:7`

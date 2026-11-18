@@ -11,11 +11,11 @@
 
 ## `get_registered_image_owner` — function, line 44
 - **called from:**
-- `app.py:572`
+- `app.py:592`
 
 ## `resolve_generated_image_path` — function, line 60
 - **called from:**
-- `app.py:617`
+- `app.py:637`
 - `tests/test_generated_image_confinement.py:22`
 - `tests/test_generated_image_confinement.py:33`
 - `tests/test_generated_image_confinement.py:52`

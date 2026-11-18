@@ -33,7 +33,7 @@
 
 ## `setup_companion_routes` — function, line 82
 - **called from:**
-- `app.py:972`
+- `app.py:992`
 - `tests/test_companion_pairing.py:259`
 - `tests/test_companion_pairing.py:269`
 - `tests/test_companion_readonly.py:121`
@@ -48,27 +48,27 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **route:** `GET /info`
 - decorator: `router.get("/info")`
 - **called from:**
-- `app.py:526`
-- `app.py:528`
-- `app.py:650`
-- `app.py:652`
-- `app.py:691`
-- `app.py:843`
-- `app.py:921`
-- `app.py:928`
-- `app.py:938`
-- `app.py:1198`
-- `app.py:1212`
-- `app.py:1271`
-- `app.py:1285`
-- `app.py:1302`
-- `app.py:1310`
-- `app.py:1382`
-- `app.py:1401`
-- `app.py:1412`
-- `app.py:1453`
-- `app.py:1456`
-- `app.py:1490`
+- `app.py:546`
+- `app.py:548`
+- `app.py:670`
+- `app.py:672`
+- `app.py:711`
+- `app.py:863`
+- `app.py:941`
+- `app.py:948`
+- `app.py:958`
+- `app.py:1218`
+- `app.py:1232`
+- `app.py:1291`
+- `app.py:1305`
+- `app.py:1322`
+- `app.py:1330`
+- `app.py:1402`
+- `app.py:1421`
+- `app.py:1432`
+- `app.py:1473`
+- `app.py:1476`
+- `app.py:1510`
 - `core/auth.py:146`
 - `core/auth.py:149`
 - `core/auth.py:165`
@@ -108,7 +108,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:1590`
 - `core/database.py:1624`
 - `core/database.py:1653`
-- … +821 more (grep the name in repo)
+- … +827 more (grep the name in repo)
 
 ## `models` — function, line 110
 - **route:** `GET /models`

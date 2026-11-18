@@ -26,8 +26,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `EmbeddingLane.encode` — method, line 38
 - **called from:**
-- `app.py:474`
-- `app.py:474`
+- `app.py:494`
+- `app.py:494`
 - `companion/pairing.py:192`
 - `core/auth.py:92`
 - `core/auth.py:96`
@@ -48,12 +48,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:1335`
 - `routes/document/document_routes.py:1994`
 - `routes/editor_draft_routes.py:123`
-- `routes/email/email_helpers.py:69`
-- `routes/email/email_helpers.py:83`
-- `routes/email/email_helpers.py:84`
+- `routes/email/email_helpers.py:81`
+- `routes/email/email_helpers.py:95`
 - `routes/email/email_helpers.py:96`
-- `routes/email/email_helpers.py:98`
-- `routes/email/email_helpers.py:708`
+- `routes/email/email_helpers.py:108`
+- `routes/email/email_helpers.py:110`
+- `routes/email/email_helpers.py:720`
 - `routes/email/email_pollers.py:822`
 - `routes/email/email_pollers.py:834`
 - `routes/email/email_routes.py:567`
@@ -129,13 +129,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/eval_odysseus_tool_use.py:1238`
 - `scripts/run_sft_overnight_fixture_flows.py:281`
 - `scripts/run_sft_overnight_fixture_flows.py:622`
-- `src/agent_loop.py:10697`
-- `src/agent_loop.py:14503`
-- `src/agent_loop.py:19520`
-- `src/agent_loop.py:19520`
-- `src/agent_loop.py:19520`
-- `src/agent_loop.py:26513`
-- `src/agent_loop.py:30782`
+- `src/agent_loop.py:10708`
+- `src/agent_loop.py:14514`
+- `src/agent_loop.py:19524`
+- `src/agent_loop.py:19524`
+- `src/agent_loop.py:19524`
+- `src/agent_loop.py:26500`
+- `src/agent_loop.py:30758`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
@@ -150,7 +150,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:518`
 - `src/agent_tools/web_tools_prewave3.py:522`
 - `src/app_initializer.py:109`
-- … +315 more (grep the name in repo)
+- … +316 more (grep the name in repo)
 
 ## `EmbeddingLane.stats` — method, line 48
 - **called from:**

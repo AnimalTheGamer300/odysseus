@@ -118,10 +118,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -129,7 +129,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -178,10 +178,10 @@
 
 ## `_PinnedAsyncBackend.sleep` — method (async), line 415
 - **called from:**
-- `app.py:1320`
-- `app.py:1324`
-- `app.py:1422`
-- `app.py:1427`
+- `app.py:1340`
+- `app.py:1344`
+- `app.py:1442`
+- `app.py:1447`
 - `core/session_manager.py:66`
 - `launcher.py:121`
 - `routes/chat_helpers.py:821`
@@ -232,9 +232,9 @@
 - `src/bg_monitor.py:237`
 - `src/builtin_mcp.py:205`
 - `src/clean_agent_preview.py:5591`
-- `src/containment.py:1156`
-- `src/containment.py:1242`
-- `src/containment.py:1525`
+- `src/containment.py:1184`
+- `src/containment.py:1270`
+- `src/containment.py:1553`
 - `src/cookbook_serve_lifecycle.py:193`
 - `src/cookbook_serve_lifecycle.py:199`
 - `src/email_calendar_import.py:47`
@@ -254,10 +254,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -265,7 +265,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -314,7 +314,7 @@
 - `tests/test_integration_api_call_ssrf.py:241`
 - `tests/test_integration_api_call_ssrf.py:272`
 - `tests/test_llm_core_fallback.py:737`
-- `tests/test_partial_tool_events.py:137`
+- `tests/test_partial_tool_events.py:152`
 - `tests/test_request_authority.py:188`
 - `tests/test_request_authority.py:353`
 - `tests/test_spec_contract_security.py:117`
@@ -351,7 +351,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_integrations_prompt` — function, line 752
 - **called from:**
-- `src/agent_loop.py:15401`
+- `src/agent_loop.py:15412`
 
 ## `migrate_from_settings` — function, line 778
 - **called from:**

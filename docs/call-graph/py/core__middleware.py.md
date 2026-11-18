@@ -4,25 +4,25 @@
 
 ## `get_application_route_path` — function, line 24
 - **called from:**
-- `app.py:406`
+- `app.py:426`
 - `tests/test_auth_root_path.py:93`
 
 ## `with_asgi_root_path` — function, line 35
 - **called from:**
-- `app.py:451`
-- `app.py:516`
+- `app.py:471`
+- `app.py:536`
 - `tests/test_auth_root_path.py:109`
 
 ## `path_is_route_or_child` — function, line 43
 - **called from:**
-- `app.py:334`
+- `app.py:354`
 - `tests/test_auth_root_path.py:113`
 - `tests/test_auth_root_path.py:114`
 - `tests/test_auth_root_path.py:115`
 
 ## `is_cors_preflight` — function, line 48
 - **called from:**
-- `app.py:414`
+- `app.py:434`
 - `tests/test_cors_preflight.py:19`
 - `tests/test_cors_preflight.py:24`
 - `tests/test_cors_preflight.py:30`

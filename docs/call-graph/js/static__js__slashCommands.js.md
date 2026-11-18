@@ -661,16 +661,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 2299
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -699,10 +699,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -754,10 +754,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:7399`
 - `static/js/chat.js:7476`
 - `static/js/chat.js:7493`
-- `static/js/chat.js:8918`
-- `static/js/chat.js:8932`
-- `static/js/chat.js:8948`
-- `static/js/chat.js:9235`
+- `static/js/chat.js:8941`
+- `static/js/chat.js:8955`
+- `static/js/chat.js:8971`
+- `static/js/chat.js:9258`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
 - `static/js/compare/stream.js:217`
@@ -831,12 +831,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -969,16 +969,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 2618
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -1007,10 +1007,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -1062,10 +1062,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:7399`
 - `static/js/chat.js:7476`
 - `static/js/chat.js:7493`
-- `static/js/chat.js:8918`
-- `static/js/chat.js:8932`
-- `static/js/chat.js:8948`
-- `static/js/chat.js:9235`
+- `static/js/chat.js:8941`
+- `static/js/chat.js:8955`
+- `static/js/chat.js:8971`
+- `static/js/chat.js:9258`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
 - `static/js/compare/stream.js:217`
@@ -1293,16 +1293,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 2899
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -1331,10 +1331,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -1522,16 +1522,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 3128
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -1560,10 +1560,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -1699,12 +1699,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -1815,16 +1815,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 3372
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -1853,10 +1853,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -2057,16 +2057,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 3605
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -2095,10 +2095,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -2309,16 +2309,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 3818
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -2347,10 +2347,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -2536,16 +2536,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 4018
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -2574,10 +2574,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -2767,16 +2767,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 4232
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -2805,10 +2805,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -2881,6 +2881,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/llm_core.py:4572`
 - `src/llm_core.py:4770`
 - `src/llm_core.py:5130`
+- `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
 - `src/task_scheduler.py:581`
@@ -2913,8 +2914,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_companion_pairing.py:28`
 - `tests/test_context_cache_per_endpoint.py:17`
 - `tests/test_context_resolution_route.py:90`
-- `tests/test_editor_generation_model_routing.py:242`
-- … +196 more (grep the name in repo)
+- … +197 more (grep the name in repo)
 
 ## `positionTooltip` — function, line 4267
 - **called from:**
@@ -2984,16 +2984,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 4463
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -3022,10 +3022,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -3192,16 +3192,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 4677
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -3230,10 +3230,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -3369,12 +3369,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -3451,16 +3451,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 4965
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -3489,10 +3489,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -3523,12 +3523,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`

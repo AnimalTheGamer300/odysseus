@@ -64,7 +64,7 @@
 - `scripts/odysseus_domain_audit.py:343`
 - `scripts/odysseus_domain_audit.py:371`
 - `services/memory/memory_extractor.py:856`
-- `services/memory/memory_extractor.py:1138`
+- `services/memory/memory_extractor.py:1140`
 - `services/memory/service.py:123`
 - `src/agent_tools/editor_tools.py:307`
 - `src/agent_tools/editor_tools.py:569`
@@ -81,8 +81,8 @@
 - `src/ai_interaction.py:525`
 - `src/builtin_actions.py:858`
 - `src/caldav_writeback.py:156`
-- `src/chat_handler.py:365`
+- `src/chat_handler.py:368`
 - `src/clean_agent_preview.py:5463`
 - `src/document_processor.py:152`
 - `src/document_processor.py:491`
-- … +184 more (grep the name in repo)
+- … +187 more (grep the name in repo)

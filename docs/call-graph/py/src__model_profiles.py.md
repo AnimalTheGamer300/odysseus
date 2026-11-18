@@ -22,8 +22,8 @@
 ## `tool_schema_profile` — function, line 30
 - **called from:**
 - `routes/chat_routes.py:139`
-- `src/agent_loop.py:8674`
-- `src/agent_loop.py:8817`
+- `src/agent_loop.py:8685`
+- `src/agent_loop.py:8828`
 - `tests/test_model_tool_modes.py:135`
 - `tests/test_model_tool_modes.py:136`
 - `tests/test_model_tool_modes.py:138`
@@ -31,12 +31,12 @@
 
 ## `is_odysseus_merged_tools_model` — function, line 38
 - **called from:**
-- `src/agent_loop.py:211`
-- `src/agent_loop.py:236`
-- `src/agent_loop.py:880`
-- `src/agent_loop.py:14626`
-- `src/agent_loop.py:22736`
-- `src/agent_loop.py:22742`
+- `src/agent_loop.py:215`
+- `src/agent_loop.py:240`
+- `src/agent_loop.py:884`
+- `src/agent_loop.py:14637`
+- `src/agent_loop.py:22708`
+- `src/agent_loop.py:22714`
 - `src/clean_agent_preview.py:5646`
 - `src/clean_agent_preview.py:6062`
 - `src/llm_core.py:1256`

@@ -5,7 +5,7 @@
 ## `ResourceBinding` — class, line 25
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/agent_runtime/resource_binding.py:145`
+- `src/agent_runtime/resource_binding.py:164`
 - `tests/test_resource_identity.py:535`
 - `tests/test_resource_identity.py:536`
 
@@ -16,7 +16,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `BoundFilesystemOperation` — class, line 35
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/agent_runtime/resource_binding.py:196`
+- `src/agent_runtime/resource_binding.py:215`
 - `tests/test_resource_identity.py:539`
 - `tests/test_resource_identity.py:540`
 
@@ -57,8 +57,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -85,45 +85,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `BoundFilesystemOperation.to_dict` — method, line 68
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -155,7 +154,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `BoundFilesystemOperation.resolve_path` — method, line 73
 - **called from:**
@@ -165,11 +165,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:1236`
 - `src/agent_tools/filesystem_tools.py:1315`
 - `src/tool_execution.py:1061`
-- `src/tool_execution.py:1291`
+- `src/tool_execution.py:1276`
 
 ## `_resolve` — function, line 96
 - **called from:**
-- `src/agent_runtime/resource_binding.py:144`
+- `src/agent_runtime/resource_binding.py:163`
 - `src/agent_tools/admin_tools.py:664`
 - `src/agent_tools/admin_tools.py:677`
 - `src/agent_tools/admin_tools.py:710`
@@ -197,17 +197,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_ui_visibility_js.py:134`
 - `tests/test_ui_visibility_js.py:139`
 
-## `resolve_filesystem_operation` — function, line 123
+## `resolve_filesystem_operation` — function, line 142
 - **called from:**
 - `src/tool_approvals.py:466`
-- `src/tool_execution.py:1882`
+- `src/tool_execution.py:1867`
 - `tests/test_agent_state_dir_confinement.py:181`
 - `tests/test_agent_state_dir_confinement.py:185`
 - `tests/test_grep_followup_integrity.py:27`
 - `tests/test_resource_identity.py:35`
 - `tests/test_write_file_empty_body.py:94`
 
-## `bind` — function, line 143
+## `bind` — function, line 162
 - **called from:**
 - `scripts/verify_frontend_runtime.py:55`
 - `scripts/verify_notes_browser_runtime.py:55`
@@ -215,11 +215,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:605`
 - `src/agent_runtime/completion.py:213`
 - `src/agent_runtime/journal.py:245`
-- `src/agent_runtime/resource_binding.py:159`
-- `src/agent_runtime/resource_binding.py:192`
+- `src/agent_runtime/resource_binding.py:178`
+- `src/agent_runtime/resource_binding.py:211`
 - `src/agent_tools/web_tools_prewave3.py:2969`
 - `src/chat_helpers.py:229`
-- `src/turn_contract.py:6520`
+- `src/turn_contract.py:6633`
 - `src/url_safety.py:267`
 - `tests/cli/test_dev_cli_isolation.py:95`
 - `tests/helpers/unix_sockets.py:42`
@@ -247,20 +247,20 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/providerDeviceFlow.js:77`
 - `static/js/slashCommands.js:1273`
 
-## `active_resource_operation` — function, line 204
+## `active_resource_operation` — function, line 223
 - **called from:**
 - `src/agent_runtime/effect_adapters.py:59`
 - `src/agent_tools/filesystem_tools.py:35`
 - `src/agent_tools/filesystem_tools.py:416`
 - `src/agent_tools/filesystem_tools.py:999`
 - `src/tool_execution.py:1059`
-- `src/tool_execution.py:1289`
-- `src/tool_execution.py:1645`
-- `src/tool_execution.py:2166`
-- `src/tool_execution.py:2240`
-- `src/tool_execution.py:2288`
-- `src/tool_execution.py:2290`
-- `src/tool_execution.py:2297`
+- `src/tool_execution.py:1274`
+- `src/tool_execution.py:1630`
+- `src/tool_execution.py:2151`
+- `src/tool_execution.py:2225`
+- `src/tool_execution.py:2273`
+- `src/tool_execution.py:2275`
+- `src/tool_execution.py:2282`
 - `tests/test_resource_identity.py:427`
 - `tests/test_resource_identity.py:455`
 - `tests/test_resource_identity.py:460`
@@ -270,10 +270,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_resource_identity.py:509`
 - `tests/test_resource_identity.py:510`
 
-## `bind_resource_operation` — function, line 209
+## `bind_resource_operation` — function, line 228
 - decorator: `contextmanager`
 - **called from:**
-- `src/tool_execution.py:1996`
+- `src/tool_execution.py:1981`
 - `tests/test_grep_followup_integrity.py:32`
 - `tests/test_resource_identity.py:438`
 - `tests/test_resource_identity.py:443`

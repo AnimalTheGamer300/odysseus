@@ -205,7 +205,7 @@
 - `static/js/chat.js:1147`
 - `static/js/chat.js:1172`
 - `static/js/chat.js:1188`
-- `static/js/chat.js:9494`
+- `static/js/chat.js:9517`
 
 ## `_resolveCurrentSessionId` — function, line 670
 - **called from:**
@@ -250,12 +250,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 995
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -349,7 +349,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:1159`
 - `static/js/chat.js:1168`
 - `static/js/chat.js:5445`
-- `static/js/chat.js:9499`
+- `static/js/chat.js:9522`
 - `static/js/modelPicker.js:747`
 - `static/js/sessions.js:2397`
 - `static/js/sessions.js:2720`
@@ -370,7 +370,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `now` — arrow, line 1230
 - **called from:**
-- `app.py:1056`
+- `app.py:1076`
 - `core/database.py:25`
 - `core/database.py:229`
 - `core/database.py:229`
@@ -428,8 +428,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/search/core.py:958`
 - `services/search/core.py:964`
 - `services/search/ranking.py:17`
-- `src/agent_loop.py:1739`
-- `src/agent_loop.py:1741`
+- `src/agent_loop.py:1743`
+- `src/agent_loop.py:1745`
 - … +415 more (grep the name in repo)
 
 ## `mark` — method?, line 1232
@@ -497,16 +497,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:5125`
 - `static/js/chat.js:5147`
 - `static/js/chat.js:6820`
-- `static/js/chat.js:8919`
-- `static/js/chat.js:8933`
-- `static/js/chat.js:8949`
+- `static/js/chat.js:8942`
+- `static/js/chat.js:8956`
+- `static/js/chat.js:8972`
 
 ## `_appendViewReportLink` — function, line 1405
 - **called from:**
 - `static/js/chat.js:1405`
 - `static/js/chat.js:6316`
-- `static/js/chat.js:8816`
-- `static/js/chat.js:8968`
+- `static/js/chat.js:8839`
+- `static/js/chat.js:8991`
 
 ## `_stripDocumentFenceForChat` — function, line 1410
 - **called from:**
@@ -561,8 +561,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:6670`
 - `static/js/chat.js:7024`
 - `static/js/chat.js:7663`
-- `static/js/chat.js:9098`
-- `static/js/chat.js:9174`
+- `static/js/chat.js:9121`
+- `static/js/chat.js:9197`
 
 ## `_tabSyncPostDelta` — function, line 1562
 - **called from:**
@@ -1083,16 +1083,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update` — arrow, line 2961
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -1121,10 +1121,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -1613,12 +1613,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -1850,20 +1850,20 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:8182`
 - `static/js/chat.js:8249`
 - `static/js/chat.js:8354`
-- `static/js/chat.js:8465`
+- `static/js/chat.js:8488`
 
 ## `_forkSessionAt` — function, line 8267
 - **called from:**
 - `static/js/chat.js:8267`
 - `static/js/chat.js:8287`
-- `static/js/chat.js:8755`
+- `static/js/chat.js:8778`
 
 ## `_forkAndSend` — function, line 8286
 - **called from:**
 - `static/js/chat.js:8188`
 - `static/js/chat.js:8286`
 - `static/js/chat.js:8359`
-- `static/js/chat.js:8520`
+- `static/js/chat.js:8543`
 
 ## `resendUserMessage` — function, line 8298
 - **called from:**
@@ -1876,75 +1876,75 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:8396`
 - `static/js/chatRenderer.js:2340`
 
-## `_pendingRegenAttachmentIds` — function, line 8610
+## `_pendingRegenAttachmentIds` — function, line 8633
 - **called from:**
-- `static/js/chat.js:8610`
+- `static/js/chat.js:8633`
 
-## `_attachVariantNav` — function, line 8622
+## `_attachVariantNav` — function, line 8645
 - **called from:**
 - `static/js/chat.js:6364`
-- `static/js/chat.js:8622`
+- `static/js/chat.js:8645`
 
-## `_variantTagText` — function, line 8648
+## `_variantTagText` — function, line 8671
 - **called from:**
-- `static/js/chat.js:8648`
-- `static/js/chat.js:8674`
+- `static/js/chat.js:8671`
+- `static/js/chat.js:8697`
 
-## `_renderVariantNav` — function, line 8652
+## `_renderVariantNav` — function, line 8675
 - **called from:**
-- `static/js/chat.js:8634`
-- `static/js/chat.js:8652`
-- `static/js/chat.js:8732`
-- `static/js/chat.js:9339`
+- `static/js/chat.js:8657`
+- `static/js/chat.js:8675`
+- `static/js/chat.js:8755`
+- `static/js/chat.js:9362`
 
-## `_switchVariant` — function, line 8722
+## `_switchVariant` — function, line 8745
 - **called from:**
-- `static/js/chat.js:8682`
-- `static/js/chat.js:8690`
-- `static/js/chat.js:8702`
-- `static/js/chat.js:8710`
-- `static/js/chat.js:8722`
-
-## `forkFrom` — function, line 8745
-- **called from:**
+- `static/js/chat.js:8705`
+- `static/js/chat.js:8713`
+- `static/js/chat.js:8725`
+- `static/js/chat.js:8733`
 - `static/js/chat.js:8745`
+
+## `forkFrom` — function, line 8768
+- **called from:**
+- `static/js/chat.js:8768`
 - `static/js/chatRenderer.js:2359`
 
-## `checkPendingResearch` — function, line 8767
+## `checkPendingResearch` — function, line 8790
 - **called from:**
-- `static/js/chat.js:8767`
+- `static/js/chat.js:8790`
 - `static/js/sessions.js:2539`
 
-## `updateSpinnerFromProgress` — function, line 8851
+## `updateSpinnerFromProgress` — function, line 8874
 - **called from:**
-- `static/js/chat.js:8851`
-- `static/js/chat.js:8871`
-- `static/js/chat.js:8939`
+- `static/js/chat.js:8874`
+- `static/js/chat.js:8894`
+- `static/js/chat.js:8962`
 
-## `setDisplayOverride` — function, line 8988
+## `setDisplayOverride` — function, line 9011
 - **called from:**
-- `static/js/chat.js:8988`
+- `static/js/chat.js:9011`
 
-## `setHideUserBubble` — function, line 8993
+## `setHideUserBubble` — function, line 9016
 - **called from:**
-- `static/js/chat.js:8993`
+- `static/js/chat.js:9016`
 
-## `setPendingContinue` — function, line 8998
+## `setPendingContinue` — function, line 9021
 - **called from:**
-- `static/js/chat.js:8998`
+- `static/js/chat.js:9021`
 
-## `deleteMessage` — function, line 9012
+## `deleteMessage` — function, line 9035
 - **called from:**
-- `static/js/chat.js:9012`
+- `static/js/chat.js:9035`
 - `static/js/chatRenderer.js:2363`
 - `static/js/chatRenderer.js:2534`
 
-## `editAIMessage` — function, line 9109
+## `editAIMessage` — function, line 9132
 - **called from:**
-- `static/js/chat.js:9109`
+- `static/js/chat.js:9132`
 - `static/js/chatRenderer.js:2331`
 
-## `cleanup` — function, line 9141
+## `cleanup` — function, line 9164
 - **called from:**
 - `tests/test_browser_producer_live_contract.py:41`
 - `tests/test_ca_trust.py:43`
@@ -1954,12 +1954,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -2008,31 +2008,31 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/galleryEditor.js:8375`
 - … +33 more (grep the name in repo)
 
-## `rewriteWith` — function, line 9198
+## `rewriteWith` — function, line 9221
 - **called from:**
-- `static/js/chat.js:9198`
+- `static/js/chat.js:9221`
 - `static/js/chatRenderer.js:2351`
 - `static/js/chatRenderer.js:2355`
 
-## `_killRwSpin` — arrow, line 9235
+## `_killRwSpin` — arrow, line 9258
 - **called from:**
-- `static/js/chat.js:9281`
-- `static/js/chat.js:9346`
+- `static/js/chat.js:9304`
+- `static/js/chat.js:9369`
 
-## `_stripThink` — arrow, line 9300
+## `_stripThink` — arrow, line 9323
 - **called from:**
-- `static/js/chat.js:9306`
+- `static/js/chat.js:9329`
 
-## `continueFrom` — function, line 9356
+## `continueFrom` — function, line 9379
 - **called from:**
-- `static/js/chat.js:9356`
+- `static/js/chat.js:9379`
 
-## `_attachLang` — function, line 9373
+## `_attachLang` — function, line 9396
 - **called from:**
-- `static/js/chat.js:9373`
-- `static/js/chat.js:9441`
+- `static/js/chat.js:9396`
+- `static/js/chat.js:9464`
 
-## `openAttachment` — function, line 9383
+## `openAttachment` — function, line 9406
 - **called from:**
-- `static/js/chat.js:9383`
+- `static/js/chat.js:9406`
 - `static/js/chatRenderer.js:600`

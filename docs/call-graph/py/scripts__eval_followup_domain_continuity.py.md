@@ -31,21 +31,22 @@
 - `tests/test_effect_resource_bindings.py:86`
 - `tests/test_effect_resource_bindings.py:118`
 - `tests/test_effect_resource_bindings.py:126`
-- `tests/test_effect_resource_bindings.py:216`
-- `tests/test_effect_resource_bindings.py:227`
-- `tests/test_effect_resource_bindings.py:236`
-- `tests/test_effect_resource_bindings.py:246`
-- `tests/test_effect_resource_bindings.py:294`
+- `tests/test_effect_resource_bindings.py:219`
+- `tests/test_effect_resource_bindings.py:224`
+- `tests/test_effect_resource_bindings.py:235`
+- `tests/test_effect_resource_bindings.py:244`
+- `tests/test_effect_resource_bindings.py:254`
 - `tests/test_effect_resource_bindings.py:302`
-- `tests/test_effect_resource_bindings.py:321`
-- `tests/test_effect_resource_bindings.py:328`
-- `tests/test_effect_resource_bindings.py:351`
-- `tests/test_effect_resource_bindings.py:376`
-- `tests/test_effect_resource_bindings.py:408`
-- `tests/test_effect_resource_bindings.py:438`
-- `tests/test_effect_resource_bindings.py:440`
-- `tests/test_effect_resource_bindings.py:444`
-- `tests/test_effect_resource_bindings.py:468`
+- `tests/test_effect_resource_bindings.py:310`
+- `tests/test_effect_resource_bindings.py:329`
+- `tests/test_effect_resource_bindings.py:336`
+- `tests/test_effect_resource_bindings.py:359`
+- `tests/test_effect_resource_bindings.py:384`
+- `tests/test_effect_resource_bindings.py:416`
+- `tests/test_effect_resource_bindings.py:446`
+- `tests/test_effect_resource_bindings.py:448`
+- `tests/test_effect_resource_bindings.py:452`
+- `tests/test_effect_resource_bindings.py:476`
 - `tests/test_effect_verification_adapters.py:91`
 - `tests/test_effect_verification_adapters.py:145`
 - `tests/test_effect_verification_adapters.py:149`
@@ -63,8 +64,7 @@
 - `tests/test_effect_verification_adapters.py:321`
 - `tests/test_effect_verification_adapters.py:335`
 - `tests/test_effect_verification_adapters.py:354`
-- `tests/test_effect_verification_adapters.py:380`
-- … +9 more (grep the name in repo)
+- … +10 more (grep the name in repo)
 
 ## `build_cases` — function, line 71
 - **called from:**

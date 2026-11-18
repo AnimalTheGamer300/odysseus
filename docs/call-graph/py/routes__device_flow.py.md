@@ -91,10 +91,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -102,7 +102,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -203,16 +203,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `PendingDeviceFlowStore.get_payload` — method, line 88
 - **called from:**
 - `mcp_servers/email_server.py:2364`
 - `mcp_servers/email_server.py:2395`
 - `routes/device_flow.py:162`
-- `routes/email/email_helpers.py:1628`
-- `routes/email/email_helpers.py:1691`
-- `routes/email/email_helpers.py:1756`
+- `routes/email/email_helpers.py:1638`
+- `routes/email/email_helpers.py:1701`
+- `routes/email/email_helpers.py:1766`
 - `routes/email/email_pollers.py:103`
 - `routes/email/email_routes.py:5114`
 - `routes/email/email_routes.py:6506`
@@ -274,9 +274,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:4414`
 - `routes/chat_routes.py:4419`
 - `routes/chat_routes.py:4502`
-- `routes/chat_routes.py:4963`
-- `routes/chat_routes.py:5506`
-- `routes/chat_routes.py:5517`
+- `routes/chat_routes.py:4975`
+- `routes/chat_routes.py:5551`
+- `routes/chat_routes.py:5562`
 - `routes/codex_routes.py:696`
 - `routes/codex_routes.py:698`
 - `routes/cookbook_routes.py:468`
@@ -301,7 +301,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:2059`
 - `routes/email/email_pollers.py:529`
 - `routes/email/email_routes.py:206`
-- … +685 more (grep the name in repo)
+- … +658 more (grep the name in repo)
 
 ## `_maybe_await` — function (async), line 122
 - **called from:**

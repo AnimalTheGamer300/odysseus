@@ -70,7 +70,7 @@
 
 ## `setup_task_routes` — function, line 307
 - **called from:**
-- `app.py:872`
+- `app.py:892`
 - `tests/test_codeql_python_residual_security.py:143`
 - `tests/test_email_owner_scope.py:435`
 - `tests/test_endpoint_registered_authority.py:203`
@@ -190,18 +190,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `create_task` — function (async), line 461
 - decorator: `router.post("")`
 - **called from:**
-- `app.py:232`
-- `app.py:497`
-- `app.py:742`
-- `app.py:1228`
-- `app.py:1231`
-- `app.py:1261`
-- `app.py:1283`
-- `app.py:1308`
-- `app.py:1326`
-- `app.py:1429`
-- `app.py:1443`
-- `app.py:1451`
+- `app.py:252`
+- `app.py:517`
+- `app.py:762`
+- `app.py:1248`
+- `app.py:1251`
+- `app.py:1281`
+- `app.py:1303`
+- `app.py:1328`
+- `app.py:1346`
+- `app.py:1449`
+- `app.py:1463`
+- `app.py:1471`
 - `routes/chat_helpers.py:370`
 - `routes/chat_routes.py:4434`
 - `routes/chat_routes.py:4444`
@@ -223,8 +223,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/skills/job_coordinator.py:189`
 - `src/agent_jobs.py:181`
 - `src/agent_jobs.py:363`
-- `src/agent_loop.py:26015`
-- `src/agent_loop.py:34360`
+- `src/agent_loop.py:26002`
+- `src/agent_loop.py:34008`
 - `src/agent_runs.py:97`
 - `src/agent_runs.py:213`
 - `src/agent_tools/subprocess_tools.py:790`
@@ -235,10 +235,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/builtin_mcp.py:102`
 - `src/clean_agent_preview.py:5601`
 - `src/clean_agent_preview.py:5606`
-- `src/containment.py:1049`
-- `src/containment.py:1109`
-- `src/containment.py:1140`
-- `src/containment.py:1164`
+- `src/containment.py:1077`
+- `src/containment.py:1137`
+- `src/containment.py:1168`
+- `src/containment.py:1192`
 - `src/event_bus.py:50`
 - `src/mcp_manager.py:348`
 - `src/mcp_manager.py:510`

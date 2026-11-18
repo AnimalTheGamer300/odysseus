@@ -17,7 +17,7 @@
 
 ## `setup_font_routes` — function, line 34
 - **called from:**
-- `app.py:910`
+- `app.py:930`
 - `tests/test_font_routes.py:41`
 
 ## `list_custom_fonts` — function (async), line 38

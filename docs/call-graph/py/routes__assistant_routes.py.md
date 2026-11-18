@@ -24,7 +24,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_assistant_routes` — function, line 81
 - **called from:**
-- `app.py:875`
+- `app.py:895`
 - `tests/test_endpoint_registered_authority.py:289`
 - `tests/test_endpoint_registered_authority.py:301`
 - `tests/test_endpoint_registered_authority.py:313`

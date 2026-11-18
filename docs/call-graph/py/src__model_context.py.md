@@ -23,8 +23,8 @@
 
 ## `is_local_endpoint` — function, line 90
 - **called from:**
-- `src/agent_loop.py:15638`
-- `src/agent_loop.py:24991`
+- `src/agent_loop.py:15649`
+- `src/agent_loop.py:24983`
 - `src/agent_runtime/context_resolution.py:430`
 - `src/llm_core.py:35`
 - `src/llm_core.py:121`
@@ -100,7 +100,7 @@
 
 ## `budget_context_for_model` — function, line 354
 - **called from:**
-- `src/agent_loop.py:24598`
+- `src/agent_loop.py:24590`
 - `tests/test_budget_auto_sentinel.py:93`
 - `tests/test_budget_auto_sentinel.py:96`
 - `tests/test_budget_auto_sentinel.py:99`
@@ -159,34 +159,34 @@
 - `routes/chat_helpers.py:1580`
 - `routes/chat_routes.py:1417`
 - `routes/chat_routes.py:1418`
-- `routes/chat_routes.py:4648`
-- `routes/chat_routes.py:4697`
-- `routes/chat_routes.py:4786`
+- `routes/chat_routes.py:4659`
+- `routes/chat_routes.py:4708`
+- `routes/chat_routes.py:4797`
 - `routes/history/history_routes.py:1211`
 - `routes/history/history_routes.py:1501`
 - `routes/history/history_routes.py:1639`
 - `scripts/dump_agent_prompt.py:261`
 - `scripts/dump_agent_prompt.py:458`
 - `scripts/dump_agent_prompt.py:528`
-- `src/agent_loop.py:16634`
-- `src/agent_loop.py:22124`
-- `src/agent_loop.py:22214`
-- `src/agent_loop.py:22338`
-- `src/agent_loop.py:22374`
-- `src/agent_loop.py:22549`
-- `src/agent_loop.py:22785`
-- `src/agent_loop.py:22999`
-- `src/agent_loop.py:23015`
-- `src/agent_loop.py:24623`
-- `src/agent_loop.py:24713`
-- `src/agent_loop.py:25368`
-- `src/agent_loop.py:26852`
-- `src/agent_loop.py:27132`
-- `src/agent_loop.py:27671`
-- `src/agent_loop.py:28556`
-- `src/agent_loop.py:30705`
-- `src/agent_loop.py:32779`
-- `src/agent_loop.py:38871`
+- `src/agent_loop.py:16649`
+- `src/agent_loop.py:22096`
+- `src/agent_loop.py:22186`
+- `src/agent_loop.py:22310`
+- `src/agent_loop.py:22346`
+- `src/agent_loop.py:22521`
+- `src/agent_loop.py:22757`
+- `src/agent_loop.py:22971`
+- `src/agent_loop.py:22987`
+- `src/agent_loop.py:24615`
+- `src/agent_loop.py:24705`
+- `src/agent_loop.py:25360`
+- `src/agent_loop.py:26839`
+- `src/agent_loop.py:27119`
+- `src/agent_loop.py:27664`
+- `src/agent_loop.py:28549`
+- `src/agent_loop.py:30681`
+- `src/agent_loop.py:32432`
+- `src/agent_loop.py:38581`
 - `src/context_compactor.py:425`
 - `src/context_compactor.py:482`
 - `src/context_compactor.py:502`

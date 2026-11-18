@@ -32,13 +32,13 @@
 
 ## `maybe_stop_background_tasks_for_heartbeat` — function (async), line 80
 - **called from:**
-- `app.py:733`
+- `app.py:753`
 - `tests/test_poll_endpoint_no_task_interrupt.py:41`
 - `tests/test_poll_endpoint_no_task_interrupt.py:60`
 
 ## `should_track_interactive_request` — function, line 93
 - **called from:**
-- `app.py:225`
+- `app.py:245`
 - `tests/test_interactive_gate_passive_paths.py:7`
 - `tests/test_interactive_gate_passive_paths.py:8`
 - `tests/test_interactive_gate_passive_paths.py:12`
@@ -51,7 +51,7 @@
 
 ## `mark_browser_activity` — function (async), line 105
 - **called from:**
-- `app.py:729`
+- `app.py:749`
 
 ## `_has_recent_browser_activity` — function, line 116
 - **called from:**
@@ -72,7 +72,7 @@
 ## `track_interactive_request` — function (async), line 165
 - decorator: `asynccontextmanager`
 - **called from:**
-- `app.py:233`
+- `app.py:253`
 
 ## `wait_for_interactive_quiet` — function (async), line 185
 - **called from:**

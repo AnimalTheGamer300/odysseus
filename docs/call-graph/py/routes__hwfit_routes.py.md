@@ -39,7 +39,7 @@
 
 ## `setup_hwfit_routes` — function, line 201
 - **called from:**
-- `app.py:895`
+- `app.py:915`
 - `tests/test_codeql_python_residual_followup.py:105`
 - `tests/test_hwfit_gpu_count_nonnumeric.py:36`
 - `tests/test_hwfit_remote_validation.py:9`

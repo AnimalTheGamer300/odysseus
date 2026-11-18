@@ -113,7 +113,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_skills_routes` — function, line 290
 - **called from:**
-- `app.py:777`
+- `app.py:797`
 - `tests/test_endpoint_registered_authority.py:330`
 - `tests/test_request_authority.py:489`
 - `tests/test_request_authority.py:518`

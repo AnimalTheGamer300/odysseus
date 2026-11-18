@@ -9,8 +9,8 @@
 
 ## `_fingerprint_entries` — function, line 35
 - **called from:**
-- `services/memory/memory_extractor.py:1005`
-- `services/memory/memory_extractor.py:1152`
+- `services/memory/memory_extractor.py:1007`
+- `services/memory/memory_extractor.py:1154`
 - `tests/test_memory_extractor_rows.py:5`
 - `tests/test_memory_extractor_rows.py:11`
 
@@ -23,11 +23,11 @@
 ## `_load_tidy_state` — function, line 54
 - **called from:**
 - `services/memory/memory_extractor.py:66`
-- `services/memory/memory_extractor.py:1006`
+- `services/memory/memory_extractor.py:1008`
 
 ## `_save_tidy_state` — function, line 64
 - **called from:**
-- `services/memory/memory_extractor.py:1152`
+- `services/memory/memory_extractor.py:1154`
 
 ## `_extract_state_path` — function, line 78
 - **called from:**
@@ -169,7 +169,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `_dedup_tokens` — function, line 412
 - **called from:**
@@ -237,16 +237,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `update_persona_memory` — function (async), line 882
 - **called from:**
 - `routes/chat_helpers.py:2122`
-- `services/memory/memory_extractor.py:964`
+- `services/memory/memory_extractor.py:966`
 - `tests/test_preset_atomic_save.py:73`
+- `tests/test_preset_prompt_file.py:306`
+- `tests/test_preset_prompt_file.py:311`
 
-## `audit_memories` — function (async), line 970
+## `audit_memories` — function (async), line 972
 - **called from:**
 - `routes/memory/memory_routes.py:319`
 - `services/memory/memory_extractor.py:871`
 
-## `_loads_list` — function, line 1049
+## `_loads_list` — function, line 1051
 - **called from:**
-- `services/memory/memory_extractor.py:1061`
-- `services/memory/memory_extractor.py:1067`
-- `services/memory/memory_extractor.py:1071`
+- `services/memory/memory_extractor.py:1063`
+- `services/memory/memory_extractor.py:1069`
+- `services/memory/memory_extractor.py:1073`

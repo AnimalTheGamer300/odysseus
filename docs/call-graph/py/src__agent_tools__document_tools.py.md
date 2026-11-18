@@ -22,8 +22,8 @@
 - **called from:**
 - `mcp_servers/email_server.py:2863`
 - `mcp_servers/email_server.py:2910`
-- `src/agent_loop.py:14913`
-- `src/agent_loop.py:15053`
+- `src/agent_loop.py:14924`
+- `src/agent_loop.py:15064`
 - `src/agent_tools/document_tools.py:495`
 - `src/agent_tools/document_tools.py:612`
 - `src/agent_tools/document_tools.py:659`
@@ -60,11 +60,11 @@
 
 ## `set_active_model` — function, line 65
 - **called from:**
-- `src/agent_loop.py:14877`
+- `src/agent_loop.py:14888`
 
 ## `get_active_model` — function, line 71
 - **called from:**
-- `src/agent_loop.py:4897`
+- `src/agent_loop.py:4902`
 
 ## `get_active_document` — function, line 76
 - **called from:**
@@ -365,10 +365,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -376,7 +376,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`

@@ -32,8 +32,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `mcp_servers/email_server.py:435`
 - `mcp_servers/email_server.py:2560`
-- `routes/email/email_helpers.py:270`
-- `routes/email/email_helpers.py:1384`
+- `routes/email/email_helpers.py:282`
+- `routes/email/email_helpers.py:1394`
 - `routes/email/email_routes.py:7637`
 - `routes/email/email_routes.py:7701`
 - `scripts/demo_email/seed_demo_emails.py:60`
@@ -158,10 +158,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -169,7 +169,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -204,10 +204,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:115`
 - `src/agent_tools/web_tools_prewave3.py:119`
 - `src/bg_jobs.py:162`
-- `src/containment.py:475`
-- `src/containment.py:1096`
-- `src/containment.py:1127`
-- `src/containment.py:1254`
+- `src/containment.py:503`
+- `src/containment.py:1124`
+- `src/containment.py:1155`
+- `src/containment.py:1282`
 - `src/process_lifecycle.py:122`
 - `tests/test_ai_interaction_owner_scope.py:52`
 - `tests/test_ai_interaction_owner_scope.py:57`

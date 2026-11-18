@@ -48,11 +48,11 @@
 - `scripts/probe_empty_search_recovery.py:54`
 - `scripts/probe_fixed_search_evidence.py:51`
 - `scripts/probe_fixed_search_evidence.py:66`
-- `src/agent_loop.py:21418`
+- `src/agent_loop.py:21420`
 - `src/agent_runtime/authority.py:226`
 - `src/tool_policy.py:255`
 - `src/tool_policy.py:264`
-- `tests/test_agent_rounds_exhausted.py:1669`
+- `tests/test_agent_rounds_exhausted.py:1601`
 - `tests/test_ajax_email_live.py:43`
 - `tests/test_ajax_email_live.py:114`
 - `tests/test_ajax_email_live.py:194`
@@ -105,13 +105,13 @@
 ## `ToolPolicy.all_disabled_names` — method, line 176
 - **called from:**
 - `routes/chat_routes.py:3778`
-- `src/agent_loop.py:21698`
-- `src/agent_loop.py:21893`
-- `src/agent_loop.py:21930`
+- `src/agent_loop.py:21678`
+- `src/agent_loop.py:21865`
+- `src/agent_loop.py:21902`
 - `src/agent_runtime/authority.py:228`
 - `src/clean_agent_preview.py:5673`
-- `src/turn_contract.py:6365`
-- `src/turn_contract.py:6409`
+- `src/turn_contract.py:6445`
+- `src/turn_contract.py:6489`
 - `tests/test_tool_policy.py:857`
 
 ## `ToolPolicy.blocks` — method, line 179
@@ -122,19 +122,19 @@
 - `routes/chat_routes.py:4063`
 - `routes/chat_routes.py:4064`
 - `routes/chat_routes.py:4408`
-- `src/agent_loop.py:616`
-- `src/agent_loop.py:17714`
-- `src/agent_loop.py:21493`
-- `src/agent_loop.py:22067`
-- `src/agent_loop.py:22151`
-- `src/agent_loop.py:22255`
-- `src/agent_loop.py:33952`
+- `src/agent_loop.py:620`
+- `src/agent_loop.py:17718`
+- `src/agent_loop.py:21474`
+- `src/agent_loop.py:22039`
+- `src/agent_loop.py:22123`
+- `src/agent_loop.py:22227`
+- `src/agent_loop.py:33600`
 - `src/agent_tools/web_tools.py:420`
 - `src/agent_tools/web_tools_prewave3.py:424`
-- `src/tool_execution.py:1786`
-- `src/tool_execution.py:2140`
-- `src/turn_contract.py:6368`
-- `src/turn_contract.py:6411`
+- `src/tool_execution.py:1771`
+- `src/tool_execution.py:2125`
+- `src/turn_contract.py:6448`
+- `src/turn_contract.py:6491`
 - `tests/test_core_agent_tool_floor.py:31`
 - `tests/test_product_turn_contract_route.py:97`
 - `tests/test_product_turn_contract_route.py:110`
@@ -154,7 +154,7 @@
 ## `ToolPolicy.reason_for` — method, line 184
 - **called from:**
 - `routes/chat_routes.py:4411`
-- `src/agent_loop.py:618`
+- `src/agent_loop.py:622`
 
 ## `detect_guide_only_turn` — function, line 192
 - **called from:**
@@ -172,11 +172,11 @@
 ## `known_tool_names` — function, line 204
 - **called from:**
 - `scripts/dump_agent_prompt.py:184`
-- `src/agent_loop.py:21917`
-- `src/agent_loop.py:21969`
-- `src/agent_loop.py:23412`
-- `src/agent_loop.py:24058`
-- `src/agent_loop.py:24198`
+- `src/agent_loop.py:21889`
+- `src/agent_loop.py:21941`
+- `src/agent_loop.py:23393`
+- `src/agent_loop.py:24039`
+- `src/agent_loop.py:24179`
 - `src/tool_policy.py:251`
 - `tests/runtime_evidence_helpers.py:29`
 - `tests/test_client_tool_contract.py:23`

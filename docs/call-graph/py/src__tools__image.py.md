@@ -4,12 +4,12 @@
 
 ## `do_fetch_image` — function (async), line 21
 - **called from:**
-- `src/tool_execution.py:2463`
+- `src/tool_execution.py:2448`
 
 ## `do_edit_image` — function (async), line 100
 - **called from:**
 - `routes/chat_routes.py:4434`
-- `src/tool_execution.py:2468`
+- `src/tool_execution.py:2453`
 - `tests/test_edit_image_tool.py:82`
 - `tests/test_edit_image_tool.py:107`
 - `tests/test_edit_image_tool.py:117`

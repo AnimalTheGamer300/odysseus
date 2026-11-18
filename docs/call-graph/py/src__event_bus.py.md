@@ -12,7 +12,7 @@
 
 ## `set_task_scheduler` — function, line 27
 - **called from:**
-- `app.py:870`
+- `app.py:890`
 
 ## `get_task_scheduler` — function, line 33
 - **called from:**

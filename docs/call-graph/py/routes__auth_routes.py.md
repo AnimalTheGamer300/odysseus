@@ -68,7 +68,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_auth_routes` — function, line 123
 - **called from:**
-- `app.py:718`
+- `app.py:738`
 - `tests/test_admin_routes_auth_disabled.py:97`
 - `tests/test_auth_event_loop.py:80`
 - `tests/test_auth_policy.py:86`
@@ -145,8 +145,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `mcp_servers/email_server.py:435`
 - `mcp_servers/email_server.py:2560`
-- `routes/email/email_helpers.py:270`
-- `routes/email/email_helpers.py:1384`
+- `routes/email/email_helpers.py:282`
+- `routes/email/email_helpers.py:1394`
 - `routes/email/email_routes.py:7637`
 - `routes/email/email_routes.py:7701`
 - `scripts/demo_email/seed_demo_emails.py:60`
@@ -175,10 +175,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `mcp_servers/email_server.py:3368`
 - `mcp_servers/email_server.py:3398`
 - `mcp_servers/email_server.py:3566`
-- `routes/email/email_helpers.py:1451`
-- `routes/email/email_helpers.py:1594`
-- `routes/email/email_helpers.py:1926`
-- `routes/email/email_helpers.py:2071`
+- `routes/email/email_helpers.py:1461`
+- `routes/email/email_helpers.py:1604`
+- `routes/email/email_helpers.py:1936`
+- `routes/email/email_helpers.py:2081`
 - `routes/email/email_pollers.py:559`
 - `routes/email/email_pollers.py:1565`
 - `routes/email/email_routes.py:1780`

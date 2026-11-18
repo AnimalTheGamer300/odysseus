@@ -27,10 +27,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -38,7 +38,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -107,8 +107,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ResearchService.cancel` — method, line 165
 - **called from:**
-- `app.py:1459`
-- `app.py:1470`
+- `app.py:1479`
+- `app.py:1490`
 - `routes/editor_agent_routes.py:1414`
 - `routes/email/email_routes.py:6869`
 - `routes/history/history_routes.py:613`
@@ -118,8 +118,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26037`
-- `src/agent_loop.py:34383`
+- `src/agent_loop.py:26024`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -130,8 +130,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/ai_interaction.py:2094`
 - `src/clean_agent_preview.py:5609`
 - `src/clean_agent_preview.py:5617`
-- `src/containment.py:1172`
-- `src/containment.py:1182`
+- `src/containment.py:1200`
+- `src/containment.py:1210`
 - `src/llm_core.py:141`
 - `src/mcp_manager.py:440`
 - `src/mcp_oauth.py:63`
@@ -155,10 +155,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_compare_stop_disconnect_poll.py:434`
 - `tests/test_completion_boundary.py:319`
 - `tests/test_completion_boundary.py:324`
-- `tests/test_containment_enforcement.py:382`
-- `tests/test_containment_enforcement.py:384`
-- `tests/test_containment_enforcement.py:408`
-- `tests/test_containment_enforcement.py:410`
+- `tests/test_containment_enforcement.py:388`
+- `tests/test_containment_enforcement.py:390`
+- `tests/test_containment_enforcement.py:414`
+- `tests/test_containment_enforcement.py:416`
 - `tests/test_cookbook_cache_scan_isolation.py:102`
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`

@@ -1,17 +1,85 @@
 # `app.py` — definitions & call sites
 
-53 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
+55 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
-## `register_static_mime_types` — function, line 20
+## `register_static_mime_types` — function, line 21
 - **called from:**
-- `app.py:33`
+- `app.py:34`
 - `tests/test_app_static_mime.py:24`
 
-## `_RequestTimeoutMiddleware` — class, line 206
+## `_PollAccessFilter` — class, line 136
+- **called from:**
+- `app.py:144`
+
+## `_PollAccessFilter.filter` — method, line 137
+- **called from:**
+- `app.py:381`
+- `app.py:507`
+- `app.py:606`
+- `app.py:612`
+- `app.py:621`
+- `app.py:1226`
+- `app.py:1228`
+- `app.py:1372`
+- `companion/routes.py:135`
+- `companion/routes.py:140`
+- `core/auth.py:327`
+- `core/auth.py:472`
+- `core/database.py:564`
+- `core/database.py:3015`
+- `core/database.py:3028`
+- `core/database.py:3029`
+- `core/database.py:3056`
+- `core/database.py:3071`
+- `core/database.py:3084`
+- `core/database.py:3093`
+- `core/database.py:3105`
+- `core/database.py:3111`
+- `core/database.py:3124`
+- `core/session_manager.py:137`
+- `core/session_manager.py:149`
+- `core/session_manager.py:149`
+- `core/session_manager.py:258`
+- `core/session_manager.py:258`
+- `core/session_manager.py:370`
+- `core/session_manager.py:464`
+- `core/session_manager.py:498`
+- `core/session_manager.py:527`
+- `core/session_manager.py:532`
+- `core/session_manager.py:597`
+- `core/session_manager.py:630`
+- `core/session_manager.py:639`
+- `core/session_manager.py:674`
+- `core/session_manager.py:706`
+- `core/session_manager.py:843`
+- `core/session_manager.py:863`
+- `core/session_manager.py:863`
+- `core/session_manager.py:882`
+- `core/session_manager.py:909`
+- `core/session_manager.py:989`
+- `core/session_manager.py:994`
+- `core/session_manager.py:997`
+- `core/session_manager.py:1033`
+- `core/session_manager.py:1053`
+- `core/session_manager.py:1070`
+- `mcp_servers/email_server.py:2837`
+- `mcp_servers/email_server.py:2837`
+- `mcp_servers/email_server.py:2837`
+- `mcp_servers/email_server.py:2837`
+- `mcp_servers/email_server.py:2837`
+- `routes/api_token_routes.py:166`
+- `routes/api_token_routes.py:200`
+- `routes/assistant_routes.py:103`
+- `routes/assistant_routes.py:116`
+- `routes/assistant_routes.py:146`
+- `routes/assistant_routes.py:168`
+- … +1590 more (grep the name in repo)
+
+## `_RequestTimeoutMiddleware` — class, line 226
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_RequestTimeoutMiddleware.dispatch` — method (async), line 207
+## `_RequestTimeoutMiddleware.dispatch` — method (async), line 227
 - **called from:**
 - `tests/test_browser_identity_transport.py:86`
 - `tests/test_browser_identity_transport.py:101`
@@ -75,11 +143,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_resource_identity.py:254`
 - … +51 more (grep the name in repo)
 
-## `_InteractiveActivityMiddleware` — class, line 220
+## `_InteractiveActivityMiddleware` — class, line 240
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_InteractiveActivityMiddleware.dispatch` — method (async), line 221
+## `_InteractiveActivityMiddleware.dispatch` — method (async), line 241
 - **called from:**
 - `tests/test_browser_identity_transport.py:86`
 - `tests/test_browser_identity_transport.py:101`
@@ -143,17 +211,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_resource_identity.py:254`
 - … +51 more (grep the name in repo)
 
-## `_InteractiveActivityMiddleware._stop_background` — method (async), line 227
+## `_InteractiveActivityMiddleware._stop_background` — method (async), line 247
 - **called from:**
-- `app.py:232`
-- `app.py:742`
+- `app.py:252`
+- `app.py:762`
 
-## `_SlowRequestLogMiddleware` — class, line 254
+## `_SlowRequestLogMiddleware` — class, line 274
 - **called from:**
 - `tests/test_stream_disconnect_middleware.py:20`
 - `tests/test_stream_disconnect_middleware.py:31`
 
-## `_SlowRequestLogMiddleware.dispatch` — method (async), line 255
+## `_SlowRequestLogMiddleware.dispatch` — method (async), line 275
 - **called from:**
 - `tests/test_browser_identity_transport.py:86`
 - `tests/test_browser_identity_transport.py:101`
@@ -217,15 +285,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_resource_identity.py:254`
 - … +51 more (grep the name in repo)
 
-## `_is_auth_exempt` — function, line 331
+## `_is_auth_exempt` — function, line 351
 - **called from:**
-- `app.py:416`
+- `app.py:436`
 
-## `_token_cache_invalidate` — function, line 347
+## `_token_cache_invalidate` — function, line 367
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_refresh_token_cache` — function, line 354
+## `_refresh_token_cache` — function, line 374
 - **called from:**
 - `tests/test_token_cache_atomic_swap.py:61`
 - `tests/test_token_cache_atomic_swap.py:72`
@@ -242,16 +310,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_token_cache_atomic_swap.py:228`
 - `tests/test_token_cache_atomic_swap.py:230`
 
-## `_is_trusted_loopback` — function, line 388
+## `_is_trusted_loopback` — function, line 408
 - **called from:**
-- `app.py:425`
 - `app.py:445`
+- `app.py:465`
 
-## `AuthMiddleware` — class, line 404
+## `AuthMiddleware` — class, line 424
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `AuthMiddleware.dispatch` — method (async), line 405
+## `AuthMiddleware.dispatch` — method (async), line 425
 - **called from:**
 - `tests/test_browser_identity_transport.py:86`
 - `tests/test_browser_identity_transport.py:101`
@@ -315,23 +383,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_resource_identity.py:254`
 - … +51 more (grep the name in repo)
 
-## `AuthMiddleware._touch_last_used` — method (async), line 483
+## `AuthMiddleware._touch_last_used` — method (async), line 503
 - **called from:**
-- `app.py:497`
+- `app.py:517`
 
-## `AuthMiddleware._do` — method, line 484
+## `AuthMiddleware._do` — method, line 504
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_RevalidatingStatic` — class, line 534
+## `_RevalidatingStatic` — class, line 554
 - **called from:**
-- `app.py:550`
+- `app.py:570`
 
-## `_RevalidatingStatic.get_response` — method (async), line 543
+## `_RevalidatingStatic.get_response` — method (async), line 563
 - **called from:**
-- `app.py:544`
+- `app.py:564`
 
-## `serve_generated_image` — function (async), line 554
+## `serve_generated_image` — function (async), line 574
 - **route:** `GET /api/generated-image/{filename}`
 - decorator: `app.get("/api/generated-image/{filename}")`
 - **called from:**
@@ -354,141 +422,141 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_generated_image_ownership.py:304`
 - `tests/test_generated_image_ownership.py:309`
 
-## `session_not_found_handler` — function (async), line 695
+## `session_not_found_handler` — function (async), line 715
 - decorator: `app.exception_handler(SessionNotFoundError)`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `invalid_file_upload_handler` — function (async), line 699
+## `invalid_file_upload_handler` — function (async), line 719
 - decorator: `app.exception_handler(InvalidFileUploadError)`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `llm_service_error_handler` — function (async), line 703
+## `llm_service_error_handler` — function (async), line 723
 - decorator: `app.exception_handler(LLMServiceError)`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `web_search_error_handler` — function (async), line 707
+## `web_search_error_handler` — function (async), line 727
 - decorator: `app.exception_handler(WebSearchError)`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `activity_heartbeat` — function (async), line 723
+## `activity_heartbeat` — function (async), line 743
 - **route:** `POST /api/activity/heartbeat`
 - decorator: `app.post("/api/activity/heartbeat")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_stop_background` — function (async), line 731
+## `_stop_background` — function (async), line 751
 - **called from:**
-- `app.py:232`
-- `app.py:742`
+- `app.py:252`
+- `app.py:762`
 
-## `serve_index` — function (async), line 977
+## `serve_index` — function (async), line 997
 - **route:** `GET /`
 - decorator: `app.get("/")`
 - **called from:**
-- `app.py:990`
-- `app.py:994`
-- `app.py:1002`
-- `app.py:1006`
 - `app.py:1010`
 - `app.py:1014`
-- `app.py:1018`
 - `app.py:1022`
+- `app.py:1026`
+- `app.py:1030`
+- `app.py:1034`
+- `app.py:1038`
+- `app.py:1042`
 
-## `serve_notes` — function (async), line 989
+## `serve_notes` — function (async), line 1009
 - **route:** `GET /notes`
 - decorator: `app.get("/notes")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_calendar` — function (async), line 993
+## `serve_calendar` — function (async), line 1013
 - **route:** `GET /calendar`
 - decorator: `app.get("/calendar")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_cookbook` — function (async), line 1001
+## `serve_cookbook` — function (async), line 1021
 - **route:** `GET /cookbook`
 - decorator: `app.get("/cookbook")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_email` — function (async), line 1005
+## `serve_email` — function (async), line 1025
 - **route:** `GET /email`
 - decorator: `app.get("/email")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_memory` — function (async), line 1009
+## `serve_memory` — function (async), line 1029
 - **route:** `GET /memory`
 - decorator: `app.get("/memory")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_gallery` — function (async), line 1013
+## `serve_gallery` — function (async), line 1033
 - **route:** `GET /gallery`
 - decorator: `app.get("/gallery")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_tasks` — function (async), line 1017
+## `serve_tasks` — function (async), line 1037
 - **route:** `GET /tasks`
 - decorator: `app.get("/tasks")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_library` — function (async), line 1021
+## `serve_library` — function (async), line 1041
 - **route:** `GET /library`
 - decorator: `app.get("/library")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_backgrounds` — function (async), line 1025
+## `serve_backgrounds` — function (async), line 1045
 - **route:** `GET /backgrounds`
 - decorator: `app.get("/backgrounds")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `serve_login` — function (async), line 1030
+## `serve_login` — function (async), line 1050
 - **route:** `GET /login`
 - decorator: `app.get("/login")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `get_version` — function (async), line 1036
+## `get_version` — function (async), line 1056
 - **route:** `GET /api/version`
 - decorator: `app.get("/api/version")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `get_busy` — function (async), line 1046
+## `get_busy` — function (async), line 1066
 - **route:** `GET /api/busy`
 - decorator: `app.get("/api/busy")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `health_check` — function (async), line 1055
+## `health_check` — function (async), line 1075
 - **route:** `GET /api/health`
 - decorator: `app.get("/api/health")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `client_perf` — function (async), line 1059
+## `client_perf` — function (async), line 1079
 - **route:** `POST /api/client-perf`
 - decorator: `app.post("/api/client-perf")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `readiness_check` — function (async), line 1087
+## `readiness_check` — function (async), line 1107
 - **route:** `GET /api/ready`
 - decorator: `app.get("/api/ready")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `runtime_info` — function (async), line 1098
+## `runtime_info` — function (async), line 1118
 - **route:** `GET /api/runtime`
 - decorator: `app.get("/api/runtime")`
 - **called from:**
@@ -497,48 +565,48 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_runtime_info_route.py:71`
 - `tests/test_runtime_info_route.py:96`
 
-## `_docker_default_gateway_ip` — function, line 1166
+## `_docker_default_gateway_ip` — function, line 1186
 - **called from:**
-- `app.py:1128`
+- `app.py:1148`
 
-## `_lifespan` — function (async), line 1185
+## `_lifespan` — function (async), line 1205
 - decorator: `asynccontextmanager`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_startup_event` — function (async), line 1196
+## `_startup_event` — function (async), line 1216
 - **called from:**
-- `app.py:1188`
+- `app.py:1208`
 
-## `_startup_mcp_connections` — function (async), line 1248
+## `_startup_mcp_connections` — function (async), line 1268
 - **called from:**
-- `app.py:1261`
+- `app.py:1281`
 
-## `_warmup_tool_index` — function (async), line 1268
+## `_warmup_tool_index` — function (async), line 1288
 - **called from:**
-- `app.py:1283`
+- `app.py:1303`
 
-## `_warmup_endpoints` — function (async), line 1291
+## `_warmup_endpoints` — function (async), line 1311
 - **called from:**
-- `app.py:1308`
-- `app.py:1321`
+- `app.py:1328`
+- `app.py:1341`
 
-## `_keepalive_loop` — function (async), line 1317
+## `_keepalive_loop` — function (async), line 1337
 - **called from:**
-- `app.py:1326`
+- `app.py:1346`
 
-## `_ensure_default_tasks` — function (async), line 1328
+## `_ensure_default_tasks` — function (async), line 1348
 - **called from:**
-- `app.py:1373`
+- `app.py:1393`
 
-## `_null_owner_sweep_loop` — function (async), line 1419
+## `_null_owner_sweep_loop` — function (async), line 1439
 - **called from:**
-- `app.py:1429`
+- `app.py:1449`
 
-## `_shutdown_event` — function (async), line 1455
+## `_shutdown_event` — function (async), line 1475
 - **called from:**
-- `app.py:1191`
+- `app.py:1211`
 
-## `_handle_shutdown_signal` — function, line 1524
+## `_handle_shutdown_signal` — function, line 1544
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_

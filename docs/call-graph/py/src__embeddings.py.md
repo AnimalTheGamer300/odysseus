@@ -18,10 +18,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -29,7 +29,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -64,8 +64,8 @@
 
 ## `EmbeddingClient.encode` — method, line 71
 - **called from:**
-- `app.py:474`
-- `app.py:474`
+- `app.py:494`
+- `app.py:494`
 - `companion/pairing.py:192`
 - `core/auth.py:92`
 - `core/auth.py:96`
@@ -86,12 +86,12 @@
 - `routes/cookbook_routes.py:1335`
 - `routes/document/document_routes.py:1994`
 - `routes/editor_draft_routes.py:123`
-- `routes/email/email_helpers.py:69`
-- `routes/email/email_helpers.py:83`
-- `routes/email/email_helpers.py:84`
+- `routes/email/email_helpers.py:81`
+- `routes/email/email_helpers.py:95`
 - `routes/email/email_helpers.py:96`
-- `routes/email/email_helpers.py:98`
-- `routes/email/email_helpers.py:708`
+- `routes/email/email_helpers.py:108`
+- `routes/email/email_helpers.py:110`
+- `routes/email/email_helpers.py:720`
 - `routes/email/email_pollers.py:822`
 - `routes/email/email_pollers.py:834`
 - `routes/email/email_routes.py:567`
@@ -150,10 +150,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -161,7 +161,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -196,8 +196,8 @@
 
 ## `FastEmbedClient.encode` — method, line 209
 - **called from:**
-- `app.py:474`
-- `app.py:474`
+- `app.py:494`
+- `app.py:494`
 - `companion/pairing.py:192`
 - `core/auth.py:92`
 - `core/auth.py:96`
@@ -218,12 +218,12 @@
 - `routes/cookbook_routes.py:1335`
 - `routes/document/document_routes.py:1994`
 - `routes/editor_draft_routes.py:123`
-- `routes/email/email_helpers.py:69`
-- `routes/email/email_helpers.py:83`
-- `routes/email/email_helpers.py:84`
+- `routes/email/email_helpers.py:81`
+- `routes/email/email_helpers.py:95`
 - `routes/email/email_helpers.py:96`
-- `routes/email/email_helpers.py:98`
-- `routes/email/email_helpers.py:708`
+- `routes/email/email_helpers.py:108`
+- `routes/email/email_helpers.py:110`
+- `routes/email/email_helpers.py:720`
 - `routes/email/email_pollers.py:822`
 - `routes/email/email_pollers.py:834`
 - `routes/email/email_routes.py:567`

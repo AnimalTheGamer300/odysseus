@@ -219,7 +219,7 @@
 
 ## `TaskScheduler` — class, line 417
 - **called from:**
-- `app.py:868`
+- `app.py:888`
 - `tests/test_email_urgency_checkpoint.py:526`
 - `tests/test_headless_completion_consumers.py:75`
 - `tests/test_headless_completion_consumers.py:115`
@@ -245,10 +245,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -256,7 +256,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -325,7 +325,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TaskScheduler.start` — method (async), line 595
 - **called from:**
-- `app.py:1410`
+- `app.py:1430`
 - `launcher.py:73`
 - `launcher.py:145`
 - `launcher.py:147`
@@ -337,9 +337,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:1777`
 - `routes/chat_helpers.py:1778`
 - `routes/chat_helpers.py:1779`
-- `routes/chat_routes.py:5544`
+- `routes/chat_routes.py:5589`
 - `routes/cookbook_routes.py:3584`
-- `routes/email/email_helpers.py:399`
+- `routes/email/email_helpers.py:411`
 - `routes/email/email_routes.py:1130`
 - `routes/email/email_routes.py:1596`
 - `routes/email/email_routes.py:1898`
@@ -354,19 +354,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_evidence.py:225`
 - `src/agent_evidence.py:245`
 - `src/agent_evidence.py:308`
-- `src/agent_loop.py:1143`
-- `src/agent_loop.py:2639`
-- `src/agent_loop.py:2644`
-- `src/agent_loop.py:2652`
-- `src/agent_loop.py:2653`
-- `src/agent_loop.py:3180`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9169`
-- `src/agent_loop.py:12041`
-- `src/agent_loop.py:12044`
-- `src/agent_loop.py:14160`
-- `src/agent_loop.py:14164`
+- `src/agent_loop.py:1147`
+- `src/agent_loop.py:2664`
+- `src/agent_loop.py:2669`
+- `src/agent_loop.py:2677`
+- `src/agent_loop.py:2678`
+- `src/agent_loop.py:3205`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9180`
+- `src/agent_loop.py:12052`
+- `src/agent_loop.py:12055`
+- `src/agent_loop.py:14171`
+- `src/agent_loop.py:14175`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`
@@ -389,9 +389,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TaskScheduler.stop` — method (async), line 730
 - **called from:**
-- `app.py:1477`
+- `app.py:1497`
 - `launcher.py:96`
-- `routes/chat_routes.py:5583`
+- `routes/chat_routes.py:5628`
 - `tests/smoke/stub_provider.py:172`
 - `tests/test_client_tool_routing.py:88`
 - `tests/test_compare_stop_disconnect_poll.py:147`
@@ -499,7 +499,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TaskScheduler._progress` — method, line 1398
 - **called from:**
-- `src/containment.py:1164`
+- `src/containment.py:1192`
 - `src/deep_research.py:1829`
 - `src/research_navigator.py:211`
 
@@ -602,12 +602,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TaskScheduler.stop_background_tasks_for_foreground` — method (async), line 2480
 - **called from:**
-- `app.py:229`
+- `app.py:249`
 - `tests/test_task_scheduler_cancel.py:162`
 
 ## `TaskScheduler.ensure_defaults` — method (async), line 2507
 - **called from:**
-- `app.py:1365`
+- `app.py:1385`
 - `routes/task/task_routes.py:355`
 - `routes/task/task_routes.py:369`
 - `routes/task/task_routes.py:401`

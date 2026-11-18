@@ -302,8 +302,8 @@
 
 ## `commit` — arrow, line 889
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -380,12 +380,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 1014
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -463,8 +463,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `commit` — arrow, line 1281
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -765,7 +765,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:6686`
 - `static/js/chat.js:6875`
 - `static/js/chat.js:8278`
-- `static/js/chat.js:9422`
+- `static/js/chat.js:9445`
 - `static/js/chatRenderer.js:1733`
 - `static/js/document.js:12354`
 - `static/js/documentLibrary.js:2557`
@@ -900,7 +900,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:2774`
 - `static/js/chat.js:2785`
 - `static/js/chat.js:2821`
-- `static/js/chat.js:9497`
+- `static/js/chat.js:9520`
 - `static/js/document.js:12323`
 - `static/js/documentLibrary.js:1261`
 - `static/js/documentLibrary.js:1278`
@@ -1024,8 +1024,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:5927`
 - `static/js/chat.js:6088`
 - `static/js/chat.js:7275`
-- `static/js/chat.js:8803`
-- `static/js/chat.js:8839`
+- `static/js/chat.js:8826`
+- `static/js/chat.js:8862`
 - `static/js/chatStream.js:313`
 - `static/js/documentLibrary.js:1267`
 - `static/js/group.js:141`
@@ -1154,7 +1154,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `markResearching` — function, line 3113
 - **called from:**
 - `static/js/chat.js:5051`
-- `static/js/chat.js:8873`
+- `static/js/chat.js:8896`
 - `static/js/sessions.js:3113`
 
 ## `clearResearching` — function, line 3120
@@ -1162,10 +1162,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:5121`
 - `static/js/chat.js:5128`
 - `static/js/chat.js:5149`
-- `static/js/chat.js:8772`
-- `static/js/chat.js:8780`
-- `static/js/chat.js:8935`
-- `static/js/chat.js:8951`
+- `static/js/chat.js:8795`
+- `static/js/chat.js:8803`
+- `static/js/chat.js:8958`
+- `static/js/chat.js:8974`
 - `static/js/sessions.js:3120`
 
 ## `markStreaming` — function, line 3126
@@ -1306,12 +1306,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 3400
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`

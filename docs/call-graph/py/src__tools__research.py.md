@@ -4,7 +4,7 @@
 
 ## `do_manage_research` — function (async), line 18
 - **called from:**
-- `src/tool_execution.py:2477`
+- `src/tool_execution.py:2462`
 - `tests/test_research_report_read.py:44`
 - `tests/test_research_report_read.py:55`
 
@@ -39,8 +39,8 @@
 - `tests/test_bg_job_tools.py:55`
 - `tests/test_bg_jobs_store.py:11`
 - `tests/test_bg_jobs_store.py:28`
-- `tests/test_foreground_model_routing.py:2105`
-- `tests/test_foreground_model_routing.py:2186`
+- `tests/test_foreground_model_routing.py:2106`
+- `tests/test_foreground_model_routing.py:2187`
 - `tests/test_gpu_compose_standalone.py:74`
 - `tests/test_gpu_compose_standalone.py:81`
 - `tests/test_gpu_compose_standalone.py:82`
@@ -75,5 +75,5 @@
 
 ## `do_trigger_research` — function (async), line 109
 - **called from:**
-- `src/tool_execution.py:2474`
+- `src/tool_execution.py:2459`
 - `tests/test_background_tool_jobs.py:167`

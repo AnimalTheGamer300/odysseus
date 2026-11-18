@@ -34,12 +34,12 @@
 ## `page_unavailable` — function, line 77
 - **called from:**
 - `src/browser_identity.py:618`
-- `src/tool_execution.py:1809`
-- `src/tool_execution.py:1816`
-- `src/tool_execution.py:1818`
-- `src/tool_execution.py:1827`
-- `src/tool_execution.py:1845`
-- `src/tool_execution.py:2023`
+- `src/tool_execution.py:1794`
+- `src/tool_execution.py:1801`
+- `src/tool_execution.py:1803`
+- `src/tool_execution.py:1812`
+- `src/tool_execution.py:1830`
+- `src/tool_execution.py:2008`
 
 ## `parse_operation` — function, line 83
 - **called from:**
@@ -53,8 +53,8 @@
 ## `native_browser` — function, line 109
 - **called from:**
 - `src/tool_approvals.py:441`
-- `src/tool_execution.py:1842`
-- `src/tool_execution.py:2022`
+- `src/tool_execution.py:1827`
+- `src/tool_execution.py:2007`
 - `tests/test_browser_identity_transport.py:148`
 
 ## `TrustedProducer` — class, line 114
@@ -90,8 +90,8 @@
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -118,12 +118,12 @@
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `trusted_producer` — function (async), line 128
@@ -145,9 +145,9 @@
 - `tests/test_browser_resource_identity.py:217`
 - `static/js/admin.js:1025`
 - `static/js/chat.js:2916`
-- `static/js/chat.js:8997`
-- `static/js/chat.js:9009`
-- `static/js/chat.js:9067`
+- `static/js/chat.js:9020`
+- `static/js/chat.js:9032`
+- `static/js/chat.js:9090`
 - `static/js/chatRenderer.js:2297`
 - `static/js/fileHandler.js:356`
 
@@ -264,10 +264,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -275,7 +275,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -343,7 +343,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_clean_tool_loop.py:39`
 - `tests/test_clean_tool_loop.py:54`
 - `tests/test_effect_resource_bindings.py:47`
-- `tests/test_effect_resource_bindings.py:466`
+- `tests/test_effect_resource_bindings.py:474`
 - `tests/test_gallery_album_input.py:33`
 - `tests/test_gallery_album_input.py:48`
 - `tests/test_gallery_image_bad_input.py:38`
@@ -467,8 +467,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/resource_binding.py:66`
 - `src/agent_runtime/resource_binding.py:81`
 - `src/agent_runtime/resource_binding.py:87`
-- `src/agent_runtime/resource_binding.py:197`
-- `src/agent_runtime/resource_binding.py:213`
+- `src/agent_runtime/resource_binding.py:216`
+- `src/agent_runtime/resource_binding.py:232`
 - `src/agent_runtime/resources.py:380`
 - `src/agent_runtime/resources.py:432`
 - `src/agent_runtime/resources.py:433`
@@ -495,45 +495,44 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7809`
 - `src/containment_worker.py:54`
 - `src/containment_worker.py:57`
-- `src/tool_execution.py:1251`
-- `src/tool_execution.py:1635`
-- `src/tool_execution.py:1673`
-- `src/tool_execution.py:1989`
-- `src/tool_execution.py:2159`
-- `src/tool_execution.py:2162`
+- `src/tool_execution.py:1236`
+- `src/tool_execution.py:1620`
+- `src/tool_execution.py:1658`
+- `src/tool_execution.py:1974`
+- `src/tool_execution.py:2144`
+- `src/tool_execution.py:2147`
 - … +28 more (grep the name in repo)
 
 ## `BoundBrowserOperation.to_dict` — method, line 545
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -565,24 +564,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `resolve_browser_operation` — function, line 552
 - **called from:**
 - `src/tool_approvals.py:444`
-- `src/tool_execution.py:1848`
+- `src/tool_execution.py:1833`
 - `tests/test_browser_resource_identity.py:295`
 - `tests/test_browser_resource_identity.py:304`
 
 ## `revalidate_browser_operation` — function (async), line 582
 - **called from:**
 - `src/browser_identity.py:634`
-- `src/tool_execution.py:1850`
+- `src/tool_execution.py:1835`
 
 ## `bind_browser_operation` — function, line 602
 - decorator: `contextmanager`
 - **called from:**
-- `src/tool_execution.py:1998`
+- `src/tool_execution.py:1983`
 - `tests/test_browser_resource_identity.py:306`
 - `tests/test_browser_resource_identity.py:310`
 

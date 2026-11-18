@@ -394,7 +394,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_editor_agent_routes` — function, line 1359
 - **called from:**
-- `app.py:864`
+- `app.py:884`
 - `tests/test_agent_editor_routes.py:29`
 - `tests/test_agent_editor_routes.py:187`
 - `tests/test_agent_editor_routes.py:777`

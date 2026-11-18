@@ -14,7 +14,7 @@
 
 ## `normalize_known_username` — function, line 83
 - **called from:**
-- `app.py:363`
+- `app.py:383`
 - `tests/test_reserved_username_admin_escalation.py:150`
 - `tests/test_reserved_username_admin_escalation.py:152`
 - `tests/test_reserved_username_admin_escalation.py:153`
@@ -36,7 +36,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `AuthManager` — class, line 108
 - **called from:**
-- `app.py:296`
+- `app.py:316`
 - `routes/note/note_routes.py:618`
 - `routes/note/note_routes.py:926`
 - `src/builtin_actions.py:1999`
@@ -69,10 +69,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -80,7 +80,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -137,8 +137,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_bg_job_tools.py:55`
 - `tests/test_bg_jobs_store.py:11`
 - `tests/test_bg_jobs_store.py:28`
-- `tests/test_foreground_model_routing.py:2105`
-- `tests/test_foreground_model_routing.py:2186`
+- `tests/test_foreground_model_routing.py:2106`
+- `tests/test_foreground_model_routing.py:2187`
 - `tests/test_gpu_compose_standalone.py:74`
 - `tests/test_gpu_compose_standalone.py:81`
 - `tests/test_gpu_compose_standalone.py:82`
@@ -564,7 +564,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `AuthManager.validate_token` — method, line 649
 - **called from:**
-- `app.py:512`
+- `app.py:532`
 - `tests/test_auth_session_persistence.py:15`
 - `tests/test_auth_session_persistence.py:19`
 - `tests/test_auth_session_persistence.py:31`
@@ -581,7 +581,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `AuthManager.get_username_for_token` — method, line 674
 - **called from:**
-- `app.py:521`
+- `app.py:541`
 - `core/auth.py:721`
 - `routes/auth_routes.py:132`
 - `tests/test_admin_listing_authorization.py:39`

@@ -30,10 +30,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -41,7 +41,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -69,7 +69,7 @@
 
 ## `inspection_mechanism` — function, line 114
 - **called from:**
-- `src/containment.py:1389`
+- `src/containment.py:1417`
 - `src/process_ownership.py:131`
 - `src/process_ownership.py:231`
 - `src/process_ownership.py:370`
@@ -105,8 +105,8 @@
 - `src/process_ownership.py:257`
 - `src/process_ownership.py:281`
 - `src/process_reaper.py:214`
-- `tests/test_containment_enforcement.py:129`
-- `tests/test_containment_enforcement.py:159`
+- `tests/test_containment_enforcement.py:135`
+- `tests/test_containment_enforcement.py:165`
 - `tests/test_process_lifecycle.py:264`
 - `tests/test_process_ownership.py:49`
 - `tests/test_process_ownership.py:58`
@@ -126,9 +126,9 @@
 - `src/bg_jobs.py:253`
 - `src/bg_jobs.py:324`
 - `src/bg_jobs.py:465`
-- `src/containment.py:1427`
-- `src/containment.py:1653`
-- `src/containment.py:1672`
+- `src/containment.py:1455`
+- `src/containment.py:1681`
+- `src/containment.py:1700`
 - `src/process_lifecycle.py:145`
 - `src/process_lifecycle.py:255`
 - `src/process_lifecycle.py:373`
@@ -168,10 +168,10 @@
 - `src/agent_tools/web_tools.py:115`
 - `src/agent_tools/web_tools_prewave3.py:119`
 - `src/bg_jobs.py:162`
-- `src/containment.py:475`
-- `src/containment.py:1096`
-- `src/containment.py:1127`
-- `src/containment.py:1254`
+- `src/containment.py:503`
+- `src/containment.py:1124`
+- `src/containment.py:1155`
+- `src/containment.py:1282`
 - `src/process_lifecycle.py:122`
 - `tests/test_ai_interaction_owner_scope.py:52`
 - `tests/test_ai_interaction_owner_scope.py:57`

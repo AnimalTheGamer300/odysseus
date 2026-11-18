@@ -31,7 +31,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:689`
 - `routes/chat_helpers.py:784`
 - `routes/session_routes.py:863`
-- `services/memory/memory_extractor.py:956`
+- `services/memory/memory_extractor.py:958`
 - `src/builtin_actions.py:736`
 - `src/research_utils.py:23`
 - `src/task_scheduler.py:1825`
@@ -63,7 +63,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `strip_thinking` — function, line 194
 - **called from:**
-- `routes/chat_routes.py:5784`
+- `routes/chat_routes.py:5829`
 - `src/background_tool_jobs.py:162`
 - `src/deep_research.py:640`
 - `src/deep_research.py:1758`
@@ -86,7 +86,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `strip_closed_think_blocks` — function, line 202
 - **called from:**
-- `services/memory/memory_extractor.py:1047`
+- `services/memory/memory_extractor.py:1049`
 - `services/skills/evaluation.py:55`
 - `services/skills/evaluation.py:297`
 - `services/skills/evaluation.py:392`

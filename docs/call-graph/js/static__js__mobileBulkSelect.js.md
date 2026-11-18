@@ -29,8 +29,8 @@
 
 ## `cancel` — arrow, line 47
 - **called from:**
-- `app.py:1459`
-- `app.py:1470`
+- `app.py:1479`
+- `app.py:1490`
 - `routes/editor_agent_routes.py:1414`
 - `routes/email/email_routes.py:6869`
 - `routes/history/history_routes.py:613`
@@ -40,8 +40,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26037`
-- `src/agent_loop.py:34383`
+- `src/agent_loop.py:26024`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -52,8 +52,8 @@
 - `src/ai_interaction.py:2094`
 - `src/clean_agent_preview.py:5609`
 - `src/clean_agent_preview.py:5617`
-- `src/containment.py:1172`
-- `src/containment.py:1182`
+- `src/containment.py:1200`
+- `src/containment.py:1210`
 - `src/llm_core.py:141`
 - `src/mcp_manager.py:440`
 - `src/mcp_oauth.py:63`
@@ -77,10 +77,10 @@
 - `tests/test_compare_stop_disconnect_poll.py:434`
 - `tests/test_completion_boundary.py:319`
 - `tests/test_completion_boundary.py:324`
-- `tests/test_containment_enforcement.py:382`
-- `tests/test_containment_enforcement.py:384`
-- `tests/test_containment_enforcement.py:408`
-- `tests/test_containment_enforcement.py:410`
+- `tests/test_containment_enforcement.py:388`
+- `tests/test_containment_enforcement.py:390`
+- `tests/test_containment_enforcement.py:414`
+- `tests/test_containment_enforcement.py:416`
 - `tests/test_cookbook_cache_scan_isolation.py:102`
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`

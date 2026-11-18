@@ -24,10 +24,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -35,7 +35,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -69,16 +69,16 @@
 
 ## `ProgressReporter.update` — method, line 127
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -107,10 +107,10 @@
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -321,8 +321,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/pr_blocker_audit.py:362`
 - `scripts/pr_blocker_audit.py:381`
 - `scripts/pr_blocker_audit.py:584`
-- `src/agent_loop.py:19019`
-- `src/agent_loop.py:19020`
+- `src/agent_loop.py:19023`
+- `src/agent_loop.py:19024`
 - `static/js/editor/look-recipes.js:30`
 
 ## `title_keywords` — function, line 583

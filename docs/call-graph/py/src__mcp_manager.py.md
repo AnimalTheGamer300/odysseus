@@ -43,7 +43,7 @@
 
 ## `McpManager` — class, line 148
 - **called from:**
-- `app.py:918`
+- `app.py:938`
 - `scripts/dump_agent_prompt.py:397`
 - `tests/test_browser_lifecycle.py:321`
 - `tests/test_external_context_tool_gate.py:290`
@@ -66,10 +66,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -77,7 +77,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -163,11 +163,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.disconnect_all` — method (async), line 497
 - **called from:**
-- `app.py:1487`
+- `app.py:1507`
 
 ## `McpManager.connect_all_enabled` — method (async), line 504
 - **called from:**
-- `app.py:1255`
+- `app.py:1275`
 - `scripts/dump_agent_prompt.py:407`
 - `tests/test_multiple_mcp_servers_timeout.py:89`
 - `tests/test_multiple_mcp_servers_timeout.py:173`
@@ -204,9 +204,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_manager.py:639`
 - `src/task_scheduler.py:1628`
 - `src/task_scheduler.py:2436`
-- `src/tool_execution.py:1501`
-- `src/tool_execution.py:2539`
-- `src/tool_execution.py:2562`
+- `src/tool_execution.py:1486`
+- `src/tool_execution.py:2524`
+- `src/tool_execution.py:2547`
 - `tests/test_browser_lifecycle.py:332`
 - `tests/test_email_search_folder_contract.py:24`
 - `tests/test_generated_image_ownership.py:480`
@@ -252,17 +252,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `McpManager.get_all_openai_schemas` — method, line 698
 - **called from:**
 - `routes/chat_routes.py:3856`
-- `src/agent_loop.py:14864`
-- `src/agent_loop.py:21467`
-- `src/agent_loop.py:24873`
+- `src/agent_loop.py:14875`
+- `src/agent_loop.py:21448`
+- `src/agent_loop.py:24865`
 
 ## `McpManager.get_all_tools` — method, line 737
 - **called from:**
 - `routes/mcp/mcp_routes.py:399`
 - `routes/mcp/mcp_routes.py:415`
 - `routes/task/task_routes.py:1077`
-- `src/agent_loop.py:4581`
-- `src/agent_loop.py:4618`
+- `src/agent_loop.py:4586`
+- `src/agent_loop.py:4623`
 - `src/agent_tools/admin_tools.py:374`
 - `src/mcp_manager.py:817`
 - `src/tools_doc.py:97`
@@ -272,7 +272,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.plan_mode_blocked_mcp` — method, line 755
 - **called from:**
-- `src/agent_loop.py:23052`
+- `src/agent_loop.py:23024`
 
 ## `McpManager.is_builtin` — method, line 774
 - decorator: `staticmethod`
@@ -306,7 +306,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.get_tool_descriptions_for_prompt` — method, line 796
 - **called from:**
-- `src/agent_loop.py:15417`
+- `src/agent_loop.py:15428`
 - `src/tool_index.py:318`
 - `tests/test_mcp_cache_invalidation.py:54`
 - `tests/test_mcp_cache_invalidation.py:65`

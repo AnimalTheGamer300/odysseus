@@ -388,8 +388,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `set` — arrow, line 1146
 - **called from:**
-- `app.py:1330`
-- `app.py:1399`
+- `app.py:1350`
+- `app.py:1419`
 - `companion/routes.py:149`
 - `companion/routes.py:149`
 - `companion/routes.py:151`
@@ -428,15 +428,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3906`
 - `routes/chat_routes.py:3925`
 - `routes/chat_routes.py:3926`
-- `routes/chat_routes.py:5005`
-- `routes/chat_routes.py:5007`
-- `routes/chat_routes.py:5009`
-- `routes/chat_routes.py:5019`
-- `routes/chat_routes.py:5022`
-- `routes/chat_routes.py:5026`
-- `routes/chat_routes.py:5037`
-- `routes/chat_routes.py:5039`
-- `routes/chat_routes.py:5081`
+- `routes/chat_routes.py:5031`
+- `routes/chat_routes.py:5033`
+- `routes/chat_routes.py:5035`
+- `routes/chat_routes.py:5045`
+- `routes/chat_routes.py:5048`
+- `routes/chat_routes.py:5052`
+- `routes/chat_routes.py:5063`
+- `routes/chat_routes.py:5065`
+- `routes/chat_routes.py:5107`
 - `routes/chatgpt_subscription_routes.py:82`
 - `routes/codex_routes.py:89`
 - `routes/codex_routes.py:103`
@@ -448,7 +448,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:2877`
 - `routes/cookbook_routes.py:3326`
 - `routes/cookbook_routes.py:3872`
-- … +2024 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `onMove` — arrow, line 1162
 - **called from:**

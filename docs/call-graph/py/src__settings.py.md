@@ -18,7 +18,7 @@
 - **called from:**
 - `mcp_servers/image_gen_server.py:65`
 - `routes/backup_routes.py:35`
-- `routes/backup_routes.py:196`
+- `routes/backup_routes.py:199`
 - `routes/cookbook_routes.py:1458`
 - `routes/cookbook_routes.py:1481`
 - `routes/gallery/gallery_routes.py:670`
@@ -61,7 +61,7 @@
 
 ## `save_settings` — function, line 288
 - **called from:**
-- `routes/backup_routes.py:198`
+- `routes/backup_routes.py:201`
 - `routes/cookbook_routes.py:1461`
 - `routes/cookbook_routes.py:1485`
 - `routes/skills_routes.py:443`
@@ -78,8 +78,8 @@
 - `mcp_servers/image_gen_server.py:129`
 - `routes/chat_routes.py:3722`
 - `routes/chat_routes.py:4416`
-- `routes/chat_routes.py:4986`
-- `routes/chat_routes.py:4992`
+- `routes/chat_routes.py:5012`
+- `routes/chat_routes.py:5018`
 - `routes/editor_agent_routes.py:1699`
 - `scripts/dump_agent_prompt.py:141`
 - `services/memory/skills.py:68`
@@ -87,26 +87,26 @@
 - `services/skills/model_selection.py:66`
 - `services/skills/model_selection.py:67`
 - `services/skills/publication.py:20`
-- `src/agent_loop.py:8465`
-- `src/agent_loop.py:10618`
-- `src/agent_loop.py:10628`
-- `src/agent_loop.py:15284`
-- `src/agent_loop.py:15290`
-- `src/agent_loop.py:15586`
-- `src/agent_loop.py:17386`
-- `src/agent_loop.py:21900`
-- `src/agent_loop.py:22834`
-- `src/agent_loop.py:24620`
-- `src/agent_loop.py:24627`
-- `src/agent_loop.py:25860`
-- `src/agent_loop.py:26800`
-- `src/agent_loop.py:31392`
+- `src/agent_loop.py:8476`
+- `src/agent_loop.py:10629`
+- `src/agent_loop.py:10639`
+- `src/agent_loop.py:15295`
+- `src/agent_loop.py:15301`
+- `src/agent_loop.py:15597`
+- `src/agent_loop.py:17390`
+- `src/agent_loop.py:21872`
+- `src/agent_loop.py:22806`
+- `src/agent_loop.py:24612`
+- `src/agent_loop.py:24619`
+- `src/agent_loop.py:25847`
+- `src/agent_loop.py:26787`
+- `src/agent_loop.py:31384`
 - `src/agent_tools/admin_tools.py:777`
 - `src/agent_tools/model_interaction_tools.py:92`
 - `src/agent_tools/spawn_agent_tools.py:112`
 - `src/bg_monitor.py:185`
-- `src/chat_handler.py:212`
-- `src/chat_handler.py:272`
+- `src/chat_handler.py:215`
+- `src/chat_handler.py:275`
 - `src/chat_helpers.py:348`
 - `src/chat_helpers.py:350`
 - `src/context_compactor.py:193`
@@ -167,10 +167,10 @@
 ## `load_features` — function, line 370
 - **called from:**
 - `routes/backup_routes.py:38`
-- `routes/backup_routes.py:203`
+- `routes/backup_routes.py:206`
 - `tests/test_load_features_permission_error.py:25`
 - `tests/test_settings_store_shape.py:20`
 
 ## `save_features` — function, line 388
 - **called from:**
-- `routes/backup_routes.py:205`
+- `routes/backup_routes.py:208`

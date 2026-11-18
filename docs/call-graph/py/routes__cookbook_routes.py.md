@@ -99,7 +99,7 @@
 
 ## `setup_cookbook_routes` — function, line 409
 - **called from:**
-- `app.py:888`
+- `app.py:908`
 - `tests/test_cookbook_cache_scan_isolation.py:19`
 - `tests/test_cookbook_cache_scan_isolation.py:56`
 - `tests/test_cookbook_cache_scan_isolation.py:71`

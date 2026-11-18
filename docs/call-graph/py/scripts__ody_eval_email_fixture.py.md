@@ -15,9 +15,9 @@
 - `src/mcp_manager.py:639`
 - `src/task_scheduler.py:1628`
 - `src/task_scheduler.py:2436`
-- `src/tool_execution.py:1501`
-- `src/tool_execution.py:2539`
-- `src/tool_execution.py:2562`
+- `src/tool_execution.py:1486`
+- `src/tool_execution.py:2524`
+- `src/tool_execution.py:2547`
 - `tests/test_browser_lifecycle.py:332`
 - `tests/test_email_search_folder_contract.py:24`
 - `tests/test_generated_image_ownership.py:480`

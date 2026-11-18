@@ -66,7 +66,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_editor_draft_routes` — function, line 128
 - **called from:**
-- `app.py:860`
+- `app.py:880`
 - `tests/test_review_20260923_fixes.py:352`
 
 ## `list_drafts` — function (async), line 132

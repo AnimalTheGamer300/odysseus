@@ -99,14 +99,13 @@
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21717`
-- `src/agent_loop.py:21730`
-- `src/agent_loop.py:21762`
+- `src/agent_loop.py:21699`
+- `src/agent_loop.py:21743`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
 - `src/clean_agent_preview.py:7837`
-- `src/turn_contract.py:6341`
+- `src/turn_contract.py:6421`
 - `tests/test_audit_c5_benchmark_evidence.py:67`
 - `tests/test_audit_c5_benchmark_evidence.py:183`
 - `tests/test_audit_c5_benchmark_evidence.py:204`
@@ -157,7 +156,8 @@
 - `tests/test_audit_c5_benchmark_evidence.py:2435`
 - `tests/test_audit_c5_benchmark_evidence.py:2556`
 - `tests/test_audit_c5_benchmark_evidence.py:2640`
-- … +21 more (grep the name in repo)
+- `tests/test_audit_c5_benchmark_evidence.py:2728`
+- … +20 more (grep the name in repo)
 
 ## `_markdown_display_value` — function, line 1416
 - **called from:**

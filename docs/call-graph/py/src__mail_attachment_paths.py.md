@@ -5,7 +5,7 @@
 ## `attachment_scope_dir` — function, line 14
 - **called from:**
 - `mcp_servers/email_server.py:3527`
-- `routes/email/email_helpers.py:826`
+- `routes/email/email_helpers.py:838`
 - `tests/test_codeql_python_residual_closure.py:104`
 - `tests/test_codeql_python_residual_closure.py:109`
 - `tests/test_codeql_python_residual_closure.py:115`

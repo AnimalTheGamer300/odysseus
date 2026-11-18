@@ -16,7 +16,7 @@
 
 ## `place` — arrow, line 97
 - **called from:**
-- `static/js/chat.js:5546`
+- `static/js/chat.js:5573`
 - `static/js/editor/state.js:220`
 - `static/js/notes.js:110`
 
@@ -66,23 +66,23 @@
 - `core/database.py:2674`
 - `core/session_manager.py:68`
 - `core/session_manager.py:178`
-- `core/session_manager.py:442`
-- `core/session_manager.py:582`
-- `core/session_manager.py:654`
-- `core/session_manager.py:689`
-- `core/session_manager.py:760`
-- `core/session_manager.py:880`
-- `core/session_manager.py:984`
-- `core/session_manager.py:1014`
-- `core/session_manager.py:1028`
-- `core/session_manager.py:1074`
-- `core/session_manager.py:1118`
-- `core/session_manager.py:1149`
-- `core/session_manager.py:1173`
-- `core/session_manager.py:1209`
-- `core/session_manager.py:1233`
-- `core/session_manager.py:1253`
-- … +763 more (grep the name in repo)
+- `core/session_manager.py:430`
+- `core/session_manager.py:570`
+- `core/session_manager.py:641`
+- `core/session_manager.py:676`
+- `core/session_manager.py:724`
+- `core/session_manager.py:844`
+- `core/session_manager.py:931`
+- `core/session_manager.py:961`
+- `core/session_manager.py:975`
+- `core/session_manager.py:1021`
+- `core/session_manager.py:1065`
+- `core/session_manager.py:1096`
+- `core/session_manager.py:1120`
+- `core/session_manager.py:1156`
+- `core/session_manager.py:1180`
+- `core/session_manager.py:1200`
+- … +759 more (grep the name in repo)
 
 ## `_notesFullscreenSafeRect` — function, line 118
 - **called from:**
@@ -388,8 +388,8 @@
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:4698`
-- `static/js/chat.js:4698`
+- `static/js/chat.js:4683`
+- `static/js/chat.js:4683`
 - `static/js/cookbookServe.js:4003`
 - `static/js/cookbookServe.js:4005`
 - `static/js/document.js:313`
@@ -737,8 +737,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `openPanel` — function, line 1145
 - **called from:**
 - `static/app.js:1180`
-- `static/js/chat.js:7756`
-- `static/js/chat.js:7797`
+- `static/js/chat.js:7644`
+- `static/js/chat.js:7685`
 - `static/js/document.js:4757`
 - `static/js/document.js:6886`
 - `static/js/document.js:7048`
@@ -929,8 +929,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/research/panel.js:732`
 - `static/js/research/panel.js:792`
 - `static/js/research/panel.js:1232`
-- `static/js/sessions.js:2235`
-- `static/js/sessions.js:2343`
+- `static/js/sessions.js:2234`
+- `static/js/sessions.js:2342`
 - `static/js/slashCommands.js:1241`
 
 ## `_cleanup` — arrow, line 1678
@@ -964,14 +964,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:960`
 - `static/app.js:1985`
 - `static/app.js:2006`
-- `static/app.js:3836`
+- `static/app.js:3835`
 - `static/js/document.js:6038`
 - `static/js/document.js:11130`
 - `static/js/emailInbox.js:1008`
 - `static/js/emailInbox.js:1068`
 - `static/js/notes.js:1698`
 - `static/js/notes.js:5317`
-- `static/js/sessions.js:2342`
+- `static/js/sessions.js:2341`
 - `static/js/slashCommands.js:1240`
 
 ## `_captureCardPositions` — function, line 1703
@@ -1223,7 +1223,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/preset_manager.py:155`
 - `src/preset_manager.py:175`
 - `src/preset_manager.py:181`
-- … +87 more (grep the name in repo)
+- … +85 more (grep the name in repo)
 
 ## `onKeydown` — arrow, line 2573
 - **called from:**
@@ -1349,7 +1349,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/preset_manager.py:155`
 - `src/preset_manager.py:175`
 - `src/preset_manager.py:181`
-- … +87 more (grep the name in repo)
+- … +85 more (grep the name in repo)
 
 ## `sched` — arrow, line 2892
 - **called from:**
@@ -1472,12 +1472,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:2669`
 - `core/database.py:2745`
 - `core/database.py:2813`
-- `core/session_manager.py:429`
-- `core/session_manager.py:479`
-- `core/session_manager.py:504`
-- `core/session_manager.py:569`
-- `core/session_manager.py:647`
-- … +406 more (grep the name in repo)
+- `core/session_manager.py:417`
+- `core/session_manager.py:467`
+- `core/session_manager.py:492`
+- `core/session_manager.py:557`
+- `core/session_manager.py:634`
+- … +405 more (grep the name in repo)
 
 ## `snapAndCommit` — function, line 3253
 - **called from:**
@@ -1495,9 +1495,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:1259`
 - `static/js/calendar.js:2092`
-- `static/js/chat.js:3658`
-- `static/js/chat.js:4482`
-- `static/js/chat.js:4621`
+- `static/js/chat.js:3654`
+- `static/js/chat.js:4478`
+- `static/js/chat.js:4606`
 - `static/js/editor/layer-panel.js:67`
 - `static/js/editor/layer-panel.js:144`
 - `static/js/editor/layer-panel.js:157`
@@ -1520,7 +1520,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/group.js:478`
 - `static/js/group.js:515`
 - `static/js/group.js:516`
-- `static/js/markdown.js:1361`
+- `static/js/markdown.js:1299`
 - `static/js/notes.js:3281`
 - `static/js/notes.js:3386`
 - `static/js/notes.js:3389`
@@ -1606,23 +1606,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:2674`
 - `core/session_manager.py:68`
 - `core/session_manager.py:178`
-- `core/session_manager.py:442`
-- `core/session_manager.py:582`
-- `core/session_manager.py:654`
-- `core/session_manager.py:689`
-- `core/session_manager.py:760`
-- `core/session_manager.py:880`
-- `core/session_manager.py:984`
-- `core/session_manager.py:1014`
-- `core/session_manager.py:1028`
-- `core/session_manager.py:1074`
-- `core/session_manager.py:1118`
-- `core/session_manager.py:1149`
-- `core/session_manager.py:1173`
-- `core/session_manager.py:1209`
-- `core/session_manager.py:1233`
-- `core/session_manager.py:1253`
-- … +763 more (grep the name in repo)
+- `core/session_manager.py:430`
+- `core/session_manager.py:570`
+- `core/session_manager.py:641`
+- `core/session_manager.py:676`
+- `core/session_manager.py:724`
+- `core/session_manager.py:844`
+- `core/session_manager.py:931`
+- `core/session_manager.py:961`
+- `core/session_manager.py:975`
+- `core/session_manager.py:1021`
+- `core/session_manager.py:1065`
+- `core/session_manager.py:1096`
+- `core/session_manager.py:1120`
+- `core/session_manager.py:1156`
+- `core/session_manager.py:1180`
+- `core/session_manager.py:1200`
+- … +759 more (grep the name in repo)
 
 ## `_monthlyShortDescriptor` — function, line 3421
 - **called from:**
@@ -1800,12 +1800,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:2669`
 - `core/database.py:2745`
 - `core/database.py:2813`
-- `core/session_manager.py:429`
-- `core/session_manager.py:479`
-- `core/session_manager.py:504`
-- `core/session_manager.py:569`
-- `core/session_manager.py:647`
-- … +406 more (grep the name in repo)
+- `core/session_manager.py:417`
+- `core/session_manager.py:467`
+- `core/session_manager.py:492`
+- `core/session_manager.py:557`
+- `core/session_manager.py:634`
+- … +405 more (grep the name in repo)
 
 ## `_move` — arrow, line 4222
 - **called from:**
@@ -1903,23 +1903,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/database.py:2674`
 - `core/session_manager.py:68`
 - `core/session_manager.py:178`
-- `core/session_manager.py:442`
-- `core/session_manager.py:582`
-- `core/session_manager.py:654`
-- `core/session_manager.py:689`
-- `core/session_manager.py:760`
-- `core/session_manager.py:880`
-- `core/session_manager.py:984`
-- `core/session_manager.py:1014`
-- `core/session_manager.py:1028`
-- `core/session_manager.py:1074`
-- `core/session_manager.py:1118`
-- `core/session_manager.py:1149`
-- `core/session_manager.py:1173`
-- `core/session_manager.py:1209`
-- `core/session_manager.py:1233`
-- `core/session_manager.py:1253`
-- … +763 more (grep the name in repo)
+- `core/session_manager.py:430`
+- `core/session_manager.py:570`
+- `core/session_manager.py:641`
+- `core/session_manager.py:676`
+- `core/session_manager.py:724`
+- `core/session_manager.py:844`
+- `core/session_manager.py:931`
+- `core/session_manager.py:961`
+- `core/session_manager.py:975`
+- `core/session_manager.py:1021`
+- `core/session_manager.py:1065`
+- `core/session_manager.py:1096`
+- `core/session_manager.py:1120`
+- `core/session_manager.py:1156`
+- `core/session_manager.py:1180`
+- `core/session_manager.py:1200`
+- … +759 more (grep the name in repo)
 
 ## `_openTodoAgentMenu` — function, line 4439
 - **called from:**
@@ -2004,8 +2004,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:140`
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
-- `src/agent_loop.py:5124`
-- `src/agent_loop.py:6401`
+- `src/agent_loop.py:5123`
+- `src/agent_loop.py:6400`
 - `src/agent_runs.py:84`
 - `src/agent_runs.py:195`
 - `src/agent_runs.py:198`
@@ -2036,9 +2036,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_email_urgency_checkpoint.py:554`
 - `tests/test_task_scheduler_cache.py:34`
 - `tests/test_task_scheduler_cache.py:70`
-- `static/js/chat.js:2849`
-- `static/js/chat.js:5749`
-- `static/js/chat.js:5764`
+- `static/js/chat.js:2845`
+- `static/js/chat.js:5758`
+- `static/js/chat.js:5773`
 - `static/js/documentLibrary.js:182`
 - `static/js/gallery.js:2576`
 - `static/js/gallery.js:2584`

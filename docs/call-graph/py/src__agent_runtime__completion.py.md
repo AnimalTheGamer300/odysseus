@@ -7,9 +7,9 @@
 - `src/agent_runtime/completion.py:283`
 - `src/agent_runtime/completion.py:332`
 - `tests/test_effect_resource_bindings.py:67`
-- `tests/test_effect_resource_bindings.py:330`
-- `tests/test_effect_resource_bindings.py:367`
-- `tests/test_effect_resource_bindings.py:417`
+- `tests/test_effect_resource_bindings.py:338`
+- `tests/test_effect_resource_bindings.py:375`
+- `tests/test_effect_resource_bindings.py:425`
 - `tests/test_effect_verification_adapters.py:125`
 - `tests/test_effect_verification_adapters.py:129`
 - `tests/test_effect_verification_adapters.py:219`

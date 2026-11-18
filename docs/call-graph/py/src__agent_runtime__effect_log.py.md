@@ -61,10 +61,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -72,7 +72,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -179,7 +179,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2020 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `_records` — function, line 128
 - **called from:**
@@ -223,10 +223,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -234,7 +234,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -381,7 +381,7 @@
 - `src/agent_runtime/effect_adapters.py:263`
 - `src/agent_runtime/journal.py:89`
 - `src/agent_runtime/process_resources.py:424`
-- `src/tool_execution.py:1946`
+- `src/tool_execution.py:1931`
 - `tests/test_effect_journal_persistence.py:26`
 - `tests/test_effect_journal_persistence.py:39`
 - `tests/test_effect_journal_persistence.py:53`
@@ -637,21 +637,22 @@
 - `tests/test_effect_resource_bindings.py:86`
 - `tests/test_effect_resource_bindings.py:118`
 - `tests/test_effect_resource_bindings.py:126`
-- `tests/test_effect_resource_bindings.py:216`
-- `tests/test_effect_resource_bindings.py:227`
-- `tests/test_effect_resource_bindings.py:236`
-- `tests/test_effect_resource_bindings.py:246`
-- `tests/test_effect_resource_bindings.py:294`
+- `tests/test_effect_resource_bindings.py:219`
+- `tests/test_effect_resource_bindings.py:224`
+- `tests/test_effect_resource_bindings.py:235`
+- `tests/test_effect_resource_bindings.py:244`
+- `tests/test_effect_resource_bindings.py:254`
 - `tests/test_effect_resource_bindings.py:302`
-- `tests/test_effect_resource_bindings.py:321`
-- `tests/test_effect_resource_bindings.py:328`
-- `tests/test_effect_resource_bindings.py:351`
-- `tests/test_effect_resource_bindings.py:376`
-- `tests/test_effect_resource_bindings.py:408`
-- `tests/test_effect_resource_bindings.py:438`
-- `tests/test_effect_resource_bindings.py:440`
-- `tests/test_effect_resource_bindings.py:444`
-- `tests/test_effect_resource_bindings.py:468`
+- `tests/test_effect_resource_bindings.py:310`
+- `tests/test_effect_resource_bindings.py:329`
+- `tests/test_effect_resource_bindings.py:336`
+- `tests/test_effect_resource_bindings.py:359`
+- `tests/test_effect_resource_bindings.py:384`
+- `tests/test_effect_resource_bindings.py:416`
+- `tests/test_effect_resource_bindings.py:446`
+- `tests/test_effect_resource_bindings.py:448`
+- `tests/test_effect_resource_bindings.py:452`
+- `tests/test_effect_resource_bindings.py:476`
 - `tests/test_effect_verification_adapters.py:91`
 - `tests/test_effect_verification_adapters.py:145`
 - `tests/test_effect_verification_adapters.py:149`
@@ -669,8 +670,7 @@
 - `tests/test_effect_verification_adapters.py:321`
 - `tests/test_effect_verification_adapters.py:335`
 - `tests/test_effect_verification_adapters.py:354`
-- `tests/test_effect_verification_adapters.py:380`
-- … +9 more (grep the name in repo)
+- … +10 more (grep the name in repo)
 
 ## `EffectLog.assessments` — method, line 382
 - **called from:**
@@ -696,8 +696,8 @@
 ## `EffectLog.load` — method, line 388
 - decorator: `classmethod`
 - **called from:**
-- `app.py:1335`
-- `app.py:1390`
+- `app.py:1355`
+- `app.py:1410`
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
@@ -747,7 +747,7 @@
 - `services/hwfit/models.py:273`
 - `services/memory/memory_extractor.py:58`
 - `services/memory/memory_extractor.py:96`
-- `services/memory/memory_extractor.py:992`
+- `services/memory/memory_extractor.py:994`
 - `services/memory/skill_extractor.py:263`
 - `services/memory/skills.py:114`
 - `services/memory/skills.py:309`
@@ -761,10 +761,10 @@
 ## `EffectLog.open` — method, line 437
 - decorator: `classmethod`
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -795,8 +795,8 @@
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -821,7 +821,7 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `EffectLog.index_launch` — method, line 454
 - **called from:**

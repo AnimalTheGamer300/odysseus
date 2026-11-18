@@ -10,7 +10,7 @@
 
 ## `json` — arrow, line 3
 - **called from:**
-- `app.py:1062`
+- `app.py:1082`
 - `mcp_servers/image_gen_server.py:113`
 - `mcp_servers/image_gen_server.py:119`
 - `routes/api_token_routes.py:160`
@@ -24,7 +24,7 @@
 - `routes/calendar_routes.py:1813`
 - `routes/chat_routes.py:842`
 - `routes/chat_routes.py:2660`
-- `routes/chat_routes.py:5713`
+- `routes/chat_routes.py:5758`
 - `routes/cookbook_routes.py:420`
 - `routes/cookbook_routes.py:3293`
 - `routes/cookbook_routes.py:3426`
@@ -33,7 +33,7 @@
 - `routes/document/document_routes.py:782`
 - `routes/document/document_routes.py:1478`
 - `routes/editor_agent_routes.py:1240`
-- `routes/email/email_helpers.py:130`
+- `routes/email/email_helpers.py:142`
 - `routes/email/email_routes.py:4219`
 - `routes/email/email_routes.py:4354`
 - `routes/email/email_routes.py:7733`

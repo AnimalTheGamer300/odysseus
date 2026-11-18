@@ -15,10 +15,10 @@
 - `src/agent_tools/web_tools.py:115`
 - `src/agent_tools/web_tools_prewave3.py:119`
 - `src/bg_jobs.py:162`
-- `src/containment.py:475`
-- `src/containment.py:1096`
-- `src/containment.py:1127`
-- `src/containment.py:1254`
+- `src/containment.py:503`
+- `src/containment.py:1124`
+- `src/containment.py:1155`
+- `src/containment.py:1282`
 - `src/process_lifecycle.py:122`
 - `tests/test_ai_interaction_owner_scope.py:52`
 - `tests/test_ai_interaction_owner_scope.py:57`

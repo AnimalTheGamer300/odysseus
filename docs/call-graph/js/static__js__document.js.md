@@ -625,12 +625,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 1611
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -773,6 +773,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/llm_core.py:4572`
 - `src/llm_core.py:4770`
 - `src/llm_core.py:5130`
+- `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
 - `src/task_scheduler.py:581`
@@ -805,8 +806,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_companion_pairing.py:28`
 - `tests/test_context_cache_per_endpoint.py:17`
 - `tests/test_context_resolution_route.py:90`
-- `tests/test_editor_generation_model_routing.py:242`
-- … +196 more (grep the name in repo)
+- … +197 more (grep the name in repo)
 
 ## `_slug` — arrow, line 1829
 - **called from:**
@@ -1534,8 +1534,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `set` — arrow, line 4247
 - **called from:**
-- `app.py:1330`
-- `app.py:1399`
+- `app.py:1350`
+- `app.py:1419`
 - `companion/routes.py:149`
 - `companion/routes.py:149`
 - `companion/routes.py:151`
@@ -1574,15 +1574,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3906`
 - `routes/chat_routes.py:3925`
 - `routes/chat_routes.py:3926`
-- `routes/chat_routes.py:5005`
-- `routes/chat_routes.py:5007`
-- `routes/chat_routes.py:5009`
-- `routes/chat_routes.py:5019`
-- `routes/chat_routes.py:5022`
-- `routes/chat_routes.py:5026`
-- `routes/chat_routes.py:5037`
-- `routes/chat_routes.py:5039`
-- `routes/chat_routes.py:5081`
+- `routes/chat_routes.py:5031`
+- `routes/chat_routes.py:5033`
+- `routes/chat_routes.py:5035`
+- `routes/chat_routes.py:5045`
+- `routes/chat_routes.py:5048`
+- `routes/chat_routes.py:5052`
+- `routes/chat_routes.py:5063`
+- `routes/chat_routes.py:5065`
+- `routes/chat_routes.py:5107`
 - `routes/chatgpt_subscription_routes.py:82`
 - `routes/codex_routes.py:89`
 - `routes/codex_routes.py:103`
@@ -1594,7 +1594,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:2877`
 - `routes/cookbook_routes.py:3326`
 - `routes/cookbook_routes.py:3872`
-- … +2024 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `dropdownActive` — arrow, line 4299
 - **called from:**
@@ -1960,12 +1960,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 5596
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -2236,12 +2236,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -2446,12 +2446,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -2574,8 +2574,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `openPanel` — function, line 7387
 - **called from:**
 - `static/app.js:1221`
-- `static/js/chat.js:9407`
-- `static/js/chat.js:9448`
+- `static/js/chat.js:9430`
+- `static/js/chat.js:9471`
 - `static/js/document.js:7387`
 - `static/js/document.js:11837`
 - `static/js/document.js:12046`
@@ -2818,8 +2818,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:361`
-- `src/agent_loop.py:26036`
-- `src/agent_loop.py:34382`
+- `src/agent_loop.py:26023`
+- `src/agent_loop.py:34030`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -2831,7 +2831,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runs.py:325`
 - `src/bg_monitor.py:243`
 - `src/clean_agent_preview.py:5604`
-- `src/containment.py:1218`
+- `src/containment.py:1246`
 - `src/llm_core.py:136`
 - `src/mcp_manager.py:439`
 - `src/mcp_oauth.py:62`
@@ -2903,7 +2903,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:8992`
+- `static/js/chat.js:9015`
 - `static/js/chatRenderer.js:3181`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
@@ -2940,8 +2940,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:361`
-- `src/agent_loop.py:26036`
-- `src/agent_loop.py:34382`
+- `src/agent_loop.py:26023`
+- `src/agent_loop.py:34030`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -2953,7 +2953,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runs.py:325`
 - `src/bg_monitor.py:243`
 - `src/clean_agent_preview.py:5604`
-- `src/containment.py:1218`
+- `src/containment.py:1246`
 - `src/llm_core.py:136`
 - `src/mcp_manager.py:439`
 - `src/mcp_oauth.py:62`
@@ -3025,7 +3025,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:8992`
+- `static/js/chat.js:9015`
 - `static/js/chatRenderer.js:3181`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
@@ -3062,8 +3062,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:361`
-- `src/agent_loop.py:26036`
-- `src/agent_loop.py:34382`
+- `src/agent_loop.py:26023`
+- `src/agent_loop.py:34030`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -3075,7 +3075,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runs.py:325`
 - `src/bg_monitor.py:243`
 - `src/clean_agent_preview.py:5604`
-- `src/containment.py:1218`
+- `src/containment.py:1246`
 - `src/llm_core.py:136`
 - `src/mcp_manager.py:439`
 - `src/mcp_oauth.py:62`
@@ -3147,7 +3147,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:8992`
+- `static/js/chat.js:9015`
 - `static/js/chatRenderer.js:3181`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
@@ -3487,12 +3487,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 11140
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -3796,7 +3796,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `injectFreshDoc` — function, line 12088
 - **called from:**
-- `static/js/chat.js:9449`
+- `static/js/chat.js:9472`
 - `static/js/document.js:12019`
 - `static/js/document.js:12088`
 - `static/js/emailInbox.js:1136`
@@ -3830,8 +3830,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `loadDocument` — function, line 12264
 - **called from:**
 - `static/js/chat.js:5787`
-- `static/js/chat.js:9408`
-- `static/js/chat.js:9450`
+- `static/js/chat.js:9431`
+- `static/js/chat.js:9473`
 - `static/js/chatStream.js:256`
 - `static/js/document.js:5015`
 - `static/js/document.js:12264`
@@ -3997,8 +3997,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `run` — arrow, line 12777
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -4057,7 +4057,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)
 
 ## `_ensureLineNumberResizeObserver` — function, line 12789
 - **called from:**
@@ -4686,12 +4686,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`

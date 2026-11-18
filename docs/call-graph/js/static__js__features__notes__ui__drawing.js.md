@@ -78,8 +78,8 @@
 
 ## `commit` — arrow, line 272
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`

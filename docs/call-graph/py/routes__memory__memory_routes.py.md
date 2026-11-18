@@ -19,7 +19,7 @@
 
 ## `setup_memory_routes` — function, line 54
 - **called from:**
-- `app.py:774`
+- `app.py:794`
 - `tests/test_memory_owner_isolation.py:14`
 - `tests/test_memory_routes_session_owner.py:42`
 - `tests/test_memory_routes_session_owner.py:99`

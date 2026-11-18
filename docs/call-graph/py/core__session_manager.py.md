@@ -39,10 +39,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -50,7 +50,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -110,7 +110,7 @@
 - `routes/chat_routes.py:2625`
 - `routes/chat_routes.py:4197`
 - `routes/chat_routes.py:4498`
-- `routes/chat_routes.py:5626`
+- `routes/chat_routes.py:5671`
 - `routes/history/history_routes.py:675`
 - `routes/history/history_routes.py:1127`
 - `routes/research/research_routes.py:882`
@@ -122,8 +122,8 @@
 - `src/agent_tools/session_tools.py:251`
 - `src/agent_tools/session_tools.py:475`
 - `src/bg_monitor.py:199`
-- `src/chat_handler.py:367`
-- `src/chat_handler.py:368`
+- `src/chat_handler.py:370`
+- `src/chat_handler.py:371`
 - `src/task_scheduler.py:1914`
 - `src/task_scheduler.py:1922`
 - `tests/test_database_test_isolation.py:45`
@@ -228,8 +228,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:2436`
 - `routes/chat_routes.py:2994`
 - `routes/chat_routes.py:4187`
-- `routes/chat_routes.py:5624`
-- `routes/chat_routes.py:5727`
+- `routes/chat_routes.py:5669`
+- `routes/chat_routes.py:5772`
 - `routes/history/history_routes.py:399`
 - `routes/history/history_routes.py:410`
 - `routes/history/history_routes.py:494`
@@ -396,8 +396,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:2629`
 - `routes/chat_routes.py:4198`
 - `routes/chat_routes.py:4499`
-- `routes/chat_routes.py:5627`
-- `routes/chat_routes.py:5811`
+- `routes/chat_routes.py:5672`
+- `routes/chat_routes.py:5856`
 - `routes/history/history_routes.py:870`
 - `routes/history/history_routes.py:921`
 - `routes/history/history_routes.py:1042`
@@ -414,7 +414,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/webhook/webhook_routes.py:386`
 - `src/agent_jobs.py:335`
 - `src/bg_monitor.py:208`
-- `src/chat_handler.py:375`
+- `src/chat_handler.py:378`
 
 ## `SessionManager.ensure_task_session` — method, line 1103
 - **called from:**

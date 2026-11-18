@@ -22,10 +22,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -33,7 +33,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -133,8 +133,8 @@
 
 ## `run` — function, line 124
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -193,7 +193,7 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)
 
 ## `main` — function, line 183
 - **called from:**

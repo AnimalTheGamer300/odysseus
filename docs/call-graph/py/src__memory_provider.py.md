@@ -28,8 +28,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `mcp_servers/email_server.py:428`
 - `mcp_servers/email_server.py:440`
-- `routes/email/email_helpers.py:1327`
-- `routes/email/email_helpers.py:1392`
+- `routes/email/email_helpers.py:1337`
+- `routes/email/email_helpers.py:1402`
 - `scripts/css_snapshot.py:214`
 - `scripts/css_snapshot.py:261`
 - `src/service_health.py:194`
@@ -73,8 +73,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `MemoryProvider.delete` — method (async), line 84
 - decorator: `abstractmethod`
 - **called from:**
-- `app.py:1208`
-- `app.py:1209`
+- `app.py:1228`
+- `app.py:1229`
 - `core/auth.py:327`
 - `core/auth.py:472`
 - `core/database.py:3015`
@@ -162,10 +162,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -173,7 +173,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -231,8 +231,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `NativeMemoryProvider.delete` — method (async), line 229
 - **called from:**
-- `app.py:1208`
-- `app.py:1209`
+- `app.py:1228`
+- `app.py:1229`
 - `core/auth.py:327`
 - `core/auth.py:472`
 - `core/database.py:3015`
@@ -311,10 +311,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -322,7 +322,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -382,52 +382,52 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `MemoryProviderRegistry.get` — method, line 271
 - **called from:**
-- `app.py:400`
-- `app.py:424`
-- `app.py:430`
-- `app.py:457`
-- `app.py:469`
-- `app.py:511`
-- `app.py:620`
-- `app.py:553`
-- `app.py:673`
-- `app.py:976`
-- `app.py:988`
-- `app.py:992`
-- `app.py:1000`
-- `app.py:1004`
+- `app.py:420`
+- `app.py:444`
+- `app.py:450`
+- `app.py:477`
+- `app.py:489`
+- `app.py:531`
+- `app.py:640`
+- `app.py:573`
+- `app.py:693`
+- `app.py:996`
 - `app.py:1008`
 - `app.py:1012`
-- `app.py:1016`
 - `app.py:1020`
 - `app.py:1024`
-- `app.py:1029`
-- `app.py:1035`
-- `app.py:1045`
-- `app.py:1054`
-- `app.py:1066`
-- `app.py:1067`
-- `app.py:1068`
-- `app.py:1068`
-- `app.py:1070`
-- `app.py:1070`
+- `app.py:1028`
+- `app.py:1032`
+- `app.py:1036`
+- `app.py:1040`
+- `app.py:1044`
+- `app.py:1049`
+- `app.py:1055`
+- `app.py:1065`
 - `app.py:1074`
-- `app.py:1095`
 - `app.py:1086`
-- `app.py:1097`
-- `app.py:1270`
-- `app.py:1273`
-- `app.py:1273`
-- `app.py:1274`
-- `app.py:1275`
-- `app.py:1280`
-- `app.py:1280`
-- `app.py:1301`
-- `app.py:1335`
-- `app.py:1349`
-- `app.py:1390`
-- `app.py:1393`
-- `app.py:1408`
+- `app.py:1087`
+- `app.py:1088`
+- `app.py:1088`
+- `app.py:1090`
+- `app.py:1090`
+- `app.py:1094`
+- `app.py:1115`
+- `app.py:1106`
+- `app.py:1117`
+- `app.py:1290`
+- `app.py:1293`
+- `app.py:1293`
+- `app.py:1294`
+- `app.py:1295`
+- `app.py:1300`
+- `app.py:1300`
+- `app.py:1321`
+- `app.py:1355`
+- `app.py:1369`
+- `app.py:1410`
+- `app.py:1413`
+- `app.py:1428`
 - `companion/pairing.py:116`
 - `companion/pairing.py:126`
 - `companion/pairing.py:173`
@@ -442,13 +442,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16892 more (grep the name in repo)
+- … +16950 more (grep the name in repo)
 
 ## `MemoryProviderRegistry.all` — method, line 274
 - **called from:**
-- `app.py:361`
-- `app.py:1206`
-- `app.py:1352`
+- `app.py:381`
+- `app.py:1226`
+- `app.py:1372`
 - `companion/routes.py:141`
 - `core/database.py:3118`
 - `core/session_manager.py:99`
@@ -500,13 +500,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:1152`
 - `routes/editor_agent_routes.py:2001`
 - `routes/editor_draft_routes.py:139`
-- `routes/email/email_helpers.py:1275`
+- `routes/email/email_helpers.py:1285`
 - `routes/email/email_pollers.py:578`
 - `routes/email/email_routes.py:1471`
 - `routes/email/email_routes.py:2217`
 - `routes/email/email_routes.py:7401`
 - `routes/gallery/gallery_routes.py:339`
-- … +565 more (grep the name in repo)
+- … +564 more (grep the name in repo)
 
 ## `MemoryProviderRegistry.active` — method, line 277
 - **called from:**

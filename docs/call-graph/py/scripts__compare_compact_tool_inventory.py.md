@@ -4,8 +4,8 @@
 
 ## `run` — function, line 33
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -64,4 +64,4 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)

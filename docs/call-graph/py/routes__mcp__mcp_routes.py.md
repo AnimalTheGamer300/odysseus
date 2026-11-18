@@ -51,7 +51,7 @@
 
 ## `setup_mcp_routes` — function, line 130
 - **called from:**
-- `app.py:920`
+- `app.py:940`
 - `tests/test_admin_listing_authorization.py:79`
 - `tests/test_manage_settings_denylist_hard.py:201`
 - `tests/test_mcp_add_server_args_validation.py:51`

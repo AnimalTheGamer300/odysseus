@@ -58,11 +58,11 @@
 - `src/bg_jobs.py:78`
 - `src/browser_lifecycle.py:281`
 - `src/browser_lifecycle.py:460`
-- `src/containment.py:1308`
-- `src/containment.py:1427`
-- `src/containment.py:1524`
-- `src/containment.py:1526`
-- `src/containment.py:1651`
+- `src/containment.py:1336`
+- `src/containment.py:1455`
+- `src/containment.py:1552`
+- `src/containment.py:1554`
+- `src/containment.py:1679`
 - `src/process_lifecycle.py:360`
 - `src/process_lifecycle.py:657`
 - `src/process_lifecycle.py:659`
@@ -164,7 +164,7 @@
 - `src/builtin_actions.py:928`
 - `src/builtin_actions.py:937`
 - `src/builtin_actions.py:938`
-- `src/containment.py:928`
+- `src/containment.py:956`
 - `tests/test_cookbook_dependency_completion_regression.py:644`
 - `tests/test_cookbook_helpers.py:808`
 - `tests/test_platform_compat.py:34`

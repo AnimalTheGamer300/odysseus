@@ -108,11 +108,11 @@
 - `routes/calendar_routes.py:408`
 - `scripts/eval_odysseus_everyday_live_hard.py:462`
 - `scripts/eval_odysseus_everyday_live_hard.py:467`
-- `src/agent_loop.py:1739`
-- `src/agent_loop.py:1829`
-- `src/agent_loop.py:5596`
-- `src/agent_loop.py:5597`
-- `src/agent_loop.py:35808`
+- `src/agent_loop.py:1743`
+- `src/agent_loop.py:1833`
+- `src/agent_loop.py:5601`
+- `src/agent_loop.py:5602`
+- `src/agent_loop.py:35482`
 - `src/user_time.py:107`
 
 ## `now_user_local` — function, line 101
@@ -120,14 +120,14 @@
 - `routes/calendar_routes.py:416`
 - `routes/calendar_routes.py:1838`
 - `scripts/eval_odysseus_everyday_live_hard.py:458`
-- `src/agent_loop.py:1471`
-- `src/agent_loop.py:1501`
-- `src/agent_loop.py:1567`
-- `src/agent_loop.py:4132`
-- `src/agent_loop.py:5768`
-- `src/agent_loop.py:5843`
-- `src/agent_loop.py:5984`
-- `src/agent_loop.py:6101`
+- `src/agent_loop.py:1475`
+- `src/agent_loop.py:1505`
+- `src/agent_loop.py:1571`
+- `src/agent_loop.py:4137`
+- `src/agent_loop.py:5773`
+- `src/agent_loop.py:5848`
+- `src/agent_loop.py:5989`
+- `src/agent_loop.py:6106`
 - `src/tools/notes.py:284`
 - `src/user_time.py:122`
 - `src/user_time.py:139`
@@ -175,24 +175,24 @@
 - `routes/chat_helpers.py:1502`
 - `scripts/eval_odysseus_everyday_live_hard.py:251`
 - `scripts/eval_odysseus_live_hard_examples.py:258`
-- `src/agent_loop.py:14894`
+- `src/agent_loop.py:14905`
 - `tests/test_kv_cache_invalidation_2927.py:229`
 - `tests/test_user_time.py:174`
 
 ## `now_iso` — function, line 254
 - **called from:**
-- `src/agent_loop.py:16395`
-- `src/agent_loop.py:16485`
-- `src/agent_loop.py:16511`
+- `src/agent_loop.py:16410`
+- `src/agent_loop.py:16500`
+- `src/agent_loop.py:16526`
 - `src/llm_core.py:2317`
 - `tests/test_temporal_grounding_stamps.py:120`
 
 ## `current_datetime_line` — function, line 266
 - **called from:**
-- `src/agent_loop.py:16484`
-- `src/agent_loop.py:16503`
-- `src/tool_execution.py:1738`
-- `src/tool_execution.py:2594`
+- `src/agent_loop.py:16499`
+- `src/agent_loop.py:16518`
+- `src/tool_execution.py:1723`
+- `src/tool_execution.py:2579`
 
 ## `parse_message_timestamp` — function, line 282
 - **called from:**

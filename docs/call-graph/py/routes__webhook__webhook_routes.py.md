@@ -20,7 +20,7 @@
 
 ## `setup_webhook_routes` — function, line 64
 - **called from:**
-- `app.py:932`
+- `app.py:952`
 - `tests/test_api_chat_security.py:258`
 
 ## `list_webhooks` — function, line 72

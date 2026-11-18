@@ -87,12 +87,12 @@
 - **called from:**
 - `routes/chat_routes.py:2433`
 - `routes/chat_routes.py:2993`
-- `routes/chat_routes.py:5561`
-- `routes/chat_routes.py:5581`
-- `routes/chat_routes.py:5589`
-- `routes/chat_routes.py:5599`
-- `routes/chat_routes.py:5622`
-- `routes/chat_routes.py:5724`
+- `routes/chat_routes.py:5606`
+- `routes/chat_routes.py:5626`
+- `routes/chat_routes.py:5634`
+- `routes/chat_routes.py:5644`
+- `routes/chat_routes.py:5667`
+- `routes/chat_routes.py:5769`
 - `routes/history/history_routes.py:422`
 - `routes/history/history_routes.py:567`
 - `routes/history/history_routes.py:659`
@@ -167,7 +167,7 @@
 
 ## `setup_session_routes` — function, line 405
 - **called from:**
-- `app.py:760`
+- `app.py:780`
 - `tests/test_archived_sessions_model_filter.py:67`
 - `tests/test_chat_tidy_content_preservation.py:35`
 - `tests/test_chatgpt_session_binding.py:124`

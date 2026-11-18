@@ -259,7 +259,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_shell_routes` — function, line 1191
 - **called from:**
-- `app.py:884`
+- `app.py:904`
 - `tests/test_wave3_local_control.py:104`
 
 ## `shell_exec` — function (async), line 1195

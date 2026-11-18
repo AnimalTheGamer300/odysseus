@@ -246,7 +246,7 @@
 
 ## `setup_gallery_routes` — function, line 854
 - **called from:**
-- `app.py:856`
+- `app.py:876`
 - `tests/test_editor_generation_model_routing.py:111`
 - `tests/test_editor_generation_model_routing.py:329`
 - `tests/test_editor_generation_model_routing.py:384`
@@ -405,7 +405,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/gallery/gallery_routes.py:2091`
 - `routes/gallery/gallery_routes.py:2095`
 - `routes/gallery/gallery_routes.py:2097`
-- `src/containment.py:1199`
+- `src/containment.py:1227`
 
 ## `_resolve_and_decode` — function (async), line 2148
 - **called from:**

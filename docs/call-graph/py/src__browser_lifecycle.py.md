@@ -149,10 +149,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -160,7 +160,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -216,11 +216,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:605`
 - `src/agent_runtime/completion.py:213`
 - `src/agent_runtime/journal.py:245`
-- `src/agent_runtime/resource_binding.py:159`
-- `src/agent_runtime/resource_binding.py:192`
+- `src/agent_runtime/resource_binding.py:178`
+- `src/agent_runtime/resource_binding.py:211`
 - `src/agent_tools/web_tools_prewave3.py:2969`
 - `src/chat_helpers.py:229`
-- `src/turn_contract.py:6520`
+- `src/turn_contract.py:6633`
 - `src/url_safety.py:267`
 - `tests/cli/test_dev_cli_isolation.py:95`
 - `tests/helpers/unix_sockets.py:42`
@@ -292,7 +292,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/process_reaper.py:97`
 - `src/process_reaper.py:106`
 - `src/process_reaper.py:126`
-- `tests/test_containment_contract.py:459`
+- `tests/test_containment_contract.py:461`
 
 ## `registered` — function, line 440
 - **called from:**

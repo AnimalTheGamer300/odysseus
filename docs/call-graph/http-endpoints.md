@@ -5,7 +5,7 @@
 Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 
 ## `GET /`
-- handler: `serve_index` — `app.py:977`
+- handler: `serve_index` — `app.py:997`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /`
@@ -25,7 +25,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/activity/heartbeat`
-- handler: `activity_heartbeat` — `app.py:723`
+- handler: `activity_heartbeat` — `app.py:743`
 - **JS callers:**
   - `static/app.js:149` → `/api/activity/heartbeat`
   - `static/app.js:152` → `/api/activity/heartbeat`
@@ -299,7 +299,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/admin.js:227` → `/api/auth/users/${encodeURIComponent(oldUsername)}/rename`
 
 ## `GET /api/busy`
-- handler: `get_busy` — `app.py:1046`
+- handler: `get_busy` — `app.py:1066`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/calendar/calendars`
@@ -435,25 +435,25 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/slashCommands.js:655` → `/api/chat`
 
 ## `POST /api/chat/finish/{session_id}`
-- handler: `chat_finish` — `routes/chat_routes.py:5587`
+- handler: `chat_finish` — `routes/chat_routes.py:5632`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/chat/reasoning-control`
-- handler: `reasoning_control` — `routes/chat_routes.py:5660`
+- handler: `reasoning_control` — `routes/chat_routes.py:5705`
 - **JS callers:**
   - `static/js/chat.js:7796` → `/api/chat/reasoning-control?model=`
 
 ## `GET /api/chat/resume/{session_id}`
-- handler: `chat_resume` — `routes/chat_routes.py:5560`
+- handler: `chat_resume` — `routes/chat_routes.py:5605`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/chat/stop/{session_id}`
-- handler: `chat_stop` — `routes/chat_routes.py:5580`
+- handler: `chat_stop` — `routes/chat_routes.py:5625`
 - **JS callers:**
   - `static/js/chat.js:1919` → `/api/chat/stop/${encodeURIComponent(sessionId)}`
 
 ## `GET /api/chat/stream_status/{session_id}`
-- handler: `chat_stream_status` — `routes/chat_routes.py:5598`
+- handler: `chat_stream_status` — `routes/chat_routes.py:5643`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/chat_stream`
@@ -470,7 +470,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/client-perf`
-- handler: `client_perf` — `app.py:1059`
+- handler: `client_perf` — `app.py:1079`
 - **JS callers:**
   - `static/js/chat.js:1252` → `/api/client-perf`
   - `static/js/chat.js:1257` → `/api/client-perf`
@@ -887,8 +887,8 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - **JS callers:**
   - `static/js/chat.js:3179` → `/api/document`
   - `static/js/chat.js:3179` → `/api/document`
-  - `static/js/chat.js:9439` → `/api/document`
-  - `static/js/chat.js:9439` → `/api/document`
+  - `static/js/chat.js:9462` → `/api/document`
+  - `static/js/chat.js:9462` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:12003` → `/api/document`
@@ -912,8 +912,8 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - **JS callers:**
   - `static/js/chat.js:3179` → `/api/document`
   - `static/js/chat.js:3179` → `/api/document`
-  - `static/js/chat.js:9439` → `/api/document`
-  - `static/js/chat.js:9439` → `/api/document`
+  - `static/js/chat.js:9462` → `/api/document`
+  - `static/js/chat.js:9462` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:12003` → `/api/document`
@@ -1031,7 +1031,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/documents/import-pdf`
 - handler: `import_pdf` — `routes/document/document_routes.py:227`
 - **JS callers:**
-  - `static/js/chat.js:9434` → `/api/documents/import-pdf`
+  - `static/js/chat.js:9457` → `/api/documents/import-pdf`
   - `static/js/document.js:15169` → `/api/documents/import-pdf`
   - `static/js/document.js:16047` → `/api/documents/import-pdf`
   - `static/js/documentLibrary.js:1745` → `/api/documents/import-pdf`
@@ -1072,7 +1072,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `GET /api/documents/{session_id}`
 - handler: `list_documents` — `routes/document/document_routes.py:636`
 - **JS callers:**
-  - `static/js/chat.js:9434` → `/api/documents/import-pdf`
+  - `static/js/chat.js:9457` → `/api/documents/import-pdf`
   - `static/js/document.js:5401` → `/api/documents/library?`
   - `static/js/document.js:15169` → `/api/documents/import-pdf`
   - `static/js/document.js:15178` → `/api/documents/import-docx`
@@ -1730,11 +1730,11 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/generated-image/{filename}`
-- handler: `serve_generated_image` — `app.py:554`
+- handler: `serve_generated_image` — `app.py:574`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/health`
-- handler: `health_check` — `app.py:1055`
+- handler: `health_check` — `app.py:1075`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/history/{session_id}`
@@ -1845,7 +1845,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/admin.js:3746` → `/api/import`
 
 ## `POST /api/inject_context/{session_id}`
-- handler: `inject_context` — `routes/chat_routes.py:5621`
+- handler: `inject_context` — `routes/chat_routes.py:5666`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/mcp/oauth/authorize/{server_id}`
@@ -2284,19 +2284,19 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/presets.js:522` → `/api/presets`
 
 ## `POST /api/presets/custom`
-- handler: `update_custom_preset` — `routes/preset_routes.py:36`
+- handler: `update_custom_preset` — `routes/preset_routes.py:38`
 - **JS callers:**
   - `static/js/presets.js:710` → `/api/presets/custom`
   - `static/js/presets.js:840` → `/api/presets/custom`
   - `static/js/presets.js:1116` → `/api/presets/custom`
 
 ## `POST /api/presets/expand`
-- handler: `expand_character_prompt` — `routes/preset_routes.py:80`
+- handler: `expand_character_prompt` — `routes/preset_routes.py:82`
 - **JS callers:**
   - `static/js/presets.js:136` → `/api/presets/expand`
 
 ## `GET /api/presets/groups`
-- handler: `get_group_presets` — `routes/preset_routes.py:121`
+- handler: `get_group_presets` — `routes/preset_routes.py:123`
 - **JS callers:**
   - `static/js/group.js:183` → `/api/presets/groups`
   - `static/js/group.js:190` → `/api/presets/groups`
@@ -2305,7 +2305,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/group.js:321` → `/api/presets/groups`
 
 ## `POST /api/presets/groups`
-- handler: `save_group_presets` — `routes/preset_routes.py:126`
+- handler: `save_group_presets` — `routes/preset_routes.py:128`
 - **JS callers:**
   - `static/js/group.js:183` → `/api/presets/groups`
   - `static/js/group.js:190` → `/api/presets/groups`
@@ -2314,7 +2314,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/group.js:321` → `/api/presets/groups`
 
 ## `GET /api/presets/templates`
-- handler: `get_user_templates` — `routes/preset_routes.py:59`
+- handler: `get_user_templates` — `routes/preset_routes.py:61`
 - **JS callers:**
   - `static/js/assistant.js:282` → `/api/presets/templates`
   - `static/js/group.js:351` → `/api/presets/templates`
@@ -2323,7 +2323,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/presets.js:894` → `/api/presets/templates`
 
 ## `POST /api/presets/templates`
-- handler: `save_user_template` — `routes/preset_routes.py:63`
+- handler: `save_user_template` — `routes/preset_routes.py:65`
 - **JS callers:**
   - `static/js/assistant.js:282` → `/api/presets/templates`
   - `static/js/group.js:351` → `/api/presets/templates`
@@ -2332,7 +2332,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/presets.js:894` → `/api/presets/templates`
 
 ## `DELETE /api/presets/templates/{template_id}`
-- handler: `delete_user_template` — `routes/preset_routes.py:73`
+- handler: `delete_user_template` — `routes/preset_routes.py:75`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/probe`
@@ -2356,7 +2356,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/ready`
-- handler: `readiness_check` — `app.py:1087`
+- handler: `readiness_check` — `app.py:1107`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/research/active`
@@ -2438,17 +2438,17 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/rewrite`
-- handler: `rewrite_message` — `routes/chat_routes.py:5706`
+- handler: `rewrite_message` — `routes/chat_routes.py:5751`
 - **JS callers:**
-  - `static/js/chat.js:9238` → `/api/rewrite`
+  - `static/js/chat.js:9261` → `/api/rewrite`
 
 ## `GET /api/runtime`
-- handler: `runtime_info` — `app.py:1098`
+- handler: `runtime_info` — `app.py:1118`
 - **JS callers:**
   - `static/js/admin.js:1892` → `/api/runtime`
 
 ## `GET /api/search`
-- handler: `search_messages` — `routes/chat_routes.py:5636`
+- handler: `search_messages` — `routes/chat_routes.py:5681`
 - **JS callers:**
   - `static/js/compare/index.js:1061` → `/api/search`
   - `static/js/search-chat.js:194` → `/api/search?q=`
@@ -2495,7 +2495,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/session`
 - handler: `create_session` — `routes/session_routes.py:553`
 - **JS callers:**
-  - `static/js/chat.js:9421` → `/api/session`
+  - `static/js/chat.js:9444` → `/api/session`
   - `static/js/compare/index.js:311` → `/api/session`
   - `static/js/compare/panes.js:740` → `/api/session`
   - `static/js/compare/panes.js:936` → `/api/session`
@@ -3111,7 +3111,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/settings.js:4597` → `/api/vault/unlock`
 
 ## `GET /api/version`
-- handler: `get_version` — `app.py:1036`
+- handler: `get_version` — `app.py:1056`
 - **JS callers:**
   - `static/js/sessions.js:107` → `/api/version`
   - `static/js/settings/sidebar.js:191` → `/api/version`
@@ -3163,15 +3163,15 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/workspace.js:75` → `/api/workspace/vet?path=`
 
 ## `GET /backgrounds`
-- handler: `serve_backgrounds` — `app.py:1025`
+- handler: `serve_backgrounds` — `app.py:1045`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /calendar`
-- handler: `serve_calendar` — `app.py:993`
+- handler: `serve_calendar` — `app.py:1013`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /cookbook`
-- handler: `serve_cookbook` — `app.py:1001`
+- handler: `serve_cookbook` — `app.py:1021`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /csp-control`
@@ -3191,11 +3191,11 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /email`
-- handler: `serve_email` — `app.py:1005`
+- handler: `serve_email` — `app.py:1025`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /gallery`
-- handler: `serve_gallery` — `app.py:1013`
+- handler: `serve_gallery` — `app.py:1033`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /health`
@@ -3203,11 +3203,11 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /library`
-- handler: `serve_library` — `app.py:1021`
+- handler: `serve_library` — `app.py:1041`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /login`
-- handler: `serve_login` — `app.py:1030`
+- handler: `serve_login` — `app.py:1050`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /loop-thread`
@@ -3215,11 +3215,11 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /memory`
-- handler: `serve_memory` — `app.py:1009`
+- handler: `serve_memory` — `app.py:1029`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /notes`
-- handler: `serve_notes` — `app.py:989`
+- handler: `serve_notes` — `app.py:1009`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /plain`
@@ -3243,7 +3243,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /tasks`
-- handler: `serve_tasks` — `app.py:1017`
+- handler: `serve_tasks` — `app.py:1037`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /v1/images/edits`
@@ -3373,17 +3373,17 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - `static/js/chat.js:8203` → `/api/session/`
 - `static/js/chat.js:8270` → `/api/session/`
 - `static/js/chat.js:8367` → `/api/session/`
-- `static/js/chat.js:8562` → `/api/session/`
-- `static/js/chat.js:8639` → `/api/session/`
-- `static/js/chat.js:8737` → `/api/session/`
-- `static/js/chat.js:8770` → `/api/research/status/`
-- `static/js/chat.js:8781` → `/api/research/result/`
-- `static/js/chat.js:8929` → `/api/research/status/`
-- `static/js/chat.js:8955` → `/api/research/result/`
-- `static/js/chat.js:9091` → `/api/session/`
-- `static/js/chat.js:9164` → `/api/session/`
-- `static/js/chat.js:9331` → `/api/session/`
-- `static/js/chat.js:9386` → `/api/upload/`
+- `static/js/chat.js:8585` → `/api/session/`
+- `static/js/chat.js:8662` → `/api/session/`
+- `static/js/chat.js:8760` → `/api/session/`
+- `static/js/chat.js:8793` → `/api/research/status/`
+- `static/js/chat.js:8804` → `/api/research/result/`
+- `static/js/chat.js:8952` → `/api/research/status/`
+- `static/js/chat.js:8978` → `/api/research/result/`
+- `static/js/chat.js:9114` → `/api/session/`
+- `static/js/chat.js:9187` → `/api/session/`
+- `static/js/chat.js:9354` → `/api/session/`
+- `static/js/chat.js:9409` → `/api/upload/`
 - `static/js/chatRenderer.js:548` → `/api/upload/`
 - `static/js/chatRenderer.js:601` → `/api/upload/`
 - `static/js/chatRenderer.js:647` → `/api/upload/`

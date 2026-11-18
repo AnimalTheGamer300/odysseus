@@ -16,8 +16,8 @@
 - **called from:**
 - `services/skills/publication.py:55`
 - `services/skills/publication.py:55`
-- `src/agent_loop.py:20540`
-- `src/agent_loop.py:20558`
+- `src/agent_loop.py:20542`
+- `src/agent_loop.py:20560`
 - `tests/test_process_lifecycle.py:319`
 - `tests/test_process_lifecycle.py:325`
 - `tests/test_process_lifecycle.py:330`
@@ -52,7 +52,7 @@
 - `services/skills/publication.py:138`
 - `services/skills/publication.py:138`
 - `static/js/censor.js:38`
-- `static/js/chat.js:9275`
+- `static/js/chat.js:9298`
 
 ## `similar` — function, line 137
 - **called from:**
@@ -91,7 +91,7 @@
 - `scripts/build_odysseus_v61_app_route_web_rows.py:65`
 - `scripts/migrate_searxng_settings.py:47`
 - `services/memory/memory_extractor.py:568`
-- `services/memory/memory_extractor.py:1069`
+- `services/memory/memory_extractor.py:1071`
 - `services/memory/skill_extractor.py:89`
 - `services/memory/skill_extractor.py:98`
 - `services/memory/skill_format.py:166`
@@ -116,25 +116,25 @@
 - `services/skills/publication.py:187`
 - `services/skills/publication.py:187`
 - `services/skills/publication.py:197`
-- `src/agent_loop.py:2286`
-- `src/agent_loop.py:2626`
-- `src/agent_loop.py:2637`
-- `src/agent_loop.py:2642`
-- `src/agent_loop.py:4872`
-- `src/agent_loop.py:5265`
-- `src/agent_loop.py:5266`
-- `src/agent_loop.py:5273`
-- `src/agent_loop.py:5281`
-- `src/agent_loop.py:5284`
-- `src/agent_loop.py:5356`
-- `src/agent_loop.py:5359`
-- `src/agent_loop.py:5362`
-- `src/agent_loop.py:5410`
-- `src/agent_loop.py:5423`
-- `src/agent_loop.py:5435`
-- `src/agent_loop.py:5442`
-- `src/agent_loop.py:5534`
-- `src/agent_loop.py:5543`
+- `src/agent_loop.py:2311`
+- `src/agent_loop.py:2651`
+- `src/agent_loop.py:2662`
+- `src/agent_loop.py:2667`
+- `src/agent_loop.py:4877`
+- `src/agent_loop.py:5270`
+- `src/agent_loop.py:5271`
+- `src/agent_loop.py:5278`
+- `src/agent_loop.py:5286`
+- `src/agent_loop.py:5289`
+- `src/agent_loop.py:5361`
+- `src/agent_loop.py:5364`
+- `src/agent_loop.py:5367`
+- `src/agent_loop.py:5415`
+- `src/agent_loop.py:5428`
+- `src/agent_loop.py:5440`
+- `src/agent_loop.py:5447`
+- `src/agent_loop.py:5539`
+- `src/agent_loop.py:5548`
 - … +618 more (grep the name in repo)
 
 ## `unite` — function, line 186

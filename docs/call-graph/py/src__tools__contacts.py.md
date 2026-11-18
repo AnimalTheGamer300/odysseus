@@ -4,11 +4,11 @@
 
 ## `do_resolve_contact` — function (async), line 14
 - **called from:**
-- `src/tool_execution.py:2480`
+- `src/tool_execution.py:2465`
 
 ## `do_manage_contact` — function (async), line 80
 - **called from:**
-- `src/tool_execution.py:2483`
+- `src/tool_execution.py:2468`
 - `tests/test_contact_tool_output.py:15`
 - `tests/test_contact_tool_output.py:35`
 - `tests/test_contact_tool_partial_update.py:42`

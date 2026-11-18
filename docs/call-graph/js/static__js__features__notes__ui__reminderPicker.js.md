@@ -39,8 +39,8 @@
 
 ## `commit` — function, line 73
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -186,12 +186,12 @@
 
 ## `close` — arrow, line 243
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`

@@ -15,34 +15,33 @@
 ## `TerminationOutcome.to_dict` — method, line 95
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -74,7 +73,8 @@
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `ProcessIdentity` — class, line 107
 - decorator: `dataclass(frozen=True)`
@@ -121,10 +121,10 @@
 - `src/agent_tools/web_tools.py:115`
 - `src/agent_tools/web_tools_prewave3.py:119`
 - `src/bg_jobs.py:162`
-- `src/containment.py:475`
-- `src/containment.py:1096`
-- `src/containment.py:1127`
-- `src/containment.py:1254`
+- `src/containment.py:503`
+- `src/containment.py:1124`
+- `src/containment.py:1155`
+- `src/containment.py:1282`
 - `src/process_lifecycle.py:122`
 - `tests/test_ai_interaction_owner_scope.py:52`
 - `tests/test_ai_interaction_owner_scope.py:57`
@@ -291,7 +291,7 @@
 ## `own_pgid` — function, line 279
 - **called from:**
 - `routes/shell_routes.py:695`
-- `src/containment.py:1274`
+- `src/containment.py:1302`
 - `src/process_lifecycle.py:306`
 - `src/process_lifecycle.py:324`
 
@@ -299,14 +299,14 @@
 - **called from:**
 - `routes/shell_routes.py:694`
 - `routes/shell_routes.py:796`
-- `src/containment.py:1280`
+- `src/containment.py:1308`
 - `src/process_lifecycle.py:374`
 - `src/process_lifecycle.py:633`
 
 ## `group_present` — function, line 296
 - **called from:**
 - `routes/shell_routes.py:722`
-- `src/containment.py:1290`
+- `src/containment.py:1318`
 - `src/process_lifecycle.py:360`
 - `src/process_lifecycle.py:644`
 - `tests/test_process_lifecycle.py:52`
@@ -318,14 +318,14 @@
 - `routes/shell_routes.py:708`
 - `src/agent_tools/web_tools.py:2419`
 - `src/agent_tools/web_tools_prewave3.py:2428`
-- `src/containment.py:1295`
+- `src/containment.py:1323`
 - `src/process_lifecycle.py:662`
 - `tests/test_process_lifecycle.py:53`
 - `tests/test_process_lifecycle.py:79`
 
 ## `reap_if_child` — function, line 341
 - **called from:**
-- `src/containment.py:1302`
+- `src/containment.py:1330`
 - `src/process_lifecycle.py:359`
 
 ## `tree_gone` — function, line 356
@@ -336,7 +336,7 @@
 - **called from:**
 - `src/agent_tools/web_tools.py:2416`
 - `src/agent_tools/web_tools_prewave3.py:2425`
-- `src/containment.py:1353`
+- `src/containment.py:1381`
 - `src/process_lifecycle.py:638`
 
 ## `pidfd_supported` — function, line 380
@@ -345,28 +345,28 @@
 
 ## `open_pidfd` — function, line 384
 - **called from:**
-- `src/containment.py:1438`
+- `src/containment.py:1466`
 
 ## `pidfd_exited` — function, line 399
 - **called from:**
-- `src/containment.py:1502`
-- `src/containment.py:1649`
-- `src/containment.py:1659`
+- `src/containment.py:1530`
+- `src/containment.py:1677`
+- `src/containment.py:1687`
 
 ## `pidfd_signal` — function, line 403
 - **called from:**
-- `src/containment.py:1506`
-- `src/containment.py:1667`
-- `src/containment.py:1671`
+- `src/containment.py:1534`
+- `src/containment.py:1695`
+- `src/containment.py:1699`
 
 ## `close_fd` — function, line 411
 - **called from:**
-- `src/containment.py:1444`
+- `src/containment.py:1472`
 
 ## `taskkill_tree` — function, line 420
 - **called from:**
 - `scripts/verify_notes_browser_runtime.py:31`
-- `src/containment.py:1522`
+- `src/containment.py:1550`
 - `src/process_lifecycle.py:655`
 
 ## `Escalation` — class, line 435
@@ -382,8 +382,8 @@
 ## `term_kill_steps` — function, line 443
 - **called from:**
 - `scripts/verify_notes_browser_runtime.py:35`
-- `src/containment.py:1538`
-- `src/containment.py:1677`
+- `src/containment.py:1566`
+- `src/containment.py:1705`
 - `src/process_lifecycle.py:663`
 - `src/tools/cookbook.py:1132`
 - `tests/test_notes_native_cleanup.py:38`
@@ -391,7 +391,7 @@
 
 ## `escalate` — function, line 449
 - **called from:**
-- `src/containment.py:1537`
+- `src/containment.py:1565`
 - `src/process_lifecycle.py:660`
 - `tests/test_process_lifecycle.py:89`
 - `tests/test_process_lifecycle.py:95`
@@ -402,7 +402,7 @@
 ## `escalate_async` — function (async), line 486
 - **called from:**
 - `routes/shell_routes.py:809`
-- `src/containment.py:1676`
+- `src/containment.py:1704`
 - `tests/test_process_lifecycle.py:136`
 - `tests/test_process_lifecycle.py:150`
 

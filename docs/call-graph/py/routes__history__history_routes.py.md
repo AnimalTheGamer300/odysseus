@@ -58,7 +58,7 @@
 
 ## `setup_history_routes` — function, line 272
 - **called from:**
-- `app.py:795`
+- `app.py:815`
 - `tests/test_fork_session_metadata.py:77`
 - `tests/test_fork_session_metadata.py:114`
 - `tests/test_history_add_message_validation.py:21`
@@ -130,7 +130,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:2625`
 - `routes/chat_routes.py:4197`
 - `routes/chat_routes.py:4498`
-- `routes/chat_routes.py:5626`
+- `routes/chat_routes.py:5671`
 - `routes/history/history_routes.py:675`
 - `routes/history/history_routes.py:1127`
 - `routes/research/research_routes.py:882`
@@ -142,8 +142,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/session_tools.py:251`
 - `src/agent_tools/session_tools.py:475`
 - `src/bg_monitor.py:199`
-- `src/chat_handler.py:367`
-- `src/chat_handler.py:368`
+- `src/chat_handler.py:370`
+- `src/chat_handler.py:371`
 - `src/task_scheduler.py:1914`
 - `src/task_scheduler.py:1922`
 - `tests/test_database_test_isolation.py:45`

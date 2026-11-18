@@ -50,20 +50,20 @@
 
 ## `debug` — arrow, line 63
 - **called from:**
-- `app.py:231`
-- `app.py:496`
-- `app.py:737`
-- `app.py:1083`
-- `app.py:1216`
-- `app.py:1304`
-- `app.py:1306`
-- `app.py:1338`
-- `app.py:1360`
-- `app.py:1367`
-- `app.py:1369`
-- `app.py:1384`
-- `app.py:1403`
-- `app.py:1426`
+- `app.py:251`
+- `app.py:516`
+- `app.py:757`
+- `app.py:1103`
+- `app.py:1236`
+- `app.py:1324`
+- `app.py:1326`
+- `app.py:1358`
+- `app.py:1380`
+- `app.py:1387`
+- `app.py:1389`
+- `app.py:1404`
+- `app.py:1423`
+- `app.py:1446`
 - `core/database.py:2044`
 - `core/session_manager.py:436`
 - `core/session_manager.py:482`
@@ -90,11 +90,11 @@
 - `routes/cookbook_routes.py:1603`
 - `routes/cookbook_routes.py:1681`
 - `routes/document/document_routes.py:214`
-- `routes/email/email_helpers.py:1237`
-- `routes/email/email_helpers.py:1284`
-- `routes/email/email_helpers.py:1651`
-- `routes/email/email_helpers.py:1896`
-- `routes/email/email_helpers.py:1908`
+- `routes/email/email_helpers.py:1249`
+- `routes/email/email_helpers.py:1294`
+- `routes/email/email_helpers.py:1661`
+- `routes/email/email_helpers.py:1906`
+- `routes/email/email_helpers.py:1918`
 - `routes/email/email_pollers.py:491`
 - `routes/email/email_pollers.py:908`
 - `routes/email/email_pollers.py:1299`

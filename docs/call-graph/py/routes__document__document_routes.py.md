@@ -34,7 +34,7 @@
 
 ## `setup_document_routes` — function, line 84
 - **called from:**
-- `app.py:847`
+- `app.py:867`
 - `tests/test_auth_disabled_document_access.py:58`
 - `tests/test_document_close_clears_active_route.py:51`
 - `tests/test_document_export_zip_filenames.py:29`
@@ -179,7 +179,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **route:** `POST /api/document/{doc_id}/extract-pdf-text`
 - decorator: `router.post("/api/document/{doc_id}/extract-pdf-text")`
 - **called from:**
-- `routes/email/email_helpers.py:1642`
+- `routes/email/email_helpers.py:1652`
 - `routes/personal_routes.py:346`
 - `src/personal_docs.py:127`
 - `src/rag_vector.py:522`

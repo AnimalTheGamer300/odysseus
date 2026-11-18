@@ -29,7 +29,7 @@
 
 ## `_rewrite_docker_host_for_native_runtime` — function, line 82
 - **called from:**
-- `src/agent_loop.py:26883`
+- `src/agent_loop.py:26870`
 - `src/endpoint_resolver.py:178`
 - `src/endpoint_resolver.py:187`
 - `tests/test_provider_endpoints_normalization.py:32`
@@ -110,8 +110,8 @@
 - `routes/skills_routes.py:631`
 - `routes/webhook/webhook_routes.py:334`
 - `services/skills/model_selection.py:34`
-- `src/agent_loop.py:8705`
-- `src/agent_loop.py:8797`
+- `src/agent_loop.py:8716`
+- `src/agent_loop.py:8808`
 - `src/agent_tools/model_interaction_tools.py:206`
 - `src/ai_interaction.py:138`
 - `src/chat_helpers.py:372`
@@ -156,7 +156,7 @@
 - `routes/webhook/webhook_routes.py:299`
 - `routes/webhook/webhook_routes.py:327`
 - `services/skills/model_selection.py:32`
-- `src/agent_loop.py:8656`
+- `src/agent_loop.py:8667`
 - `src/agent_tools/spawn_agent_tools.py:90`
 - `src/agent_tools/spawn_agent_tools.py:90`
 - `src/agent_tools/spawn_agent_tools.py:91`
@@ -375,8 +375,8 @@
 - `routes/webhook/webhook_routes.py:343`
 - `routes/webhook/webhook_routes.py:372`
 - `services/skills/model_selection.py:35`
-- `src/agent_loop.py:8708`
-- `src/agent_loop.py:8800`
+- `src/agent_loop.py:8719`
+- `src/agent_loop.py:8811`
 - `src/agent_tools/model_interaction_tools.py:210`
 - `src/agent_tools/spawn_agent_tools.py:91`
 - `src/ai_interaction.py:142`
@@ -507,7 +507,7 @@
 - `services/skills/model_selection.py:48`
 - `src/task_endpoint.py:70`
 - `src/utility_effort.py:26`
-- `tests/test_foreground_model_routing.py:2308`
+- `tests/test_foreground_model_routing.py:2309`
 
 ## `resolve_vision_fallback_candidates` — function, line 705
 - **called from:**

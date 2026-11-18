@@ -54,9 +54,9 @@
 
 ## `first` — arrow, line 224
 - **called from:**
-- `app.py:586`
-- `app.py:592`
-- `app.py:601`
+- `app.py:606`
+- `app.py:612`
+- `app.py:621`
 - `core/database.py:3056`
 - `core/database.py:3093`
 - `core/database.py:3124`
@@ -109,7 +109,7 @@
 - `routes/chat_routes.py:3415`
 - `routes/chat_routes.py:3423`
 - `routes/chat_routes.py:3438`
-- `routes/chat_routes.py:5798`
+- `routes/chat_routes.py:5843`
 - `routes/chatgpt_subscription_routes.py:101`
 - `routes/chatgpt_subscription_routes.py:169`
 - `routes/chatgpt_subscription_routes.py:175`

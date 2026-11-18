@@ -34,14 +34,14 @@
 - `src/agent_runtime/owned_resources.py:443`
 - `src/agent_runtime/process_resources.py:351`
 - `src/agent_runtime/remote_resources.py:238`
-- `src/agent_runtime/resource_binding.py:218`
+- `src/agent_runtime/resource_binding.py:237`
 - `src/agent_tools/web_tools_prewave3.py:2677`
 - `src/browser_identity.py:609`
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2029`
-- `src/turn_contract.py:6506`
+- `src/tool_execution.py:2014`
+- `src/turn_contract.py:6619`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
 - `tests/test_agent_state_dir_confinement.py:508`
@@ -92,18 +92,18 @@
 
 ## `append` — method?, line 134
 - **called from:**
-- `app.py:372`
-- `app.py:1229`
-- `app.py:1236`
-- `app.py:1243`
-- `app.py:1261`
-- `app.py:1283`
-- `app.py:1308`
-- `app.py:1326`
-- `app.py:1348`
-- `app.py:1429`
-- `app.py:1443`
-- `app.py:1451`
+- `app.py:392`
+- `app.py:1249`
+- `app.py:1256`
+- `app.py:1263`
+- `app.py:1281`
+- `app.py:1303`
+- `app.py:1328`
+- `app.py:1346`
+- `app.py:1368`
+- `app.py:1449`
+- `app.py:1463`
+- `app.py:1471`
 - `companion/pairing.py:142`
 - `companion/routes.py:157`
 - `core/auth.py:215`
@@ -152,7 +152,7 @@
 - `mcp_servers/email_server.py:1272`
 - `mcp_servers/email_server.py:1292`
 - `mcp_servers/email_server.py:1304`
-- … +5859 more (grep the name in repo)
+- … +5851 more (grep the name in repo)
 
 ## `current` — method?, line 155
 - **called from:**
@@ -184,14 +184,14 @@
 - `src/agent_runtime/owned_resources.py:443`
 - `src/agent_runtime/process_resources.py:351`
 - `src/agent_runtime/remote_resources.py:238`
-- `src/agent_runtime/resource_binding.py:218`
+- `src/agent_runtime/resource_binding.py:237`
 - `src/agent_tools/web_tools_prewave3.py:2677`
 - `src/browser_identity.py:609`
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2029`
-- `src/turn_contract.py:6506`
+- `src/tool_execution.py:2014`
+- `src/turn_contract.py:6619`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
 - `tests/test_agent_state_dir_confinement.py:508`
@@ -246,16 +246,16 @@
 
 ## `update` — method?, line 186
 - **called from:**
-- `app.py:487`
-- `app.py:1336`
+- `app.py:507`
 - `app.py:1356`
+- `app.py:1376`
 - `core/database.py:3084`
 - `core/session_manager.py:989`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
-- `routes/backup_routes.py:197`
-- `routes/backup_routes.py:204`
-- `routes/backup_routes.py:212`
+- `routes/backup_routes.py:200`
+- `routes/backup_routes.py:207`
+- `routes/backup_routes.py:215`
 - `routes/chat_helpers.py:919`
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
@@ -284,10 +284,10 @@
 - `routes/chat_routes.py:3858`
 - `routes/chat_routes.py:4047`
 - `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4702`
-- `routes/chat_routes.py:4721`
-- `routes/chat_routes.py:5023`
-- `routes/chat_routes.py:5027`
+- `routes/chat_routes.py:4713`
+- `routes/chat_routes.py:4732`
+- `routes/chat_routes.py:5049`
+- `routes/chat_routes.py:5053`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -360,8 +360,8 @@
 
 ## `cancel` — method?, line 198
 - **called from:**
-- `app.py:1459`
-- `app.py:1470`
+- `app.py:1479`
+- `app.py:1490`
 - `routes/editor_agent_routes.py:1414`
 - `routes/email/email_routes.py:6869`
 - `routes/history/history_routes.py:613`
@@ -371,8 +371,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26037`
-- `src/agent_loop.py:34383`
+- `src/agent_loop.py:26024`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -383,8 +383,8 @@
 - `src/ai_interaction.py:2094`
 - `src/clean_agent_preview.py:5609`
 - `src/clean_agent_preview.py:5617`
-- `src/containment.py:1172`
-- `src/containment.py:1182`
+- `src/containment.py:1200`
+- `src/containment.py:1210`
 - `src/llm_core.py:141`
 - `src/mcp_manager.py:440`
 - `src/mcp_oauth.py:63`
@@ -408,10 +408,10 @@
 - `tests/test_compare_stop_disconnect_poll.py:434`
 - `tests/test_completion_boundary.py:319`
 - `tests/test_completion_boundary.py:324`
-- `tests/test_containment_enforcement.py:382`
-- `tests/test_containment_enforcement.py:384`
-- `tests/test_containment_enforcement.py:408`
-- `tests/test_containment_enforcement.py:410`
+- `tests/test_containment_enforcement.py:388`
+- `tests/test_containment_enforcement.py:390`
+- `tests/test_containment_enforcement.py:414`
+- `tests/test_containment_enforcement.py:416`
 - `tests/test_cookbook_cache_scan_isolation.py:102`
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`

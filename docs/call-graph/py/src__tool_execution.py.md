@@ -71,9 +71,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_active_execution_bridge` — function, line 134
 - **called from:**
-- `src/agent_loop.py:21967`
+- `src/agent_loop.py:21939`
 - `src/agent_runtime/remote_resources.py:109`
-- `src/tool_execution.py:2156`
+- `src/tool_execution.py:2141`
 - `tests/test_execution_bridge.py:120`
 - `tests/test_execution_bridge.py:134`
 - `tests/test_execution_bridge.py:141`
@@ -97,8 +97,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_runtime/remote_resources.py:47`
 - `src/tool_execution.py:171`
-- `src/tool_execution.py:2289`
-- `src/tool_execution.py:2328`
+- `src/tool_execution.py:2274`
+- `src/tool_execution.py:2313`
 - `tests/test_tool_execution_bridge_security.py:120`
 - `tests/test_tool_execution_bridge_security.py:201`
 - `tests/test_tool_execution_bridge_security.py:204`
@@ -107,7 +107,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_apply_patch_via_tui_host_bridge` — function (async), line 167
 - **called from:**
-- `src/tool_execution.py:2331`
+- `src/tool_execution.py:2316`
 - `tests/test_tool_execution_bridge_security.py:64`
 - `tests/test_tool_execution_bridge_security.py:122`
 - `tests/test_tool_execution_bridge_security.py:146`
@@ -159,7 +159,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_runtime/remote_resources.py:46`
 - `src/tool_execution.py:377`
-- `src/tool_execution.py:2241`
+- `src/tool_execution.py:2226`
 - `tests/test_client_tool_routing.py:47`
 - `tests/test_client_tool_routing.py:48`
 - `tests/test_client_tool_routing.py:49`
@@ -172,11 +172,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_text_write_to_binary_artifact_result` — function, line 350
 - **called from:**
 - `src/tool_execution.py:751`
-- `src/tool_execution.py:2197`
+- `src/tool_execution.py:2182`
 
 ## `_route_tool_via_bridge` — function (async), line 374
 - **called from:**
-- `src/tool_execution.py:2242`
+- `src/tool_execution.py:2227`
 - `tests/test_execution_bridge.py:31`
 - `tests/test_execution_bridge.py:51`
 - `tests/test_execution_bridge.py:233`
@@ -202,7 +202,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_execution.py:954`
 - `src/tool_execution.py:991`
 - `src/tool_execution.py:1004`
-- `src/tool_execution.py:1269`
+- `src/tool_execution.py:1254`
 - `tests/test_agent_state_dir_confinement.py:533`
 - `tests/test_agent_state_dir_confinement.py:545`
 - `tests/test_agent_state_dir_confinement.py:549`
@@ -216,14 +216,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_execution.py:976`
 - `src/tool_execution.py:986`
 - `src/tool_execution.py:1077`
-- `src/tool_execution.py:1127`
+- `src/tool_execution.py:1130`
 
 ## `_is_hardlinked_regular_file` — function, line 958
 - **called from:**
 - `src/agent_runtime/resources.py:143`
 - `src/tool_execution.py:977`
 - `src/tool_execution.py:1086`
-- `src/tool_execution.py:1136`
+- `src/tool_execution.py:1139`
 
 ## `_is_denied_tool_path` — function, line 967
 - **called from:**
@@ -234,10 +234,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:1065`
 - `src/tool_execution.py:1062`
 - `src/tool_execution.py:1089`
-- `src/tool_execution.py:1139`
-- `src/tool_execution.py:1234`
-- `src/tool_execution.py:1292`
-- `src/tool_execution.py:1305`
+- `src/tool_execution.py:1142`
+- `src/tool_execution.py:1219`
+- `src/tool_execution.py:1277`
+- `src/tool_execution.py:1290`
 
 ## `_can_traverse_tool_path` — function, line 982
 - **called from:**
@@ -249,7 +249,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_tool_path_roots` — function, line 995
 - **called from:**
 - `src/tool_execution.py:1092`
-- `src/tool_execution.py:1303`
+- `src/tool_execution.py:1288`
 - `tests/test_agent_state_dir_confinement.py:586`
 
 ## `_resolve_tool_path` — function, line 1044
@@ -263,7 +263,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:2570`
 - `src/agent_tools/web_tools_prewave3.py:848`
 - `src/agent_tools/web_tools_prewave3.py:2603`
-- `src/tool_execution.py:1308`
+- `src/tool_execution.py:1293`
 - `tests/test_agent_state_dir_confinement.py:78`
 - `tests/test_agent_state_dir_confinement.py:123`
 - `tests/test_agent_state_dir_confinement.py:136`
@@ -293,59 +293,58 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_resource_identity.py:441`
 - `tests/test_resource_identity.py:445`
 - `tests/test_resource_identity.py:447`
-- `tests/test_tool_path_confinement.py:100`
-- `tests/test_tool_path_confinement.py:106`
-- `tests/test_tool_path_confinement.py:112`
-- `tests/test_tool_path_confinement.py:120`
-- `tests/test_tool_path_confinement.py:127`
-- `tests/test_tool_path_confinement.py:142`
-- `tests/test_tool_path_confinement.py:150`
-- `tests/test_tool_path_confinement.py:156`
-- `tests/test_tool_path_confinement.py:162`
-- `tests/test_tool_path_confinement.py:168`
-- `tests/test_tool_path_confinement.py:174`
-- `tests/test_tool_path_confinement.py:188`
-- `tests/test_tool_path_confinement.py:201`
-- `tests/test_tool_path_confinement.py:208`
-- `tests/test_tool_path_confinement.py:210`
-- `tests/test_tool_path_confinement.py:223`
-- `tests/test_tool_path_confinement.py:234`
-- `tests/test_workspace_confine.py:92`
-- `tests/test_workspace_confine.py:94`
-- `tests/test_workspace_confine.py:104`
+- `tests/test_tool_path_confinement.py:105`
+- `tests/test_tool_path_confinement.py:111`
+- `tests/test_tool_path_confinement.py:117`
+- `tests/test_tool_path_confinement.py:125`
+- `tests/test_tool_path_confinement.py:132`
+- `tests/test_tool_path_confinement.py:147`
+- `tests/test_tool_path_confinement.py:155`
+- `tests/test_tool_path_confinement.py:161`
+- `tests/test_tool_path_confinement.py:167`
+- `tests/test_tool_path_confinement.py:173`
+- `tests/test_tool_path_confinement.py:179`
+- `tests/test_tool_path_confinement.py:193`
+- `tests/test_tool_path_confinement.py:206`
+- `tests/test_tool_path_confinement.py:213`
+- `tests/test_tool_path_confinement.py:215`
+- `tests/test_tool_path_confinement.py:228`
+- `tests/test_tool_path_confinement.py:239`
+- `tests/test_workspace_confine.py:93`
+- `tests/test_workspace_confine.py:96`
+- `tests/test_workspace_confine.py:106`
 
 ## `_resolve_tool_path_in_workspace` — function, line 1100
 - **called from:**
-- `src/agent_loop.py:17139`
+- `src/agent_loop.py:17154`
 - `src/tool_execution.py:1067`
-- `src/tool_execution.py:1301`
+- `src/tool_execution.py:1286`
 - `tests/test_workspace_artifact_tool_floor.py:1810`
-- `tests/test_workspace_confine.py:67`
-- `tests/test_workspace_confine.py:68`
+- `tests/test_workspace_confine.py:70`
 - `tests/test_workspace_confine.py:71`
 - `tests/test_workspace_confine.py:73`
-- `tests/test_workspace_confine.py:79`
+- `tests/test_workspace_confine.py:80`
 
-## `get_active_user_text` — function, line 1187
+## `get_active_user_text` — function, line 1172
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `get_active_workspace` — function, line 1192
+## `get_active_workspace` — function, line 1177
 - **called from:**
 - `src/agent_tools/filesystem_tools.py:1358`
 - `src/agent_tools/media_tools.py:152`
 - `src/agent_tools/media_tools.py:2206`
 - `src/tool_execution.py:1065`
-- `src/tool_execution.py:1201`
-- `src/tool_execution.py:1256`
-- `src/tool_execution.py:1296`
+- `src/tool_execution.py:1186`
+- `src/tool_execution.py:1241`
+- `src/tool_execution.py:1281`
 - `tests/test_resource_identity.py:487`
 - `tests/test_resource_identity.py:511`
-- `tests/test_workspace_confine.py:90`
-- `tests/test_workspace_confine.py:101`
-- `tests/test_workspace_confine.py:325`
+- `tests/test_workspace_confine.py:91`
+- `tests/test_workspace_confine.py:103`
+- `tests/test_workspace_confine.py:328`
 
-## `_display_tool_path` — function, line 1197
+## `_display_tool_path` — function, line 1182
 - **called from:**
 - `src/agent_tools/filesystem_tools.py:541`
 - `src/agent_tools/filesystem_tools.py:542`
@@ -359,7 +358,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:1823`
 - `src/agent_tools/web_tools_prewave3.py:1827`
 
-## `vet_workspace` — function, line 1217
+## `vet_workspace` — function, line 1202
 - **called from:**
 - `routes/chat_routes.py:1861`
 - `routes/chat_routes.py:1909`
@@ -368,21 +367,21 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/workspace_routes.py:82`
 - `routes/workspace_routes.py:104`
 - `src/agent_runtime/completion.py:224`
-- `src/tool_execution.py:1253`
-- `src/tool_execution.py:1258`
-- `src/tool_execution.py:1269`
-- `src/tool_execution.py:1933`
+- `src/tool_execution.py:1238`
+- `src/tool_execution.py:1243`
+- `src/tool_execution.py:1254`
+- `src/tool_execution.py:1918`
 - `tests/test_agent_state_dir_confinement.py:401`
 - `tests/test_agent_state_dir_confinement.py:406`
-- `tests/test_workspace_confine.py:509`
-- `tests/test_workspace_confine.py:519`
-- `tests/test_workspace_confine.py:524`
-- `tests/test_workspace_confine.py:525`
-- `tests/test_workspace_confine.py:526`
+- `tests/test_workspace_confine.py:512`
+- `tests/test_workspace_confine.py:522`
 - `tests/test_workspace_confine.py:527`
-- `tests/test_workspace_confine.py:534`
+- `tests/test_workspace_confine.py:528`
+- `tests/test_workspace_confine.py:529`
+- `tests/test_workspace_confine.py:530`
+- `tests/test_workspace_confine.py:537`
 
-## `agent_cwd` — function, line 1245
+## `agent_cwd` — function, line 1230
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:529`
 - `src/agent_tools/subprocess_tools.py:534`
@@ -392,28 +391,28 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/subprocess_tools.py:934`
 - `src/agent_tools/subprocess_tools.py:938`
 - `src/tool_execution.py:385`
-- `src/tool_execution.py:2255`
+- `src/tool_execution.py:2240`
 - `tests/process_resource_helpers.py:94`
 - `tests/test_agent_state_dir_confinement.py:469`
 - `tests/test_agent_state_dir_confinement.py:537`
-- `tests/test_workspace_confine.py:91`
-- `tests/test_workspace_confine.py:102`
+- `tests/test_workspace_confine.py:92`
+- `tests/test_workspace_confine.py:104`
 
-## `default_agent_workspace` — function, line 1265
+## `default_agent_workspace` — function, line 1250
 - **called from:**
 - `src/agent_runtime/authority.py:154`
 - `src/tool_approvals.py:433`
 - `src/tool_approvals.py:464`
-- `src/tool_execution.py:1262`
+- `src/tool_execution.py:1247`
 
-## `get_mcp_manager` — function, line 1274
+## `get_mcp_manager` — function, line 1259
 - **called from:**
 - `routes/chat_routes.py:3842`
 - `routes/task/task_routes.py:1075`
 - `scripts/dump_agent_prompt.py:391`
 - `scripts/ody_eval_email_fixture.py:36`
-- `src/agent_loop.py:21466`
-- `src/agent_loop.py:21880`
+- `src/agent_loop.py:21447`
+- `src/agent_loop.py:21852`
 - `src/agent_runtime/authority.py:390`
 - `src/agent_runtime/authority.py:506`
 - `src/agent_runtime/remote_resources.py:134`
@@ -426,10 +425,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:2388`
 - `src/tool_capabilities.py:382`
 - `src/tool_capabilities.py:389`
-- `src/tool_execution.py:1276`
-- `src/tool_execution.py:1488`
-- `src/tool_execution.py:2497`
-- `src/tool_execution.py:2544`
+- `src/tool_execution.py:1261`
+- `src/tool_execution.py:1473`
+- `src/tool_execution.py:2482`
+- `src/tool_execution.py:2529`
 - `tests/test_local_mcp_capabilities.py:228`
 - `tests/test_local_mcp_capabilities.py:410`
 - `tests/test_local_mcp_capabilities.py:436`
@@ -439,7 +438,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_product_turn_contract_route.py:21`
 - `tests/test_product_turn_contract_route.py:33`
 
-## `_resolve_search_root` — function, line 1281
+## `_resolve_search_root` — function, line 1266
 - **called from:**
 - `src/agent_tools/filesystem_tools.py:799`
 - `src/agent_tools/filesystem_tools.py:865`
@@ -450,49 +449,49 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_agent_state_dir_confinement.py:536`
 - `tests/test_agent_state_dir_confinement.py:585`
 - `tests/test_resource_identity.py:444`
-- `tests/test_workspace_confine.py:95`
+- `tests/test_workspace_confine.py:97`
 
-## `_owner_is_admin` — function, line 1338
+## `_owner_is_admin` — function, line 1323
 - **called from:**
-- `src/tool_execution.py:2150`
-- `src/tool_execution.py:2179`
+- `src/tool_execution.py:2135`
+- `src/tool_execution.py:2164`
 
-## `_parse_qualified_mcp_args` — function, line 1360
+## `_parse_qualified_mcp_args` — function, line 1345
 - **called from:**
-- `src/tool_execution.py:2547`
+- `src/tool_execution.py:2532`
 
-## `_parse_generate_image` — function, line 1378
-- **called from:**
-_no local callers found (framework-called, dynamic, or dead — check before deleting)_
-
-## `_parse_manage_memory` — function, line 1387
+## `_parse_generate_image` — function, line 1363
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_parse_write_file` — function, line 1408
+## `_parse_manage_memory` — function, line 1372
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_build_mcp_args` — function, line 1451
+## `_parse_write_file` — function, line 1393
 - **called from:**
-- `src/tool_execution.py:1496`
+_no local callers found (framework-called, dynamic, or dead — check before deleting)_
+
+## `_build_mcp_args` — function, line 1436
+- **called from:**
+- `src/tool_execution.py:1481`
 - `tests/test_generate_image_native_schema.py:40`
 - `tests/test_image_creation_routing.py:187`
 - `tests/test_review_regressions.py:1156`
 - `tests/test_review_regressions.py:1159`
 - `tests/test_review_regressions.py:1162`
 
-## `_normalize_mcp_text_error` — function, line 1468
+## `_normalize_mcp_text_error` — function, line 1453
 - **called from:**
 - `src/task_scheduler.py:2439`
-- `src/tool_execution.py:1506`
-- `src/tool_execution.py:2562`
+- `src/tool_execution.py:1491`
+- `src/tool_execution.py:2547`
 - `tests/test_mcp_text_error_normalization.py:5`
 - `tests/test_mcp_text_error_normalization.py:16`
 
-## `_call_mcp_tool` — function (async), line 1478
+## `_call_mcp_tool` — function (async), line 1463
 - **called from:**
-- `src/tool_execution.py:2315`
+- `src/tool_execution.py:2300`
 - `tests/test_generated_image_ownership.py:328`
 - `tests/test_generated_image_ownership.py:342`
 - `tests/test_generated_image_ownership.py:364`
@@ -502,78 +501,78 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_generated_image_ownership.py:451`
 - `tests/test_promote_image_fields.py:74`
 
-## `_promote_image_fields` — function, line 1525
+## `_promote_image_fields` — function, line 1510
 - **called from:**
-- `src/tool_execution.py:1520`
-- `src/tool_execution.py:2564`
+- `src/tool_execution.py:1505`
+- `src/tool_execution.py:2549`
 - `tests/test_promote_image_fields.py:30`
 - `tests/test_promote_image_fields.py:43`
 - `tests/test_promote_image_fields.py:51`
 - `tests/test_promote_image_fields.py:59`
 
-## `_split_bg_marker` — function, line 1551
+## `_split_bg_marker` — function, line 1536
 - **called from:**
 - `src/bg_jobs.py:97`
 - `src/tool_execution.py:397`
-- `src/tool_execution.py:2249`
+- `src/tool_execution.py:2234`
 
-## `_agent_subprocess_env` — function, line 1583
+## `_agent_subprocess_env` — function, line 1568
 - **called from:**
 - `src/agent_runtime/process_resources.py:58`
 - `src/agent_tools/subprocess_tools.py:512`
-- `src/tool_execution.py:1603`
-- `src/tool_execution.py:1630`
-- `src/tool_execution.py:2255`
+- `src/tool_execution.py:1588`
+- `src/tool_execution.py:1615`
+- `src/tool_execution.py:2240`
 - `tests/test_wave3_subprocess_environment.py:11`
 
-## `_legacy_private_browser_enabled` — function, line 1595
+## `_legacy_private_browser_enabled` — function, line 1580
 - **called from:**
-- `src/tool_execution.py:1804`
+- `src/tool_execution.py:1789`
 - `tests/test_legacy_browser_authority.py:14`
 
-## `_legacy_private_browser` — function (async), line 1599
+## `_legacy_private_browser` — function (async), line 1584
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_direct_fallback` — function (async), line 1620
+## `_direct_fallback` — function (async), line 1605
 - **called from:**
-- `src/tool_execution.py:1487`
-- `src/tool_execution.py:1492`
-- `src/tool_execution.py:1510`
-- `src/tool_execution.py:2299`
-- `src/tool_execution.py:2309`
+- `src/tool_execution.py:1472`
+- `src/tool_execution.py:1477`
+- `src/tool_execution.py:1495`
+- `src/tool_execution.py:2284`
+- `src/tool_execution.py:2294`
+- `src/tool_execution.py:2305`
 - `src/tool_execution.py:2320`
-- `src/tool_execution.py:2335`
-- `src/tool_execution.py:2340`
-- `src/tool_execution.py:2411`
-- `src/tool_execution.py:2470`
-- `src/tool_execution.py:2573`
+- `src/tool_execution.py:2325`
+- `src/tool_execution.py:2396`
+- `src/tool_execution.py:2455`
+- `src/tool_execution.py:2558`
 - `tests/test_code_nav_tools.py:14`
 
-## `_document_tool_dispatch` — function (async), line 1659
+## `_document_tool_dispatch` — function (async), line 1644
 - **called from:**
-- `src/tool_execution.py:2345`
-- `src/tool_execution.py:2369`
+- `src/tool_execution.py:2330`
+- `src/tool_execution.py:2354`
+- `src/tool_execution.py:2363`
+- `src/tool_execution.py:2370`
 - `src/tool_execution.py:2378`
-- `src/tool_execution.py:2385`
-- `src/tool_execution.py:2393`
 
-## `execute_tool_block` — function (async), line 1707
+## `execute_tool_block` — function (async), line 1692
 - decorator: `record_action`
 - **called from:**
-- `src/agent_loop.py:594`
-- `src/agent_loop.py:22171`
-- `src/agent_loop.py:22280`
-- `src/agent_loop.py:22597`
-- `src/agent_loop.py:26000`
-- `src/agent_loop.py:27237`
-- `src/agent_loop.py:27437`
-- `src/agent_loop.py:27559`
-- `src/agent_loop.py:27871`
-- `src/agent_loop.py:27942`
-- `src/agent_loop.py:34652`
-- `src/agent_loop.py:35963`
-- `src/agent_loop.py:38358`
+- `src/agent_loop.py:598`
+- `src/agent_loop.py:22143`
+- `src/agent_loop.py:22252`
+- `src/agent_loop.py:22569`
+- `src/agent_loop.py:25987`
+- `src/agent_loop.py:27230`
+- `src/agent_loop.py:27430`
+- `src/agent_loop.py:27552`
+- `src/agent_loop.py:27864`
+- `src/agent_loop.py:27935`
+- `src/agent_loop.py:34300`
+- `src/agent_loop.py:35637`
+- `src/agent_loop.py:38033`
 - `src/clean_agent_preview.py:7170`
 - `src/clean_agent_preview.py:7875`
 - `tests/test_api_token_tool_authority.py:33`
@@ -609,7 +608,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_cookbook_readonly_tools_admin_gate.py:126`
 - `tests/test_edit_file.py:60`
 - `tests/test_effect_resource_bindings.py:41`
-- `tests/test_effect_resource_bindings.py:460`
+- `tests/test_effect_resource_bindings.py:468`
 - `tests/test_exact_approval_ungranted_process.py:39`
 - `tests/test_execution_bridge.py:68`
 - `tests/test_execution_bridge.py:93`
@@ -623,24 +622,24 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_external_context_tool_gate.py:880`
 - … +83 more (grep the name in repo)
 
-## `_execute_tool_block_impl` — function (async), line 2032
+## `_execute_tool_block_impl` — function (async), line 2017
 - **called from:**
-- `src/tool_execution.py:1999`
+- `src/tool_execution.py:1984`
 - `tests/test_generated_image_ownership.py:412`
 - `tests/test_generated_image_ownership.py:420`
 
-## `_compact_binary_like_output` — function, line 2626
+## `_compact_binary_like_output` — function, line 2611
 - **called from:**
+- `src/tool_execution.py:2648`
+- `src/tool_execution.py:2652`
+- `src/tool_execution.py:2657`
 - `src/tool_execution.py:2663`
-- `src/tool_execution.py:2667`
-- `src/tool_execution.py:2672`
-- `src/tool_execution.py:2678`
 
-## `format_tool_result` — function, line 2646
+## `format_tool_result` — function, line 2631
 - **called from:**
-- `src/agent_loop.py:26415`
-- `src/agent_loop.py:36473`
-- `src/agent_loop.py:38404`
+- `src/agent_loop.py:26402`
+- `src/agent_loop.py:36147`
+- `src/agent_loop.py:38079`
 - `tests/test_agent_loop_tool_output_truncation.py:50`
 - `tests/test_agent_loop_tool_output_truncation.py:60`
 - `tests/test_document_read_pagination.py:48`

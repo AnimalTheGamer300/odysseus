@@ -5,18 +5,18 @@
 ## `ChatRequest` — class, line 7
 - **called from:**
 - `tests/test_api_token_tool_authority.py:580`
-- `tests/test_foreground_model_routing.py:1242`
-- `tests/test_foreground_model_routing.py:1282`
-- `tests/test_foreground_model_routing.py:1318`
-- `tests/test_foreground_model_routing.py:1396`
-- `tests/test_foreground_model_routing.py:1431`
-- `tests/test_foreground_model_routing.py:1466`
-- `tests/test_foreground_model_routing.py:1501`
-- `tests/test_foreground_model_routing.py:1565`
-- `tests/test_foreground_model_routing.py:1637`
-- `tests/test_foreground_model_routing.py:1676`
-- `tests/test_foreground_model_routing.py:1708`
-- `tests/test_foreground_model_routing.py:1871`
+- `tests/test_foreground_model_routing.py:1243`
+- `tests/test_foreground_model_routing.py:1283`
+- `tests/test_foreground_model_routing.py:1319`
+- `tests/test_foreground_model_routing.py:1397`
+- `tests/test_foreground_model_routing.py:1432`
+- `tests/test_foreground_model_routing.py:1467`
+- `tests/test_foreground_model_routing.py:1502`
+- `tests/test_foreground_model_routing.py:1566`
+- `tests/test_foreground_model_routing.py:1638`
+- `tests/test_foreground_model_routing.py:1677`
+- `tests/test_foreground_model_routing.py:1709`
+- `tests/test_foreground_model_routing.py:1872`
 - `tests/test_history_display_model_hydration.py:527`
 
 ## `ChatRequest.validate_reasoning_effort` — method, line 20

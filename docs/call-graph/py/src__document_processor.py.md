@@ -83,7 +83,7 @@
 
 ## `analyze_image_with_vl_result` — function, line 445
 - **called from:**
-- `src/chat_handler.py:283`
+- `src/chat_handler.py:286`
 - `src/document_processor.py:541`
 - `tests/test_vision_owner_scope.py:73`
 
@@ -143,7 +143,7 @@
 
 ## `build_user_content` — function, line 781
 - **called from:**
-- `src/chat_handler.py:309`
+- `src/chat_handler.py:312`
 - `tests/test_build_user_content_pdf_marker.py:43`
 - `tests/test_build_user_content_pdf_marker.py:83`
 - `tests/test_document_processor_attachment_budget.py:45`

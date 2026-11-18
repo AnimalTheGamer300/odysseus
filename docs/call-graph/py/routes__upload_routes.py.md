@@ -28,7 +28,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setup_upload_routes` — function, line 152
 - **called from:**
-- `app.py:748`
+- `app.py:768`
 - `tests/test_upload_confinement_compatibility.py:49`
 - `tests/test_upload_handler_cleanup.py:99`
 - `tests/test_upload_head_contract.py:79`

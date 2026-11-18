@@ -12,10 +12,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -23,7 +23,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -72,8 +72,8 @@
 
 ## `is_active` — function, line 100
 - **called from:**
-- `app.py:1225`
-- `routes/chat_routes.py:5607`
+- `app.py:1245`
+- `routes/chat_routes.py:5652`
 - `routes/session_routes.py:242`
 - `src/agent_jobs.py:295`
 - `src/bg_monitor.py:161`
@@ -103,13 +103,13 @@
 
 ## `get_active_run` — function, line 116
 - **called from:**
-- `routes/chat_routes.py:5562`
+- `routes/chat_routes.py:5607`
 
 ## `_drain` — function (async), line 122
 - **called from:**
 - `src/agent_runs.py:213`
-- `src/containment.py:1109`
-- `src/containment.py:1140`
+- `src/containment.py:1137`
+- `src/containment.py:1168`
 - `src/llm_core.py:380`
 - `src/llm_core.py:383`
 - `tests/test_kv_cache_invalidation_2927.py:407`
@@ -127,7 +127,7 @@
 
 ## `start` — function, line 192
 - **called from:**
-- `app.py:1410`
+- `app.py:1430`
 - `launcher.py:73`
 - `launcher.py:145`
 - `launcher.py:147`
@@ -139,9 +139,9 @@
 - `routes/chat_helpers.py:1777`
 - `routes/chat_helpers.py:1778`
 - `routes/chat_helpers.py:1779`
-- `routes/chat_routes.py:5544`
+- `routes/chat_routes.py:5589`
 - `routes/cookbook_routes.py:3584`
-- `routes/email/email_helpers.py:399`
+- `routes/email/email_helpers.py:411`
 - `routes/email/email_routes.py:1130`
 - `routes/email/email_routes.py:1596`
 - `routes/email/email_routes.py:1898`
@@ -156,19 +156,19 @@
 - `src/agent_evidence.py:225`
 - `src/agent_evidence.py:245`
 - `src/agent_evidence.py:308`
-- `src/agent_loop.py:1143`
-- `src/agent_loop.py:2639`
-- `src/agent_loop.py:2644`
-- `src/agent_loop.py:2652`
-- `src/agent_loop.py:2653`
-- `src/agent_loop.py:3180`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9169`
-- `src/agent_loop.py:12041`
-- `src/agent_loop.py:12044`
-- `src/agent_loop.py:14160`
-- `src/agent_loop.py:14164`
+- `src/agent_loop.py:1147`
+- `src/agent_loop.py:2664`
+- `src/agent_loop.py:2669`
+- `src/agent_loop.py:2677`
+- `src/agent_loop.py:2678`
+- `src/agent_loop.py:3205`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9180`
+- `src/agent_loop.py:12052`
+- `src/agent_loop.py:12055`
+- `src/agent_loop.py:14171`
+- `src/agent_loop.py:14175`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`
@@ -191,8 +191,8 @@
 
 ## `subscribe` — function (async), line 217
 - **called from:**
-- `routes/chat_routes.py:5546`
-- `routes/chat_routes.py:5566`
+- `routes/chat_routes.py:5591`
+- `routes/chat_routes.py:5611`
 - `tests/test_agent_runs_terminal_order.py:19`
 - `tests/test_agent_runs_terminal_order.py:49`
 - `tests/test_compare_stop_disconnect_poll.py:88`
@@ -210,9 +210,9 @@
 
 ## `stop` — function, line 287
 - **called from:**
-- `app.py:1477`
+- `app.py:1497`
 - `launcher.py:96`
-- `routes/chat_routes.py:5583`
+- `routes/chat_routes.py:5628`
 - `tests/smoke/stub_provider.py:172`
 - `tests/test_client_tool_routing.py:88`
 - `tests/test_compare_stop_disconnect_poll.py:147`
@@ -258,8 +258,8 @@
 
 ## `cancel` — function, line 303
 - **called from:**
-- `app.py:1459`
-- `app.py:1470`
+- `app.py:1479`
+- `app.py:1490`
 - `routes/editor_agent_routes.py:1414`
 - `routes/email/email_routes.py:6869`
 - `routes/history/history_routes.py:613`
@@ -269,8 +269,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26037`
-- `src/agent_loop.py:34383`
+- `src/agent_loop.py:26024`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -281,8 +281,8 @@
 - `src/ai_interaction.py:2094`
 - `src/clean_agent_preview.py:5609`
 - `src/clean_agent_preview.py:5617`
-- `src/containment.py:1172`
-- `src/containment.py:1182`
+- `src/containment.py:1200`
+- `src/containment.py:1210`
 - `src/llm_core.py:141`
 - `src/mcp_manager.py:440`
 - `src/mcp_oauth.py:63`
@@ -306,10 +306,10 @@
 - `tests/test_compare_stop_disconnect_poll.py:434`
 - `tests/test_completion_boundary.py:319`
 - `tests/test_completion_boundary.py:324`
-- `tests/test_containment_enforcement.py:382`
-- `tests/test_containment_enforcement.py:384`
-- `tests/test_containment_enforcement.py:408`
-- `tests/test_containment_enforcement.py:410`
+- `tests/test_containment_enforcement.py:388`
+- `tests/test_containment_enforcement.py:390`
+- `tests/test_containment_enforcement.py:414`
+- `tests/test_containment_enforcement.py:416`
 - `tests/test_cookbook_cache_scan_isolation.py:102`
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`
@@ -322,7 +322,7 @@
 
 ## `request_finish` — function, line 320
 - **called from:**
-- `routes/chat_routes.py:5591`
+- `routes/chat_routes.py:5636`
 - `tests/test_agent_runs_terminal_order.py:44`
 - `tests/test_agent_runs_terminal_order.py:46`
 - `tests/test_nested_invocation_ownership.py:78`

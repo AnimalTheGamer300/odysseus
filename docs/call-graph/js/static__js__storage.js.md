@@ -76,52 +76,52 @@
 
 ## `get` — function, line 60
 - **called from:**
-- `app.py:400`
-- `app.py:424`
-- `app.py:430`
-- `app.py:457`
-- `app.py:469`
-- `app.py:511`
-- `app.py:620`
-- `app.py:553`
-- `app.py:673`
-- `app.py:976`
-- `app.py:988`
-- `app.py:992`
-- `app.py:1000`
-- `app.py:1004`
+- `app.py:420`
+- `app.py:444`
+- `app.py:450`
+- `app.py:477`
+- `app.py:489`
+- `app.py:531`
+- `app.py:640`
+- `app.py:573`
+- `app.py:693`
+- `app.py:996`
 - `app.py:1008`
 - `app.py:1012`
-- `app.py:1016`
 - `app.py:1020`
 - `app.py:1024`
-- `app.py:1029`
-- `app.py:1035`
-- `app.py:1045`
-- `app.py:1054`
-- `app.py:1066`
-- `app.py:1067`
-- `app.py:1068`
-- `app.py:1068`
-- `app.py:1070`
-- `app.py:1070`
+- `app.py:1028`
+- `app.py:1032`
+- `app.py:1036`
+- `app.py:1040`
+- `app.py:1044`
+- `app.py:1049`
+- `app.py:1055`
+- `app.py:1065`
 - `app.py:1074`
-- `app.py:1095`
 - `app.py:1086`
-- `app.py:1097`
-- `app.py:1270`
-- `app.py:1273`
-- `app.py:1273`
-- `app.py:1274`
-- `app.py:1275`
-- `app.py:1280`
-- `app.py:1280`
-- `app.py:1301`
-- `app.py:1335`
-- `app.py:1349`
-- `app.py:1390`
-- `app.py:1393`
-- `app.py:1408`
+- `app.py:1087`
+- `app.py:1088`
+- `app.py:1088`
+- `app.py:1090`
+- `app.py:1090`
+- `app.py:1094`
+- `app.py:1115`
+- `app.py:1106`
+- `app.py:1117`
+- `app.py:1290`
+- `app.py:1293`
+- `app.py:1293`
+- `app.py:1294`
+- `app.py:1295`
+- `app.py:1300`
+- `app.py:1300`
+- `app.py:1321`
+- `app.py:1355`
+- `app.py:1369`
+- `app.py:1410`
+- `app.py:1413`
+- `app.py:1428`
 - `companion/pairing.py:116`
 - `companion/pairing.py:126`
 - `companion/pairing.py:173`
@@ -136,12 +136,12 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16892 more (grep the name in repo)
+- … +16950 more (grep the name in repo)
 
 ## `set` — function, line 72
 - **called from:**
-- `app.py:1330`
-- `app.py:1399`
+- `app.py:1350`
+- `app.py:1419`
 - `companion/routes.py:149`
 - `companion/routes.py:149`
 - `companion/routes.py:151`
@@ -180,15 +180,15 @@
 - `routes/chat_routes.py:3906`
 - `routes/chat_routes.py:3925`
 - `routes/chat_routes.py:3926`
-- `routes/chat_routes.py:5005`
-- `routes/chat_routes.py:5007`
-- `routes/chat_routes.py:5009`
-- `routes/chat_routes.py:5019`
-- `routes/chat_routes.py:5022`
-- `routes/chat_routes.py:5026`
-- `routes/chat_routes.py:5037`
-- `routes/chat_routes.py:5039`
-- `routes/chat_routes.py:5081`
+- `routes/chat_routes.py:5031`
+- `routes/chat_routes.py:5033`
+- `routes/chat_routes.py:5035`
+- `routes/chat_routes.py:5045`
+- `routes/chat_routes.py:5048`
+- `routes/chat_routes.py:5052`
+- `routes/chat_routes.py:5063`
+- `routes/chat_routes.py:5065`
+- `routes/chat_routes.py:5107`
 - `routes/chatgpt_subscription_routes.py:82`
 - `routes/codex_routes.py:89`
 - `routes/codex_routes.py:103`
@@ -200,7 +200,7 @@
 - `routes/cookbook_routes.py:2877`
 - `routes/cookbook_routes.py:3326`
 - `routes/cookbook_routes.py:3872`
-- … +2024 more (grep the name in repo)
+- … +2022 more (grep the name in repo)
 
 ## `remove` — function, line 83
 - **called from:**
@@ -236,6 +236,9 @@
 - `src/clean_agent_preview.py:3998`
 - `src/memory_provider.py:251`
 - `src/personal_docs.py:322`
+- `src/preset_manager.py:454`
+- `src/preset_manager.py:521`
+- `src/preset_manager.py:601`
 - `src/readiness.py:50`
 - `src/tools/image.py:188`
 - `src/upload_handler.py:719`
@@ -261,10 +264,7 @@
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- `static/app.js:568`
-- `static/app.js:603`
-- `static/app.js:615`
-- … +1518 more (grep the name in repo)
+- … +1521 more (grep the name in repo)
 
 ## `loadToggleState` — function, line 93
 - **called from:**

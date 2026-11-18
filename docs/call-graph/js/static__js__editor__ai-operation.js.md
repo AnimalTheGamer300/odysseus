@@ -13,8 +13,8 @@
 
 ## `cancel` — arrow, line 8
 - **called from:**
-- `app.py:1459`
-- `app.py:1470`
+- `app.py:1479`
+- `app.py:1490`
 - `routes/editor_agent_routes.py:1414`
 - `routes/email/email_routes.py:6869`
 - `routes/history/history_routes.py:613`
@@ -24,8 +24,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26037`
-- `src/agent_loop.py:34383`
+- `src/agent_loop.py:26024`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -36,8 +36,8 @@
 - `src/ai_interaction.py:2094`
 - `src/clean_agent_preview.py:5609`
 - `src/clean_agent_preview.py:5617`
-- `src/containment.py:1172`
-- `src/containment.py:1182`
+- `src/containment.py:1200`
+- `src/containment.py:1210`
 - `src/llm_core.py:141`
 - `src/mcp_manager.py:440`
 - `src/mcp_oauth.py:63`
@@ -61,10 +61,10 @@
 - `tests/test_compare_stop_disconnect_poll.py:434`
 - `tests/test_completion_boundary.py:319`
 - `tests/test_completion_boundary.py:324`
-- `tests/test_containment_enforcement.py:382`
-- `tests/test_containment_enforcement.py:384`
-- `tests/test_containment_enforcement.py:408`
-- `tests/test_containment_enforcement.py:410`
+- `tests/test_containment_enforcement.py:388`
+- `tests/test_containment_enforcement.py:390`
+- `tests/test_containment_enforcement.py:414`
+- `tests/test_containment_enforcement.py:416`
 - `tests/test_cookbook_cache_scan_isolation.py:102`
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`
@@ -77,17 +77,17 @@
 
 ## `finish` — method?, line 19
 - **called from:**
-- `src/agent_loop.py:33038`
-- `src/agent_loop.py:33051`
-- `src/agent_loop.py:33059`
-- `src/agent_loop.py:34919`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
-- `src/containment.py:1512`
-- `src/containment.py:1518`
-- `src/containment.py:1527`
-- `src/containment.py:1542`
-- `src/containment.py:1545`
+- `src/containment.py:1540`
+- `src/containment.py:1546`
+- `src/containment.py:1555`
+- `src/containment.py:1570`
+- `src/containment.py:1573`
 - `src/pdf_forms.py:338`
 - `tests/test_effect_verification_adapters.py:55`
 - `tests/test_effect_verification_adapters.py:121`
@@ -158,12 +158,12 @@
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
 - `static/js/chat.js:7595`
-- `static/js/chat.js:9141`
-- `static/js/chat.js:9149`
-- `static/js/chat.js:9155`
-- `static/js/chat.js:9158`
-- `static/js/chat.js:9161`
+- `static/js/chat.js:9164`
+- `static/js/chat.js:9172`
+- `static/js/chat.js:9178`
+- `static/js/chat.js:9181`
 - `static/js/chat.js:9184`
+- `static/js/chat.js:9207`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`

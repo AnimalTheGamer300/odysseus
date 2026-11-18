@@ -10,10 +10,10 @@
 
 ## `has_prefixed_token_match` — function, line 42
 - **called from:**
-- `src/agent_loop.py:7512`
-- `src/agent_loop.py:7521`
-- `src/turn_contract.py:67`
-- `src/turn_contract.py:76`
+- `src/agent_loop.py:7523`
+- `src/agent_loop.py:7532`
+- `src/turn_contract.py:112`
+- `src/turn_contract.py:121`
 
 ## `contains_search_engine_navigation` — function, line 71
 - **called from:**
@@ -23,45 +23,45 @@
 
 ## `contains_detailed_sequence_request` — function, line 103
 - **called from:**
-- `src/agent_loop.py:31159`
+- `src/agent_loop.py:31151`
 - `src/clean_agent_preview.py:7276`
 - `tests/test_redos_core_parsers.py:311`
 - `tests/test_redos_core_parsers.py:312`
 
 ## `iter_angle_contents` — function, line 130
 - **called from:**
-- `src/agent_loop.py:12099`
-- `src/agent_loop.py:12421`
-- `src/agent_loop.py:12477`
-- `src/agent_loop.py:12578`
+- `src/agent_loop.py:12110`
+- `src/agent_loop.py:12432`
+- `src/agent_loop.py:12488`
+- `src/agent_loop.py:12589`
 - `tests/test_redos_core_parsers.py:400`
 
 ## `iter_markdown_links` — function, line 144
 - **called from:**
-- `src/agent_loop.py:3009`
-- `src/agent_loop.py:3186`
-- `src/agent_loop.py:4726`
-- `src/agent_loop.py:6536`
-- `src/agent_loop.py:12824`
+- `src/agent_loop.py:3034`
+- `src/agent_loop.py:3211`
+- `src/agent_loop.py:4731`
+- `src/agent_loop.py:6541`
+- `src/agent_loop.py:12835`
 - `src/text_scanning.py:177`
 - `tests/test_redos_core_parsers.py:389`
 
 ## `replace_markdown_links_with_labels` — function, line 175
 - **called from:**
-- `src/agent_loop.py:13363`
+- `src/agent_loop.py:13374`
 - `tests/test_redos_core_parsers.py:396`
 
 ## `first_tag_content` — function, line 189
 - **called from:**
-- `src/agent_loop.py:30757`
+- `src/agent_loop.py:30733`
 - `tests/test_redos_core_parsers.py:467`
 
 ## `space_delimited_fields` — function, line 213
 - **called from:**
-- `src/agent_loop.py:2674`
-- `src/agent_loop.py:2821`
+- `src/agent_loop.py:2699`
+- `src/agent_loop.py:2846`
 
 ## `terminal_dot_field` — function, line 256
 - **called from:**
-- `src/agent_loop.py:2621`
-- `src/agent_loop.py:2819`
+- `src/agent_loop.py:2646`
+- `src/agent_loop.py:2844`

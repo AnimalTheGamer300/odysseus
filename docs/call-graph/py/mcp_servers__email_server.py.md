@@ -52,10 +52,10 @@
 - `mcp_servers/email_server.py:3384`
 - `mcp_servers/email_server.py:3562`
 - `routes/document/document_routes.py:1993`
-- `routes/email/email_helpers.py:1576`
-- `routes/email/email_helpers.py:1582`
-- `routes/email/email_helpers.py:1858`
-- `routes/email/email_helpers.py:2035`
+- `routes/email/email_helpers.py:1586`
+- `routes/email/email_helpers.py:1592`
+- `routes/email/email_helpers.py:1868`
+- `routes/email/email_helpers.py:2045`
 - `routes/email/email_pollers.py:682`
 - `routes/email/email_pollers.py:690`
 - `routes/email/email_pollers.py:820`
@@ -199,8 +199,8 @@
 ## `_account_visible_to_owner` — function, line 128
 - **called from:**
 - `mcp_servers/email_server.py:146`
-- `routes/email/email_helpers.py:603`
-- `routes/email/email_helpers.py:1192`
+- `routes/email/email_helpers.py:615`
+- `routes/email/email_helpers.py:1204`
 - `routes/email/email_routes.py:265`
 - `routes/email/email_routes.py:285`
 
@@ -306,10 +306,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `mcp_servers/email_server.py:3360`
 - `mcp_servers/email_server.py:3373`
 - `mcp_servers/email_server.py:3561`
-- `routes/email/email_helpers.py:1446`
-- `routes/email/email_helpers.py:1575`
-- `routes/email/email_helpers.py:1853`
-- `routes/email/email_helpers.py:2032`
+- `routes/email/email_helpers.py:1456`
+- `routes/email/email_helpers.py:1585`
+- `routes/email/email_helpers.py:1863`
+- `routes/email/email_helpers.py:2042`
 - `routes/email/email_pollers.py:671`
 - `routes/email/email_pollers.py:704`
 - `routes/email/email_routes.py:1788`
@@ -380,13 +380,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `mcp_servers/email_server.py:3162`
 - `routes/document/document_routes.py:1998`
 - `routes/document/document_routes.py:2002`
-- `routes/email/email_helpers.py:1624`
-- `routes/email/email_helpers.py:1684`
-- `routes/email/email_helpers.py:1748`
-- `routes/email/email_helpers.py:1900`
-- `routes/email/email_helpers.py:2019`
-- `routes/email/email_helpers.py:2055`
-- `routes/email/email_helpers.py:2056`
+- `routes/email/email_helpers.py:1634`
+- `routes/email/email_helpers.py:1694`
+- `routes/email/email_helpers.py:1758`
+- `routes/email/email_helpers.py:1910`
+- `routes/email/email_helpers.py:2029`
+- `routes/email/email_helpers.py:2065`
+- `routes/email/email_helpers.py:2066`
 - `routes/email/email_pollers.py:95`
 - `routes/email/email_pollers.py:840`
 - `routes/email/email_pollers.py:841`
@@ -495,8 +495,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_extract_text` — function, line 923
 - **called from:**
 - `mcp_servers/email_server.py:2443`
-- `routes/email/email_helpers.py:1902`
-- `routes/email/email_helpers.py:2058`
+- `routes/email/email_helpers.py:1912`
+- `routes/email/email_helpers.py:2068`
 - `routes/email/email_pollers.py:898`
 - `routes/email/email_routes.py:3818`
 - `routes/email/email_routes.py:4936`
@@ -861,7 +861,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_list_attachments_from_msg` — function, line 2346
 - **called from:**
 - `mcp_servers/email_server.py:2444`
-- `routes/email/email_helpers.py:1728`
+- `routes/email/email_helpers.py:1738`
 - `routes/email/email_routes.py:2868`
 - `routes/email/email_routes.py:3823`
 - `routes/email/email_routes.py:4114`
@@ -1080,9 +1080,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_manager.py:639`
 - `src/task_scheduler.py:1628`
 - `src/task_scheduler.py:2436`
-- `src/tool_execution.py:1501`
-- `src/tool_execution.py:2539`
-- `src/tool_execution.py:2562`
+- `src/tool_execution.py:1486`
+- `src/tool_execution.py:2524`
+- `src/tool_execution.py:2547`
 - `tests/test_browser_lifecycle.py:332`
 - `tests/test_email_search_folder_contract.py:24`
 - `tests/test_generated_image_ownership.py:480`
@@ -1116,8 +1116,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `run` — function (async), line 4702
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -1176,4 +1176,4 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)

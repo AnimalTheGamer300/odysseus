@@ -12,9 +12,9 @@
 
 ## `ensure_tools_doc` — function, line 125
 - **called from:**
-- `src/agent_loop.py:23063`
+- `src/agent_loop.py:23035`
 - `src/app_initializer.py:84`
 
 ## `tools_doc_pointer` — function, line 159
 - **called from:**
-- `src/agent_loop.py:8526`
+- `src/agent_loop.py:8537`

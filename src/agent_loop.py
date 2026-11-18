@@ -17377,17 +17377,6 @@ def build_active_plan_note(approved_plan: str) -> str:
     )
 
 
-def _detect_runaway_call(call_freq, threshold=15):
-    """Tool name of a call signature repeated >= ``threshold`` times — a real
-    runaway loop. Counts IDENTICAL repeated calls (same tool AND args), so a
-    legitimate batch of distinct calls to one tool (e.g. creating 18 calendar
-    events at once) is NOT flagged. Returns ``None`` when nothing is runaway.
-
-    ``call_freq`` is a Counter keyed by ``"{tool_type}:{content[:120]}"``.
-    """
-    sig = next((s for s, n in call_freq.items() if n >= threshold), None)
-    return sig.split(":", 1)[0] if sig else None
-
 def _tool_approval_gate_bypassed(
     exact_approval: Optional[ExactToolApproval] = None,
 ) -> bool:
@@ -19926,26 +19915,6 @@ def _status_only_shell_command(content: str) -> bool:
     return bool(command.fullmatch(text))
 
 
-def _blocked_status_tool_round(tool_blocks: list[Any], text: str) -> bool:
-    """Return true for a blocked claim followed only by status/no-op commands."""
-    statement = _strip_think_blocks(str(text or "")).strip()
-    if not statement or re.search(r"\bnot\s+(?:blocked|stuck|finished)\b", statement, re.I):
-        return False
-    blocked_claim = re.search(
-        r"\b(?:blocked|cannot|can't|unable|not available|not possible|cannot proceed|"
-        r"no source|no way|not buildable|impossible)\b",
-        statement,
-        re.I,
-    )
-    if not blocked_claim or not tool_blocks:
-        return False
-    return all(
-        block.tool_type in {"bash", "host_shell"}
-        and _status_only_shell_command(block.content)
-        for block in tool_blocks
-    )
-
-
 def _false_unavailable_tool_claim(text: str, selected_tools: Optional[Set[str]]) -> str:
     """Return the selected tool a model falsely claimed was unavailable."""
     if not text or not selected_tools:
@@ -20046,25 +20015,6 @@ def _read_only_shell_command(content: str) -> bool:
         re.IGNORECASE,
     )
     return all(allowed.match(segment.strip()) for segment in segments)
-
-
-def _read_only_inspection_tool_round(tool_blocks: list[Any]) -> bool:
-    """Return true when a tool batch only gathers facts and cannot mutate."""
-    if not tool_blocks:
-        return False
-    read_only_tools = {
-        "read_file", "grep", "glob", "ls", "list_files", "search_files",
-        "file_search", "find", "host_shell",
-    }
-    for block in tool_blocks:
-        tool_type = str(getattr(block, "tool_type", "") or "").strip().lower()
-        content = getattr(block, "content", "")
-        if tool_type in {"bash", "host_shell"}:
-            if not _read_only_shell_command(content):
-                return False
-        elif tool_type not in read_only_tools:
-            return False
-    return True
 
 
 def _workspace_mutation_tool_block(block: Any) -> bool:
@@ -25583,17 +25533,10 @@ async def stream_agent_loop(
     _last_route_request_messages = _initial_route_request_messages
     _last_route_context_length = _initial_route_context_length
 
-    # Loop-breaker state. Small models (e.g. deepseek-v4-flash) can get
-    # stuck firing the same tool call over and over with no text — burns
-    # all 20 rounds, looks like the chat "died". Track recent call
-    # signatures + consecutive no-text tool rounds to bail early.
-    _recent_call_sigs = collections.deque(maxlen=6)
-    _stuck_rounds = 0
-    _blocked_status_rounds = 0
-    _read_only_inspection_rounds = 0
-    # Frequency of each exact call signature (tool + args), for the runaway
-    # backstop. Counting identical repeats — not distinct same-tool calls —
-    # lets a legit batch (e.g. 18 calendar events at once) through.
+    # Frequency of each exact call signature (tool + args) fired this turn.
+    # The Qwen scan_spam intent guard reads it to tell whether that exact
+    # call already ran. (The loop-breaker stall detector that also consumed
+    # it was removed 2026-11-18 — see ODYSSEUS-CHANGES.md.)
     _call_freq: collections.Counter = collections.Counter()
     _last_tool_result_sig = ""
     _unchanged_tool_result_rounds = 0
@@ -25619,11 +25562,7 @@ async def stream_agent_loop(
     _compact_memory_list_turn = False
     _memory_listing_summary = ""
     _compact_document_list_turn = False
-    _force_answer = False  # set by loop-breaker → next round runs with NO tools
-    # A stalled model gets one tool-free convergence attempt. If it ignores
-    # that instruction, do not re-emit the same stall nudge for every
-    # remaining round; route through the bounded exhaustion synthesizer.
-    _loop_breaker_force_answer_used = False
+    _force_answer = False  # set by convergence guards → next round runs with NO tools
     _calendar_completion_nudge_sent = False
     _host_bridge_failed_turn = False
     # A detached host-shell result is an unfinished action, not a successful
@@ -32131,143 +32070,16 @@ async def stream_agent_loop(
             continue
 
 
-        # Stall detector for repeated no-progress tool loops.
-        # A round is "useless" ONLY when it re-issues a recent tool call AND
-        # writes no answer text — i.e. the model is going in circles.
-        # Genuine exploration (new, distinct calls) is never useless, so
-        # multi-step work (file hunts, multi-host ssh, build→test→fix) rides
-        # all the way to a real answer. We bail only on a streak of useless
-        # rounds, or a single tool fired an absurd number of times (hard
-        # runaway backstop). On bail we don't give up — we force one
-        # tool-free round so the model declares done or declares blocked.
-        _sig = "|".join(sorted(f"{b.tool_type}:{(b.content or '').strip()[:120]}" for b in tool_blocks))
-        _is_repeat = _sig in _recent_call_sigs
-        _recent_call_sigs.append(_sig)
+        # (2026-11-18) The loop-breaker stall detector (loop_breaker_stall:
+        # stuck-round/runaway/blocked-status/read-only streaks -> one forced
+        # tool-free convergence round + an "[Agent guard: ...]" banner) was
+        # removed at Sir's request — it kept force-ending live turns. Deep
+        # no-progress loops now ride to the unchanged-tool-results guard, the
+        # consecutive-failure guards, and the rounds-exhausted backstop.
+        # Exact-call frequency is still tracked for the Qwen scan_spam intent
+        # guard below (it checks whether the exact call already ran).
         for _b in tool_blocks:
             _call_freq[f"{_b.tool_type}:{(_b.content or '').strip()[:120]}"] += 1
-        # "Real" answer text = round text minus <think> blocks. Empty-think
-        # rounds (just "<think>\n\n</think>" + a tool call) must not read as
-        # progress, so strip think before checking.
-        _real_text = _strip_think_blocks(cleaned_round).strip()
-        if _blocked_status_tool_round(tool_blocks, _real_text):
-            _blocked_status_rounds += 1
-        else:
-            _blocked_status_rounds = 0
-        if _read_only_inspection_tool_round(tool_blocks) and not _real_text:
-            _read_only_inspection_rounds += 1
-        else:
-            _read_only_inspection_rounds = 0
-        # Circling = repeating a recent call with nothing written. Any
-        # progress (a NEW distinct call, or actual answer text) resets it.
-        if _is_repeat and not _real_text:
-            _stuck_rounds += 1
-        else:
-            _stuck_rounds = 0
-        # Runaway = the SAME exact call repeated an absurd number of times.
-        # Distinct calls to one tool (a real batch) are legitimate work, so we
-        # count identical call signatures, not raw per-tool-type totals.
-        _runaway = _detect_runaway_call(_call_freq)
-        if (
-            _stuck_rounds >= 4
-            or _runaway
-            or _blocked_status_rounds >= 2
-            or _read_only_inspection_rounds >= 6
-        ):
-            _stall_evidence = EvidenceLedger.from_tool_events(
-                tool_events,
-                _completion_requirements,
-            ).evaluate()
-            _stall_missing_artifacts = tuple(_stall_evidence.missing_artifacts)
-            if _artifact_recovery_enabled and _stall_missing_artifacts:
-                _artifact_completion_nudges += 1
-                if not _artifact_mutation_only_mode:
-                    _artifact_recovery_relevant_tools = (
-                        None if _relevant_tools is None else set(_relevant_tools)
-                    )
-                _artifact_mutation_only_mode = True
-                messages = _artifact_recovery_messages(
-                    messages,
-                    tool_events,
-                    _stall_missing_artifacts,
-                )
-                _stuck_rounds = 0
-                _blocked_status_rounds = 0
-                _read_only_inspection_rounds = 0
-                _unchanged_tool_result_rounds = 0
-                _missing = ", ".join(_stall_missing_artifacts)
-                logger.warning(
-                    "[agent] stalled with required artifacts missing; entering mutation recovery missing=%s",
-                    _missing,
-                )
-                yield (
-                    "data: "
-                    + json.dumps({
-                        "type": "completion_blocked",
-                        "reason": "artifact_mutation_required",
-                        "round": round_num,
-                        "attempt": _artifact_completion_nudges,
-                        "decision": _stall_evidence.to_dict(),
-                    })
-                    + "\n\n"
-                )
-                yield f'data: {json.dumps({"type": "agent_step", "round": round_num + 1})}\n\n'
-                continue
-            reason = (
-                "repeating blocked-task status commands without new progress"
-                if _blocked_status_rounds >= 2
-                else "repeated read-only inspections without a mutation or new answer"
-                if _read_only_inspection_rounds >= 6
-                else f"calling {_runaway} with identical arguments over and over"
-                if _runaway
-                else "repeating the same tool calls without new progress"
-            )
-            logger.warning(f"[agent] loop-breaker tripped on round {round_num} ({reason}); sig={_sig[:80]!r}")
-            yield (
-                "data: "
-                    + json.dumps({
-                    "type": "loop_breaker_triggered",
-                    "reason": "loop_breaker_stall",
-                    "message": (
-                        "The loop-breaker detected repeated tool calls without "
-                        "new progress, so the agent is being forced to stop "
-                        "using tools and give its best final answer."
-                    ),
-                    "round": round_num,
-                    "detail": reason,
-                })
-                + "\n\n"
-            )
-            if _loop_breaker_force_answer_used:
-                _exhausted_rounds = True
-                logger.warning(
-                    "[agent] loop-breaker force-answer attempt did not converge; "
-                    "ending the loop for bounded exhaustion synthesis"
-                )
-                break
-            _loop_breaker_force_answer_used = True
-            # The model has been executing tools, so its results are already
-            # in context. Force ONE tool-free round to converge: write the
-            # answer from what it has, or state plainly what's blocking it.
-            # The force-answer handler above salvages (grace synthesis) or
-            # apologizes honestly if it still writes nothing.
-            _off = [t for t in ("web_search", "bash")
-                    if disabled_tools and t in disabled_tools]
-            _off_note = (f" ({', '.join(_off)} is currently disabled — say so if "
-                         f"you needed it.)" if _off else "")
-            _force_answer = True
-            messages.append({
-                "role": "system",
-                "content": (
-                    "You're repeating tool calls without converging. STOP calling "
-                    "tools and end the turn one of two ways: (a) write your best "
-                    "final answer NOW from the information already gathered, or "
-                    "(b) if you're genuinely blocked, say plainly what's blocking "
-                    "you in a sentence or two." + _off_note
-                ),
-            })
-            full_response += "\n\n"
-            yield f'data: {json.dumps({"type": "agent_step", "round": round_num + 1})}\n\n'
-            continue
 
         # Existing-file edits must make progress before verification. Compact
         # routers often read correctly and then jump straight to pytest,
@@ -32664,11 +32476,6 @@ async def stream_agent_loop(
                             )
                         _artifact_mutation_only_mode = True
                         messages = _artifact_recovery_message_list
-                    # Suppressed calls did not execute and must not advance the
-                    # ordinary stall counters toward a forced prose answer.
-                    _read_only_inspection_rounds = 0
-                    _stuck_rounds = 0
-                    _blocked_status_rounds = 0
                     if not _artifact_action_ready:
                         yield f'data: {json.dumps({"type": "agent_step", "round": round_num + 1})}\n\n'
                         continue

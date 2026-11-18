@@ -11,19 +11,19 @@
 - `src/foreground_model_routing.py:92`
 - `src/foreground_model_routing.py:138`
 - `src/foreground_model_routing.py:140`
-- `tests/test_foreground_model_routing.py:1719`
-- `tests/test_foreground_model_routing.py:1766`
-- `tests/test_foreground_model_routing.py:1887`
-- `tests/test_foreground_model_routing.py:1921`
-- `tests/test_foreground_model_routing.py:2053`
-- `tests/test_foreground_model_routing.py:2075`
-- `tests/test_foreground_model_routing.py:2099`
-- `tests/test_foreground_model_routing.py:2104`
-- `tests/test_foreground_model_routing.py:2156`
-- `tests/test_foreground_model_routing.py:2191`
+- `tests/test_foreground_model_routing.py:1720`
+- `tests/test_foreground_model_routing.py:1767`
+- `tests/test_foreground_model_routing.py:1888`
+- `tests/test_foreground_model_routing.py:1922`
+- `tests/test_foreground_model_routing.py:2054`
+- `tests/test_foreground_model_routing.py:2076`
+- `tests/test_foreground_model_routing.py:2100`
+- `tests/test_foreground_model_routing.py:2105`
+- `tests/test_foreground_model_routing.py:2157`
 - `tests/test_foreground_model_routing.py:2192`
-- `tests/test_foreground_model_routing.py:2217`
-- `tests/test_foreground_model_routing.py:2296`
+- `tests/test_foreground_model_routing.py:2193`
+- `tests/test_foreground_model_routing.py:2218`
+- `tests/test_foreground_model_routing.py:2297`
 
 ## `_load_policy_preferences` — function, line 36
 - **called from:**
@@ -36,23 +36,23 @@
 - `src/foreground_model_routing.py:152`
 - `src/foreground_model_routing.py:164`
 - `src/foreground_model_routing.py:183`
-- `tests/test_foreground_model_routing.py:1921`
-- `tests/test_foreground_model_routing.py:1947`
-- `tests/test_foreground_model_routing.py:1988`
-- `tests/test_foreground_model_routing.py:2023`
-- `tests/test_foreground_model_routing.py:2052`
+- `tests/test_foreground_model_routing.py:1922`
+- `tests/test_foreground_model_routing.py:1948`
+- `tests/test_foreground_model_routing.py:1989`
+- `tests/test_foreground_model_routing.py:2024`
 - `tests/test_foreground_model_routing.py:2053`
-- `tests/test_foreground_model_routing.py:2075`
-- `tests/test_foreground_model_routing.py:2099`
-- `tests/test_foreground_model_routing.py:2104`
-- `tests/test_foreground_model_routing.py:2156`
-- `tests/test_foreground_model_routing.py:2191`
+- `tests/test_foreground_model_routing.py:2054`
+- `tests/test_foreground_model_routing.py:2076`
+- `tests/test_foreground_model_routing.py:2100`
+- `tests/test_foreground_model_routing.py:2105`
+- `tests/test_foreground_model_routing.py:2157`
 - `tests/test_foreground_model_routing.py:2192`
-- `tests/test_foreground_model_routing.py:2216`
+- `tests/test_foreground_model_routing.py:2193`
 - `tests/test_foreground_model_routing.py:2217`
-- `tests/test_foreground_model_routing.py:2239`
-- `tests/test_foreground_model_routing.py:2270`
-- `tests/test_foreground_model_routing.py:2293`
+- `tests/test_foreground_model_routing.py:2218`
+- `tests/test_foreground_model_routing.py:2240`
+- `tests/test_foreground_model_routing.py:2271`
+- `tests/test_foreground_model_routing.py:2294`
 
 ## `resolve_foreground_fallback_candidates` — function, line 149
 - **called from:**
@@ -62,11 +62,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `routes/chat_routes.py:2551`
 - `routes/chat_routes.py:4356`
-- `tests/test_foreground_model_routing.py:1721`
-- `tests/test_foreground_model_routing.py:1882`
+- `tests/test_foreground_model_routing.py:1722`
+- `tests/test_foreground_model_routing.py:1883`
 
 ## `build_foreground_route_descriptors` — function, line 173
 - **called from:**
 - `routes/chat_routes.py:2558`
 - `routes/chat_routes.py:4363`
-- `tests/test_foreground_model_routing.py:1761`
+- `tests/test_foreground_model_routing.py:1762`

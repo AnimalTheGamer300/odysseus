@@ -12,7 +12,7 @@
 - `routes/codex_routes.py:286`
 - `routes/codex_routes.py:295`
 - `src/task_scheduler.py:1546`
-- `src/tool_execution.py:2415`
+- `src/tool_execution.py:2400`
 - `tests/test_failed_call_correction.py:29`
 - `tests/test_manage_notes_owner_gate.py:58`
 - `tests/test_manage_notes_search_contract.py:79`

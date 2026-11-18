@@ -47,7 +47,7 @@
 
 ## `setup_embedding_routes` — function, line 112
 - **called from:**
-- `app.py:820`
+- `app.py:840`
 - `tests/test_embedding_cache_confinement.py:23`
 
 ## `list_models` — function, line 116

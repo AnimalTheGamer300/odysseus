@@ -31,7 +31,7 @@
 - `src/builtin_actions.py:928`
 - `src/builtin_actions.py:937`
 - `src/builtin_actions.py:938`
-- `src/containment.py:928`
+- `src/containment.py:956`
 - `tests/test_cookbook_dependency_completion_regression.py:644`
 - `tests/test_cookbook_helpers.py:808`
 - `tests/test_platform_compat.py:34`
@@ -75,8 +75,8 @@
 ## `is_host_shell_bridge_url_allowed` — function, line 203
 - **called from:**
 - `routes/chat_routes.py:806`
-- `src/agent_loop.py:9496`
-- `src/agent_loop.py:9542`
+- `src/agent_loop.py:9507`
+- `src/agent_loop.py:9553`
 - `src/agent_tools/subprocess_tools.py:79`
 - `src/agent_tools/subprocess_tools.py:689`
 - `src/tool_execution.py:162`
@@ -164,9 +164,9 @@
 - `src/agent_tools/subprocess_tools.py:534`
 - `src/agent_tools/subprocess_tools.py:710`
 - `src/bg_jobs.py:110`
-- `tests/test_containment_enforcement.py:92`
-- `tests/test_containment_enforcement.py:294`
-- `tests/test_containment_enforcement.py:324`
+- `tests/test_containment_enforcement.py:98`
+- `tests/test_containment_enforcement.py:300`
+- `tests/test_containment_enforcement.py:330`
 
 ## `_run_owned_command` — function (async), line 519
 - **called from:**
@@ -185,8 +185,8 @@
 - `tests/test_agent_bash_windows.py:139`
 - `tests/test_agent_bash_windows.py:168`
 - `tests/test_agent_tmux_retirement.py:22`
-- `tests/test_containment_enforcement.py:242`
-- `tests/test_containment_enforcement.py:264`
+- `tests/test_containment_enforcement.py:248`
+- `tests/test_containment_enforcement.py:270`
 - `tests/test_native_execution_containment.py:35`
 - `tests/test_native_execution_containment.py:53`
 - `tests/test_native_execution_containment.py:62`
@@ -361,10 +361,10 @@
 ## `PythonTool` — class, line 909
 - **called from:**
 - `src/agent_tools/__init__.py:42`
-- `tests/test_containment_enforcement.py:106`
-- `tests/test_containment_enforcement.py:201`
-- `tests/test_containment_enforcement.py:283`
-- `tests/test_containment_enforcement.py:355`
+- `tests/test_containment_enforcement.py:112`
+- `tests/test_containment_enforcement.py:207`
+- `tests/test_containment_enforcement.py:289`
+- `tests/test_containment_enforcement.py:361`
 - `tests/test_native_execution_containment.py:132`
 - `tests/test_native_execution_containment.py:144`
 - `tests/test_native_execution_containment.py:152`

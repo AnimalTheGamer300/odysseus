@@ -137,7 +137,7 @@
 
 ## `start` — method?, line 338
 - **called from:**
-- `app.py:1410`
+- `app.py:1430`
 - `launcher.py:73`
 - `launcher.py:145`
 - `launcher.py:147`
@@ -149,9 +149,9 @@
 - `routes/chat_helpers.py:1777`
 - `routes/chat_helpers.py:1778`
 - `routes/chat_helpers.py:1779`
-- `routes/chat_routes.py:5544`
+- `routes/chat_routes.py:5589`
 - `routes/cookbook_routes.py:3584`
-- `routes/email/email_helpers.py:399`
+- `routes/email/email_helpers.py:411`
 - `routes/email/email_routes.py:1130`
 - `routes/email/email_routes.py:1596`
 - `routes/email/email_routes.py:1898`
@@ -166,19 +166,19 @@
 - `src/agent_evidence.py:225`
 - `src/agent_evidence.py:245`
 - `src/agent_evidence.py:308`
-- `src/agent_loop.py:1143`
-- `src/agent_loop.py:2639`
-- `src/agent_loop.py:2644`
-- `src/agent_loop.py:2652`
-- `src/agent_loop.py:2653`
-- `src/agent_loop.py:3180`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9169`
-- `src/agent_loop.py:12041`
-- `src/agent_loop.py:12044`
-- `src/agent_loop.py:14160`
-- `src/agent_loop.py:14164`
+- `src/agent_loop.py:1147`
+- `src/agent_loop.py:2664`
+- `src/agent_loop.py:2669`
+- `src/agent_loop.py:2677`
+- `src/agent_loop.py:2678`
+- `src/agent_loop.py:3205`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9180`
+- `src/agent_loop.py:12052`
+- `src/agent_loop.py:12055`
+- `src/agent_loop.py:14171`
+- `src/agent_loop.py:14175`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`
@@ -201,9 +201,9 @@
 
 ## `stop` — method?, line 367
 - **called from:**
-- `app.py:1477`
+- `app.py:1497`
 - `launcher.py:96`
-- `routes/chat_routes.py:5583`
+- `routes/chat_routes.py:5628`
 - `tests/smoke/stub_provider.py:172`
 - `tests/test_client_tool_routing.py:88`
 - `tests/test_compare_stop_disconnect_poll.py:147`
@@ -262,12 +262,12 @@
 - `static/js/chat.js:5105`
 - `static/js/chat.js:5107`
 - `static/js/chat.js:5109`
-- `static/js/chat.js:8855`
-- `static/js/chat.js:8857`
-- `static/js/chat.js:8861`
-- `static/js/chat.js:8863`
-- `static/js/chat.js:8865`
-- `static/js/chat.js:8867`
+- `static/js/chat.js:8878`
+- `static/js/chat.js:8880`
+- `static/js/chat.js:8884`
+- `static/js/chat.js:8886`
+- `static/js/chat.js:8888`
+- `static/js/chat.js:8890`
 - `static/js/compare/stream.js:490`
 - `static/js/compare/stream.js:492`
 - `static/js/compare/stream.js:494`
@@ -312,10 +312,10 @@
 - `static/js/chat.js:7399`
 - `static/js/chat.js:7476`
 - `static/js/chat.js:7493`
-- `static/js/chat.js:8918`
-- `static/js/chat.js:8932`
-- `static/js/chat.js:8948`
-- `static/js/chat.js:9235`
+- `static/js/chat.js:8941`
+- `static/js/chat.js:8955`
+- `static/js/chat.js:8971`
+- `static/js/chat.js:9258`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
 - `static/js/compare/stream.js:217`
@@ -352,9 +352,9 @@
 - `routes/email/email_routes.py:5310`
 - `routes/email/email_routes.py:5373`
 - `scripts/demo_email/seed_demo_emails.py:318`
-- `src/agent_loop.py:34245`
+- `src/agent_loop.py:33893`
 - `src/teacher_escalation.py:837`
-- `tests/test_agent_rounds_exhausted.py:3768`
+- `tests/test_agent_rounds_exhausted.py:3576`
 - `tests/test_daily_brief_local_calendar.py:39`
 - `tests/test_email_account_default_serialization.py:375`
 - `tests/test_email_account_host_ssrf.py:189`
@@ -368,11 +368,11 @@
 - `tests/test_endpoint_registered_authority.py:271`
 - `tests/test_exact_approval_ungranted_process.py:30`
 - `tests/test_featherless_provider.py:267`
-- `tests/test_foreground_model_routing.py:327`
-- `tests/test_foreground_model_routing.py:373`
-- `tests/test_foreground_model_routing.py:406`
-- `tests/test_foreground_model_routing.py:443`
-- `tests/test_foreground_model_routing.py:475`
+- `tests/test_foreground_model_routing.py:328`
+- `tests/test_foreground_model_routing.py:374`
+- `tests/test_foreground_model_routing.py:407`
+- `tests/test_foreground_model_routing.py:444`
+- `tests/test_foreground_model_routing.py:476`
 - `tests/test_local_mcp_capabilities.py:517`
 - `tests/test_model_routes.py:1408`
 - `tests/test_model_routes.py:1428`
@@ -405,7 +405,7 @@
 - `static/js/chat.js:4058`
 - `static/js/chat.js:5951`
 - `static/js/chat.js:7292`
-- `static/js/chat.js:8846`
+- `static/js/chat.js:8869`
 - `static/js/compare/index.js:809`
 - … +31 more (grep the name in repo)
 
@@ -421,7 +421,7 @@
 - `static/js/chat.js:423`
 - `static/js/chat.js:968`
 - `static/js/chat.js:5014`
-- `static/js/chat.js:9229`
+- `static/js/chat.js:9252`
 - `static/js/chatRenderer.js:524`
 - `static/js/compare/probe.js:27`
 - `static/js/cookbook-diagnosis.js:1005`

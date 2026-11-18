@@ -9,7 +9,7 @@
 - `routes/auth_routes.py:986`
 - `routes/contacts/contacts_routes.py:52`
 - `routes/contacts/contacts_routes.py:1000`
-- `routes/email/email_helpers.py:1240`
+- `routes/email/email_helpers.py:1252`
 - `routes/email/email_pollers.py:504`
 - `routes/email/email_pollers.py:526`
 - `routes/email/email_pollers.py:640`
@@ -34,8 +34,8 @@
 - `services/tts/tts_service.py:66`
 - `services/tts/tts_service.py:200`
 - `services/tts/tts_service.py:254`
-- `src/agent_loop.py:14918`
-- `src/agent_loop.py:15156`
+- `src/agent_loop.py:14929`
+- `src/agent_loop.py:15167`
 - `src/builtin_actions.py:3583`
 - `tests/test_carddav_password_encryption.py:39`
 - `tests/test_carddav_password_encryption.py:145`
@@ -214,8 +214,8 @@
 - `routes/contacts/contacts_routes.py:845`
 - `routes/contacts/contacts_routes.py:910`
 - `routes/contacts/contacts_routes.py:931`
-- `routes/email/email_helpers.py:1976`
-- `routes/email/email_helpers.py:2076`
+- `routes/email/email_helpers.py:1986`
+- `routes/email/email_helpers.py:2086`
 
 ## `_resolve_resource_url` — function, line 484
 - **called from:**
@@ -266,7 +266,7 @@
 
 ## `setup_contacts_routes` — function, line 866
 - **called from:**
-- `app.py:969`
+- `app.py:989`
 - `tests/test_contact_tool_partial_update.py:29`
 - `tests/test_contacts_add_null_name.py:17`
 - `tests/test_contacts_import_nonstring.py:13`

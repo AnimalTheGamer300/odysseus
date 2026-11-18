@@ -244,7 +244,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `WebFetchTool._query_from_request` — method, line 447
 - decorator: `staticmethod`
 - **called from:**
-- `src/agent_loop.py:18558`
+- `src/agent_loop.py:18562`
 - `src/agent_tools/web_tools.py:741`
 - `src/agent_tools/web_tools_prewave3.py:745`
 
@@ -772,7 +772,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/probe_browser_budget.py:80`
 - `src/agent_tools/__init__.py:48`
 - `src/research_navigator.py:212`
-- `src/tool_execution.py:1608`
+- `src/tool_execution.py:1593`
 - `tests/test_browser_identity_transport.py:122`
 - `tests/test_browser_lifecycle.py:244`
 - `tests/test_browser_producer_live_contract.py:98`
@@ -1007,5 +1007,5 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `shutdown_private_browser_sessions` — function (async), line 2696
 - **called from:**
-- `app.py:1466`
+- `app.py:1486`
 - `tests/test_private_browser_tool.py:771`

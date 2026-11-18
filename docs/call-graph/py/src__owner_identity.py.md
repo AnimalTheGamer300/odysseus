@@ -4,15 +4,15 @@
 
 ## `auth_disabled` — function, line 17
 - **called from:**
-- `app.py:298`
-- `app.py:566`
+- `app.py:318`
+- `app.py:586`
 - `core/middleware.py:76`
 - `routes/chat_helpers.py:661`
 - `routes/chat_helpers.py:707`
 - `routes/upload_routes.py:208`
 - `routes/upload_routes.py:351`
 - `src/auth_helpers.py:121`
-- `src/chat_handler.py:216`
+- `src/chat_handler.py:219`
 - `src/owner_identity.py:49`
 - `src/task_scheduler.py:29`
 - `tests/test_owner_identity.py:86`

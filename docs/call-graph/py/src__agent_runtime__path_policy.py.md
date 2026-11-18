@@ -2,7 +2,7 @@
 
 1 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
-## `_is_sensitive_path` — function, line 21
+## `_is_sensitive_path` — function, line 22
 - **called from:**
 - `src/agent_runtime/identity.py:37`
 - `src/agent_runtime/resources.py:143`
@@ -12,8 +12,8 @@
 - `src/tool_execution.py:975`
 - `src/tool_execution.py:984`
 - `src/tool_execution.py:1081`
-- `src/tool_execution.py:1131`
-- `src/tool_execution.py:1230`
+- `src/tool_execution.py:1134`
+- `src/tool_execution.py:1215`
 - `tests/test_tool_path_confinement.py:44`
 - `tests/test_tool_path_confinement.py:45`
 - `tests/test_tool_path_confinement.py:50`
@@ -33,4 +33,4 @@
 - `tests/test_tool_path_confinement.py:87`
 - `tests/test_tool_path_confinement.py:89`
 - `tests/test_tool_path_confinement.py:91`
-- `tests/test_tool_path_confinement.py:368`
+- `tests/test_tool_path_confinement.py:373`

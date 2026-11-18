@@ -33,8 +33,8 @@
 - `tests/test_bg_job_tools.py:55`
 - `tests/test_bg_jobs_store.py:11`
 - `tests/test_bg_jobs_store.py:28`
-- `tests/test_foreground_model_routing.py:2105`
-- `tests/test_foreground_model_routing.py:2186`
+- `tests/test_foreground_model_routing.py:2106`
+- `tests/test_foreground_model_routing.py:2187`
 - `tests/test_gpu_compose_standalone.py:74`
 - `tests/test_gpu_compose_standalone.py:81`
 - `tests/test_gpu_compose_standalone.py:82`
@@ -108,7 +108,7 @@
 ## `_load_for_user` — function, line 30
 - **called from:**
 - `routes/backup_routes.py:42`
-- `routes/backup_routes.py:211`
+- `routes/backup_routes.py:214`
 - `routes/calendar_routes.py:974`
 - `routes/model_routes.py:2809`
 - `routes/prefs_routes.py:109`
@@ -130,8 +130,8 @@
 - `src/task_scheduler.py:2512`
 - `tests/test_editor_generation_model_routing.py:482`
 - `tests/test_editor_generation_model_routing.py:495`
-- `tests/test_foreground_model_routing.py:2100`
-- `tests/test_foreground_model_routing.py:2179`
+- `tests/test_foreground_model_routing.py:2101`
+- `tests/test_foreground_model_routing.py:2180`
 - `tests/test_prefs_atomic_write.py:37`
 - `tests/test_prefs_atomic_write.py:48`
 - `tests/test_prefs_routes.py:12`
@@ -144,7 +144,7 @@
 
 ## `_save_for_user` — function, line 56
 - **called from:**
-- `routes/backup_routes.py:213`
+- `routes/backup_routes.py:216`
 - `routes/calendar_routes.py:977`
 - `routes/prefs_routes.py:126`
 - `routes/task/task_routes.py:399`
@@ -158,8 +158,8 @@
 - `tests/test_editor_generation_model_routing.py:367`
 - `tests/test_editor_generation_model_routing.py:422`
 - `tests/test_editor_generation_model_routing.py:481`
-- `tests/test_foreground_model_routing.py:2102`
-- `tests/test_foreground_model_routing.py:2184`
+- `tests/test_foreground_model_routing.py:2103`
+- `tests/test_foreground_model_routing.py:2185`
 - `tests/test_prefs_atomic_write.py:33`
 - `tests/test_prefs_atomic_write.py:44`
 - `tests/test_prefs_routes.py:37`
@@ -171,7 +171,7 @@
 
 ## `setup_prefs_routes` — function, line 103
 - **called from:**
-- `app.py:903`
+- `app.py:923`
 - `tests/test_editor_generation_model_routing.py:181`
 - `tests/test_editor_generation_model_routing.py:485`
 

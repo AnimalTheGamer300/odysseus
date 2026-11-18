@@ -215,14 +215,14 @@
 - `static/js/chat.js:7414`
 - `static/js/chat.js:8104`
 - `static/js/chat.js:8110`
-- `static/js/chat.js:8479`
-- `static/js/chat.js:8548`
-- `static/js/chat.js:8629`
-- `static/js/chat.js:9038`
-- `static/js/chat.js:9039`
-- `static/js/chat.js:9056`
-- `static/js/chat.js:9057`
-- `static/js/chat.js:9064`
+- `static/js/chat.js:8502`
+- `static/js/chat.js:8571`
+- `static/js/chat.js:8652`
+- `static/js/chat.js:9061`
+- `static/js/chat.js:9062`
+- `static/js/chat.js:9079`
+- `static/js/chat.js:9080`
+- `static/js/chat.js:9087`
 - … +954 more (grep the name in repo)
 
 ## `sep` — arrow, line 67

@@ -60,7 +60,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `start` — arrow, line 137
 - **called from:**
-- `app.py:1410`
+- `app.py:1430`
 - `launcher.py:73`
 - `launcher.py:145`
 - `launcher.py:147`
@@ -72,9 +72,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:1777`
 - `routes/chat_helpers.py:1778`
 - `routes/chat_helpers.py:1779`
-- `routes/chat_routes.py:5544`
+- `routes/chat_routes.py:5589`
 - `routes/cookbook_routes.py:3584`
-- `routes/email/email_helpers.py:399`
+- `routes/email/email_helpers.py:411`
 - `routes/email/email_routes.py:1130`
 - `routes/email/email_routes.py:1596`
 - `routes/email/email_routes.py:1898`
@@ -89,19 +89,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_evidence.py:225`
 - `src/agent_evidence.py:245`
 - `src/agent_evidence.py:308`
-- `src/agent_loop.py:1143`
-- `src/agent_loop.py:2639`
-- `src/agent_loop.py:2644`
-- `src/agent_loop.py:2652`
-- `src/agent_loop.py:2653`
-- `src/agent_loop.py:3180`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9123`
-- `src/agent_loop.py:9169`
-- `src/agent_loop.py:12041`
-- `src/agent_loop.py:12044`
-- `src/agent_loop.py:14160`
-- `src/agent_loop.py:14164`
+- `src/agent_loop.py:1147`
+- `src/agent_loop.py:2664`
+- `src/agent_loop.py:2669`
+- `src/agent_loop.py:2677`
+- `src/agent_loop.py:2678`
+- `src/agent_loop.py:3205`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9134`
+- `src/agent_loop.py:9180`
+- `src/agent_loop.py:12052`
+- `src/agent_loop.py:12055`
+- `src/agent_loop.py:14171`
+- `src/agent_loop.py:14175`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`

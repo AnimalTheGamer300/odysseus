@@ -11,5 +11,5 @@
 
 ## `initialize_managers` — function, line 63
 - **called from:**
-- `app.py:663`
+- `app.py:683`
 - `tests/test_app_initializer_memory_vector_degraded.py:55`

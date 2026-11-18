@@ -1,8 +1,8 @@
 # `src/preset_manager.py` — definitions & call sites
 
-13 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
+23 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
-## `PresetManager` — class, line 8
+## `PresetManager` — class, line 10
 - **called from:**
 - `src/app_initializer.py:99`
 - `tests/test_preset_atomic_save.py:26`
@@ -12,22 +12,25 @@
 - `tests/test_preset_fill_missing_defaults.py:33`
 - `tests/test_preset_fill_missing_defaults.py:63`
 - `tests/test_preset_fill_missing_defaults.py:76`
+- `tests/test_preset_prompt_file.py:41`
+- `tests/test_preset_prompt_file.py:176`
+- `tests/test_preset_prompt_file.py:250`
 - `tests/test_preset_store_shape.py:9`
 - `tests/test_review_regressions.py:264`
 - `tests/test_review_regressions.py:280`
 - `tests/test_review_regressions.py:286`
 - `tests/test_review_regressions.py:310`
 
-## `PresetManager.__init__` — method, line 68
+## `PresetManager.__init__` — method, line 94
 - **called from:**
 - `core/exceptions.py:8`
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -35,7 +38,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -61,10 +64,10 @@
 - `tests/test_upload_multifile.py:154`
 - `static/js/cookbookDownload.js:155`
 
-## `PresetManager.load` — method, line 72
+## `PresetManager.load` — method, line 100
 - **called from:**
-- `app.py:1335`
-- `app.py:1390`
+- `app.py:1355`
+- `app.py:1410`
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
@@ -114,7 +117,7 @@
 - `services/hwfit/models.py:273`
 - `services/memory/memory_extractor.py:58`
 - `services/memory/memory_extractor.py:96`
-- `services/memory/memory_extractor.py:992`
+- `services/memory/memory_extractor.py:994`
 - `services/memory/skill_extractor.py:263`
 - `services/memory/skills.py:114`
 - `services/memory/skills.py:309`
@@ -125,7 +128,12 @@
 - `services/skills/audit_workflow.py:62`
 - … +135 more (grep the name in repo)
 
-## `PresetManager.save` — method, line 116
+## `PresetManager._migrate_to_dirs` — method, line 159
+- **called from:**
+- `src/preset_manager.py:153`
+- `src/preset_manager.py:663`
+
+## `PresetManager.save` — method, line 233
 - **called from:**
 - `companion/pairing.py:224`
 - `mcp_servers/memory_server.py:187`
@@ -166,7 +174,7 @@
 - `scripts/odysseus_domain_audit.py:343`
 - `scripts/odysseus_domain_audit.py:371`
 - `services/memory/memory_extractor.py:856`
-- `services/memory/memory_extractor.py:1138`
+- `services/memory/memory_extractor.py:1140`
 - `services/memory/service.py:123`
 - `src/agent_tools/editor_tools.py:307`
 - `src/agent_tools/editor_tools.py:569`
@@ -183,60 +191,117 @@
 - `src/ai_interaction.py:525`
 - `src/builtin_actions.py:858`
 - `src/caldav_writeback.py:156`
-- `src/chat_handler.py:365`
+- `src/chat_handler.py:368`
 - `src/clean_agent_preview.py:5463`
 - `src/document_processor.py:152`
 - `src/document_processor.py:491`
-- … +184 more (grep the name in repo)
+- … +187 more (grep the name in repo)
 
-## `PresetManager.get` — method, line 131
+## `PresetManager._abs_persona_dir` — method, line 248
 - **called from:**
-- `app.py:400`
-- `app.py:424`
-- `app.py:430`
-- `app.py:457`
-- `app.py:469`
-- `app.py:511`
-- `app.py:620`
-- `app.py:553`
-- `app.py:673`
-- `app.py:976`
-- `app.py:988`
-- `app.py:992`
-- `app.py:1000`
-- `app.py:1004`
+- `src/preset_manager.py:189`
+- `src/preset_manager.py:304`
+- `src/preset_manager.py:324`
+- `src/preset_manager.py:417`
+- `src/preset_manager.py:491`
+- `src/preset_manager.py:553`
+- `src/preset_manager.py:594`
+- `src/preset_manager.py:645`
+- `tests/test_preset_prompt_file.py:346`
+- `tests/test_preset_prompt_file.py:347`
+
+## `PresetManager._read_text_file` — method, line 265
+- decorator: `staticmethod`
+- **called from:**
+- `src/preset_manager.py:275`
+- `src/preset_manager.py:306`
+- `src/preset_manager.py:329`
+
+## `PresetManager._read_persona_config` — method, line 273
+- **called from:**
+- `src/preset_manager.py:326`
+- `src/preset_manager.py:648`
+
+## `PresetManager._resolve_prompt_text` — method, line 285
+- **called from:**
+- `src/preset_manager.py:334`
+
+## `PresetManager._hydrated` — method, line 313
+- **called from:**
+- `src/preset_manager.py:370`
+- `src/preset_manager.py:469`
+- `src/preset_manager.py:473`
+
+## `PresetManager._write_prompt_path` — method, line 338
+- decorator: `staticmethod`
+- **called from:**
+- `src/preset_manager.py:202`
+- `src/preset_manager.py:207`
+- `src/preset_manager.py:211`
+- `src/preset_manager.py:365`
+- `src/preset_manager.py:433`
+- `src/preset_manager.py:438`
+- `src/preset_manager.py:444`
+- `src/preset_manager.py:449`
+- `src/preset_manager.py:499`
+- `src/preset_manager.py:505`
+- `src/preset_manager.py:512`
+- `src/preset_manager.py:518`
+- `src/preset_manager.py:598`
+
+## `PresetManager.write_prompt_file` — method, line 351
+- **called from:**
+- `tests/test_preset_prompt_file.py:135`
+- `tests/test_preset_prompt_file.py:141`
+
+## `PresetManager.get` — method, line 367
+- **called from:**
+- `app.py:420`
+- `app.py:444`
+- `app.py:450`
+- `app.py:477`
+- `app.py:489`
+- `app.py:531`
+- `app.py:640`
+- `app.py:573`
+- `app.py:693`
+- `app.py:996`
 - `app.py:1008`
 - `app.py:1012`
-- `app.py:1016`
 - `app.py:1020`
 - `app.py:1024`
-- `app.py:1029`
-- `app.py:1035`
-- `app.py:1045`
-- `app.py:1054`
-- `app.py:1066`
-- `app.py:1067`
-- `app.py:1068`
-- `app.py:1068`
-- `app.py:1070`
-- `app.py:1070`
+- `app.py:1028`
+- `app.py:1032`
+- `app.py:1036`
+- `app.py:1040`
+- `app.py:1044`
+- `app.py:1049`
+- `app.py:1055`
+- `app.py:1065`
 - `app.py:1074`
-- `app.py:1095`
 - `app.py:1086`
-- `app.py:1097`
-- `app.py:1270`
-- `app.py:1273`
-- `app.py:1273`
-- `app.py:1274`
-- `app.py:1275`
-- `app.py:1280`
-- `app.py:1280`
-- `app.py:1301`
-- `app.py:1335`
-- `app.py:1349`
-- `app.py:1390`
-- `app.py:1393`
-- `app.py:1408`
+- `app.py:1087`
+- `app.py:1088`
+- `app.py:1088`
+- `app.py:1090`
+- `app.py:1090`
+- `app.py:1094`
+- `app.py:1115`
+- `app.py:1106`
+- `app.py:1117`
+- `app.py:1290`
+- `app.py:1293`
+- `app.py:1293`
+- `app.py:1294`
+- `app.py:1295`
+- `app.py:1300`
+- `app.py:1300`
+- `app.py:1321`
+- `app.py:1355`
+- `app.py:1369`
+- `app.py:1410`
+- `app.py:1413`
+- `app.py:1428`
 - `companion/pairing.py:116`
 - `companion/pairing.py:126`
 - `companion/pairing.py:173`
@@ -251,46 +316,71 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16892 more (grep the name in repo)
+- … +16950 more (grep the name in repo)
 
-## `PresetManager.update_custom` — method, line 135
+## `PresetManager.update_custom` — method, line 372
 - **called from:**
-- `routes/preset_routes.py:38`
+- `routes/preset_routes.py:40`
 - `tests/test_preset_atomic_save.py:66`
 - `tests/test_preset_atomic_save.py:69`
 - `tests/test_preset_atomic_save.py:77`
+- `tests/test_preset_prompt_file.py:108`
+- `tests/test_preset_prompt_file.py:124`
+- `tests/test_preset_prompt_file.py:331`
 - `tests/test_review_regressions.py:266`
 
-## `PresetManager.get_all` — method, line 181
+## `PresetManager.get_all` — method, line 467
 - **called from:**
 - `routes/backup_routes.py:29`
 - `routes/backup_routes.py:185`
+- `routes/preset_routes.py:35`
+- `src/app_initializer.py:165`
 - `tests/test_memory_imports.py:35`
 - `tests/test_memory_imports.py:43`
+- `tests/test_preset_prompt_file.py:70`
+- `tests/test_preset_prompt_file.py:94`
 
-## `PresetManager.get_user_templates` — method, line 185
+## `PresetManager.get_user_templates` — method, line 471
 - **called from:**
-- `routes/preset_routes.py:60`
-- `src/preset_manager.py:160`
+- `routes/preset_routes.py:62`
+- `src/preset_manager.py:400`
+- `src/preset_manager.py:576`
+- `tests/test_preset_prompt_file.py:166`
+- `tests/test_preset_prompt_file.py:281`
 
-## `PresetManager.save_user_template` — method, line 189
+## `PresetManager.save_user_template` — method, line 475
 - **called from:**
-- `routes/preset_routes.py:67`
+- `routes/preset_routes.py:69`
+- `tests/test_preset_prompt_file.py:149`
+- `tests/test_preset_prompt_file.py:319`
 
-## `PresetManager.delete_user_template` — method, line 201
+## `PresetManager.delete_user_template` — method, line 539
 - **called from:**
-- `routes/preset_routes.py:74`
+- `routes/preset_routes.py:76`
+- `tests/test_preset_prompt_file.py:321`
 
-## `PresetManager.update_persona_memory` — method, line 207
+## `PresetManager.update_persona_memory` — method, line 559
 - **called from:**
 - `routes/chat_helpers.py:2122`
-- `services/memory/memory_extractor.py:964`
+- `services/memory/memory_extractor.py:966`
 - `tests/test_preset_atomic_save.py:73`
+- `tests/test_preset_prompt_file.py:306`
+- `tests/test_preset_prompt_file.py:311`
 
-## `PresetManager.get_group_presets` — method, line 231
+## `PresetManager._store_persona_memory` — method, line 585
 - **called from:**
-- `routes/preset_routes.py:123`
+- `src/preset_manager.py:573`
+- `src/preset_manager.py:578`
 
-## `PresetManager.save_group_presets` — method, line 235
+## `PresetManager.resync` — method, line 617
 - **called from:**
-- `routes/preset_routes.py:129`
+- `routes/backup_routes.py:194`
+- `tests/test_preset_prompt_file.py:335`
+
+## `PresetManager.get_group_presets` — method, line 666
+- **called from:**
+- `routes/preset_routes.py:125`
+
+## `PresetManager.save_group_presets` — method, line 670
+- **called from:**
+- `routes/preset_routes.py:131`

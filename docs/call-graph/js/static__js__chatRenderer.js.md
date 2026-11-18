@@ -498,7 +498,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `roleTimestamp` — function, line 1511
 - **called from:**
-- `static/js/chat.js:8806`
+- `static/js/chat.js:8829`
 - `static/js/chatRenderer.js:1511`
 - `static/js/chatRenderer.js:3368`
 - `static/js/chatRenderer.js:3588`
@@ -550,8 +550,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:6215`
 - `static/js/chat.js:6228`
 - `static/js/chat.js:7652`
-- `static/js/chat.js:8792`
-- `static/js/chat.js:8963`
+- `static/js/chat.js:8815`
+- `static/js/chat.js:8986`
 - `static/js/chatRenderer.js:1646`
 - `static/js/chatRenderer.js:3385`
 - `static/js/chatRenderer.js:3637`
@@ -615,7 +615,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:2618`
 - `static/app.js:3992`
 - `static/app.js:3999`
-- `static/js/chat.js:8795`
+- `static/js/chat.js:8818`
 - `static/js/chatRenderer.js:2229`
 - `static/js/chatRenderer.js:3215`
 - `static/js/sessions.js:214`
@@ -646,7 +646,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/chat.js:6724`
 - `static/js/chat.js:7121`
 - `static/js/chat.js:7647`
-- `static/js/chat.js:8815`
+- `static/js/chat.js:8838`
 - `static/js/chatRenderer.js:2312`
 - `static/js/chatRenderer.js:2908`
 - `static/js/chatRenderer.js:3485`
@@ -821,7 +821,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:168`
 - `static/app.js:4199`
 - `static/js/chat.js:2615`
-- `static/js/chat.js:8620`
+- `static/js/chat.js:8643`
 - `static/js/chatRenderer.js:3147`
 - `static/js/chatRenderer.js:3172`
 - `static/js/chatRenderer.js:3174`
@@ -858,7 +858,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:8992`
+- `static/js/chat.js:9015`
 - `static/js/chatRenderer.js:3181`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`

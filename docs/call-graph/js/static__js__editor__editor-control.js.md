@@ -20,9 +20,9 @@
 
 ## `list` — function, line 44
 - **called from:**
-- `app.py:101`
-- `app.py:469`
-- `app.py:1353`
+- `app.py:102`
+- `app.py:489`
+- `app.py:1373`
 - `core/database.py:1885`
 - `core/session_manager.py:774`
 - `mcp_servers/email_server.py:451`
@@ -49,7 +49,7 @@
 - `routes/chat_routes.py:4152`
 - `routes/chat_routes.py:4153`
 - `routes/chat_routes.py:4278`
-- `routes/chat_routes.py:5680`
+- `routes/chat_routes.py:5725`
 - `routes/cookbook_routes.py:1608`
 - `routes/cookbook_routes.py:3262`
 - `routes/cookbook_routes.py:3568`
@@ -77,9 +77,9 @@
 - `routes/editor_agent_routes.py:1761`
 - `routes/editor_agent_routes.py:1773`
 - `routes/editor_agent_routes.py:1779`
-- `routes/email/email_helpers.py:1494`
-- `routes/email/email_helpers.py:1523`
-- `routes/email/email_helpers.py:1549`
+- `routes/email/email_helpers.py:1504`
+- `routes/email/email_helpers.py:1533`
+- `routes/email/email_helpers.py:1559`
 - … +628 more (grep the name in repo)
 
 ## `snapshot` — function, line 50
@@ -161,8 +161,8 @@
 
 ## `run` — function, line 72
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -221,4 +221,4 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)

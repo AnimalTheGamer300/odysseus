@@ -519,8 +519,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `commit` — arrow, line 1233
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -749,14 +749,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/owned_resources.py:443`
 - `src/agent_runtime/process_resources.py:351`
 - `src/agent_runtime/remote_resources.py:238`
-- `src/agent_runtime/resource_binding.py:218`
+- `src/agent_runtime/resource_binding.py:237`
 - `src/agent_tools/web_tools_prewave3.py:2677`
 - `src/browser_identity.py:609`
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2029`
-- `src/turn_contract.py:6506`
+- `src/tool_execution.py:2014`
+- `src/turn_contract.py:6619`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
 - `tests/test_agent_state_dir_confinement.py:508`
@@ -828,12 +828,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `close` — arrow, line 2215
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
@@ -892,10 +892,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `open` — arrow, line 2216
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -926,8 +926,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -952,7 +952,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `wireApiKindMenu` — function, line 2246
 - **called from:**
@@ -1289,8 +1289,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `commit` — arrow, line 3472
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -1454,10 +1454,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `open` — function, line 4207
 - **called from:**
-- `app.py:1102`
-- `app.py:1168`
-- `app.py:1334`
-- `app.py:1389`
+- `app.py:1122`
+- `app.py:1188`
+- `app.py:1354`
+- `app.py:1409`
 - `companion/pairing.py:167`
 - `core/atomic_io.py:38`
 - `core/atomic_io.py:74`
@@ -1488,8 +1488,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/document/document_routes.py:1385`
 - `routes/document/document_routes.py:1445`
 - `routes/document/document_routes.py:1520`
-- `routes/email/email_helpers.py:661`
-- `routes/email/email_helpers.py:1766`
+- `routes/email/email_helpers.py:673`
+- `routes/email/email_helpers.py:1776`
 - `routes/email/email_routes.py:4974`
 - `routes/email/email_routes.py:4998`
 - `routes/email/email_routes.py:5005`
@@ -1514,16 +1514,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +499 more (grep the name in repo)
+- … +502 more (grep the name in repo)
 
 ## `close` — function, line 4212
 - **called from:**
-- `app.py:374`
-- `app.py:492`
-- `app.py:609`
-- `app.py:1214`
-- `app.py:1358`
-- `app.py:1482`
+- `app.py:394`
+- `app.py:512`
+- `app.py:629`
+- `app.py:1234`
+- `app.py:1378`
+- `app.py:1502`
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`

@@ -228,10 +228,10 @@
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -239,7 +239,7 @@
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -1181,14 +1181,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21717`
-- `src/agent_loop.py:21730`
-- `src/agent_loop.py:21762`
+- `src/agent_loop.py:21699`
+- `src/agent_loop.py:21743`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
 - `src/clean_agent_preview.py:7837`
-- `src/turn_contract.py:6341`
+- `src/turn_contract.py:6421`
 - `tests/test_audit_c5_benchmark_evidence.py:67`
 - `tests/test_audit_c5_benchmark_evidence.py:183`
 - `tests/test_audit_c5_benchmark_evidence.py:204`
@@ -1239,7 +1238,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_audit_c5_benchmark_evidence.py:2435`
 - `tests/test_audit_c5_benchmark_evidence.py:2556`
 - `tests/test_audit_c5_benchmark_evidence.py:2640`
-- … +21 more (grep the name in repo)
+- `tests/test_audit_c5_benchmark_evidence.py:2728`
+- … +20 more (grep the name in repo)
 
 ## `evaluate_preview_call` — function, line 3803
 - **called from:**
@@ -1951,7 +1951,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/probe_browser_budget.py:61`
 - `scripts/probe_empty_search_recovery.py:50`
 - `scripts/probe_fixed_search_evidence.py:61`
-- `src/agent_loop.py:21738`
+- `src/agent_loop.py:21714`
 - `tests/test_ajax_email_live.py:45`
 - `tests/test_ajax_email_live.py:119`
 - `tests/test_ajax_email_live.py:198`

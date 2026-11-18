@@ -430,8 +430,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `commit` — method?, line 814
 - **called from:**
-- `app.py:490`
-- `app.py:1211`
+- `app.py:510`
+- `app.py:1231`
 - `core/database.py:976`
 - `core/database.py:998`
 - `core/database.py:1020`
@@ -499,19 +499,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools_prewave3.py:2676`
 - `src/bg_jobs.py:138`
 - `src/bg_jobs.py:193`
-- `src/containment.py:1066`
-- `src/containment.py:1077`
-- `src/containment.py:1587`
-- `src/containment.py:1633`
+- `src/containment.py:1094`
+- `src/containment.py:1105`
+- `src/containment.py:1615`
+- `src/containment.py:1661`
 - `src/containment_worker.py:96`
 - `src/llm_core.py:180`
 - `src/process_reaper.py:261`
 - `tests/test_agent_tmux_retirement.py:109`
 - `tests/test_browser_identity_transport.py:77`
-- `tests/test_containment_contract.py:448`
-- `tests/test_containment_enforcement.py:149`
-- `tests/test_containment_enforcement.py:180`
-- `tests/test_containment_enforcement.py:184`
+- `tests/test_containment_contract.py:450`
+- `tests/test_containment_enforcement.py:155`
+- `tests/test_containment_enforcement.py:186`
+- `tests/test_containment_enforcement.py:190`
 - `tests/test_containment_process_tree.py:171`
 - `tests/test_containment_process_tree.py:192`
 - `tests/test_containment_process_tree.py:219`

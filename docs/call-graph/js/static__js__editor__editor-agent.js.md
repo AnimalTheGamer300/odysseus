@@ -28,8 +28,8 @@
 
 ## `load` — arrow, line 78
 - **called from:**
-- `app.py:1335`
-- `app.py:1390`
+- `app.py:1355`
+- `app.py:1410`
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
@@ -79,7 +79,7 @@
 - `services/hwfit/models.py:273`
 - `services/memory/memory_extractor.py:58`
 - `services/memory/memory_extractor.py:96`
-- `services/memory/memory_extractor.py:992`
+- `services/memory/memory_extractor.py:994`
 - `services/memory/skill_extractor.py:263`
 - `services/memory/skills.py:114`
 - `services/memory/skills.py:309`
@@ -99,8 +99,8 @@
 
 ## `load` — arrow, line 98
 - **called from:**
-- `app.py:1335`
-- `app.py:1390`
+- `app.py:1355`
+- `app.py:1410`
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
@@ -150,7 +150,7 @@
 - `services/hwfit/models.py:273`
 - `services/memory/memory_extractor.py:58`
 - `services/memory/memory_extractor.py:96`
-- `services/memory/memory_extractor.py:992`
+- `services/memory/memory_extractor.py:994`
 - `services/memory/skill_extractor.py:263`
 - `services/memory/skills.py:114`
 - `services/memory/skills.py:309`
@@ -168,8 +168,8 @@
 
 ## `load` — arrow, line 120
 - **called from:**
-- `app.py:1335`
-- `app.py:1390`
+- `app.py:1355`
+- `app.py:1410`
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
@@ -219,7 +219,7 @@
 - `services/hwfit/models.py:273`
 - `services/memory/memory_extractor.py:58`
 - `services/memory/memory_extractor.py:96`
-- `services/memory/memory_extractor.py:992`
+- `services/memory/memory_extractor.py:994`
 - `services/memory/skill_extractor.py:263`
 - `services/memory/skills.py:114`
 - `services/memory/skills.py:309`
@@ -232,8 +232,8 @@
 
 ## `run` — function, line 138
 - **called from:**
-- `app.py:1228`
-- `app.py:1530`
+- `app.py:1248`
+- `app.py:1550`
 - `core/platform_compat.py:428`
 - `core/platform_compat.py:469`
 - `launcher.py:114`
@@ -292,7 +292,7 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1417 more (grep the name in repo)
+- … +1418 more (grep the name in repo)
 
 ## `restoreInvoke` — arrow, line 171
 - **called from:**

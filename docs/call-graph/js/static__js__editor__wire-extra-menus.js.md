@@ -105,11 +105,11 @@
 - `src/agent_runtime/authority.py:605`
 - `src/agent_runtime/completion.py:213`
 - `src/agent_runtime/journal.py:245`
-- `src/agent_runtime/resource_binding.py:159`
-- `src/agent_runtime/resource_binding.py:192`
+- `src/agent_runtime/resource_binding.py:178`
+- `src/agent_runtime/resource_binding.py:211`
 - `src/agent_tools/web_tools_prewave3.py:2969`
 - `src/chat_helpers.py:229`
-- `src/turn_contract.py:6520`
+- `src/turn_contract.py:6633`
 - `src/url_safety.py:267`
 - `tests/cli/test_dev_cli_isolation.py:95`
 - `tests/helpers/unix_sockets.py:42`

@@ -34,9 +34,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_agent_trace.py:20`
 - `tests/test_completion_boundary.py:382`
 - `tests/test_effect_resource_bindings.py:67`
-- `tests/test_effect_resource_bindings.py:330`
-- `tests/test_effect_resource_bindings.py:367`
-- `tests/test_effect_resource_bindings.py:417`
+- `tests/test_effect_resource_bindings.py:338`
+- `tests/test_effect_resource_bindings.py:375`
+- `tests/test_effect_resource_bindings.py:425`
 - `tests/test_effect_verification_adapters.py:124`
 - `tests/test_effect_verification_adapters.py:218`
 - `tests/test_effect_verification_adapters.py:432`
@@ -68,34 +68,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `CompletionRequirements.to_dict` — method, line 83
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -127,7 +126,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `EvidenceEvent` — class, line 91
 - decorator: `dataclass(frozen=True)`
@@ -137,34 +137,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `EvidenceEvent.to_dict` — method, line 108
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -196,7 +195,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `CompletionDecision` — class, line 118
 - decorator: `dataclass(frozen=True)`
@@ -226,34 +226,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `CompletionDecision.to_dict` — method, line 125
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5646`
+- `routes/chat_routes.py:5691`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28809`
-- `src/agent_loop.py:31378`
-- `src/agent_loop.py:31851`
-- `src/agent_loop.py:32116`
-- `src/agent_loop.py:32156`
-- `src/agent_loop.py:32187`
-- `src/agent_loop.py:32240`
-- `src/agent_loop.py:32368`
-- `src/agent_loop.py:32700`
-- `src/agent_loop.py:34920`
-- `src/agent_loop.py:36929`
-- `src/agent_loop.py:37252`
-- `src/agent_loop.py:37465`
-- `src/agent_loop.py:37520`
-- `src/agent_loop.py:37577`
-- `src/agent_loop.py:37911`
-- `src/agent_loop.py:37923`
-- `src/agent_loop.py:38029`
-- `src/agent_loop.py:38963`
-- `src/agent_loop.py:38964`
-- `src/agent_loop.py:38969`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -285,18 +284,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:177`
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
-- … +146 more (grep the name in repo)
+- `src/agent_runtime/effects.py:271`
+- … +145 more (grep the name in repo)
 
 ## `command_is_validation` — function, line 203
 - **called from:**
-- `src/agent_loop.py:20093`
-- `src/agent_loop.py:36462`
+- `src/agent_loop.py:20095`
+- `src/agent_loop.py:36136`
 - `tests/test_runtime_evidence_contract.py:551`
 
 ## `command_is_test` — function, line 209
 - **called from:**
 - `src/agent_evidence.py:903`
-- `src/agent_loop.py:36458`
+- `src/agent_loop.py:36132`
 - `tests/test_runtime_evidence_contract.py:550`
 
 ## `_clean_path` — function, line 214
@@ -427,7 +427,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `requirements_from_runtime_context` — function, line 425
 - **called from:**
-- `src/agent_loop.py:25396`
+- `src/agent_loop.py:25398`
 - `src/agent_runtime/completion.py:220`
 - `src/agent_runtime/completion.py:272`
 - `tests/test_agent_evidence.py:148`
@@ -479,9 +479,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `command_has_mutation_effect` — function, line 620
 - **called from:**
 - `src/agent_evidence.py:855`
-- `src/agent_loop.py:20070`
-- `src/agent_loop.py:20605`
-- `src/agent_loop.py:36371`
+- `src/agent_loop.py:20072`
+- `src/agent_loop.py:20607`
+- `src/agent_loop.py:36045`
 - `src/clean_agent_preview.py:4601`
 - `tests/test_workspace_artifact_tool_floor.py:1586`
 - `tests/test_workspace_artifact_tool_floor.py:1590`
@@ -506,10 +506,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/exceptions.py:15`
 - `core/exceptions.py:22`
 - `core/exceptions.py:29`
-- `routes/email/email_helpers.py:205`
-- `routes/email/email_helpers.py:220`
+- `routes/email/email_helpers.py:217`
 - `routes/email/email_helpers.py:232`
-- `routes/email/email_helpers.py:248`
+- `routes/email/email_helpers.py:244`
+- `routes/email/email_helpers.py:260`
 - `routes/email/email_routes.py:1664`
 - `scripts/css_snapshot.py:194`
 - `scripts/probe_browser_budget.py:56`
@@ -517,7 +517,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/filesystem_tools.py:384`
 - `src/builtin_actions.py:552`
 - `src/chatgpt_subscription.py:495`
-- `src/containment.py:170`
+- `src/containment.py:175`
 - `src/outbound_fetch.py:220`
 - `src/path_confinement.py:81`
 - `src/process_ownership.py:110`
@@ -594,36 +594,35 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `EvidenceLedger.from_tool_events` — method, line 770
 - decorator: `classmethod`
 - **called from:**
-- `src/agent_loop.py:20167`
-- `src/agent_loop.py:25792`
-- `src/agent_loop.py:26549`
-- `src/agent_loop.py:26726`
-- `src/agent_loop.py:27810`
-- `src/agent_loop.py:28493`
-- `src/agent_loop.py:28696`
-- `src/agent_loop.py:28743`
-- `src/agent_loop.py:30487`
-- `src/agent_loop.py:31113`
-- `src/agent_loop.py:31305`
-- `src/agent_loop.py:31808`
-- `src/agent_loop.py:31859`
-- `src/agent_loop.py:31985`
-- `src/agent_loop.py:32036`
-- `src/agent_loop.py:32209`
-- `src/agent_loop.py:32335`
-- `src/agent_loop.py:32499`
-- `src/agent_loop.py:36306`
-- `src/agent_loop.py:36347`
-- `src/agent_loop.py:36896`
-- `src/agent_loop.py:37271`
-- `src/agent_loop.py:37319`
-- `src/agent_loop.py:37360`
-- `src/agent_loop.py:37403`
-- `src/agent_loop.py:37487`
-- `src/agent_loop.py:37545`
-- `src/agent_loop.py:37874`
-- `src/agent_loop.py:38004`
-- `src/agent_loop.py:38945`
+- `src/agent_loop.py:20169`
+- `src/agent_loop.py:25779`
+- `src/agent_loop.py:26536`
+- `src/agent_loop.py:26713`
+- `src/agent_loop.py:27803`
+- `src/agent_loop.py:28486`
+- `src/agent_loop.py:28689`
+- `src/agent_loop.py:28736`
+- `src/agent_loop.py:30463`
+- `src/agent_loop.py:31105`
+- `src/agent_loop.py:31297`
+- `src/agent_loop.py:31588`
+- `src/agent_loop.py:31639`
+- `src/agent_loop.py:31765`
+- `src/agent_loop.py:31816`
+- `src/agent_loop.py:31989`
+- `src/agent_loop.py:32152`
+- `src/agent_loop.py:35980`
+- `src/agent_loop.py:36021`
+- `src/agent_loop.py:36570`
+- `src/agent_loop.py:36945`
+- `src/agent_loop.py:36993`
+- `src/agent_loop.py:37034`
+- `src/agent_loop.py:37077`
+- `src/agent_loop.py:37161`
+- `src/agent_loop.py:37219`
+- `src/agent_loop.py:37548`
+- `src/agent_loop.py:37678`
+- `src/agent_loop.py:38663`
 - `src/agent_runtime/completion.py:29`
 - `src/agent_trace.py:683`
 - `tests/test_agent_evidence.py:201`
@@ -654,7 +653,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_agent_evidence.py:838`
 - `tests/test_agent_evidence.py:861`
 - `tests/test_agent_evidence.py:884`
-- … +23 more (grep the name in repo)
+- `tests/test_agent_evidence.py:904`
+- … +22 more (grep the name in repo)
 
 ## `EvidenceLedger._append` — method, line 781
 - **called from:**
@@ -693,39 +693,38 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `EvidenceLedger.record_media_ingress` — method, line 974
 - **called from:**
-- `src/agent_loop.py:38952`
+- `src/agent_loop.py:38670`
 
 ## `EvidenceLedger.evaluate` — method, line 995
 - **called from:**
-- `src/agent_loop.py:25792`
-- `src/agent_loop.py:26549`
-- `src/agent_loop.py:26726`
-- `src/agent_loop.py:27810`
-- `src/agent_loop.py:28493`
-- `src/agent_loop.py:28696`
-- `src/agent_loop.py:28743`
-- `src/agent_loop.py:30487`
-- `src/agent_loop.py:31113`
-- `src/agent_loop.py:31309`
-- `src/agent_loop.py:31808`
-- `src/agent_loop.py:31859`
-- `src/agent_loop.py:31985`
-- `src/agent_loop.py:32036`
-- `src/agent_loop.py:32209`
-- `src/agent_loop.py:32335`
-- `src/agent_loop.py:32499`
-- `src/agent_loop.py:36306`
-- `src/agent_loop.py:36347`
-- `src/agent_loop.py:36896`
-- `src/agent_loop.py:37271`
-- `src/agent_loop.py:37319`
-- `src/agent_loop.py:37360`
-- `src/agent_loop.py:37403`
-- `src/agent_loop.py:37487`
-- `src/agent_loop.py:37545`
-- `src/agent_loop.py:37874`
-- `src/agent_loop.py:38004`
-- `src/agent_loop.py:38953`
+- `src/agent_loop.py:25779`
+- `src/agent_loop.py:26536`
+- `src/agent_loop.py:26713`
+- `src/agent_loop.py:27803`
+- `src/agent_loop.py:28486`
+- `src/agent_loop.py:28689`
+- `src/agent_loop.py:28736`
+- `src/agent_loop.py:30463`
+- `src/agent_loop.py:31105`
+- `src/agent_loop.py:31301`
+- `src/agent_loop.py:31588`
+- `src/agent_loop.py:31639`
+- `src/agent_loop.py:31765`
+- `src/agent_loop.py:31816`
+- `src/agent_loop.py:31989`
+- `src/agent_loop.py:32152`
+- `src/agent_loop.py:35980`
+- `src/agent_loop.py:36021`
+- `src/agent_loop.py:36570`
+- `src/agent_loop.py:36945`
+- `src/agent_loop.py:36993`
+- `src/agent_loop.py:37034`
+- `src/agent_loop.py:37077`
+- `src/agent_loop.py:37161`
+- `src/agent_loop.py:37219`
+- `src/agent_loop.py:37548`
+- `src/agent_loop.py:37678`
+- `src/agent_loop.py:38671`
 - `src/agent_runtime/completion.py:284`
 - `src/agent_runtime/completion.py:333`
 - `src/agent_runtime/completion.py:339`
@@ -757,7 +756,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_agent_evidence.py:584`
 - `tests/test_agent_evidence.py:619`
 - `tests/test_agent_evidence.py:657`
-- … +108 more (grep the name in repo)
+- `tests/test_agent_evidence.py:676`
+- … +107 more (grep the name in repo)
 
 ## `EvidenceLedger._evaluate_obligations` — method, line 1010
 - **called from:**
@@ -766,7 +766,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `EvidenceLedger.to_list` — method, line 1269
 - **called from:**
-- `src/agent_loop.py:38957`
+- `src/agent_loop.py:38675`
 - `src/agent_runtime/completion.py:388`
 - `src/agent_runtime/completion.py:389`
 - `tests/test_agent_evidence.py:850`

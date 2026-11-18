@@ -1,143 +1,165 @@
 # `src/turn_contract.py` — definitions & call sites
 
-76 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
+77 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
-## `_mentions_workspace_artifact` — function, line 66
+## `memory_request_shape` — function, line 51
 - **called from:**
-- `src/turn_contract.py:1039`
+- `src/turn_contract.py:3073`
+- `tests/test_memory_arming_gate.py:45`
+- `tests/test_memory_arming_gate.py:53`
+- `tests/test_memory_arming_gate.py:54`
+- `tests/test_memory_arming_gate.py:55`
+- `tests/test_memory_arming_gate.py:58`
+- `tests/test_memory_arming_gate.py:59`
+- `tests/test_memory_arming_gate.py:66`
+- `tests/test_memory_arming_gate.py:67`
+- `tests/test_memory_arming_gate.py:68`
+- `tests/test_memory_arming_gate.py:69`
+- `tests/test_memory_arming_gate.py:72`
+- `tests/test_memory_arming_gate.py:73`
+- `tests/test_memory_arming_gate.py:74`
+- `tests/test_memory_arming_gate.py:83`
+- `tests/test_memory_arming_gate.py:84`
+- `tests/test_memory_arming_gate.py:85`
+- `tests/test_memory_arming_gate.py:88`
+- `tests/test_memory_arming_gate.py:96`
+
+## `_mentions_workspace_artifact` — function, line 111
+- **called from:**
+- `src/turn_contract.py:1084`
 - `tests/test_redos_core_parsers.py:260`
 
-## `_mentions_workspace_output` — function, line 75
+## `_mentions_workspace_output` — function, line 120
 - **called from:**
-- `src/turn_contract.py:4842`
+- `src/turn_contract.py:4922`
 - `tests/test_redos_core_parsers.py:261`
 
-## `_mentions_under_budget` — function, line 84
+## `_mentions_under_budget` — function, line 129
 - **called from:**
-- `src/turn_contract.py:5301`
+- `src/turn_contract.py:5381`
 - `tests/test_redos_core_parsers.py:664`
 
-## `editor_request_instructions` — function, line 158
+## `editor_request_instructions` — function, line 203
 - **called from:**
 - `src/clean_agent_preview.py:4379`
 - `src/clean_agent_preview.py:4394`
 - `src/clean_agent_preview.py:4400`
 - `src/clean_agent_preview.py:5656`
-- `src/turn_contract.py:175`
-- `src/turn_contract.py:1022`
-- `src/turn_contract.py:4773`
+- `src/turn_contract.py:220`
+- `src/turn_contract.py:1067`
+- `src/turn_contract.py:4853`
 - `tests/test_editor_writing_action_routing.py:55`
 - `tests/test_editor_writing_action_routing.py:56`
 - `tests/test_editor_writing_action_routing.py:57`
 
-## `_normalize_request_lead` — function, line 173
+## `_normalize_request_lead` — function, line 218
 - **called from:**
-- `src/turn_contract.py:766`
-- `src/turn_contract.py:799`
-- `src/turn_contract.py:815`
-- `src/turn_contract.py:825`
-- `src/turn_contract.py:840`
-- `src/turn_contract.py:888`
-- `src/turn_contract.py:903`
-- `src/turn_contract.py:922`
-- `src/turn_contract.py:938`
-- `src/turn_contract.py:976`
-- `src/turn_contract.py:1026`
-- `src/turn_contract.py:2332`
-- `src/turn_contract.py:2888`
-- `src/turn_contract.py:3018`
-- `src/turn_contract.py:4698`
-- `src/turn_contract.py:4775`
+- `src/turn_contract.py:811`
+- `src/turn_contract.py:844`
+- `src/turn_contract.py:860`
+- `src/turn_contract.py:870`
+- `src/turn_contract.py:885`
+- `src/turn_contract.py:933`
+- `src/turn_contract.py:948`
+- `src/turn_contract.py:967`
+- `src/turn_contract.py:983`
+- `src/turn_contract.py:1021`
+- `src/turn_contract.py:1071`
+- `src/turn_contract.py:2401`
+- `src/turn_contract.py:2957`
+- `src/turn_contract.py:3098`
+- `src/turn_contract.py:4778`
+- `src/turn_contract.py:4855`
 
-## `_strip_cancelled_request_lead` — function, line 220
+## `_strip_cancelled_request_lead` — function, line 265
 - **called from:**
-- `src/turn_contract.py:183`
+- `src/turn_contract.py:228`
 - `tests/test_redos_core_parsers.py:662`
 
-## `_is_pure_action_prohibition` — function, line 267
+## `_is_pure_action_prohibition` — function, line 312
 - **called from:**
-- `src/turn_contract.py:4181`
+- `src/turn_contract.py:4261`
 - `tests/test_redos_core_parsers.py:663`
 
-## `_consume_space` — function, line 546
+## `_consume_space` — function, line 591
 - **called from:**
-- `src/turn_contract.py:559`
-- `src/turn_contract.py:567`
-- `src/turn_contract.py:571`
-- `src/turn_contract.py:585`
-- `src/turn_contract.py:591`
-- `src/turn_contract.py:597`
-- `src/turn_contract.py:607`
-- `src/turn_contract.py:611`
+- `src/turn_contract.py:604`
+- `src/turn_contract.py:612`
 - `src/turn_contract.py:616`
-- `src/turn_contract.py:622`
 - `src/turn_contract.py:630`
+- `src/turn_contract.py:636`
+- `src/turn_contract.py:642`
+- `src/turn_contract.py:652`
+- `src/turn_contract.py:656`
+- `src/turn_contract.py:661`
+- `src/turn_contract.py:667`
+- `src/turn_contract.py:675`
 
-## `_phrase_end` — function, line 553
+## `_phrase_end` — function, line 598
 - **called from:**
-- `src/turn_contract.py:581`
+- `src/turn_contract.py:626`
 
-## `_warm_recall_parts` — function, line 565
+## `_warm_recall_parts` — function, line 610
 - **called from:**
-- `src/turn_contract.py:6238`
-- `src/turn_contract.py:6251`
+- `src/turn_contract.py:6318`
+- `src/turn_contract.py:6331`
 - `tests/test_redos_core_parsers.py:671`
 - `tests/test_redos_core_parsers.py:673`
 
-## `_damerau_distance` — function, line 666
+## `_damerau_distance` — function, line 711
 - **called from:**
 - `src/tool_routing_experiment.py:32`
-- `src/turn_contract.py:687`
-- `src/turn_contract.py:687`
-- `src/turn_contract.py:705`
-- `src/turn_contract.py:759`
-- `src/turn_contract.py:2801`
-- `src/turn_contract.py:2818`
+- `src/turn_contract.py:732`
+- `src/turn_contract.py:732`
+- `src/turn_contract.py:750`
+- `src/turn_contract.py:804`
+- `src/turn_contract.py:2870`
+- `src/turn_contract.py:2887`
 
-## `_has_cookbook_server_reference` — function, line 680
+## `_has_cookbook_server_reference` — function, line 725
 - **called from:**
-- `src/turn_contract.py:1939`
-- `src/turn_contract.py:3827`
-- `src/turn_contract.py:5662`
+- `src/turn_contract.py:1984`
+- `src/turn_contract.py:3907`
+- `src/turn_contract.py:5742`
 
-## `_fuzzy_family` — function, line 692
+## `_fuzzy_family` — function, line 737
 - **called from:**
-- `src/turn_contract.py:2838`
-- `src/turn_contract.py:3050`
-- `src/turn_contract.py:3746`
-- `src/turn_contract.py:4021`
-- `src/turn_contract.py:4332`
-- `src/turn_contract.py:4333`
-- `src/turn_contract.py:4339`
-- `src/turn_contract.py:4342`
+- `src/turn_contract.py:2907`
+- `src/turn_contract.py:3130`
+- `src/turn_contract.py:3826`
+- `src/turn_contract.py:4101`
+- `src/turn_contract.py:4412`
+- `src/turn_contract.py:4413`
+- `src/turn_contract.py:4419`
+- `src/turn_contract.py:4422`
 
-## `calendar_retiming_request` — function, line 729
+## `calendar_retiming_request` — function, line 774
 - **called from:**
 - `src/clean_agent_preview.py:4635`
-- `src/turn_contract.py:744`
+- `src/turn_contract.py:789`
 - `tests/test_calendar_retiming_routing.py:28`
 
-## `_has_action_signal` — function, line 741
+## `_has_action_signal` — function, line 786
 - **called from:**
-- `src/turn_contract.py:4337`
-- `src/turn_contract.py:4363`
-- `src/turn_contract.py:4434`
-- `src/turn_contract.py:5037`
-- `src/turn_contract.py:6139`
-- `src/turn_contract.py:6264`
-- `src/turn_contract.py:6266`
-- `src/turn_contract.py:6283`
-- `src/turn_contract.py:6296`
+- `src/turn_contract.py:4417`
+- `src/turn_contract.py:4443`
+- `src/turn_contract.py:4514`
+- `src/turn_contract.py:5117`
+- `src/turn_contract.py:6219`
+- `src/turn_contract.py:6344`
+- `src/turn_contract.py:6346`
+- `src/turn_contract.py:6363`
+- `src/turn_contract.py:6376`
 
-## `targets_bound_editor_request` — function, line 764
+## `targets_bound_editor_request` — function, line 809
 - **called from:**
 - `src/clean_agent_preview.py:4379`
-- `src/turn_contract.py:792`
-- `src/turn_contract.py:4937`
+- `src/turn_contract.py:837`
+- `src/turn_contract.py:5017`
 - `tests/test_editor_writing_action_routing.py:83`
 - `tests/test_turn_contract.py:4176`
 
-## `preserve_bound_editor_selected_tools` — function, line 776
+## `preserve_bound_editor_selected_tools` — function, line 821
 - **called from:**
 - `routes/chat_routes.py:3874`
 - `tests/test_editor_research_completion.py:60`
@@ -146,95 +168,95 @@
 - `tests/test_turn_contract.py:4208`
 - `tests/tools/editor_writing_smoke.py:107`
 
-## `_bound_editor_requests_web_verification` — function, line 797
+## `_bound_editor_requests_web_verification` — function, line 842
 - **called from:**
 - `src/clean_agent_preview.py:5666`
-- `src/turn_contract.py:4939`
+- `src/turn_contract.py:5019`
 
-## `requests_independent_web_source` — function, line 813
+## `requests_independent_web_source` — function, line 858
 - **called from:**
 - `routes/chat_routes.py:3916`
-- `src/turn_contract.py:1842`
+- `src/turn_contract.py:1887`
 - `tests/test_turn_contract.py:3326`
 
-## `requests_supporting_web_source` — function, line 823
+## `requests_supporting_web_source` — function, line 868
 - **called from:**
-- `src/turn_contract.py:1847`
+- `src/turn_contract.py:1892`
 - `tests/test_turn_contract.py:2077`
 
-## `_explicit_email_attachment_read` — function, line 838
+## `_explicit_email_attachment_read` — function, line 883
 - **called from:**
-- `src/turn_contract.py:1745`
-- `src/turn_contract.py:3184`
+- `src/turn_contract.py:1790`
+- `src/turn_contract.py:3264`
 
-## `inline_text_transformation` — function, line 869
+## `inline_text_transformation` — function, line 914
 - **called from:**
 - `src/clean_agent_preview.py:2603`
 - `src/clean_agent_preview.py:4408`
 - `src/clean_agent_preview.py:4637`
 - `src/clean_agent_preview.py:5682`
-- `src/turn_contract.py:1024`
+- `src/turn_contract.py:1069`
 - `tests/test_search_observation_budget.py:68`
 - `tests/test_search_observation_budget.py:85`
 
-## `scheduled_automation_request` — function, line 886
+## `scheduled_automation_request` — function, line 931
 - **called from:**
 - `src/clean_agent_preview.py:2605`
 - `src/clean_agent_preview.py:4637`
-- `src/turn_contract.py:904`
+- `src/turn_contract.py:949`
 
-## `creation_container_tool` — function, line 901
+## `creation_container_tool` — function, line 946
 - **called from:**
 - `src/clean_agent_preview.py:2608`
-- `src/turn_contract.py:941`
-- `src/turn_contract.py:1055`
-- `src/turn_contract.py:4183`
-- `src/turn_contract.py:4696`
-- `src/turn_contract.py:4781`
+- `src/turn_contract.py:986`
+- `src/turn_contract.py:1100`
+- `src/turn_contract.py:4263`
+- `src/turn_contract.py:4776`
+- `src/turn_contract.py:4861`
 - `tests/test_creation_container_routing.py:63`
 
-## `standalone_code_request` — function, line 920
+## `standalone_code_request` — function, line 965
 - **called from:**
 - `src/clean_agent_preview.py:3883`
 - `src/clean_agent_preview.py:5973`
-- `src/turn_contract.py:1061`
-- `src/turn_contract.py:4791`
+- `src/turn_contract.py:1106`
+- `src/turn_contract.py:4871`
 - `tests/test_code_editor_routing.py:27`
 
-## `image_edit_followup` — function, line 936
+## `image_edit_followup` — function, line 981
 - **called from:**
-- `src/turn_contract.py:4786`
+- `src/turn_contract.py:4866`
 
-## `image_creation_tools` — function, line 974
+## `image_creation_tools` — function, line 1019
 - **called from:**
-- `src/turn_contract.py:941`
-- `src/turn_contract.py:1058`
-- `src/turn_contract.py:4788`
+- `src/turn_contract.py:986`
+- `src/turn_contract.py:1103`
+- `src/turn_contract.py:4868`
 
-## `_routing_email_scope` — function, line 1002
+## `_routing_email_scope` — function, line 1047
 - **called from:**
-- `src/turn_contract.py:1022`
-- `src/turn_contract.py:4773`
+- `src/turn_contract.py:1067`
+- `src/turn_contract.py:4853`
 - `tests/test_email_scope_routing.py:25`
 
-## `selected_tools_for_request` — function, line 1016
+## `selected_tools_for_request` — function, line 1061
 - **called from:**
 - `routes/chat_routes.py:3866`
-- `routes/chat_routes.py:5029`
-- `src/agent_loop.py:23564`
+- `routes/chat_routes.py:5055`
+- `src/agent_loop.py:23545`
 - `src/agent_runtime/authority.py:362`
-- `src/turn_contract.py:3076`
-- `src/turn_contract.py:3111`
-- `src/turn_contract.py:3626`
-- `src/turn_contract.py:4036`
-- `src/turn_contract.py:4313`
-- `src/turn_contract.py:4805`
-- `src/turn_contract.py:4872`
-- `src/turn_contract.py:4888`
-- `src/turn_contract.py:4981`
-- `src/turn_contract.py:5048`
-- `src/turn_contract.py:5544`
-- `src/turn_contract.py:6173`
+- `src/turn_contract.py:3156`
+- `src/turn_contract.py:3191`
+- `src/turn_contract.py:3706`
+- `src/turn_contract.py:4116`
+- `src/turn_contract.py:4393`
+- `src/turn_contract.py:4885`
+- `src/turn_contract.py:4952`
+- `src/turn_contract.py:4968`
+- `src/turn_contract.py:5061`
+- `src/turn_contract.py:5128`
+- `src/turn_contract.py:5624`
+- `src/turn_contract.py:6253`
 - `tests/test_ajax_email_live.py:115`
 - `tests/test_buffered_terminal_answer.py:32`
 - `tests/test_code_editor_routing.py:14`
@@ -281,92 +303,91 @@
 - `tests/test_turn_contract.py:606`
 - … +106 more (grep the name in repo)
 
-## `requires_external_web_verification` — function, line 2109
+## `requires_external_web_verification` — function, line 2178
 - **called from:**
 - `routes/chat_routes.py:2786`
-- `src/turn_contract.py:6223`
+- `src/turn_contract.py:6303`
 
-## `RequiredReadOperation` — class, line 2172
+## `RequiredReadOperation` — class, line 2241
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/turn_contract.py:2603`
-- `src/turn_contract.py:2673`
-- `src/turn_contract.py:2721`
-- `src/turn_contract.py:2724`
-- `src/turn_contract.py:2787`
-- `src/turn_contract.py:2874`
-- `src/turn_contract.py:2997`
-- `src/turn_contract.py:3056`
-- `src/turn_contract.py:3073`
-- `src/turn_contract.py:3093`
-- `src/turn_contract.py:3100`
-- `src/turn_contract.py:3110`
-- `src/turn_contract.py:3121`
-- `src/turn_contract.py:3128`
-- `src/turn_contract.py:3137`
-- `src/turn_contract.py:3149`
-- `src/turn_contract.py:3163`
-- `src/turn_contract.py:3170`
-- `src/turn_contract.py:3178`
-- `src/turn_contract.py:3187`
-- `src/turn_contract.py:3199`
-- `src/turn_contract.py:3205`
-- `src/turn_contract.py:3227`
-- `src/turn_contract.py:3235`
-- `src/turn_contract.py:3248`
-- `src/turn_contract.py:3261`
-- `src/turn_contract.py:3276`
-- `src/turn_contract.py:3294`
-- `src/turn_contract.py:3302`
-- `src/turn_contract.py:3314`
-- `src/turn_contract.py:3316`
-- `src/turn_contract.py:3323`
-- `src/turn_contract.py:3348`
-- `src/turn_contract.py:3358`
-- `src/turn_contract.py:3363`
-- `src/turn_contract.py:3368`
-- `src/turn_contract.py:3379`
-- `src/turn_contract.py:3402`
-- `src/turn_contract.py:3416`
-- `src/turn_contract.py:3434`
-- `src/turn_contract.py:3493`
-- `src/turn_contract.py:3501`
-- `src/turn_contract.py:3510`
-- `src/turn_contract.py:3519`
-- `src/turn_contract.py:3532`
-- `src/turn_contract.py:3550`
-- `src/turn_contract.py:3562`
-- `src/turn_contract.py:3578`
+- `src/turn_contract.py:2672`
+- `src/turn_contract.py:2742`
+- `src/turn_contract.py:2790`
+- `src/turn_contract.py:2793`
+- `src/turn_contract.py:2856`
+- `src/turn_contract.py:2943`
+- `src/turn_contract.py:3077`
+- `src/turn_contract.py:3136`
+- `src/turn_contract.py:3153`
+- `src/turn_contract.py:3173`
+- `src/turn_contract.py:3180`
+- `src/turn_contract.py:3190`
+- `src/turn_contract.py:3201`
+- `src/turn_contract.py:3208`
+- `src/turn_contract.py:3217`
+- `src/turn_contract.py:3229`
+- `src/turn_contract.py:3243`
+- `src/turn_contract.py:3250`
+- `src/turn_contract.py:3258`
+- `src/turn_contract.py:3267`
+- `src/turn_contract.py:3279`
+- `src/turn_contract.py:3285`
+- `src/turn_contract.py:3307`
+- `src/turn_contract.py:3315`
+- `src/turn_contract.py:3328`
+- `src/turn_contract.py:3341`
+- `src/turn_contract.py:3356`
+- `src/turn_contract.py:3374`
+- `src/turn_contract.py:3382`
+- `src/turn_contract.py:3394`
+- `src/turn_contract.py:3396`
+- `src/turn_contract.py:3403`
+- `src/turn_contract.py:3428`
+- `src/turn_contract.py:3438`
+- `src/turn_contract.py:3443`
+- `src/turn_contract.py:3448`
+- `src/turn_contract.py:3459`
+- `src/turn_contract.py:3482`
+- `src/turn_contract.py:3496`
+- `src/turn_contract.py:3514`
+- `src/turn_contract.py:3573`
+- `src/turn_contract.py:3581`
 - `src/turn_contract.py:3590`
 - `src/turn_contract.py:3599`
 - `src/turn_contract.py:3612`
-- `src/turn_contract.py:3623`
-- `src/turn_contract.py:3627`
-- `src/turn_contract.py:3633`
+- `src/turn_contract.py:3630`
 - `src/turn_contract.py:3642`
-- `src/turn_contract.py:3648`
-- `src/turn_contract.py:3655`
-- `src/turn_contract.py:3668`
-- `src/turn_contract.py:3675`
-- `src/turn_contract.py:3684`
+- `src/turn_contract.py:3658`
+- `src/turn_contract.py:3670`
+- `src/turn_contract.py:3679`
+- `src/turn_contract.py:3692`
+- `src/turn_contract.py:3703`
+- `src/turn_contract.py:3707`
+- `src/turn_contract.py:3713`
+- `src/turn_contract.py:3722`
+- `src/turn_contract.py:3728`
+- `src/turn_contract.py:3735`
+- `src/turn_contract.py:3748`
+- `src/turn_contract.py:3755`
+- `src/turn_contract.py:3764`
 - … +156 more (grep the name in repo)
 
-## `RequiredReadOperation.__post_init__` — method, line 2183
+## `RequiredReadOperation.__post_init__` — method, line 2252
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `RequiredReadOperation.audit` — method, line 2216
+## `RequiredReadOperation.audit` — method, line 2285
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21717`
-- `src/agent_loop.py:21730`
-- `src/agent_loop.py:21762`
+- `src/agent_loop.py:21699`
+- `src/agent_loop.py:21743`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
 - `src/clean_agent_preview.py:7837`
-- `src/turn_contract.py:6341`
+- `src/turn_contract.py:6421`
 - `tests/test_audit_c5_benchmark_evidence.py:67`
 - `tests/test_audit_c5_benchmark_evidence.py:183`
 - `tests/test_audit_c5_benchmark_evidence.py:204`
@@ -417,91 +438,95 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_audit_c5_benchmark_evidence.py:2435`
 - `tests/test_audit_c5_benchmark_evidence.py:2556`
 - `tests/test_audit_c5_benchmark_evidence.py:2640`
-- … +21 more (grep the name in repo)
+- `tests/test_audit_c5_benchmark_evidence.py:2728`
+- … +20 more (grep the name in repo)
 
-## `_terminal_clause_match` — function, line 2302
+## `_terminal_clause_match` — function, line 2371
 - **called from:**
-- `src/turn_contract.py:2379`
-- `src/turn_contract.py:2395`
-- `src/turn_contract.py:2404`
-- `src/turn_contract.py:2421`
-- `src/turn_contract.py:2427`
-- `src/turn_contract.py:2449`
+- `src/turn_contract.py:2448`
+- `src/turn_contract.py:2464`
+- `src/turn_contract.py:2473`
+- `src/turn_contract.py:2490`
+- `src/turn_contract.py:2496`
+- `src/turn_contract.py:2518`
 - `tests/test_redos_core_parsers.py:668`
 
-## `_strip_terminal_but` — function, line 2316
+## `_strip_terminal_but` — function, line 2385
 - **called from:**
-- `src/turn_contract.py:2530`
+- `src/turn_contract.py:2599`
 - `tests/test_redos_core_parsers.py:665`
 
-## `_read_request_and_limit` — function, line 2330
+## `_read_request_and_limit` — function, line 2399
 - **called from:**
-- `src/turn_contract.py:3019`
-- `src/turn_contract.py:4006`
+- `src/turn_contract.py:3099`
+- `src/turn_contract.py:4086`
 
-## `_exact_id_read` — function, line 2591
+## `_exact_id_read` — function, line 2660
 - **called from:**
-- `src/turn_contract.py:4121`
+- `src/turn_contract.py:4201`
 
-## `_prior_email_rows` — function, line 2606
+## `_prior_email_rows` — function, line 2675
 - **called from:**
-- `src/turn_contract.py:2670`
+- `src/turn_contract.py:2739`
 
-## `_ordinal_email_read` — function, line 2662
+## `_ordinal_email_read` — function, line 2731
 - **called from:**
-- `src/turn_contract.py:4043`
+- `src/turn_contract.py:4123`
 
-## `_prior_visible_collection_ids` — function, line 2676
+## `_prior_visible_collection_ids` — function, line 2745
 - **called from:**
-- `src/turn_contract.py:2706`
+- `src/turn_contract.py:2775`
 
-## `_ordinal_visible_collection_read` — function, line 2691
+## `_ordinal_visible_collection_read` — function, line 2760
 - **called from:**
-- `src/turn_contract.py:3182`
+- `src/turn_contract.py:3262`
 
-## `_prior_skill_names` — function, line 2731
+## `_prior_skill_names` — function, line 2800
 - **called from:**
-- `src/turn_contract.py:2784`
+- `src/turn_contract.py:2853`
 
-## `_ordinal_skill_view` — function, line 2776
+## `_ordinal_skill_view` — function, line 2845
 - **called from:**
-- `src/turn_contract.py:4045`
+- `src/turn_contract.py:4125`
 
-## `_complete_fuzzy_read_family` — function, line 2790
+## `_complete_fuzzy_read_family` — function, line 2859
 - **called from:**
-- `src/turn_contract.py:4139`
+- `src/turn_contract.py:4219`
 
-## `_fuzzy_possessive_lookup_family` — function, line 2825
+## `_fuzzy_possessive_lookup_family` — function, line 2894
 - **called from:**
-- `src/turn_contract.py:4038`
+- `src/turn_contract.py:4118`
 
-## `_latest_successful_read_operation` — function, line 2842
+## `_latest_successful_read_operation` — function, line 2911
 - **called from:**
-- `src/turn_contract.py:3309`
-- `src/turn_contract.py:3467`
-- `src/turn_contract.py:3995`
-- `src/turn_contract.py:4058`
+- `src/turn_contract.py:3389`
+- `src/turn_contract.py:3547`
+- `src/turn_contract.py:4075`
+- `src/turn_contract.py:4138`
 
-## `_natural_safe_inventory_operation` — function, line 2880
+## `_natural_safe_inventory_operation` — function, line 2949
 - **called from:**
-- `src/turn_contract.py:3403`
+- `src/turn_contract.py:3483`
 
-## `note_read_intent` — function, line 3000
+## `note_read_intent` — function, line 3080
 - **called from:**
 - `src/clean_agent_preview.py:1053`
 - `src/clean_agent_preview.py:3072`
 
-## `required_read_operation_for_request` — function, line 3012
+## `required_read_operation_for_request` — function, line 3092
 - **called from:**
 - `src/agent_runtime/authority.py:371`
-- `src/turn_contract.py:3457`
-- `src/turn_contract.py:3489`
-- `src/turn_contract.py:3988`
-- `src/turn_contract.py:4009`
-- `src/turn_contract.py:4310`
-- `src/turn_contract.py:5569`
-- `src/turn_contract.py:6170`
-- `src/turn_contract.py:6403`
+- `src/turn_contract.py:3537`
+- `src/turn_contract.py:3569`
+- `src/turn_contract.py:4068`
+- `src/turn_contract.py:4089`
+- `src/turn_contract.py:4390`
+- `src/turn_contract.py:5649`
+- `src/turn_contract.py:6250`
+- `src/turn_contract.py:6483`
+- `tests/test_memory_arming_gate.py:50`
+- `tests/test_memory_arming_gate.py:77`
+- `tests/test_memory_arming_gate.py:79`
 - `tests/test_turn_contract.py:211`
 - `tests/test_turn_contract.py:440`
 - `tests/test_turn_contract.py:718`
@@ -550,34 +575,31 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract.py:3233`
 - `tests/test_turn_contract.py:3262`
 - `tests/test_turn_contract.py:3336`
-- `tests/test_turn_contract.py:3346`
-- `tests/test_turn_contract.py:3503`
-- `tests/test_turn_contract.py:3510`
-- … +69 more (grep the name in repo)
+- … +72 more (grep the name in repo)
 
-## `_families_for_tool` — function, line 4157
+## `_families_for_tool` — function, line 4237
 - **called from:**
 - `scripts/eval_followup_domain_continuity.py:132`
 - `scripts/eval_followup_domain_continuity.py:163`
-- `src/turn_contract.py:4312`
-- `src/turn_contract.py:4314`
-- `src/turn_contract.py:4482`
-- `src/turn_contract.py:4560`
-- `src/turn_contract.py:4876`
-- `src/turn_contract.py:4890`
-- `src/turn_contract.py:5051`
-- `src/turn_contract.py:5551`
-- `src/turn_contract.py:6172`
-- `src/turn_contract.py:6178`
+- `src/turn_contract.py:4392`
+- `src/turn_contract.py:4394`
+- `src/turn_contract.py:4562`
+- `src/turn_contract.py:4640`
+- `src/turn_contract.py:4956`
+- `src/turn_contract.py:4970`
+- `src/turn_contract.py:5131`
+- `src/turn_contract.py:5631`
+- `src/turn_contract.py:6252`
+- `src/turn_contract.py:6258`
 
-## `_clause_capabilities` — function, line 4178
+## `_clause_capabilities` — function, line 4258
 - **called from:**
-- `src/turn_contract.py:4202`
-- `src/turn_contract.py:4206`
-- `src/turn_contract.py:6183`
+- `src/turn_contract.py:4282`
+- `src/turn_contract.py:4286`
+- `src/turn_contract.py:6263`
 - `tests/test_source_question_routing.py:36`
 
-## `canonical_tool` — function, line 4437
+## `canonical_tool` — function, line 4517
 - **called from:**
 - `scripts/audit_historical_tool_routing.py:26`
 - `scripts/eval_followup_domain_continuity.py:132`
@@ -612,127 +634,127 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_routing_experiment.py:185`
 - `src/tool_routing_experiment.py:190`
 - `src/tool_routing_experiment.py:211`
-- `src/turn_contract.py:2190`
-- `src/turn_contract.py:2198`
-- `src/turn_contract.py:2207`
-- `src/turn_contract.py:2622`
-- `src/turn_contract.py:2633`
-- `src/turn_contract.py:2743`
-- `src/turn_contract.py:2756`
-- `src/turn_contract.py:2854`
-- `src/turn_contract.py:3310`
-- `src/turn_contract.py:3490`
-- `src/turn_contract.py:3989`
-- `src/turn_contract.py:3990`
-- `src/turn_contract.py:3996`
-- `src/turn_contract.py:3996`
-- `src/turn_contract.py:4061`
-- `src/turn_contract.py:4465`
-- `src/turn_contract.py:4560`
-- `src/turn_contract.py:4596`
-- `src/turn_contract.py:4625`
-- `src/turn_contract.py:5572`
-- `src/turn_contract.py:6324`
-- `src/turn_contract.py:6329`
-- `src/turn_contract.py:6329`
-- `src/turn_contract.py:6365`
-- `src/turn_contract.py:6367`
-- `src/turn_contract.py:6369`
+- `src/turn_contract.py:2259`
+- `src/turn_contract.py:2267`
+- `src/turn_contract.py:2276`
+- `src/turn_contract.py:2691`
+- `src/turn_contract.py:2702`
+- `src/turn_contract.py:2812`
+- `src/turn_contract.py:2825`
+- `src/turn_contract.py:2923`
+- `src/turn_contract.py:3390`
+- `src/turn_contract.py:3570`
+- `src/turn_contract.py:4069`
+- `src/turn_contract.py:4070`
+- `src/turn_contract.py:4076`
+- `src/turn_contract.py:4076`
+- `src/turn_contract.py:4141`
+- `src/turn_contract.py:4545`
+- `src/turn_contract.py:4640`
+- `src/turn_contract.py:4676`
+- `src/turn_contract.py:4705`
+- `src/turn_contract.py:5652`
+- `src/turn_contract.py:6404`
 - `src/turn_contract.py:6409`
-- … +18 more (grep the name in repo)
+- `src/turn_contract.py:6409`
+- `src/turn_contract.py:6445`
+- `src/turn_contract.py:6447`
+- `src/turn_contract.py:6449`
+- `src/turn_contract.py:6489`
+- … +17 more (grep the name in repo)
 
-## `recently_executed_families` — function, line 4442
+## `recently_executed_families` — function, line 4522
 - **called from:**
 - `src/tool_routing_experiment.py:86`
-- `src/turn_contract.py:3473`
-- `src/turn_contract.py:3497`
-- `src/turn_contract.py:3614`
-- `src/turn_contract.py:3796`
-- `src/turn_contract.py:3805`
-- `src/turn_contract.py:3970`
-- `src/turn_contract.py:3978`
-- `src/turn_contract.py:4076`
-- `src/turn_contract.py:4094`
-- `src/turn_contract.py:4106`
-- `src/turn_contract.py:4984`
-- `src/turn_contract.py:5076`
-- `src/turn_contract.py:5848`
-- `src/turn_contract.py:6035`
-- `src/turn_contract.py:6167`
-- `src/turn_contract.py:6232`
-- `src/turn_contract.py:6249`
-- `src/turn_contract.py:6262`
-- `src/turn_contract.py:6271`
+- `src/turn_contract.py:3553`
+- `src/turn_contract.py:3577`
+- `src/turn_contract.py:3694`
+- `src/turn_contract.py:3876`
+- `src/turn_contract.py:3885`
+- `src/turn_contract.py:4050`
+- `src/turn_contract.py:4058`
+- `src/turn_contract.py:4156`
+- `src/turn_contract.py:4174`
+- `src/turn_contract.py:4186`
+- `src/turn_contract.py:5064`
+- `src/turn_contract.py:5156`
+- `src/turn_contract.py:5928`
+- `src/turn_contract.py:6115`
+- `src/turn_contract.py:6247`
+- `src/turn_contract.py:6312`
+- `src/turn_contract.py:6329`
+- `src/turn_contract.py:6342`
+- `src/turn_contract.py:6351`
 
-## `_subject_tokens` — function, line 4501
+## `_subject_tokens` — function, line 4581
 - **called from:**
-- `src/turn_contract.py:4519`
-- `src/turn_contract.py:4573`
-- `src/turn_contract.py:4573`
-- `src/turn_contract.py:4793`
+- `src/turn_contract.py:4599`
+- `src/turn_contract.py:4653`
+- `src/turn_contract.py:4653`
+- `src/turn_contract.py:4873`
 
-## `_immediate_prior_user_subject_tokens` — function, line 4509
+## `_immediate_prior_user_subject_tokens` — function, line 4589
 - **called from:**
-- `src/turn_contract.py:4793`
+- `src/turn_contract.py:4873`
 
-## `result_reference_followup` — function, line 4523
+## `result_reference_followup` — function, line 4603
 - **called from:**
 - `src/clean_agent_preview.py:4188`
-- `src/turn_contract.py:4573`
-- `src/turn_contract.py:4985`
+- `src/turn_contract.py:4653`
+- `src/turn_contract.py:5065`
 - `tests/test_result_reference_followup.py:53`
 
-## `immediately_established_family` — function, line 4535
+## `immediately_established_family` — function, line 4615
 - **called from:**
-- `src/turn_contract.py:4802`
-- `src/turn_contract.py:4986`
+- `src/turn_contract.py:4882`
+- `src/turn_contract.py:5066`
 - `tests/test_turn_contract.py:40`
 - `tests/test_turn_contract.py:65`
 
-## `recently_read_gallery` — function, line 4578
+## `recently_read_gallery` — function, line 4658
 - **called from:**
-- `src/turn_contract.py:5555`
-- `src/turn_contract.py:5566`
+- `src/turn_contract.py:5635`
+- `src/turn_contract.py:5646`
 
-## `recently_read_gallery` — function, line 4609
+## `recently_read_gallery` — function, line 4689
 - **called from:**
-- `src/turn_contract.py:5555`
-- `src/turn_contract.py:5566`
+- `src/turn_contract.py:5635`
+- `src/turn_contract.py:5646`
 
-## `names_personal_store` — function, line 4674
+## `names_personal_store` — function, line 4754
 - **called from:**
-- `src/turn_contract.py:2104`
-- `src/turn_contract.py:4897`
+- `src/turn_contract.py:2173`
+- `src/turn_contract.py:4977`
 
-## `personal_store_families` — function, line 4679
+## `personal_store_families` — function, line 4759
 - **called from:**
-- `src/turn_contract.py:4877`
+- `src/turn_contract.py:4957`
 - `tests/test_review_20260919_fixes.py:46`
 - `tests/test_review_20260919_fixes.py:47`
 
-## `broad_web_briefing_request` — function, line 4694
+## `broad_web_briefing_request` — function, line 4774
 - **called from:**
 - `src/clean_agent_preview.py:1426`
-- `src/turn_contract.py:4869`
+- `src/turn_contract.py:4949`
 - `tests/test_creation_container_routing.py:27`
 - `tests/test_turn_contract.py:89`
 - `tests/test_turn_contract.py:102`
 
-## `corrected_browser_target` — function, line 4729
+## `corrected_browser_target` — function, line 4809
 - **called from:**
 - `routes/chat_routes.py:3507`
 - `src/clean_agent_preview.py:5794`
-- `src/turn_contract.py:4779`
+- `src/turn_contract.py:4859`
 - `tests/test_browser_target_correction.py:14`
 - `tests/test_browser_target_correction.py:24`
 - `tests/test_browser_target_correction.py:29`
 - `tests/test_browser_target_correction.py:33`
 - `tests/test_browser_target_correction.py:34`
 
-## `target` — function, line 4733
+## `target` — function, line 4813
 - **called from:**
-- `src/turn_contract.py:4744`
-- `src/turn_contract.py:4760`
+- `src/turn_contract.py:4824`
+- `src/turn_contract.py:4840`
 - `tests/test_agent_state_dir_confinement.py:968`
 - `tests/test_auth_regressions.py:129`
 - `tests/test_auth_regressions.py:134`
@@ -782,7 +804,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/emojiPicker.js:130`
 - `static/js/ui_visibility.js:12`
 
-## `requested_capabilities` — function, line 4771
+## `requested_capabilities` — function, line 4851
 - **called from:**
 - `routes/chat_routes.py:3508`
 - `scripts/audit_historical_tool_routing.py:95`
@@ -793,10 +815,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:360`
 - `src/email_task_intent.py:337`
 - `src/email_task_intent.py:346`
-- `src/turn_contract.py:5172`
-- `src/turn_contract.py:5948`
-- `src/turn_contract.py:6281`
-- `src/turn_contract.py:6291`
+- `src/turn_contract.py:5252`
+- `src/turn_contract.py:6028`
+- `src/turn_contract.py:6361`
+- `src/turn_contract.py:6371`
 - `tests/test_ajax_email_live.py:116`
 - `tests/test_browser_target_correction.py:17`
 - `tests/test_buffered_terminal_answer.py:34`
@@ -846,32 +868,32 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract.py:55`
 - … +405 more (grep the name in repo)
 
-## `TurnContract` — class, line 6302
+## `TurnContract` — class, line 6382
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `src/turn_contract.py:6371`
-- `src/turn_contract.py:6488`
+- `src/turn_contract.py:6451`
+- `src/turn_contract.py:6601`
 - `tests/test_api_token_tool_authority.py:288`
 - `tests/test_nested_invocation_ownership.py:200`
 - `tests/test_runtime_behavior_regressions.py:86`
 - `tests/test_turn_contract_read_operations.py:649`
 
-## `TurnContract.__post_init__` — method, line 6314
+## `TurnContract.__post_init__` — method, line 6394
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `TurnContract.permits` — method, line 6328
+## `TurnContract.permits` — method, line 6408
 - **called from:**
 - `routes/chat_routes.py:4049`
-- `src/agent_loop.py:497`
-- `src/agent_loop.py:521`
-- `src/agent_loop.py:600`
-- `src/agent_loop.py:22032`
-- `src/agent_loop.py:22033`
-- `src/agent_loop.py:22066`
-- `src/agent_loop.py:23575`
-- `src/agent_loop.py:33125`
-- `src/agent_loop.py:33962`
+- `src/agent_loop.py:501`
+- `src/agent_loop.py:525`
+- `src/agent_loop.py:604`
+- `src/agent_loop.py:22004`
+- `src/agent_loop.py:22005`
+- `src/agent_loop.py:22038`
+- `src/agent_loop.py:23556`
+- `src/agent_loop.py:32773`
+- `src/agent_loop.py:33610`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -889,9 +911,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`
-- `src/tool_execution.py:1776`
-- `src/tool_execution.py:1797`
-- `src/tool_execution.py:2121`
+- `src/tool_execution.py:1761`
+- `src/tool_execution.py:1782`
+- `src/tool_execution.py:2106`
 - `tests/test_background_resource_identity.py:152`
 - `tests/test_chat_route_tool_policy.py:340`
 - `tests/test_chat_route_tool_policy.py:362`
@@ -924,11 +946,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_request_authority.py:82`
 - … +81 more (grep the name in repo)
 
-## `TurnContract.schemas` — method, line 6331
+## `TurnContract.schemas` — method, line 6411
 - **called from:**
 - `scripts/eval_followup_domain_continuity.py:129`
-- `src/agent_loop.py:21533`
-- `src/agent_loop.py:25842`
+- `src/agent_loop.py:21513`
+- `src/agent_loop.py:25829`
 - `src/clean_agent_preview.py:5680`
 - `tests/test_clean_agent_preview.py:1654`
 - `tests/test_clean_agent_preview.py:4480`
@@ -956,18 +978,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract_read_operations.py:427`
 - `tests/test_turn_contract_read_operations.py:623`
 
-## `TurnContract.audit` — method, line 6335
+## `TurnContract.audit` — method, line 6415
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21717`
-- `src/agent_loop.py:21730`
-- `src/agent_loop.py:21762`
+- `src/agent_loop.py:21699`
+- `src/agent_loop.py:21743`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
 - `src/clean_agent_preview.py:7837`
-- `src/turn_contract.py:6341`
+- `src/turn_contract.py:6421`
 - `tests/test_audit_c5_benchmark_evidence.py:67`
 - `tests/test_audit_c5_benchmark_evidence.py:183`
 - `tests/test_audit_c5_benchmark_evidence.py:204`
@@ -1018,9 +1039,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_audit_c5_benchmark_evidence.py:2435`
 - `tests/test_audit_c5_benchmark_evidence.py:2556`
 - `tests/test_audit_c5_benchmark_evidence.py:2640`
-- … +21 more (grep the name in repo)
+- `tests/test_audit_c5_benchmark_evidence.py:2728`
+- … +20 more (grep the name in repo)
 
-## `resolve_full_inventory_contract` — function, line 6347
+## `resolve_full_inventory_contract` — function, line 6427
 - **called from:**
 - `routes/chat_routes.py:3993`
 - `routes/chat_routes.py:4036`
@@ -1084,7 +1106,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_clean_agent_preview.py:6160`
 - … +81 more (grep the name in repo)
 
-## `resolve_turn_contract` — function, line 6376
+## `resolve_turn_contract` — function, line 6456
 - **called from:**
 - `routes/chat_routes.py:3947`
 - `routes/editor_agent_routes.py:1677`
@@ -1148,14 +1170,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract_read_operations.py:18`
 - … +3 more (grep the name in repo)
 
-## `active_turn_contract` — function, line 6496
+## `active_turn_contract` — function, line 6609
 - **called from:**
 - `src/agent_tools/web_tools.py:415`
 - `src/agent_tools/web_tools_prewave3.py:419`
 - `src/agent_tools/web_tools_prewave3.py:3109`
 - `src/agent_tools/web_tools_prewave3.py:3228`
-- `src/tool_execution.py:1796`
-- `src/tool_execution.py:2120`
+- `src/tool_execution.py:1781`
+- `src/tool_execution.py:2105`
 - `tests/test_nested_invocation_ownership.py:235`
 - `tests/test_nested_invocation_ownership.py:317`
 - `tests/test_nested_invocation_ownership.py:414`
@@ -1192,12 +1214,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract_integration.py:319`
 - `tests/test_turn_contract_integration.py:325`
 
-## `bind_turn_contract` — function, line 6501
+## `bind_turn_contract` — function, line 6614
 - decorator: `contextmanager`
 - **called from:**
 - `routes/chat_routes.py:858`
 - `scripts/probe_browser_budget.py:59`
-- `src/turn_contract.py:6522`
+- `src/turn_contract.py:6635`
 - `tests/test_request_authority.py:43`
 - `tests/test_review_fixture_policy.py:41`
 - `tests/test_spec_contract_security.py:43`
@@ -1218,11 +1240,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract_integration.py:323`
 - `tests/test_turn_contract_integration.py:343`
 
-## `with_turn_contract` — function, line 6509
+## `with_turn_contract` — function, line 6622
 - **called from:**
 - `tests/test_turn_contract_integration.py:294`
 
-## `wrapped` — function (async), line 6519
+## `wrapped` — function (async), line 6632
 - decorator: `wraps(func)`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_

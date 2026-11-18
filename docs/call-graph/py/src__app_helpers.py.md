@@ -12,17 +12,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `abs_join` — function, line 28
 - **called from:**
-- `app.py:978`
-- `app.py:986`
-- `app.py:1027`
-- `app.py:1033`
+- `app.py:998`
+- `app.py:1006`
+- `app.py:1047`
+- `app.py:1053`
 
 ## `serve_html_with_nonce` — function, line 32
 - **called from:**
-- `app.py:980`
-- `app.py:986`
-- `app.py:1027`
-- `app.py:1033`
+- `app.py:1000`
+- `app.py:1006`
+- `app.py:1047`
+- `app.py:1053`
 - `tests/test_serve_html_with_nonce.py:29`
 - `tests/test_serve_html_with_nonce.py:41`
 - `tests/test_serve_html_with_nonce.py:48`
