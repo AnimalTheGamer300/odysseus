@@ -9902,7 +9902,7 @@ def _failed_tool_round_limit(
     """Allow autonomous terminal agents enough rounds to correct tool errors."""
 
     if not isinstance(client_runtime_context, dict):
-        return 2
+        return 3
     terminal_agent = bool(
         client_runtime_context.get("terminal_agent")
         or client_runtime_context.get("terminalAgent")
@@ -9910,7 +9910,7 @@ def _failed_tool_round_limit(
         == "terminal-agent"
     )
     if not terminal_agent:
-        return 2
+        return 3
     requested = client_runtime_context.get("failed_tool_round_limit", 5)
     try:
         return max(3, min(int(requested), 8))

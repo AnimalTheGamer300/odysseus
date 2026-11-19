@@ -8,8 +8,8 @@ import src.agent_loop as al
 
 
 def test_terminal_agent_gets_larger_failed_tool_recovery_window():
-    assert al._failed_tool_round_limit(None) == 2
-    assert al._failed_tool_round_limit({"surface": "chat"}) == 2
+    assert al._failed_tool_round_limit(None) == 3
+    assert al._failed_tool_round_limit({"surface": "chat"}) == 3
     assert al._failed_tool_round_limit({"terminal_agent": True}) == 5
     assert al._failed_tool_round_limit({
         "interaction_mode": "terminal-agent",
