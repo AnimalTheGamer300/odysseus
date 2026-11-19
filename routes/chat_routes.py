@@ -274,8 +274,9 @@ def _explicitly_denies_web_lookup(text: str) -> bool:
 
 def _explicitly_denies_tool_use(text: str) -> bool:
     return bool(re.search(
-        r"\b(?:no\s+tools?|do\s+not\s+use\s+(?:any\s+)?tools?|"
-        r"don'?t\s+use\s+(?:any\s+)?tools?)\b",
+        r"\bno\s+tools?(?=\s*[.!?,;:]|$)|"
+        r"do\s+not\s+use\s+(?:any\s+)?tools?\b|"
+        r"don'?t\s+use\s+(?:any\s+)?tools?\b",
         str(text or ""), re.I,
     ))
 
