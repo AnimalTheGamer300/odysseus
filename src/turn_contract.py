@@ -6542,6 +6542,26 @@ def resolve_turn_contract(*, capabilities: Iterable[str], schemas: Iterable[dict
     # Controls are neutral; enabling Web is permission, never a requested family.
     if selected:
         selected.update({"ask_user", "update_plan"})
+    # [SIR] (2026-11-18) A family-matched turn whose tools are all denied or
+    # missing from the inventory strands the model with no usable surface.
+    # Fall back to the core tool floor so it can still act and answer instead
+    # of being gutted by an incidental noun match (e.g. "model" -> cookbook_admin
+    # yanks out every core tool because CONTRACT_CORE_TOOLS is skipped whenever
+    # a family is detected).
+    # Do not fall back when there's an explicit requirement (fail-closed), or
+    # when the family isn't a real product family (e.g. "unknown",
+    # "unrecognized_family" — router couldn't classify; let clarification
+    # happen instead of force-feeding tools).
+    _required_names = ({_REQUIRED_TOOLS[f] for f in required_families if f in _REQUIRED_TOOLS}
+                       | {canonical_tool(n) for n in required_tools})
+    if operation is not None:
+        _required_names.add(canonical_tool(operation.tool))
+    _real_families = {f for f in families if f in FAMILY_TOOLS}
+    # selected_tools is an explicit narrowing — an empty list means "no tools,"
+    # which must be respected even when a family was incidentally matched.
+    if (_real_families and not _required_names and not (selected & executable)
+            and selected_tools is None):
+        selected.update(CONTRACT_CORE_TOOLS)
     offered = frozenset(n for n in executable if canonical_tool(n) in selected)
     # Prefer the real MCP email schema over its legacy alias when both exist.
     offered = frozenset(n for n in offered if n.startswith("mcp__") or "mcp__email__" + n not in offered)
