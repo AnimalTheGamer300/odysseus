@@ -200,6 +200,18 @@ def test_model_switch_request_offers_discovery_and_the_ui_switch_only():
     assert contract.offered <= {"list_models", "ui_control", "ask_user", "update_plan"}
 
 
+def test_meta_discussion_about_tools_does_not_narrow_to_model_switch():
+    # Mentioning "model" and "use" in passing is not a request to switch
+    # models; the classifier must not arm list_models/ui_control from it,
+    # or the turn contract strands the model with an empty tool surface.
+    message = ("1. Yeah, there's no point going back to no tool calls since LLMs "
+               "are far more likely to spit out working tool calls rather than "
+               "working json, and if I find out a model I want to use can't call "
+               "tools, ")
+    assert selected_tools_for_request(message) is None
+    assert requested_capabilities(message) == frozenset()
+
+
 def test_research_filter_followup_seals_a_library_search():
     history = [{
         "role": "assistant",

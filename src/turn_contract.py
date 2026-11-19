@@ -1940,8 +1940,8 @@ def selected_tools_for_request(message: str) -> frozenset[str] | None:
     ):
         return frozenset({"web_search"})
     if (
-        re.search(r"\b(?:swap|switch|change|move|use)\b[^.;\n]{0,100}\bmodels?\b", text, re.I)
-        or re.search(r"\bmodels?\b[^.;\n]{0,100}\b(?:swap|switch|change|move|use)\b", text, re.I)
+        re.search(r"\b(?:swap|switch|change|move)\b[^.;\n]{0,100}\bmodels?\b", text, re.I)
+        or re.search(r"\bmodels?\b[^.;\n]{0,100}\b(?:swap|switch|change|move)\b", text, re.I)
     ):
         # A vague target such as "a lighter model" needs discovery before the
         # same explicit UI switch. Offering both keeps the model inside the
@@ -6548,10 +6548,11 @@ def resolve_turn_contract(*, capabilities: Iterable[str], schemas: Iterable[dict
     # of being gutted by an incidental noun match (e.g. "model" -> cookbook_admin
     # yanks out every core tool because CONTRACT_CORE_TOOLS is skipped whenever
     # a family is detected).
-    # Do not fall back when there's an explicit requirement (fail-closed), or
-    # when the family isn't a real product family (e.g. "unknown",
-    # "unrecognized_family" — router couldn't classify; let clarification
-    # happen instead of force-feeding tools).
+    # Do not fall back when there's an explicit requirement (fail-closed), a
+    # sealed read operation (exact tool, never substitute), or when the family
+    # isn't a real product family (e.g. "unknown", "unrecognized_family" —
+    # router couldn't classify; let clarification happen instead of
+    # force-feeding tools).
     _required_names = ({_REQUIRED_TOOLS[f] for f in required_families if f in _REQUIRED_TOOLS}
                        | {canonical_tool(n) for n in required_tools})
     if operation is not None:
@@ -6559,8 +6560,8 @@ def resolve_turn_contract(*, capabilities: Iterable[str], schemas: Iterable[dict
     _real_families = {f for f in families if f in FAMILY_TOOLS}
     # selected_tools is an explicit narrowing — an empty list means "no tools,"
     # which must be respected even when a family was incidentally matched.
-    if (_real_families and not _required_names and not (selected & executable)
-            and selected_tools is None):
+    if (_real_families and operation is None and not _required_names
+            and not (selected & executable) and selected_tools is None):
         selected.update(CONTRACT_CORE_TOOLS)
     offered = frozenset(n for n in executable if canonical_tool(n) in selected)
     # Prefer the real MCP email schema over its legacy alias when both exist.
