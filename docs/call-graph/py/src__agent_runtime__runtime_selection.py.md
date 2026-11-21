@@ -4,7 +4,7 @@
 
 ## `uses_compact_preview_runtime` — function, line 15
 - **called from:**
-- `routes/chat_routes.py:3290`
+- `routes/chat_routes.py:3291`
 - `tests/test_context_resolution_route.py:497`
 - `tests/test_context_resolution_route.py:502`
 - `tests/test_context_resolution_route.py:504`
@@ -12,7 +12,7 @@
 
 ## `is_compact_preview_contract` — function, line 39
 - **called from:**
-- `src/agent_loop.py:21712`
+- `src/agent_loop.py:21713`
 - `tests/test_context_resolution_route.py:510`
 - `tests/test_context_resolution_route.py:511`
 - `tests/test_context_resolution_route.py:512`

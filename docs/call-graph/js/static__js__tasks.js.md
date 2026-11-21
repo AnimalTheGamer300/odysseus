@@ -470,8 +470,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26024`
-- `src/agent_loop.py:34031`
+- `src/agent_loop.py:26025`
+- `src/agent_loop.py:34033`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -859,10 +859,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/auth_routes.py:926`
 - `routes/backup_routes.py:186`
 - `routes/chat_helpers.py:379`
-- `routes/chat_routes.py:465`
-- `routes/chat_routes.py:1033`
-- `routes/chat_routes.py:1042`
-- `routes/chat_routes.py:1345`
+- `routes/chat_routes.py:466`
+- `routes/chat_routes.py:1034`
+- `routes/chat_routes.py:1043`
+- `routes/chat_routes.py:1346`
 - `routes/codex_routes.py:607`
 - `routes/codex_routes.py:610`
 - `routes/contacts/contacts_routes.py:672`
@@ -890,7 +890,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:7333`
 - `routes/email/email_routes.py:7771`
 - `routes/email/email_routes.py:7782`
-- … +489 more (grep the name in repo)
+- … +490 more (grep the name in repo)
 
 ## `_isChatModel` — arrow, line 2686
 - **called from:**

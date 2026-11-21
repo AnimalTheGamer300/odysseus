@@ -73,14 +73,14 @@
 ## `is_active` — function, line 100
 - **called from:**
 - `app.py:1245`
-- `routes/chat_routes.py:5652`
+- `routes/chat_routes.py:5653`
 - `routes/session_routes.py:242`
 - `src/agent_jobs.py:295`
 - `src/bg_monitor.py:161`
 
 ## `get_status` — function, line 105
 - **called from:**
-- `routes/chat_routes.py:4236`
+- `routes/chat_routes.py:4237`
 - `routes/research/research_routes.py:298`
 - `routes/research/research_routes.py:669`
 - `services/research/service.py:163`
@@ -103,7 +103,7 @@
 
 ## `get_active_run` — function, line 116
 - **called from:**
-- `routes/chat_routes.py:5607`
+- `routes/chat_routes.py:5608`
 
 ## `_drain` — function (async), line 122
 - **called from:**
@@ -139,7 +139,7 @@
 - `routes/chat_helpers.py:1777`
 - `routes/chat_helpers.py:1778`
 - `routes/chat_helpers.py:1779`
-- `routes/chat_routes.py:5589`
+- `routes/chat_routes.py:5590`
 - `routes/cookbook_routes.py:3584`
 - `routes/email/email_helpers.py:411`
 - `routes/email/email_routes.py:1130`
@@ -156,19 +156,19 @@
 - `src/agent_evidence.py:225`
 - `src/agent_evidence.py:245`
 - `src/agent_evidence.py:308`
-- `src/agent_loop.py:1147`
-- `src/agent_loop.py:2664`
-- `src/agent_loop.py:2669`
-- `src/agent_loop.py:2677`
+- `src/agent_loop.py:1148`
+- `src/agent_loop.py:2665`
+- `src/agent_loop.py:2670`
 - `src/agent_loop.py:2678`
-- `src/agent_loop.py:3205`
-- `src/agent_loop.py:9134`
-- `src/agent_loop.py:9134`
-- `src/agent_loop.py:9180`
-- `src/agent_loop.py:12052`
-- `src/agent_loop.py:12055`
-- `src/agent_loop.py:14171`
-- `src/agent_loop.py:14175`
+- `src/agent_loop.py:2679`
+- `src/agent_loop.py:3206`
+- `src/agent_loop.py:9135`
+- `src/agent_loop.py:9135`
+- `src/agent_loop.py:9181`
+- `src/agent_loop.py:12053`
+- `src/agent_loop.py:12056`
+- `src/agent_loop.py:14172`
+- `src/agent_loop.py:14176`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`
@@ -191,8 +191,8 @@
 
 ## `subscribe` — function (async), line 217
 - **called from:**
-- `routes/chat_routes.py:5591`
-- `routes/chat_routes.py:5611`
+- `routes/chat_routes.py:5592`
+- `routes/chat_routes.py:5612`
 - `tests/test_agent_runs_terminal_order.py:19`
 - `tests/test_agent_runs_terminal_order.py:49`
 - `tests/test_compare_stop_disconnect_poll.py:88`
@@ -212,7 +212,7 @@
 - **called from:**
 - `app.py:1497`
 - `launcher.py:96`
-- `routes/chat_routes.py:5628`
+- `routes/chat_routes.py:5629`
 - `tests/smoke/stub_provider.py:172`
 - `tests/test_client_tool_routing.py:88`
 - `tests/test_compare_stop_disconnect_poll.py:147`
@@ -269,8 +269,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26024`
-- `src/agent_loop.py:34031`
+- `src/agent_loop.py:26025`
+- `src/agent_loop.py:34033`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -322,7 +322,7 @@
 
 ## `request_finish` — function, line 320
 - **called from:**
-- `routes/chat_routes.py:5636`
+- `routes/chat_routes.py:5637`
 - `tests/test_agent_runs_terminal_order.py:44`
 - `tests/test_agent_runs_terminal_order.py:46`
 - `tests/test_nested_invocation_ownership.py:78`

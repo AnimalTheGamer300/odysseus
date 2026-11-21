@@ -248,27 +248,27 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/search/ranking.py:56`
 - `services/search/ranking.py:105`
 - `src/agent_evidence.py:271`
-- `src/agent_loop.py:1178`
-- `src/agent_loop.py:1775`
-- `src/agent_loop.py:4232`
+- `src/agent_loop.py:1179`
+- `src/agent_loop.py:1776`
 - `src/agent_loop.py:4233`
-- `src/agent_loop.py:4778`
-- `src/agent_loop.py:6511`
-- `src/agent_loop.py:6584`
-- `src/agent_loop.py:11507`
-- `src/agent_loop.py:13066`
-- `src/agent_loop.py:13336`
-- `src/agent_loop.py:16910`
-- `src/agent_loop.py:19165`
-- `src/agent_loop.py:19733`
-- `src/agent_loop.py:26147`
-- `src/agent_loop.py:26166`
-- `src/agent_loop.py:34950`
-- `src/agent_loop.py:35458`
-- `src/agent_loop.py:36203`
+- `src/agent_loop.py:4234`
+- `src/agent_loop.py:4779`
+- `src/agent_loop.py:6512`
+- `src/agent_loop.py:6585`
+- `src/agent_loop.py:11508`
+- `src/agent_loop.py:13067`
+- `src/agent_loop.py:13337`
+- `src/agent_loop.py:16911`
+- `src/agent_loop.py:19166`
+- `src/agent_loop.py:19734`
+- `src/agent_loop.py:26148`
+- `src/agent_loop.py:26167`
+- `src/agent_loop.py:34952`
+- `src/agent_loop.py:35460`
+- `src/agent_loop.py:36205`
 - `src/agent_runtime/authority.py:454`
 - `src/agent_tools/document_tools.py:726`
-- … +127 more (grep the name in repo)
+- … +128 more (grep the name in repo)
 
 ## `_exportComparison` — function, line 1275
 - **called from:**

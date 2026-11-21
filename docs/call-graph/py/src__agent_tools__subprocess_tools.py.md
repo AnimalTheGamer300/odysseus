@@ -74,9 +74,9 @@
 
 ## `is_host_shell_bridge_url_allowed` — function, line 203
 - **called from:**
-- `routes/chat_routes.py:806`
-- `src/agent_loop.py:9507`
-- `src/agent_loop.py:9553`
+- `routes/chat_routes.py:807`
+- `src/agent_loop.py:9508`
+- `src/agent_loop.py:9554`
 - `src/agent_tools/subprocess_tools.py:79`
 - `src/agent_tools/subprocess_tools.py:689`
 - `src/tool_execution.py:162`

@@ -83,29 +83,29 @@
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`
 - `routes/chat_routes.py:276`
-- `routes/chat_routes.py:291`
-- `routes/chat_routes.py:314`
-- `routes/chat_routes.py:325`
-- `routes/chat_routes.py:346`
+- `routes/chat_routes.py:292`
+- `routes/chat_routes.py:315`
+- `routes/chat_routes.py:326`
 - `routes/chat_routes.py:347`
-- `routes/chat_routes.py:355`
-- `routes/chat_routes.py:359`
-- `routes/chat_routes.py:388`
+- `routes/chat_routes.py:348`
+- `routes/chat_routes.py:356`
+- `routes/chat_routes.py:360`
 - `routes/chat_routes.py:389`
-- `routes/chat_routes.py:1209`
-- `routes/chat_routes.py:1703`
-- `routes/chat_routes.py:1705`
-- `routes/chat_routes.py:1818`
+- `routes/chat_routes.py:390`
+- `routes/chat_routes.py:1210`
+- `routes/chat_routes.py:1704`
+- `routes/chat_routes.py:1706`
 - `routes/chat_routes.py:1819`
-- `routes/chat_routes.py:1822`
-- `routes/chat_routes.py:1893`
-- `routes/chat_routes.py:2776`
-- `routes/chat_routes.py:2782`
-- `routes/chat_routes.py:2798`
-- `routes/chat_routes.py:2801`
-- `routes/chat_routes.py:3466`
-- `routes/chat_routes.py:3616`
+- `routes/chat_routes.py:1820`
+- `routes/chat_routes.py:1823`
+- `routes/chat_routes.py:1894`
+- `routes/chat_routes.py:2777`
+- `routes/chat_routes.py:2783`
+- `routes/chat_routes.py:2799`
+- `routes/chat_routes.py:2802`
+- `routes/chat_routes.py:3467`
 - `routes/chat_routes.py:3617`
+- `routes/chat_routes.py:3618`
 - `routes/contacts/contacts_routes.py:617`
 - `routes/contacts/contacts_routes.py:621`
 - `routes/contacts/contacts_routes.py:625`
@@ -122,7 +122,7 @@
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- … +2626 more (grep the name in repo)
+- … +2635 more (grep the name in repo)
 
 ## `SearchService.fetch_content` — method (async), line 96
 - **called from:**

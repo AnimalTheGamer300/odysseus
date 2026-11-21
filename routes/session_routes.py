@@ -1349,65 +1349,33 @@ def setup_session_routes(
         if not older:
             raise HTTPException(400, "Nothing old enough to compact")
 
-        from src.context_compactor import (
-            SELF_SUMMARY_SYSTEM_PROMPT,
-            SUMMARY_MAX_TOKENS,
-            _build_convo_text,
-            normalize_compaction_summary,
-        )
-        from src.endpoint_resolver import resolve_endpoint
-        from src.llm_core import llm_call_async
-        from src.utility_effort import effort_for_call
-        from src.model_context import get_context_length
+        from src.context_compactor import generate_compaction_summary
 
         owner = getattr(session, "owner", None) or effective_user(request)
-        url, model, headers = resolve_endpoint(
-            "utility",
-            fallback_url=getattr(session, "endpoint_url", None),
-            fallback_model=getattr(session, "model", None),
-            fallback_headers=getattr(session, "headers", None),
-            owner=owner,
-        )
-        if not url or not model:
-            url, model, headers = session.endpoint_url, session.model, session.headers
-        if not url or not model:
+        if not session.endpoint_url or not session.model:
             raise HTTPException(400, "No model configured for compaction")
 
         prior_compactions = sum(
             1 for m in history
             if _message_metadata(m).get("compacted") or "[Conversation summary" in _message_text(m)
         )
-        prompt = SELF_SUMMARY_SYSTEM_PROMPT.replace(
-            "{count}", str(len(older))
-        ).replace(
-            "{n}", str(prior_compactions + 1)
-        )
-        # Cap the summarizer's INPUT to its own context window (reserve ~45%
-        # for the prompt + generated summary; chars ≈ tokens / 0.3).
-        _ctx = get_context_length(url, model)
-        _input_budget_chars = int(_ctx * 0.55 / 0.3)
-        convo_text = _build_convo_text(older, max_chars=_input_budget_chars)
         try:
-            summary = await llm_call_async(
-                url,
-                model,
-                [{"role": "system", "content": prompt}, {"role": "user", "content": convo_text}],
-                temperature=0.2,
-                max_tokens=SUMMARY_MAX_TOKENS,
-                headers=headers,
-                timeout=60,
-                reasoning_effort=effort_for_call(url, model, owner, session),
-                # Summaries must never be chain-of-thought: force thinking off
-                # and suppress the reasoning_content fallback (2026-08-09).
-                disable_thinking=True,
+            summary_result = await generate_compaction_summary(
+                older,
+                endpoint_url=session.endpoint_url,
+                model=session.model,
+                headers=session.headers,
+                owner=owner,
+                session=session,
+                compaction_count=prior_compactions,
             )
         except Exception as e:
             logger.error("Manual compaction failed: %s", e)
-            raise HTTPException(500, "Compaction failed")
-        summary = normalize_compaction_summary(summary)
-        if not summary.strip():
-            logger.error("Manual compaction produced an empty summary (model %s)", model)
-            raise HTTPException(500, "Compaction produced no summary")
+            raise HTTPException(502, f"Compaction failed: {e}")
+        summary = summary_result.text
+        if not summary.strip() and summary_result.source_tokens > 0:
+            logger.error("Manual compaction produced an empty summary")
+            raise HTTPException(502, "Compaction produced no summary")
 
         summary_msg = ChatMessage(
             role="system",
@@ -1415,10 +1383,12 @@ def setup_session_routes(
             metadata={
                 "compacted": True,
                 "summarized_count": len(older),
+                "pruned_calls": summary_result.pruned_calls,
+                "pruned_results": summary_result.pruned_results,
                 "timestamp": utcnow_naive().isoformat(),
             },
         )
-        new_history = [summary_msg] + recent
+        new_history = ([summary_msg] if summary.strip() else []) + recent
         if not session_manager.replace_messages(session_id, new_history):
             raise HTTPException(500, "Failed to save compacted history")
 
@@ -1435,6 +1405,8 @@ def setup_session_routes(
             "kept": len(recent),
             "message_count": len(new_history),
             "context_tokens_estimate": context_tokens_estimate,
+            "pruned_calls": summary_result.pruned_calls,
+            "pruned_results": summary_result.pruned_results,
         }
 
     @router.post("/sessions/auto-sort")

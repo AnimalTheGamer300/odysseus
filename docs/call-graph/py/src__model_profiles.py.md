@@ -22,8 +22,8 @@
 ## `tool_schema_profile` — function, line 30
 - **called from:**
 - `routes/chat_routes.py:139`
-- `src/agent_loop.py:8685`
-- `src/agent_loop.py:8828`
+- `src/agent_loop.py:8686`
+- `src/agent_loop.py:8829`
 - `tests/test_model_tool_modes.py:135`
 - `tests/test_model_tool_modes.py:136`
 - `tests/test_model_tool_modes.py:138`
@@ -31,12 +31,12 @@
 
 ## `is_odysseus_merged_tools_model` — function, line 38
 - **called from:**
-- `src/agent_loop.py:215`
-- `src/agent_loop.py:240`
-- `src/agent_loop.py:884`
-- `src/agent_loop.py:14637`
-- `src/agent_loop.py:22708`
-- `src/agent_loop.py:22714`
+- `src/agent_loop.py:216`
+- `src/agent_loop.py:241`
+- `src/agent_loop.py:885`
+- `src/agent_loop.py:14638`
+- `src/agent_loop.py:22709`
+- `src/agent_loop.py:22715`
 - `src/clean_agent_preview.py:5646`
 - `src/clean_agent_preview.py:6062`
 - `src/llm_core.py:1256`
@@ -49,9 +49,9 @@
 
 ## `supports_user_thinking_toggle` — function, line 50
 - **called from:**
-- `routes/chat_routes.py:2443`
-- `routes/chat_routes.py:3005`
-- `routes/chat_routes.py:3157`
+- `routes/chat_routes.py:2444`
+- `routes/chat_routes.py:3006`
+- `routes/chat_routes.py:3158`
 - `routes/history/history_routes.py:1213`
 - `routes/history/history_routes.py:1384`
 - `tests/test_kimi_thinking_toggle.py:10`

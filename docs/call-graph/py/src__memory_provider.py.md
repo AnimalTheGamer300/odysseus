@@ -442,7 +442,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16950 more (grep the name in repo)
+- … +16980 more (grep the name in repo)
 
 ## `MemoryProviderRegistry.all` — method, line 274
 - **called from:**
@@ -473,12 +473,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:1745`
 - `routes/chat_helpers.py:1074`
 - `routes/chat_helpers.py:1141`
-- `routes/chat_routes.py:1804`
-- `routes/chat_routes.py:1938`
-- `routes/chat_routes.py:2015`
-- `routes/chat_routes.py:2091`
-- `routes/chat_routes.py:2220`
-- `routes/chat_routes.py:3034`
+- `routes/chat_routes.py:1805`
+- `routes/chat_routes.py:1939`
+- `routes/chat_routes.py:2016`
+- `routes/chat_routes.py:2092`
+- `routes/chat_routes.py:2221`
+- `routes/chat_routes.py:3035`
 - `routes/chatgpt_subscription_routes.py:40`
 - `routes/chatgpt_subscription_routes.py:44`
 - `routes/compare/compare_routes.py:329`

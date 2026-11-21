@@ -244,7 +244,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `WebFetchTool._query_from_request` — method, line 451
 - decorator: `staticmethod`
 - **called from:**
-- `src/agent_loop.py:18562`
+- `src/agent_loop.py:18563`
 - `src/agent_tools/web_tools.py:741`
 - `src/agent_tools/web_tools_prewave3.py:745`
 

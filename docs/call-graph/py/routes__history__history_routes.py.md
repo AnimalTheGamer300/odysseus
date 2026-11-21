@@ -62,8 +62,8 @@
 - `tests/test_fork_session_metadata.py:77`
 - `tests/test_fork_session_metadata.py:114`
 - `tests/test_history_add_message_validation.py:21`
-- `tests/test_history_compact_tool_calls.py:127`
-- `tests/test_history_compact_tool_calls.py:180`
+- `tests/test_history_compact_tool_calls.py:146`
+- `tests/test_history_compact_tool_calls.py:203`
 - `tests/test_history_display_model_hydration.py:106`
 - `tests/test_history_display_model_hydration.py:163`
 - `tests/test_history_display_model_hydration.py:371`
@@ -126,11 +126,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `routes/chat_helpers.py:952`
 - `routes/chat_helpers.py:1967`
-- `routes/chat_routes.py:1515`
-- `routes/chat_routes.py:2625`
-- `routes/chat_routes.py:4197`
-- `routes/chat_routes.py:4498`
-- `routes/chat_routes.py:5671`
+- `routes/chat_routes.py:1516`
+- `routes/chat_routes.py:2626`
+- `routes/chat_routes.py:4198`
+- `routes/chat_routes.py:4499`
+- `routes/chat_routes.py:5672`
 - `routes/history/history_routes.py:675`
 - `routes/history/history_routes.py:1127`
 - `routes/research/research_routes.py:882`

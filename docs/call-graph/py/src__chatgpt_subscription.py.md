@@ -44,8 +44,8 @@
 - **called from:**
 - `core/session_manager.py:933`
 - `routes/chat_helpers.py:1042`
-- `routes/chat_routes.py:2075`
-- `routes/chat_routes.py:2110`
+- `routes/chat_routes.py:2076`
+- `routes/chat_routes.py:2111`
 - `routes/model_routes.py:1455`
 - `routes/model_routes.py:1474`
 - `routes/model_routes.py:1697`
@@ -88,7 +88,7 @@
 
 ## `get_chatgpt_model_metadata` — function, line 208
 - **called from:**
-- `routes/chat_routes.py:2468`
+- `routes/chat_routes.py:2469`
 - `routes/model_routes.py:1719`
 - `routes/session_routes.py:778`
 - `src/chatgpt_subscription.py:234`
@@ -100,8 +100,8 @@
 
 ## `validate_reasoning_effort` — function, line 226
 - **called from:**
-- `routes/chat_routes.py:2471`
-- `routes/chat_routes.py:3010`
+- `routes/chat_routes.py:2472`
+- `routes/chat_routes.py:3011`
 - `routes/history/history_routes.py:268`
 - `src/utility_effort.py:80`
 - `src/utility_effort.py:87`
@@ -119,7 +119,7 @@
 
 ## `fetch_available_models` — function, line 243
 - **called from:**
-- `routes/chat_routes.py:2138`
+- `routes/chat_routes.py:2139`
 - `routes/chatgpt_subscription_routes.py:127`
 - `routes/model_routes.py:1024`
 
@@ -421,7 +421,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16950 more (grep the name in repo)
+- … +16980 more (grep the name in repo)
 
 ## `UsageCache.put` — method, line 717
 - **called from:**
@@ -458,10 +458,10 @@
 - `routes/upload_routes.py:614`
 - `services/shell/service.py:119`
 - `services/shell/service.py:121`
-- `src/agent_loop.py:25983`
-- `src/agent_loop.py:26000`
-- `src/agent_loop.py:33952`
-- `src/agent_loop.py:34006`
+- `src/agent_loop.py:25984`
+- `src/agent_loop.py:26001`
+- `src/agent_loop.py:33954`
+- `src/agent_loop.py:34008`
 - `src/agent_tools/filesystem_tools.py:128`
 - `src/agent_tools/filesystem_tools.py:151`
 - `src/agent_tools/filesystem_tools.py:158`

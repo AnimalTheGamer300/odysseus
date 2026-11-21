@@ -16,33 +16,33 @@
 ## `CanonicalTraceEvent.to_dict` — method, line 54
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5691`
+- `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28802`
-- `src/agent_loop.py:31370`
-- `src/agent_loop.py:31631`
-- `src/agent_loop.py:31896`
-- `src/agent_loop.py:31936`
-- `src/agent_loop.py:31967`
-- `src/agent_loop.py:32020`
-- `src/agent_loop.py:32353`
-- `src/agent_loop.py:34568`
-- `src/agent_loop.py:36603`
-- `src/agent_loop.py:36926`
-- `src/agent_loop.py:37139`
-- `src/agent_loop.py:37194`
-- `src/agent_loop.py:37251`
-- `src/agent_loop.py:37585`
-- `src/agent_loop.py:37597`
-- `src/agent_loop.py:37703`
-- `src/agent_loop.py:38681`
-- `src/agent_loop.py:38682`
-- `src/agent_loop.py:38687`
+- `src/agent_loop.py:28804`
+- `src/agent_loop.py:31372`
+- `src/agent_loop.py:31633`
+- `src/agent_loop.py:31898`
+- `src/agent_loop.py:31938`
+- `src/agent_loop.py:31969`
+- `src/agent_loop.py:32022`
+- `src/agent_loop.py:32355`
+- `src/agent_loop.py:34570`
+- `src/agent_loop.py:36605`
+- `src/agent_loop.py:36928`
+- `src/agent_loop.py:37141`
+- `src/agent_loop.py:37196`
+- `src/agent_loop.py:37253`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37599`
+- `src/agent_loop.py:37705`
+- `src/agent_loop.py:38683`
+- `src/agent_loop.py:38684`
+- `src/agent_loop.py:38689`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -75,7 +75,7 @@
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
 - `src/agent_runtime/effects.py:271`
-- … +145 more (grep the name in repo)
+- … +146 more (grep the name in repo)
 
 ## `CanonicalTraceEvent.from_dict` — method, line 60
 - decorator: `classmethod`
@@ -195,7 +195,7 @@
 
 ## `CanonicalTrace.to_list` — method, line 103
 - **called from:**
-- `src/agent_loop.py:38675`
+- `src/agent_loop.py:38677`
 - `src/agent_runtime/completion.py:388`
 - `src/agent_runtime/completion.py:389`
 - `tests/test_agent_evidence.py:850`
@@ -344,10 +344,10 @@
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -363,7 +363,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `_TraceBuilder.gap` — method, line 226
 - **called from:**

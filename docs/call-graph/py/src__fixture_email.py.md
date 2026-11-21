@@ -6,9 +6,9 @@
 - **called from:**
 - `src/fixture_email.py:115`
 - `src/fixture_email.py:197`
-- `tests/test_context_compactor.py:815`
-- `tests/test_context_compactor.py:820`
-- `tests/test_context_compactor.py:826`
+- `tests/test_context_compactor.py:831`
+- `tests/test_context_compactor.py:836`
+- `tests/test_context_compactor.py:842`
 
 ## `_write_messages` — function, line 22
 - **called from:**

@@ -456,15 +456,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `restore` — arrow, line 1229
 - **called from:**
 - `scripts/run_sft_environment_expansion.py:726`
-- `tests/test_context_compactor.py:436`
-- `tests/test_context_compactor.py:450`
-- `tests/test_context_compactor.py:466`
-- `tests/test_context_compactor.py:631`
-- `tests/test_context_compactor.py:640`
-- `tests/test_context_compactor.py:651`
-- `tests/test_context_compactor.py:663`
-- `tests/test_context_compactor.py:678`
-- `tests/test_context_compactor.py:689`
+- `tests/test_context_compactor.py:448`
+- `tests/test_context_compactor.py:462`
+- `tests/test_context_compactor.py:478`
+- `tests/test_context_compactor.py:647`
+- `tests/test_context_compactor.py:656`
+- `tests/test_context_compactor.py:667`
+- `tests/test_context_compactor.py:679`
+- `tests/test_context_compactor.py:694`
+- `tests/test_context_compactor.py:705`
 - `static/js/admin.js:1237`
 - `static/js/admin.js:1259`
 - `static/js/admin.js:1268`
@@ -756,7 +756,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
 - `src/tool_execution.py:2014`
-- `src/turn_contract.py:6619`
+- `src/turn_contract.py:6640`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
 - `tests/test_agent_state_dir_confinement.py:508`

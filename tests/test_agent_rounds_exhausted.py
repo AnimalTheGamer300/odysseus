@@ -1358,6 +1358,7 @@ def test_later_tool_round_receives_deferred_compaction(monkeypatch):
         headers=None,
         owner=None,
         *,
+        force_threshold_tokens=None,
         persist=True,
         compaction_state=None,
     ):

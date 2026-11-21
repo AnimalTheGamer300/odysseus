@@ -231,15 +231,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `OwnerSnapshot.restore` — method, line 498
 - **called from:**
 - `scripts/run_sft_environment_expansion.py:726`
-- `tests/test_context_compactor.py:436`
-- `tests/test_context_compactor.py:450`
-- `tests/test_context_compactor.py:466`
-- `tests/test_context_compactor.py:631`
-- `tests/test_context_compactor.py:640`
-- `tests/test_context_compactor.py:651`
-- `tests/test_context_compactor.py:663`
-- `tests/test_context_compactor.py:678`
-- `tests/test_context_compactor.py:689`
+- `tests/test_context_compactor.py:448`
+- `tests/test_context_compactor.py:462`
+- `tests/test_context_compactor.py:478`
+- `tests/test_context_compactor.py:647`
+- `tests/test_context_compactor.py:656`
+- `tests/test_context_compactor.py:667`
+- `tests/test_context_compactor.py:679`
+- `tests/test_context_compactor.py:694`
+- `tests/test_context_compactor.py:705`
 - `static/js/admin.js:1237`
 - `static/js/admin.js:1259`
 - `static/js/admin.js:1268`
@@ -309,8 +309,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/session_routes.py:943`
 - `routes/session_routes.py:980`
 - `routes/session_routes.py:981`
-- `routes/session_routes.py:1483`
-- `routes/session_routes.py:1496`
+- `routes/session_routes.py:1455`
+- `routes/session_routes.py:1468`
 - `scripts/run_sft_environment_expansion.py:740`
 - `scripts/run_sft_overnight_fixture_flows.py:580`
 - `src/agent_tools/session_tools.py:404`

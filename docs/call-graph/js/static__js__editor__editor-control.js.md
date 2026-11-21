@@ -39,17 +39,17 @@
 - `routes/chat_helpers.py:92`
 - `routes/chat_helpers.py:1555`
 - `routes/chat_helpers.py:1708`
-- `routes/chat_routes.py:1401`
-- `routes/chat_routes.py:1495`
-- `routes/chat_routes.py:1497`
-- `routes/chat_routes.py:1566`
+- `routes/chat_routes.py:1402`
+- `routes/chat_routes.py:1496`
+- `routes/chat_routes.py:1498`
 - `routes/chat_routes.py:1567`
-- `routes/chat_routes.py:1635`
-- `routes/chat_routes.py:2340`
-- `routes/chat_routes.py:4152`
+- `routes/chat_routes.py:1568`
+- `routes/chat_routes.py:1636`
+- `routes/chat_routes.py:2341`
 - `routes/chat_routes.py:4153`
-- `routes/chat_routes.py:4278`
-- `routes/chat_routes.py:5725`
+- `routes/chat_routes.py:4154`
+- `routes/chat_routes.py:4279`
+- `routes/chat_routes.py:5726`
 - `routes/cookbook_routes.py:1608`
 - `routes/cookbook_routes.py:3262`
 - `routes/cookbook_routes.py:3568`
@@ -80,7 +80,7 @@
 - `routes/email/email_helpers.py:1504`
 - `routes/email/email_helpers.py:1533`
 - `routes/email/email_helpers.py:1559`
-- … +628 more (grep the name in repo)
+- … +632 more (grep the name in repo)
 
 ## `snapshot` — function, line 50
 - **called from:**

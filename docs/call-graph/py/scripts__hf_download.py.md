@@ -89,34 +89,34 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:1062`
 - `routes/chat_helpers.py:1079`
 - `routes/chat_helpers.py:1096`
-- `routes/chat_routes.py:1442`
-- `routes/chat_routes.py:1493`
-- `routes/chat_routes.py:3599`
-- `routes/chat_routes.py:3658`
-- `routes/chat_routes.py:3670`
-- `routes/chat_routes.py:3688`
-- `routes/chat_routes.py:3704`
-- `routes/chat_routes.py:3706`
-- `routes/chat_routes.py:3709`
-- `routes/chat_routes.py:3711`
-- `routes/chat_routes.py:3713`
-- `routes/chat_routes.py:3716`
-- `routes/chat_routes.py:3724`
-- `routes/chat_routes.py:3732`
-- `routes/chat_routes.py:3736`
-- `routes/chat_routes.py:3740`
-- `routes/chat_routes.py:3751`
-- `routes/chat_routes.py:3754`
-- `routes/chat_routes.py:3761`
-- `routes/chat_routes.py:3845`
-- `routes/chat_routes.py:3854`
-- `routes/chat_routes.py:3858`
-- `routes/chat_routes.py:4047`
-- `routes/chat_routes.py:4461`
-- `routes/chat_routes.py:4713`
-- `routes/chat_routes.py:4732`
-- `routes/chat_routes.py:5049`
-- `routes/chat_routes.py:5053`
+- `routes/chat_routes.py:1443`
+- `routes/chat_routes.py:1494`
+- `routes/chat_routes.py:3600`
+- `routes/chat_routes.py:3659`
+- `routes/chat_routes.py:3671`
+- `routes/chat_routes.py:3689`
+- `routes/chat_routes.py:3705`
+- `routes/chat_routes.py:3707`
+- `routes/chat_routes.py:3710`
+- `routes/chat_routes.py:3712`
+- `routes/chat_routes.py:3714`
+- `routes/chat_routes.py:3717`
+- `routes/chat_routes.py:3725`
+- `routes/chat_routes.py:3733`
+- `routes/chat_routes.py:3737`
+- `routes/chat_routes.py:3741`
+- `routes/chat_routes.py:3752`
+- `routes/chat_routes.py:3755`
+- `routes/chat_routes.py:3762`
+- `routes/chat_routes.py:3846`
+- `routes/chat_routes.py:3855`
+- `routes/chat_routes.py:3859`
+- `routes/chat_routes.py:4048`
+- `routes/chat_routes.py:4462`
+- `routes/chat_routes.py:4714`
+- `routes/chat_routes.py:4733`
+- `routes/chat_routes.py:5050`
+- `routes/chat_routes.py:5054`
 - `routes/cookbook_routes.py:3264`
 - `routes/cookbook_routes.py:3268`
 - `routes/cookbook_routes.py:3271`
@@ -135,7 +135,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +547 more (grep the name in repo)
+- … +549 more (grep the name in repo)
 
 ## `PipeTqdm.set_description` — method, line 93
 - **called from:**
@@ -170,7 +170,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
 - `src/tool_execution.py:2014`
-- `src/turn_contract.py:6619`
+- `src/turn_contract.py:6640`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
 - `tests/test_agent_state_dir_confinement.py:508`

@@ -24,8 +24,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26024`
-- `src/agent_loop.py:34031`
+- `src/agent_loop.py:26025`
+- `src/agent_loop.py:34033`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -77,10 +77,10 @@
 
 ## `finish` — method?, line 19
 - **called from:**
-- `src/agent_loop.py:32686`
-- `src/agent_loop.py:32699`
-- `src/agent_loop.py:32707`
-- `src/agent_loop.py:34567`
+- `src/agent_loop.py:32688`
+- `src/agent_loop.py:32701`
+- `src/agent_loop.py:32709`
+- `src/agent_loop.py:34569`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`

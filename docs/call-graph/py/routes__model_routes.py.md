@@ -570,8 +570,8 @@
 
 ## `_visible_models` — function, line 1383
 - **called from:**
-- `routes/chat_routes.py:2122`
-- `routes/chat_routes.py:2151`
+- `routes/chat_routes.py:2123`
+- `routes/chat_routes.py:2152`
 - `routes/model_routes.py:220`
 - `routes/model_routes.py:1427`
 - `routes/model_routes.py:1446`

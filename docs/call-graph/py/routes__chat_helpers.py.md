@@ -28,11 +28,11 @@
 ## `_is_casual_low_signal` — function, line 142
 - **called from:**
 - `routes/chat_helpers.py:1326`
-- `src/agent_loop.py:10982`
-- `src/agent_loop.py:11158`
-- `src/agent_loop.py:12768`
-- `src/agent_loop.py:17861`
-- `src/agent_loop.py:22425`
+- `src/agent_loop.py:10983`
+- `src/agent_loop.py:11159`
+- `src/agent_loop.py:12769`
+- `src/agent_loop.py:17862`
+- `src/agent_loop.py:22426`
 
 ## `_truthy_request_flag` — function, line 158
 - **called from:**
@@ -135,13 +135,13 @@
 
 ## `_allowed_models_for_request` — function, line 483
 - **called from:**
-- `routes/chat_routes.py:2510`
-- `routes/chat_routes.py:3282`
+- `routes/chat_routes.py:2511`
+- `routes/chat_routes.py:3283`
 
 ## `_enforce_chat_privileges` — function, line 498
 - **called from:**
-- `routes/chat_routes.py:2496`
-- `routes/chat_routes.py:3233`
+- `routes/chat_routes.py:2497`
+- `routes/chat_routes.py:3234`
 - `tests/test_chat_helpers.py:95`
 - `tests/test_chat_helpers.py:105`
 - `tests/test_chat_helpers.py:121`
@@ -218,12 +218,12 @@
 ## `_session_url_matches_endpoint` — function, line 967
 - **called from:**
 - `routes/chat_helpers.py:1004`
-- `routes/chat_routes.py:1943`
-- `routes/chat_routes.py:2019`
-- `routes/chat_routes.py:2097`
-- `routes/chat_routes.py:2102`
-- `routes/chat_routes.py:2220`
-- `routes/chat_routes.py:2232`
+- `routes/chat_routes.py:1944`
+- `routes/chat_routes.py:2020`
+- `routes/chat_routes.py:2098`
+- `routes/chat_routes.py:2103`
+- `routes/chat_routes.py:2221`
+- `routes/chat_routes.py:2233`
 
 ## `_endpoint_created_sort_key` — function, line 984
 - **called from:**
@@ -240,8 +240,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `resolve_session_auth` — function, line 1037
 - **called from:**
-- `routes/chat_routes.py:2492`
-- `routes/chat_routes.py:3236`
+- `routes/chat_routes.py:2493`
+- `routes/chat_routes.py:3237`
 - `tests/test_chatgpt_session_binding.py:74`
 - `tests/test_chatgpt_session_binding.py:90`
 - `tests/test_resolve_session_auth_chatgpt.py:58`
@@ -273,8 +273,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `build_chat_context` — function (async), line 1191
 - **called from:**
-- `routes/chat_routes.py:2514`
-- `routes/chat_routes.py:3318`
+- `routes/chat_routes.py:2515`
+- `routes/chat_routes.py:3319`
 - `tests/test_c5_rag_disable.py:63`
 - `tests/test_chat_helpers.py:712`
 - `tests/test_chat_helpers.py:816`
@@ -297,8 +297,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `accumulate_token_usage` — function, line 1628
 - **called from:**
 - `routes/chat_helpers.py:2178`
-- `routes/chat_routes.py:4765`
-- `routes/chat_routes.py:5269`
+- `routes/chat_routes.py:4766`
+- `routes/chat_routes.py:5270`
 - `tests/test_cost_tracking.py:155`
 - `tests/test_cost_tracking.py:156`
 - `tests/test_cost_tracking.py:172`
@@ -318,9 +318,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `clean_thinking_for_save` — function, line 1838
 - **called from:**
-- `routes/chat_routes.py:1501`
-- `routes/chat_routes.py:2603`
-- `routes/chat_routes.py:4196`
+- `routes/chat_routes.py:1502`
+- `routes/chat_routes.py:2604`
+- `routes/chat_routes.py:4197`
 - `tests/test_chat_helpers.py:67`
 - `tests/test_chat_helpers.py:385`
 - `tests/test_chat_helpers.py:396`
@@ -330,13 +330,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `save_assistant_response` — function, line 1868
 - **called from:**
-- `routes/chat_routes.py:4755`
-- `routes/chat_routes.py:4843`
-- `routes/chat_routes.py:4894`
-- `routes/chat_routes.py:5256`
-- `routes/chat_routes.py:5318`
-- `routes/chat_routes.py:5396`
-- `routes/chat_routes.py:5459`
+- `routes/chat_routes.py:4756`
+- `routes/chat_routes.py:4844`
+- `routes/chat_routes.py:4895`
+- `routes/chat_routes.py:5257`
+- `routes/chat_routes.py:5319`
+- `routes/chat_routes.py:5397`
+- `routes/chat_routes.py:5460`
 - `tests/test_chat_helpers.py:440`
 
 ## `_model_value` — function, line 1893
@@ -357,8 +357,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `run_post_response_tasks` — function, line 2049
 - **called from:**
-- `routes/chat_routes.py:2632`
-- `routes/chat_routes.py:4857`
-- `routes/chat_routes.py:5333`
-- `routes/chat_routes.py:5408`
+- `routes/chat_routes.py:2633`
+- `routes/chat_routes.py:4858`
+- `routes/chat_routes.py:5334`
+- `routes/chat_routes.py:5409`
 - `tests/test_kv_cache_invalidation_2927.py:325`

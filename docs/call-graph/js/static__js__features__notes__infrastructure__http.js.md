@@ -22,9 +22,9 @@
 - `routes/backup_routes.py:69`
 - `routes/calendar_routes.py:87`
 - `routes/calendar_routes.py:1813`
-- `routes/chat_routes.py:842`
-- `routes/chat_routes.py:2660`
-- `routes/chat_routes.py:5758`
+- `routes/chat_routes.py:843`
+- `routes/chat_routes.py:2661`
+- `routes/chat_routes.py:5759`
 - `routes/cookbook_routes.py:420`
 - `routes/cookbook_routes.py:3293`
 - `routes/cookbook_routes.py:3426`

@@ -14,14 +14,14 @@
 
 ## `is_web_search_explicitly_denied` — function, line 39
 - **called from:**
-- `routes/chat_routes.py:3657`
+- `routes/chat_routes.py:3658`
 - `src/tool_policy.py:53`
 - `src/tool_policy.py:70`
 - `tests/test_chat_route_tool_policy.py:494`
 
 ## `web_search_enabled_for_turn` — function, line 45
 - **called from:**
-- `routes/chat_routes.py:2761`
+- `routes/chat_routes.py:2762`
 - `tests/test_chat_route_tool_policy.py:493`
 - `tests/test_tool_policy.py:172`
 - `tests/test_tool_policy.py:173`
@@ -32,7 +32,7 @@
 
 ## `web_intent_may_enable_for_turn` — function, line 58
 - **called from:**
-- `routes/chat_routes.py:3649`
+- `routes/chat_routes.py:3650`
 - `tests/test_chat_route_tool_policy.py:584`
 - `tests/test_chat_route_tool_policy.py:588`
 - `tests/test_chat_route_tool_policy.py:589`
@@ -48,11 +48,11 @@
 - `scripts/probe_empty_search_recovery.py:54`
 - `scripts/probe_fixed_search_evidence.py:51`
 - `scripts/probe_fixed_search_evidence.py:66`
-- `src/agent_loop.py:21420`
+- `src/agent_loop.py:21421`
 - `src/agent_runtime/authority.py:226`
 - `src/tool_policy.py:255`
 - `src/tool_policy.py:264`
-- `tests/test_agent_rounds_exhausted.py:1601`
+- `tests/test_agent_rounds_exhausted.py:1602`
 - `tests/test_ajax_email_live.py:43`
 - `tests/test_ajax_email_live.py:114`
 - `tests/test_ajax_email_live.py:194`
@@ -104,10 +104,10 @@
 
 ## `ToolPolicy.all_disabled_names` — method, line 176
 - **called from:**
-- `routes/chat_routes.py:3778`
-- `src/agent_loop.py:21678`
-- `src/agent_loop.py:21865`
-- `src/agent_loop.py:21902`
+- `routes/chat_routes.py:3779`
+- `src/agent_loop.py:21679`
+- `src/agent_loop.py:21866`
+- `src/agent_loop.py:21903`
 - `src/agent_runtime/authority.py:228`
 - `src/clean_agent_preview.py:5673`
 - `src/turn_contract.py:6445`
@@ -116,19 +116,19 @@
 
 ## `ToolPolicy.blocks` — method, line 179
 - **called from:**
-- `routes/chat_routes.py:2503`
-- `routes/chat_routes.py:2532`
+- `routes/chat_routes.py:2504`
 - `routes/chat_routes.py:2533`
-- `routes/chat_routes.py:4063`
+- `routes/chat_routes.py:2534`
 - `routes/chat_routes.py:4064`
-- `routes/chat_routes.py:4408`
-- `src/agent_loop.py:620`
-- `src/agent_loop.py:17718`
-- `src/agent_loop.py:21474`
-- `src/agent_loop.py:22039`
-- `src/agent_loop.py:22123`
-- `src/agent_loop.py:22227`
-- `src/agent_loop.py:33600`
+- `routes/chat_routes.py:4065`
+- `routes/chat_routes.py:4409`
+- `src/agent_loop.py:621`
+- `src/agent_loop.py:17719`
+- `src/agent_loop.py:21475`
+- `src/agent_loop.py:22040`
+- `src/agent_loop.py:22124`
+- `src/agent_loop.py:22228`
+- `src/agent_loop.py:33602`
 - `src/agent_tools/web_tools.py:420`
 - `src/agent_tools/web_tools_prewave3.py:424`
 - `src/tool_execution.py:1771`
@@ -141,7 +141,7 @@
 - `tests/test_tool_policy.py:160`
 - `tests/test_tool_policy.py:168`
 - `tests/test_tool_policy.py:169`
-- `tests/test_turn_contract.py:1691`
+- `tests/test_turn_contract.py:1703`
 - `static/js/documentLibrary.js:2209`
 - `static/js/markdown.js:365`
 - `static/js/markdown.js:671`
@@ -153,8 +153,8 @@
 
 ## `ToolPolicy.reason_for` — method, line 184
 - **called from:**
-- `routes/chat_routes.py:4411`
-- `src/agent_loop.py:622`
+- `routes/chat_routes.py:4412`
+- `src/agent_loop.py:623`
 
 ## `detect_guide_only_turn` — function, line 192
 - **called from:**
@@ -172,11 +172,11 @@
 ## `known_tool_names` — function, line 204
 - **called from:**
 - `scripts/dump_agent_prompt.py:184`
-- `src/agent_loop.py:21889`
-- `src/agent_loop.py:21941`
-- `src/agent_loop.py:23393`
-- `src/agent_loop.py:24039`
-- `src/agent_loop.py:24179`
+- `src/agent_loop.py:21890`
+- `src/agent_loop.py:21942`
+- `src/agent_loop.py:23394`
+- `src/agent_loop.py:24040`
+- `src/agent_loop.py:24180`
 - `src/tool_policy.py:251`
 - `tests/runtime_evidence_helpers.py:29`
 - `tests/test_client_tool_contract.py:23`
@@ -184,12 +184,12 @@
 
 ## `build_effective_tool_policy` — function, line 233
 - **called from:**
-- `routes/chat_routes.py:2498`
-- `routes/chat_routes.py:3276`
-- `routes/chat_routes.py:3763`
-- `routes/chat_routes.py:3861`
-- `routes/chat_routes.py:3905`
-- `routes/chat_routes.py:4059`
+- `routes/chat_routes.py:2499`
+- `routes/chat_routes.py:3277`
+- `routes/chat_routes.py:3764`
+- `routes/chat_routes.py:3862`
+- `routes/chat_routes.py:3906`
+- `routes/chat_routes.py:4060`
 - `src/agent_runtime/authority.py:540`
 - `tests/test_chat_image_routing.py:145`
 - `tests/test_review_fixture_policy.py:39`

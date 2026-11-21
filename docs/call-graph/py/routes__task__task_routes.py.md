@@ -203,8 +203,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:1463`
 - `app.py:1471`
 - `routes/chat_helpers.py:370`
-- `routes/chat_routes.py:4434`
-- `routes/chat_routes.py:4444`
+- `routes/chat_routes.py:4435`
+- `routes/chat_routes.py:4445`
 - `routes/cookbook_routes.py:2685`
 - `routes/cookbook_routes.py:4124`
 - `routes/email/email_pollers.py:1746`
@@ -223,8 +223,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/skills/job_coordinator.py:189`
 - `src/agent_jobs.py:181`
 - `src/agent_jobs.py:363`
-- `src/agent_loop.py:26002`
-- `src/agent_loop.py:34008`
+- `src/agent_loop.py:26003`
+- `src/agent_loop.py:34010`
 - `src/agent_runs.py:97`
 - `src/agent_runs.py:213`
 - `src/agent_tools/subprocess_tools.py:790`

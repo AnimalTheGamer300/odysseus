@@ -6,6 +6,21 @@ from fastapi.testclient import TestClient
 from core.models import ChatMessage
 import routes.history_routes as history_routes
 import routes.session_routes as session_routes
+import src.context_compactor as context_compactor
+
+
+VALID_SUMMARY = """## Conversation Summary
+### User Goal
+Keep the current request intact.
+### What Was Done
+- Earlier work was inspected.
+### Current State
+The task remains active.
+### Pending / Next Steps
+- Continue the task.
+### Key Context
+- Preserve exact paths and decisions.
+"""
 
 
 class _FakeQuery:
@@ -97,7 +112,8 @@ def _compact_prompt_for(monkeypatch, history):
 
     async def fake_llm_call_async(endpoint_url, model, messages, **kwargs):
         captured["messages"] = messages
-        return "Summary text"
+        captured["kwargs"] = kwargs
+        return VALID_SUMMARY
 
     monkeypatch.setattr(history_routes, "_verify_session_owner", lambda request, session_id: None)
     monkeypatch.setattr(history_routes, "SessionLocal", lambda: _FakeDb())
@@ -117,7 +133,10 @@ def _compact_prompt_for(monkeypatch, history):
         return None, None, {}
 
     monkeypatch.setattr(endpoint_resolver, "resolve_endpoint", fake_resolve_endpoint)
-    monkeypatch.setattr(llm_core, "llm_call_async", fake_llm_call_async)
+    monkeypatch.setattr(context_compactor, "resolve_endpoint", fake_resolve_endpoint)
+    monkeypatch.setattr(context_compactor, "llm_call_async", fake_llm_call_async)
+    monkeypatch.setattr(context_compactor, "estimate_tokens", lambda messages: 100)
+    monkeypatch.setattr(context_compactor, "get_context_length", lambda endpoint_url, model: 1000)
     monkeypatch.setattr(model_context, "estimate_tokens", lambda messages: 100)
     monkeypatch.setattr(model_context, "get_context_length", lambda endpoint_url, model: 1000)
 
@@ -146,7 +165,8 @@ def _registered_compact_response(monkeypatch, history, active_run=False):
 
     async def fake_llm_call_async(endpoint_url, model, messages, **kwargs):
         captured["messages"] = messages
-        return "Summary text"
+        captured["kwargs"] = kwargs
+        return VALID_SUMMARY
 
     monkeypatch.setattr(
         session_routes,
@@ -171,7 +191,10 @@ def _registered_compact_response(monkeypatch, history, active_run=False):
         return None, None, {}
 
     monkeypatch.setattr(endpoint_resolver, "resolve_endpoint", fake_resolve_endpoint)
-    monkeypatch.setattr(llm_core, "llm_call_async", fake_llm_call_async)
+    monkeypatch.setattr(context_compactor, "resolve_endpoint", fake_resolve_endpoint)
+    monkeypatch.setattr(context_compactor, "llm_call_async", fake_llm_call_async)
+    monkeypatch.setattr(context_compactor, "estimate_tokens", lambda messages: 100)
+    monkeypatch.setattr(context_compactor, "get_context_length", lambda endpoint_url, model: 1000)
 
     session = _FakeSession(history)
     manager = _FakeSessionManager(session)

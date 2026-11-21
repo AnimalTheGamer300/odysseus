@@ -251,18 +251,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.get_all_openai_schemas` — method, line 698
 - **called from:**
-- `routes/chat_routes.py:3856`
-- `src/agent_loop.py:14875`
-- `src/agent_loop.py:21448`
-- `src/agent_loop.py:24865`
+- `routes/chat_routes.py:3857`
+- `src/agent_loop.py:14876`
+- `src/agent_loop.py:21449`
+- `src/agent_loop.py:24866`
 
 ## `McpManager.get_all_tools` — method, line 737
 - **called from:**
 - `routes/mcp/mcp_routes.py:399`
 - `routes/mcp/mcp_routes.py:415`
 - `routes/task/task_routes.py:1077`
-- `src/agent_loop.py:4586`
-- `src/agent_loop.py:4623`
+- `src/agent_loop.py:4587`
+- `src/agent_loop.py:4624`
 - `src/agent_tools/admin_tools.py:374`
 - `src/mcp_manager.py:817`
 - `src/tools_doc.py:97`
@@ -272,7 +272,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.plan_mode_blocked_mcp` — method, line 755
 - **called from:**
-- `src/agent_loop.py:23024`
+- `src/agent_loop.py:23025`
 
 ## `McpManager.is_builtin` — method, line 774
 - decorator: `staticmethod`
@@ -306,7 +306,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.get_tool_descriptions_for_prompt` — method, line 796
 - **called from:**
-- `src/agent_loop.py:15428`
+- `src/agent_loop.py:15429`
 - `src/tool_index.py:318`
 - `tests/test_mcp_cache_invalidation.py:54`
 - `tests/test_mcp_cache_invalidation.py:65`

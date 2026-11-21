@@ -17,9 +17,9 @@
 - `routes/assistant_routes.py:85`
 - `routes/backup_routes.py:23`
 - `routes/backup_routes.py:67`
-- `routes/chat_routes.py:1855`
-- `routes/chat_routes.py:1897`
-- `routes/chat_routes.py:2948`
+- `routes/chat_routes.py:1856`
+- `routes/chat_routes.py:1898`
+- `routes/chat_routes.py:2949`
 - `routes/chatgpt_subscription_routes.py:396`
 - `routes/chatgpt_subscription_routes.py:420`
 - `routes/cleanup/cleanup_routes.py:30`
@@ -79,15 +79,15 @@
 - `routes/chat_helpers.py:509`
 - `routes/chat_helpers.py:963`
 - `routes/chat_helpers.py:1314`
-- `routes/chat_routes.py:1853`
-- `routes/chat_routes.py:2309`
-- `routes/chat_routes.py:2472`
-- `routes/chat_routes.py:3028`
-- `routes/chat_routes.py:3236`
-- `routes/chat_routes.py:3264`
-- `routes/chat_routes.py:3301`
-- `routes/chat_routes.py:3700`
-- `routes/chat_routes.py:5689`
+- `routes/chat_routes.py:1854`
+- `routes/chat_routes.py:2310`
+- `routes/chat_routes.py:2473`
+- `routes/chat_routes.py:3029`
+- `routes/chat_routes.py:3237`
+- `routes/chat_routes.py:3265`
+- `routes/chat_routes.py:3302`
+- `routes/chat_routes.py:3701`
+- `routes/chat_routes.py:5690`
 - `routes/chatgpt_subscription_routes.py:231`
 - `routes/chatgpt_subscription_routes.py:316`
 - `routes/chatgpt_subscription_routes.py:396`
@@ -117,9 +117,9 @@
 - `routes/session_routes.py:1126`
 - `routes/session_routes.py:1260`
 - `routes/session_routes.py:1278`
-- `routes/session_routes.py:1363`
-- `routes/session_routes.py:1451`
-- `routes/session_routes.py:1706`
+- `routes/session_routes.py:1354`
+- `routes/session_routes.py:1423`
+- `routes/session_routes.py:1678`
 - `routes/upload_routes.py:218`
 - `routes/upload_routes.py:359`
 - `routes/upload_routes.py:391`
@@ -142,20 +142,20 @@
 
 ## `is_delegated_credential` — function, line 65
 - **called from:**
-- `routes/chat_routes.py:1306`
-- `routes/chat_routes.py:3597`
+- `routes/chat_routes.py:1307`
+- `routes/chat_routes.py:3598`
 - `routes/session_routes.py:283`
 - `routes/session_routes.py:322`
 - `routes/session_routes.py:1273`
-- `routes/session_routes.py:1731`
-- `routes/session_routes.py:1738`
+- `routes/session_routes.py:1703`
+- `routes/session_routes.py:1710`
 - `routes/upload_routes.py:224`
 - `routes/upload_routes.py:362`
 
 ## `require_api_token_scope` — function, line 81
 - **called from:**
-- `routes/chat_routes.py:2416`
-- `routes/chat_routes.py:2655`
+- `routes/chat_routes.py:2417`
+- `routes/chat_routes.py:2656`
 - `routes/editor_agent_routes.py:1323`
 - `src/auth_helpers.py:101`
 
@@ -186,7 +186,7 @@
 - `routes/model_routes.py:1776`
 - `routes/research/research_routes.py:221`
 - `routes/session_routes.py:256`
-- `routes/session_routes.py:1452`
+- `routes/session_routes.py:1424`
 - `routes/shell_routes.py:70`
 - `src/auth_helpers.py:165`
 - `src/editor_agent_model.py:456`
@@ -252,10 +252,10 @@
 - **called from:**
 - `routes/chat_helpers.py:1073`
 - `routes/chat_helpers.py:1140`
-- `routes/chat_routes.py:1937`
-- `routes/chat_routes.py:2014`
-- `routes/chat_routes.py:2090`
-- `routes/chat_routes.py:2218`
+- `routes/chat_routes.py:1938`
+- `routes/chat_routes.py:2015`
+- `routes/chat_routes.py:2091`
+- `routes/chat_routes.py:2219`
 - `routes/compare/compare_routes.py:39`
 - `routes/compare/compare_routes.py:57`
 - `routes/editor_agent_routes.py:1996`
@@ -275,9 +275,9 @@
 - `routes/task/task_routes.py:295`
 - `routes/webhook/webhook_routes.py:40`
 - `services/skills/model_selection.py:31`
-- `src/agent_loop.py:8700`
-- `src/agent_loop.py:8784`
-- `src/agent_loop.py:8792`
+- `src/agent_loop.py:8701`
+- `src/agent_loop.py:8785`
+- `src/agent_loop.py:8793`
 - `src/agent_tools/model_interaction_tools.py:196`
 - `src/agent_tools/spawn_agent_tools.py:88`
 - `src/ai_interaction.py:129`

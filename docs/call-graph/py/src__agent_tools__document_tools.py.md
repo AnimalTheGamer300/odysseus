@@ -22,8 +22,8 @@
 - **called from:**
 - `mcp_servers/email_server.py:2863`
 - `mcp_servers/email_server.py:2910`
-- `src/agent_loop.py:14924`
-- `src/agent_loop.py:15064`
+- `src/agent_loop.py:14925`
+- `src/agent_loop.py:15065`
 - `src/agent_tools/document_tools.py:495`
 - `src/agent_tools/document_tools.py:612`
 - `src/agent_tools/document_tools.py:659`
@@ -60,15 +60,15 @@
 
 ## `set_active_model` — function, line 65
 - **called from:**
-- `src/agent_loop.py:14888`
+- `src/agent_loop.py:14889`
 
 ## `get_active_model` — function, line 71
 - **called from:**
-- `src/agent_loop.py:4902`
+- `src/agent_loop.py:4903`
 
 ## `get_active_document` — function, line 76
 - **called from:**
-- `routes/chat_routes.py:3435`
+- `routes/chat_routes.py:3436`
 - `tests/test_active_document_clear.py:17`
 - `tests/test_active_document_clear.py:19`
 - `tests/test_active_document_clear.py:26`

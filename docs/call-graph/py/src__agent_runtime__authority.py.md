@@ -89,7 +89,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `classmethod`
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34566`
+- `src/agent_loop.py:34568`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -208,16 +208,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `OperationGrant.permits` — method, line 96
 - **called from:**
-- `routes/chat_routes.py:4049`
-- `src/agent_loop.py:501`
-- `src/agent_loop.py:525`
-- `src/agent_loop.py:604`
-- `src/agent_loop.py:22004`
+- `routes/chat_routes.py:4050`
+- `src/agent_loop.py:502`
+- `src/agent_loop.py:526`
+- `src/agent_loop.py:605`
 - `src/agent_loop.py:22005`
-- `src/agent_loop.py:22038`
-- `src/agent_loop.py:23556`
-- `src/agent_loop.py:32773`
-- `src/agent_loop.py:33610`
+- `src/agent_loop.py:22006`
+- `src/agent_loop.py:22039`
+- `src/agent_loop.py:23557`
+- `src/agent_loop.py:32775`
+- `src/agent_loop.py:33612`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -364,7 +364,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `RequestAuthority.empty` — method, line 209
 - decorator: `classmethod`
 - **called from:**
-- `routes/chat_routes.py:3824`
+- `routes/chat_routes.py:3825`
 - `routes/shell_routes.py:1223`
 - `routes/skills_routes.py:610`
 - `services/skills/agent_runner.py:65`
@@ -405,16 +405,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `RequestAuthority.permits` — method, line 222
 - **called from:**
-- `routes/chat_routes.py:4049`
-- `src/agent_loop.py:501`
-- `src/agent_loop.py:525`
-- `src/agent_loop.py:604`
-- `src/agent_loop.py:22004`
+- `routes/chat_routes.py:4050`
+- `src/agent_loop.py:502`
+- `src/agent_loop.py:526`
+- `src/agent_loop.py:605`
 - `src/agent_loop.py:22005`
-- `src/agent_loop.py:22038`
-- `src/agent_loop.py:23556`
-- `src/agent_loop.py:32773`
-- `src/agent_loop.py:33610`
+- `src/agent_loop.py:22006`
+- `src/agent_loop.py:22039`
+- `src/agent_loop.py:23557`
+- `src/agent_loop.py:32775`
+- `src/agent_loop.py:33612`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -469,8 +469,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `RequestAuthority.restrict` — method, line 225
 - **called from:**
-- `routes/chat_routes.py:3822`
-- `routes/chat_routes.py:3959`
+- `routes/chat_routes.py:3823`
+- `routes/chat_routes.py:3960`
 - `src/agent_runtime/authority.py:540`
 - `src/agent_runtime/authority.py:567`
 - `src/agent_runtime/authority.py:633`
@@ -519,33 +519,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `RequestAuthority.to_dict` — method, line 274
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5691`
+- `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28802`
-- `src/agent_loop.py:31370`
-- `src/agent_loop.py:31631`
-- `src/agent_loop.py:31896`
-- `src/agent_loop.py:31936`
-- `src/agent_loop.py:31967`
-- `src/agent_loop.py:32020`
-- `src/agent_loop.py:32353`
-- `src/agent_loop.py:34568`
-- `src/agent_loop.py:36603`
-- `src/agent_loop.py:36926`
-- `src/agent_loop.py:37139`
-- `src/agent_loop.py:37194`
-- `src/agent_loop.py:37251`
-- `src/agent_loop.py:37585`
-- `src/agent_loop.py:37597`
-- `src/agent_loop.py:37703`
-- `src/agent_loop.py:38681`
-- `src/agent_loop.py:38682`
-- `src/agent_loop.py:38687`
+- `src/agent_loop.py:28804`
+- `src/agent_loop.py:31372`
+- `src/agent_loop.py:31633`
+- `src/agent_loop.py:31898`
+- `src/agent_loop.py:31938`
+- `src/agent_loop.py:31969`
+- `src/agent_loop.py:32022`
+- `src/agent_loop.py:32355`
+- `src/agent_loop.py:34570`
+- `src/agent_loop.py:36605`
+- `src/agent_loop.py:36928`
+- `src/agent_loop.py:37141`
+- `src/agent_loop.py:37196`
+- `src/agent_loop.py:37253`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37599`
+- `src/agent_loop.py:37705`
+- `src/agent_loop.py:38683`
+- `src/agent_loop.py:38684`
+- `src/agent_loop.py:38689`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -578,7 +578,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
 - `src/agent_runtime/effects.py:271`
-- … +145 more (grep the name in repo)
+- … +146 more (grep the name in repo)
 
 ## `RequestAuthority.from_dict` — method, line 292
 - decorator: `classmethod`
@@ -693,8 +693,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `active_request_authority` — function, line 547
 - **called from:**
 - `services/skills/agent_runner.py:213`
-- `src/agent_loop.py:33918`
-- `src/agent_loop.py:38711`
+- `src/agent_loop.py:33920`
+- `src/agent_loop.py:38713`
 - `src/agent_runtime/authority.py:608`
 - `src/agent_runtime/authority.py:667`
 - `src/agent_runtime/local_model_control.py:49`
@@ -724,10 +724,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `is_internal_tool_request` — function, line 551
 - **called from:**
-- `routes/chat_routes.py:2525`
-- `routes/chat_routes.py:2527`
-- `routes/chat_routes.py:3348`
-- `routes/chat_routes.py:3354`
+- `routes/chat_routes.py:2526`
+- `routes/chat_routes.py:2528`
+- `routes/chat_routes.py:3349`
+- `routes/chat_routes.py:3355`
 - `routes/codex_routes.py:128`
 - `routes/shell_routes.py:68`
 - `routes/task/task_routes.py:33`
@@ -737,14 +737,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `require_user_approval_request` — function, line 558
 - **called from:**
-- `routes/chat_routes.py:3048`
+- `routes/chat_routes.py:3049`
 - `routes/skills_routes.py:664`
 - `tests/test_request_authority.py:451`
 - `tests/test_request_authority.py:454`
 
 ## `request_authority_for_http` — function, line 564
 - **called from:**
-- `routes/chat_routes.py:3809`
+- `routes/chat_routes.py:3810`
 - `routes/skills_routes.py:609`
 - `tests/test_request_authority.py:463`
 

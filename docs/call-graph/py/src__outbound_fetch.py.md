@@ -123,7 +123,7 @@
 - `routes/chat_helpers.py:825`
 - `routes/chat_helpers.py:2033`
 - `routes/chat_helpers.py:2041`
-- `routes/chat_routes.py:4254`
+- `routes/chat_routes.py:4255`
 - `routes/cookbook_routes.py:1593`
 - `routes/email/email_pollers.py:1514`
 - `routes/email/email_pollers.py:1577`
@@ -478,7 +478,7 @@
 
 ## `_CappedFetch.raise_for_status` — method, line 261
 - **called from:**
-- `routes/chat_routes.py:841`
+- `routes/chat_routes.py:842`
 - `routes/email/email_helpers.py:141`
 - `routes/email/email_routes.py:7866`
 - `routes/embedding_routes.py:283`

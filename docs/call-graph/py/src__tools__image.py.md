@@ -8,7 +8,7 @@
 
 ## `do_edit_image` — function (async), line 100
 - **called from:**
-- `routes/chat_routes.py:4434`
+- `routes/chat_routes.py:4435`
 - `src/tool_execution.py:2453`
 - `tests/test_edit_image_tool.py:82`
 - `tests/test_edit_image_tool.py:107`

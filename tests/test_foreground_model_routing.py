@@ -657,7 +657,7 @@ async def test_streaming_chat_persists_only_answering_route_compaction(monkeypat
 
     async def fake_compact(
         session, url, model, messages, headers=None, owner=None,
-        *, persist=True, compaction_state=None,
+        *, force_threshold_tokens=None, persist=True, compaction_state=None,
     ):
         assert persist is False
         compaction_state.update({"route": model, "applied": False})
@@ -3192,7 +3192,7 @@ def test_force_answer_recovery_persists_and_bills_pinned_fallback_route(
 
     async def fake_compact(
         session, url, model, messages, headers=None, owner=None,
-        *, persist=True, compaction_state=None,
+        *, force_threshold_tokens=None, persist=True, compaction_state=None,
     ):
         return (list(messages), 4096, False)
 
@@ -3584,7 +3584,7 @@ def test_agent_persists_only_answering_route_compaction(monkeypatch):
 
     async def fake_compact(
         session, url, model, messages, headers=None, owner=None,
-        *, persist=True, compaction_state=None,
+        *, force_threshold_tokens=None, persist=True, compaction_state=None,
     ):
         assert persist is False
         compaction_state.update({"route": model, "applied": False})
@@ -3639,7 +3639,7 @@ def test_agent_deferred_compaction_survives_duplicate_primary_fallback(monkeypat
 
     async def fake_compact(
         session, url, model, messages, headers=None, owner=None,
-        *, persist=True, compaction_state=None,
+        *, force_threshold_tokens=None, persist=True, compaction_state=None,
     ):
         assert persist is False
         compacted_routes.append((url, model))

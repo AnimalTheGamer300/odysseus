@@ -5,7 +5,7 @@
 ## `set_user_tz_offset` — function, line 19
 - **called from:**
 - `routes/calendar_routes.py:1828`
-- `routes/chat_routes.py:2313`
+- `routes/chat_routes.py:2314`
 - `scripts/eval_odysseus_everyday_live_hard.py:216`
 - `scripts/eval_odysseus_live_hard_examples.py:227`
 - `src/user_time.py:50`
@@ -33,7 +33,7 @@
 ## `set_user_tz_name` — function, line 37
 - **called from:**
 - `routes/calendar_routes.py:1830`
-- `routes/chat_routes.py:2315`
+- `routes/chat_routes.py:2316`
 - `scripts/eval_odysseus_everyday_live_hard.py:215`
 - `scripts/eval_odysseus_live_hard_examples.py:226`
 - `src/user_time.py:49`
@@ -52,7 +52,7 @@
 
 ## `set_user_timezone` — function, line 47
 - **called from:**
-- `routes/chat_routes.py:2310`
+- `routes/chat_routes.py:2311`
 - `tests/test_tool_policy.py:1370`
 - `tests/test_user_time.py:94`
 
@@ -69,7 +69,7 @@
 ## `clear_user_time_context` — function, line 58
 - **called from:**
 - `routes/calendar_routes.py:1825`
-- `routes/chat_routes.py:2304`
+- `routes/chat_routes.py:2305`
 - `tests/test_kv_cache_invalidation_2927.py:131`
 - `tests/test_kv_cache_invalidation_2927.py:182`
 - `tests/test_kv_cache_invalidation_2927.py:228`
@@ -108,11 +108,11 @@
 - `routes/calendar_routes.py:408`
 - `scripts/eval_odysseus_everyday_live_hard.py:462`
 - `scripts/eval_odysseus_everyday_live_hard.py:467`
-- `src/agent_loop.py:1743`
-- `src/agent_loop.py:1833`
-- `src/agent_loop.py:5601`
+- `src/agent_loop.py:1744`
+- `src/agent_loop.py:1834`
 - `src/agent_loop.py:5602`
-- `src/agent_loop.py:35482`
+- `src/agent_loop.py:5603`
+- `src/agent_loop.py:35484`
 - `src/user_time.py:107`
 
 ## `now_user_local` — function, line 101
@@ -120,14 +120,14 @@
 - `routes/calendar_routes.py:416`
 - `routes/calendar_routes.py:1838`
 - `scripts/eval_odysseus_everyday_live_hard.py:458`
-- `src/agent_loop.py:1475`
-- `src/agent_loop.py:1505`
-- `src/agent_loop.py:1571`
-- `src/agent_loop.py:4137`
-- `src/agent_loop.py:5773`
-- `src/agent_loop.py:5848`
-- `src/agent_loop.py:5989`
-- `src/agent_loop.py:6106`
+- `src/agent_loop.py:1476`
+- `src/agent_loop.py:1506`
+- `src/agent_loop.py:1572`
+- `src/agent_loop.py:4138`
+- `src/agent_loop.py:5774`
+- `src/agent_loop.py:5849`
+- `src/agent_loop.py:5990`
+- `src/agent_loop.py:6107`
 - `src/tools/notes.py:284`
 - `src/user_time.py:122`
 - `src/user_time.py:139`
@@ -175,22 +175,22 @@
 - `routes/chat_helpers.py:1502`
 - `scripts/eval_odysseus_everyday_live_hard.py:251`
 - `scripts/eval_odysseus_live_hard_examples.py:258`
-- `src/agent_loop.py:14905`
+- `src/agent_loop.py:14906`
 - `tests/test_kv_cache_invalidation_2927.py:229`
 - `tests/test_user_time.py:174`
 
 ## `now_iso` — function, line 254
 - **called from:**
-- `src/agent_loop.py:16410`
-- `src/agent_loop.py:16500`
-- `src/agent_loop.py:16526`
+- `src/agent_loop.py:16411`
+- `src/agent_loop.py:16501`
+- `src/agent_loop.py:16527`
 - `src/llm_core.py:2317`
 - `tests/test_temporal_grounding_stamps.py:120`
 
 ## `current_datetime_line` — function, line 266
 - **called from:**
-- `src/agent_loop.py:16499`
-- `src/agent_loop.py:16518`
+- `src/agent_loop.py:16500`
+- `src/agent_loop.py:16519`
 - `src/tool_execution.py:1723`
 - `src/tool_execution.py:2579`
 

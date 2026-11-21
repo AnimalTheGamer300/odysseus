@@ -76,10 +76,10 @@
 - `mcp_servers/email_server.py:2579`
 - `mcp_servers/image_gen_server.py:62`
 - `mcp_servers/image_gen_server.py:129`
-- `routes/chat_routes.py:3722`
-- `routes/chat_routes.py:4416`
-- `routes/chat_routes.py:5012`
-- `routes/chat_routes.py:5018`
+- `routes/chat_routes.py:3723`
+- `routes/chat_routes.py:4417`
+- `routes/chat_routes.py:5013`
+- `routes/chat_routes.py:5019`
 - `routes/editor_agent_routes.py:1699`
 - `scripts/dump_agent_prompt.py:141`
 - `services/memory/skills.py:68`
@@ -87,20 +87,20 @@
 - `services/skills/model_selection.py:66`
 - `services/skills/model_selection.py:67`
 - `services/skills/publication.py:20`
-- `src/agent_loop.py:8476`
-- `src/agent_loop.py:10629`
-- `src/agent_loop.py:10639`
-- `src/agent_loop.py:15295`
-- `src/agent_loop.py:15301`
-- `src/agent_loop.py:15597`
-- `src/agent_loop.py:17390`
-- `src/agent_loop.py:21872`
-- `src/agent_loop.py:22806`
-- `src/agent_loop.py:24612`
-- `src/agent_loop.py:24619`
-- `src/agent_loop.py:25847`
-- `src/agent_loop.py:26787`
-- `src/agent_loop.py:31384`
+- `src/agent_loop.py:8477`
+- `src/agent_loop.py:10630`
+- `src/agent_loop.py:10640`
+- `src/agent_loop.py:15296`
+- `src/agent_loop.py:15302`
+- `src/agent_loop.py:15598`
+- `src/agent_loop.py:17391`
+- `src/agent_loop.py:21873`
+- `src/agent_loop.py:22807`
+- `src/agent_loop.py:24613`
+- `src/agent_loop.py:24620`
+- `src/agent_loop.py:25848`
+- `src/agent_loop.py:26789`
+- `src/agent_loop.py:31386`
 - `src/agent_tools/admin_tools.py:777`
 - `src/agent_tools/model_interaction_tools.py:92`
 - `src/agent_tools/spawn_agent_tools.py:112`
@@ -109,7 +109,8 @@
 - `src/chat_handler.py:275`
 - `src/chat_helpers.py:348`
 - `src/chat_helpers.py:350`
-- `src/context_compactor.py:193`
+- `src/context_compactor.py:196`
+- `src/context_compactor.py:205`
 - `src/deep_research.py:813`
 - `src/deep_research.py:1456`
 - `src/llm_core.py:1855`
@@ -132,8 +133,7 @@
 - `src/teacher_escalation.py:649`
 - `src/tool_execution.py:1023`
 - `tests/test_agent_tool_budget_nonnumeric.py:67`
-- `tests/test_budget_auto_sentinel.py:50`
-- … +2 more (grep the name in repo)
+- … +3 more (grep the name in repo)
 
 ## `is_setting_overridden` — function, line 300
 - **called from:**

@@ -379,7 +379,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:1206`
 - `routes/email/email_routes.py:1581`
 - `routes/email/email_routes.py:1584`
-- `routes/session_routes.py:1622`
+- `routes/session_routes.py:1594`
 - `routes/shell_routes.py:549`
 - `routes/shell_routes.py:550`
 - `scripts/agent_migration_manifest.py:353`
@@ -412,25 +412,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/skills/publication.py:187`
 - `services/skills/publication.py:187`
 - `services/skills/publication.py:197`
-- `src/agent_loop.py:2311`
-- `src/agent_loop.py:2651`
-- `src/agent_loop.py:2662`
-- `src/agent_loop.py:2667`
-- `src/agent_loop.py:4877`
-- `src/agent_loop.py:5270`
+- `src/agent_loop.py:2312`
+- `src/agent_loop.py:2652`
+- `src/agent_loop.py:2663`
+- `src/agent_loop.py:2668`
+- `src/agent_loop.py:4878`
 - `src/agent_loop.py:5271`
-- `src/agent_loop.py:5278`
-- `src/agent_loop.py:5286`
-- `src/agent_loop.py:5289`
-- `src/agent_loop.py:5361`
-- `src/agent_loop.py:5364`
-- `src/agent_loop.py:5367`
-- `src/agent_loop.py:5415`
-- `src/agent_loop.py:5428`
-- `src/agent_loop.py:5440`
-- `src/agent_loop.py:5447`
-- `src/agent_loop.py:5539`
-- `src/agent_loop.py:5548`
+- `src/agent_loop.py:5272`
+- `src/agent_loop.py:5279`
+- `src/agent_loop.py:5287`
+- `src/agent_loop.py:5290`
+- `src/agent_loop.py:5362`
+- `src/agent_loop.py:5365`
+- `src/agent_loop.py:5368`
+- `src/agent_loop.py:5416`
+- `src/agent_loop.py:5429`
+- `src/agent_loop.py:5441`
+- `src/agent_loop.py:5448`
+- `src/agent_loop.py:5540`
+- `src/agent_loop.py:5549`
 - … +618 more (grep the name in repo)
 
 ## `unite` — arrow, line 391
@@ -710,10 +710,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -729,7 +729,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `decide` — arrow, line 1434
 - **called from:**

@@ -31,8 +31,8 @@
 
 ## `resolve_foreground_model_policy` — function, line 59
 - **called from:**
-- `routes/chat_routes.py:2508`
-- `routes/chat_routes.py:3280`
+- `routes/chat_routes.py:2509`
+- `routes/chat_routes.py:3281`
 - `src/foreground_model_routing.py:152`
 - `src/foreground_model_routing.py:164`
 - `src/foreground_model_routing.py:183`
@@ -60,13 +60,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `build_foreground_model_candidates` — function, line 155
 - **called from:**
-- `routes/chat_routes.py:2551`
-- `routes/chat_routes.py:4356`
+- `routes/chat_routes.py:2552`
+- `routes/chat_routes.py:4357`
 - `tests/test_foreground_model_routing.py:1722`
 - `tests/test_foreground_model_routing.py:1883`
 
 ## `build_foreground_route_descriptors` — function, line 173
 - **called from:**
-- `routes/chat_routes.py:2558`
-- `routes/chat_routes.py:4363`
+- `routes/chat_routes.py:2559`
+- `routes/chat_routes.py:4364`
 - `tests/test_foreground_model_routing.py:1762`

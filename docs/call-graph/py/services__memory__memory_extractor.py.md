@@ -72,14 +72,12 @@
 
 ## `_message_text` — function, line 236
 - **called from:**
-- `routes/history/history_routes.py:1520`
-- `routes/session_routes.py:1378`
-- `routes/session_routes.py:1429`
+- `routes/session_routes.py:1360`
+- `routes/session_routes.py:1399`
 - `services/memory/memory_extractor.py:338`
 
 ## `_message_role` — function, line 253
 - **called from:**
-- `routes/history/history_routes.py:1519`
 - `routes/session_routes.py:818`
 - `routes/session_routes.py:868`
 - `services/memory/memory_extractor.py:336`
@@ -150,10 +148,10 @@
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -169,7 +167,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `_dedup_tokens` — function, line 412
 - **called from:**

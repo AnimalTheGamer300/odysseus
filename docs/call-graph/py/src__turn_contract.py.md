@@ -157,15 +157,15 @@
 - `src/turn_contract.py:837`
 - `src/turn_contract.py:5017`
 - `tests/test_editor_writing_action_routing.py:83`
-- `tests/test_turn_contract.py:4176`
+- `tests/test_turn_contract.py:4188`
 
 ## `preserve_bound_editor_selected_tools` — function, line 821
 - **called from:**
-- `routes/chat_routes.py:3874`
+- `routes/chat_routes.py:3875`
 - `tests/test_editor_research_completion.py:60`
 - `tests/test_editor_writing_action_routing.py:35`
-- `tests/test_turn_contract.py:4197`
-- `tests/test_turn_contract.py:4208`
+- `tests/test_turn_contract.py:4209`
+- `tests/test_turn_contract.py:4220`
 - `tests/tools/editor_writing_smoke.py:107`
 
 ## `_bound_editor_requests_web_verification` — function, line 842
@@ -175,14 +175,14 @@
 
 ## `requests_independent_web_source` — function, line 858
 - **called from:**
-- `routes/chat_routes.py:3916`
+- `routes/chat_routes.py:3917`
 - `src/turn_contract.py:1887`
-- `tests/test_turn_contract.py:3326`
+- `tests/test_turn_contract.py:3338`
 
 ## `requests_supporting_web_source` — function, line 868
 - **called from:**
 - `src/turn_contract.py:1892`
-- `tests/test_turn_contract.py:2077`
+- `tests/test_turn_contract.py:2089`
 
 ## `_explicit_email_attachment_read` — function, line 883
 - **called from:**
@@ -241,9 +241,9 @@
 
 ## `selected_tools_for_request` — function, line 1061
 - **called from:**
-- `routes/chat_routes.py:3866`
-- `routes/chat_routes.py:5055`
-- `src/agent_loop.py:23545`
+- `routes/chat_routes.py:3867`
+- `routes/chat_routes.py:5056`
+- `src/agent_loop.py:23546`
 - `src/agent_runtime/authority.py:362`
 - `src/turn_contract.py:3156`
 - `src/turn_contract.py:3191`
@@ -292,20 +292,20 @@
 - `tests/test_turn_contract.py:148`
 - `tests/test_turn_contract.py:193`
 - `tests/test_turn_contract.py:197`
-- `tests/test_turn_contract.py:382`
-- `tests/test_turn_contract.py:397`
-- `tests/test_turn_contract.py:408`
-- `tests/test_turn_contract.py:419`
-- `tests/test_turn_contract.py:430`
-- `tests/test_turn_contract.py:454`
-- `tests/test_turn_contract.py:490`
-- `tests/test_turn_contract.py:600`
-- `tests/test_turn_contract.py:606`
-- … +106 more (grep the name in repo)
+- `tests/test_turn_contract.py:211`
+- `tests/test_turn_contract.py:394`
+- `tests/test_turn_contract.py:409`
+- `tests/test_turn_contract.py:420`
+- `tests/test_turn_contract.py:431`
+- `tests/test_turn_contract.py:442`
+- `tests/test_turn_contract.py:466`
+- `tests/test_turn_contract.py:502`
+- `tests/test_turn_contract.py:612`
+- … +107 more (grep the name in repo)
 
 ## `requires_external_web_verification` — function, line 2178
 - **called from:**
-- `routes/chat_routes.py:2786`
+- `routes/chat_routes.py:2787`
 - `src/turn_contract.py:6303`
 
 ## `RequiredReadOperation` — class, line 2241
@@ -381,8 +381,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21699`
-- `src/agent_loop.py:21743`
+- `src/agent_loop.py:21700`
+- `src/agent_loop.py:21744`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
@@ -527,54 +527,54 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_memory_arming_gate.py:50`
 - `tests/test_memory_arming_gate.py:77`
 - `tests/test_memory_arming_gate.py:79`
-- `tests/test_turn_contract.py:211`
-- `tests/test_turn_contract.py:440`
-- `tests/test_turn_contract.py:718`
+- `tests/test_turn_contract.py:223`
+- `tests/test_turn_contract.py:452`
 - `tests/test_turn_contract.py:730`
-- `tests/test_turn_contract.py:915`
-- `tests/test_turn_contract.py:921`
-- `tests/test_turn_contract.py:996`
-- `tests/test_turn_contract.py:1121`
-- `tests/test_turn_contract.py:1165`
-- `tests/test_turn_contract.py:1246`
-- `tests/test_turn_contract.py:2135`
-- `tests/test_turn_contract.py:2142`
-- `tests/test_turn_contract.py:2153`
-- `tests/test_turn_contract.py:2167`
-- `tests/test_turn_contract.py:2175`
-- `tests/test_turn_contract.py:2220`
-- `tests/test_turn_contract.py:2233`
-- `tests/test_turn_contract.py:2252`
-- `tests/test_turn_contract.py:2310`
-- `tests/test_turn_contract.py:2323`
-- `tests/test_turn_contract.py:2329`
-- `tests/test_turn_contract.py:2337`
-- `tests/test_turn_contract.py:2352`
-- `tests/test_turn_contract.py:2361`
-- `tests/test_turn_contract.py:2403`
-- `tests/test_turn_contract.py:2419`
-- `tests/test_turn_contract.py:2472`
-- `tests/test_turn_contract.py:2481`
-- `tests/test_turn_contract.py:2492`
-- `tests/test_turn_contract.py:2507`
-- `tests/test_turn_contract.py:2513`
-- `tests/test_turn_contract.py:2540`
-- `tests/test_turn_contract.py:2585`
-- `tests/test_turn_contract.py:2592`
-- `tests/test_turn_contract.py:2617`
-- `tests/test_turn_contract.py:2810`
-- `tests/test_turn_contract.py:2817`
-- `tests/test_turn_contract.py:2983`
-- `tests/test_turn_contract.py:3004`
+- `tests/test_turn_contract.py:742`
+- `tests/test_turn_contract.py:927`
+- `tests/test_turn_contract.py:933`
+- `tests/test_turn_contract.py:1008`
+- `tests/test_turn_contract.py:1133`
+- `tests/test_turn_contract.py:1177`
+- `tests/test_turn_contract.py:1258`
+- `tests/test_turn_contract.py:2147`
+- `tests/test_turn_contract.py:2154`
+- `tests/test_turn_contract.py:2165`
+- `tests/test_turn_contract.py:2179`
+- `tests/test_turn_contract.py:2187`
+- `tests/test_turn_contract.py:2232`
+- `tests/test_turn_contract.py:2245`
+- `tests/test_turn_contract.py:2264`
+- `tests/test_turn_contract.py:2322`
+- `tests/test_turn_contract.py:2335`
+- `tests/test_turn_contract.py:2341`
+- `tests/test_turn_contract.py:2349`
+- `tests/test_turn_contract.py:2364`
+- `tests/test_turn_contract.py:2373`
+- `tests/test_turn_contract.py:2415`
+- `tests/test_turn_contract.py:2431`
+- `tests/test_turn_contract.py:2484`
+- `tests/test_turn_contract.py:2493`
+- `tests/test_turn_contract.py:2504`
+- `tests/test_turn_contract.py:2519`
+- `tests/test_turn_contract.py:2525`
+- `tests/test_turn_contract.py:2552`
+- `tests/test_turn_contract.py:2597`
+- `tests/test_turn_contract.py:2604`
+- `tests/test_turn_contract.py:2629`
+- `tests/test_turn_contract.py:2822`
+- `tests/test_turn_contract.py:2829`
+- `tests/test_turn_contract.py:2995`
 - `tests/test_turn_contract.py:3016`
-- `tests/test_turn_contract.py:3024`
-- `tests/test_turn_contract.py:3032`
-- `tests/test_turn_contract.py:3043`
-- `tests/test_turn_contract.py:3209`
-- `tests/test_turn_contract.py:3223`
-- `tests/test_turn_contract.py:3233`
-- `tests/test_turn_contract.py:3262`
-- `tests/test_turn_contract.py:3336`
+- `tests/test_turn_contract.py:3028`
+- `tests/test_turn_contract.py:3036`
+- `tests/test_turn_contract.py:3044`
+- `tests/test_turn_contract.py:3055`
+- `tests/test_turn_contract.py:3221`
+- `tests/test_turn_contract.py:3235`
+- `tests/test_turn_contract.py:3245`
+- `tests/test_turn_contract.py:3274`
+- `tests/test_turn_contract.py:3348`
 - … +72 more (grep the name in repo)
 
 ## `_families_for_tool` — function, line 4237
@@ -661,7 +661,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/turn_contract.py:6447`
 - `src/turn_contract.py:6449`
 - `src/turn_contract.py:6489`
-- … +17 more (grep the name in repo)
+- … +19 more (grep the name in repo)
 
 ## `recently_executed_families` — function, line 4522
 - **called from:**
@@ -742,7 +742,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `corrected_browser_target` — function, line 4809
 - **called from:**
-- `routes/chat_routes.py:3507`
+- `routes/chat_routes.py:3508`
 - `src/clean_agent_preview.py:5794`
 - `src/turn_contract.py:4859`
 - `tests/test_browser_target_correction.py:14`
@@ -806,7 +806,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `requested_capabilities` — function, line 4851
 - **called from:**
-- `routes/chat_routes.py:3508`
+- `routes/chat_routes.py:3509`
 - `scripts/audit_historical_tool_routing.py:95`
 - `scripts/audit_typo_tool_routing.py:70`
 - `scripts/audit_typo_tool_routing.py:79`
@@ -866,13 +866,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract.py:41`
 - `tests/test_turn_contract.py:47`
 - `tests/test_turn_contract.py:55`
-- … +405 more (grep the name in repo)
+- … +406 more (grep the name in repo)
 
 ## `TurnContract` — class, line 6382
 - decorator: `dataclass(frozen=True)`
 - **called from:**
 - `src/turn_contract.py:6451`
-- `src/turn_contract.py:6601`
+- `src/turn_contract.py:6622`
 - `tests/test_api_token_tool_authority.py:288`
 - `tests/test_nested_invocation_ownership.py:200`
 - `tests/test_runtime_behavior_regressions.py:86`
@@ -884,16 +884,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TurnContract.permits` — method, line 6408
 - **called from:**
-- `routes/chat_routes.py:4049`
-- `src/agent_loop.py:501`
-- `src/agent_loop.py:525`
-- `src/agent_loop.py:604`
-- `src/agent_loop.py:22004`
+- `routes/chat_routes.py:4050`
+- `src/agent_loop.py:502`
+- `src/agent_loop.py:526`
+- `src/agent_loop.py:605`
 - `src/agent_loop.py:22005`
-- `src/agent_loop.py:22038`
-- `src/agent_loop.py:23556`
-- `src/agent_loop.py:32773`
-- `src/agent_loop.py:33610`
+- `src/agent_loop.py:22006`
+- `src/agent_loop.py:22039`
+- `src/agent_loop.py:23557`
+- `src/agent_loop.py:32775`
+- `src/agent_loop.py:33612`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -949,8 +949,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `TurnContract.schemas` — method, line 6411
 - **called from:**
 - `scripts/eval_followup_domain_continuity.py:129`
-- `src/agent_loop.py:21513`
-- `src/agent_loop.py:25829`
+- `src/agent_loop.py:21514`
+- `src/agent_loop.py:25830`
 - `src/clean_agent_preview.py:5680`
 - `tests/test_clean_agent_preview.py:1654`
 - `tests/test_clean_agent_preview.py:4480`
@@ -961,20 +961,20 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_editor_writing_action_routing.py:39`
 - `tests/test_editor_writing_action_routing.py:50`
 - `tests/test_research_chat_runtime.py:30`
-- `tests/test_turn_contract.py:281`
-- `tests/test_turn_contract.py:1673`
-- `tests/test_turn_contract.py:1680`
-- `tests/test_turn_contract.py:1712`
-- `tests/test_turn_contract.py:1712`
-- `tests/test_turn_contract.py:1728`
-- `tests/test_turn_contract.py:1743`
-- `tests/test_turn_contract.py:1792`
-- `tests/test_turn_contract.py:1794`
-- `tests/test_turn_contract.py:1797`
-- `tests/test_turn_contract.py:1800`
-- `tests/test_turn_contract.py:1859`
-- `tests/test_turn_contract.py:1883`
-- `tests/test_turn_contract.py:2025`
+- `tests/test_turn_contract.py:293`
+- `tests/test_turn_contract.py:1685`
+- `tests/test_turn_contract.py:1692`
+- `tests/test_turn_contract.py:1724`
+- `tests/test_turn_contract.py:1724`
+- `tests/test_turn_contract.py:1740`
+- `tests/test_turn_contract.py:1755`
+- `tests/test_turn_contract.py:1804`
+- `tests/test_turn_contract.py:1806`
+- `tests/test_turn_contract.py:1809`
+- `tests/test_turn_contract.py:1812`
+- `tests/test_turn_contract.py:1871`
+- `tests/test_turn_contract.py:1895`
+- `tests/test_turn_contract.py:2037`
 - `tests/test_turn_contract_read_operations.py:427`
 - `tests/test_turn_contract_read_operations.py:623`
 
@@ -982,8 +982,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21699`
-- `src/agent_loop.py:21743`
+- `src/agent_loop.py:21700`
+- `src/agent_loop.py:21744`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
@@ -1044,8 +1044,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `resolve_full_inventory_contract` — function, line 6427
 - **called from:**
-- `routes/chat_routes.py:3993`
-- `routes/chat_routes.py:4036`
+- `routes/chat_routes.py:3994`
+- `routes/chat_routes.py:4037`
 - `scripts/eval_followup_domain_continuity.py:105`
 - `scripts/probe_browser_budget.py:31`
 - `scripts/probe_empty_search_recovery.py:46`
@@ -1108,7 +1108,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `resolve_turn_contract` — function, line 6456
 - **called from:**
-- `routes/chat_routes.py:3947`
+- `routes/chat_routes.py:3948`
 - `routes/editor_agent_routes.py:1677`
 - `scripts/eval_followup_domain_continuity.py:108`
 - `tests/test_ajax_email_live.py:116`
@@ -1163,14 +1163,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_tool_routing_experiment.py:412`
 - `tests/test_tool_routing_experiment.py:459`
 - `tests/test_turn_contract.py:108`
-- `tests/test_turn_contract.py:3941`
-- `tests/test_turn_contract.py:3978`
-- `tests/test_turn_contract.py:4267`
+- `tests/test_turn_contract.py:3953`
+- `tests/test_turn_contract.py:3990`
+- `tests/test_turn_contract.py:4279`
 - `tests/test_turn_contract_integration.py:25`
 - `tests/test_turn_contract_read_operations.py:18`
 - … +3 more (grep the name in repo)
 
-## `active_turn_contract` — function, line 6609
+## `active_turn_contract` — function, line 6630
 - **called from:**
 - `src/agent_tools/web_tools.py:415`
 - `src/agent_tools/web_tools_prewave3.py:419`
@@ -1190,11 +1190,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_spec_contract_security.py:103`
 - `tests/test_spec_contract_security.py:118`
 - `tests/test_spec_contract_security.py:119`
-- `tests/test_turn_contract.py:1822`
-- `tests/test_turn_contract.py:1825`
-- `tests/test_turn_contract.py:1830`
 - `tests/test_turn_contract.py:1834`
-- `tests/test_turn_contract.py:1835`
+- `tests/test_turn_contract.py:1837`
+- `tests/test_turn_contract.py:1842`
+- `tests/test_turn_contract.py:1846`
+- `tests/test_turn_contract.py:1847`
 - `tests/test_turn_contract_integration.py:117`
 - `tests/test_turn_contract_integration.py:124`
 - `tests/test_turn_contract_integration.py:127`
@@ -1214,12 +1214,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract_integration.py:319`
 - `tests/test_turn_contract_integration.py:325`
 
-## `bind_turn_contract` — function, line 6614
+## `bind_turn_contract` — function, line 6635
 - decorator: `contextmanager`
 - **called from:**
-- `routes/chat_routes.py:858`
+- `routes/chat_routes.py:859`
 - `scripts/probe_browser_budget.py:59`
-- `src/turn_contract.py:6635`
+- `src/turn_contract.py:6656`
 - `tests/test_request_authority.py:43`
 - `tests/test_review_fixture_policy.py:41`
 - `tests/test_spec_contract_security.py:43`
@@ -1228,9 +1228,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_spec_contract_security.py:88`
 - `tests/test_spec_contract_security.py:99`
 - `tests/test_spec_contract_security.py:112`
-- `tests/test_turn_contract.py:1820`
-- `tests/test_turn_contract.py:1831`
 - `tests/test_turn_contract.py:1832`
+- `tests/test_turn_contract.py:1843`
+- `tests/test_turn_contract.py:1844`
 - `tests/test_turn_contract_integration.py:118`
 - `tests/test_turn_contract_integration.py:160`
 - `tests/test_turn_contract_integration.py:191`
@@ -1240,11 +1240,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_turn_contract_integration.py:323`
 - `tests/test_turn_contract_integration.py:343`
 
-## `with_turn_contract` — function, line 6622
+## `with_turn_contract` — function, line 6643
 - **called from:**
 - `tests/test_turn_contract_integration.py:294`
 
-## `wrapped` — function (async), line 6632
+## `wrapped` — function (async), line 6653
 - decorator: `wraps(func)`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_

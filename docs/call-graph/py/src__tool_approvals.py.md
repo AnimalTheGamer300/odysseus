@@ -32,7 +32,7 @@
 
 ## `document_content_digest` — function, line 107
 - **called from:**
-- `src/agent_loop.py:33903`
+- `src/agent_loop.py:33905`
 - `src/agent_runtime/owned_resources.py:315`
 - `src/agent_tools/document_tools.py:143`
 - `tests/test_external_context_tool_gate.py:1344`
@@ -55,7 +55,7 @@
 
 ## `PendingToolApproval.public_payload` — method, line 196
 - **called from:**
-- `src/agent_loop.py:33926`
+- `src/agent_loop.py:33928`
 - `src/teacher_escalation.py:848`
 - `tests/test_remote_resource_identity.py:139`
 - `tests/test_request_authority.py:281`
@@ -89,7 +89,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ExactToolApproval.matches` — method, line 312
 - **called from:**
-- `src/agent_loop.py:25958`
+- `src/agent_loop.py:25959`
 - `src/model_capabilities.py:903`
 - `src/tool_execution.py:1758`
 - `tests/test_calendar_cli_overlap.py:85`
@@ -296,13 +296,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `ToolApprovalStore.create` — method, line 375
 - **called from:**
 - `core/database.py:1525`
-- `routes/chat_routes.py:1594`
+- `routes/chat_routes.py:1595`
 - `routes/email/email_routes.py:5310`
 - `routes/email/email_routes.py:5373`
 - `scripts/demo_email/seed_demo_emails.py:318`
-- `src/agent_loop.py:33893`
+- `src/agent_loop.py:33895`
 - `src/teacher_escalation.py:837`
-- `tests/test_agent_rounds_exhausted.py:3576`
+- `tests/test_agent_rounds_exhausted.py:3577`
 - `tests/test_daily_brief_local_calendar.py:39`
 - `tests/test_email_account_default_serialization.py:375`
 - `tests/test_email_account_host_ssrf.py:189`
@@ -359,8 +359,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolApprovalStore.consume` — method, line 555
 - **called from:**
-- `routes/chat_routes.py:3074`
-- `routes/chat_routes.py:5132`
+- `routes/chat_routes.py:3075`
+- `routes/chat_routes.py:5133`
 - `routes/skills_routes.py:700`
 - `services/skills/agent_runner.py:146`
 - `services/skills/agent_runner.py:277`
@@ -382,7 +382,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_agent_render_ownership.py:74`
 - `tests/test_agent_render_ownership.py:80`
 - `tests/test_agent_render_ownership.py:81`
-- `tests/test_agent_rounds_exhausted.py:3587`
+- `tests/test_agent_rounds_exhausted.py:3588`
 - `tests/test_exact_approval_ungranted_process.py:33`
 - `tests/test_external_context_tool_gate.py:1345`
 - `tests/test_foreground_model_routing.py:50`
@@ -417,7 +417,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolApprovalStore.peek` — method, line 605
 - **called from:**
-- `routes/chat_routes.py:3049`
+- `routes/chat_routes.py:3050`
 - `routes/skills_routes.py:692`
 - `src/agent_runtime/process_resources.py:124`
 - `src/agent_tools/bg_job_tools.py:96`
@@ -455,7 +455,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolApprovalStore.retire_for_session` — method, line 611
 - **called from:**
-- `routes/chat_routes.py:3127`
+- `routes/chat_routes.py:3128`
 - `tests/test_tool_approvals.py:129`
 - `tests/test_tool_approvals.py:131`
 - `tests/test_tool_approvals.py:133`

@@ -30,14 +30,26 @@ from src.context_compactor import (
 from src.model_context import estimate_text_tokens, estimate_tokens
 
 
+VALID_SUMMARY = """## Conversation Summary
+### User Goal
+Preserve the active task and its exact state.
+### What Was Done
+- Inspected the relevant files and recorded concrete outcomes.
+### Current State
+The task is still active; recent messages remain verbatim.
+### Pending / Next Steps
+- Continue from the recorded next action.
+### Key Context
+- Preserve paths, decisions, failures, and user constraints.
+"""
+
+
 class TestCompactThreshold:
     def test_value(self):
         assert COMPACT_THRESHOLD == 0.85
 
     def test_summary_max_tokens(self):
-        # 2048 (was 1024): 1024 left no room for a dense multi-turn summary —
-        # and with a thinking model, the whole budget burned on chain-of-thought.
-        assert SUMMARY_MAX_TOKENS == 2048
+        assert SUMMARY_MAX_TOKENS == 4096
 
     def test_summary_hard_cap(self):
         # The ceiling bounds how much freed context a summary may re-consume.
@@ -394,11 +406,11 @@ class TestMaybeCompactReasoningRegression:
 
         async def _fake(*a, **k):
             captured.update(k)
-            return fake_summary
+            return (VALID_SUMMARY + "\n" + fake_summary) if fake_summary else fake_summary
 
         cc.get_context_length = lambda url, model: 1000  # crosses the 85% threshold with the test convo
         cc.llm_call_async = _fake
-        cc.resolve_endpoint = lambda which, owner=None: (None, None, None)
+        cc.resolve_endpoint = lambda which, owner=None, **kwargs: (None, None, None)
         cc._update_session_history = lambda *a, **k: None
 
         def run(messages):
@@ -487,7 +499,7 @@ class TestMaybeCompactFourthMessage:
         orig_update = cc._update_session_history
 
         async def _fake_summary(*a, **k):
-            return "compact summary text"
+            return VALID_SUMMARY + "\ncompact summary text"
 
         cc.get_context_length = lambda url, model: context_length
         cc.llm_call_async = _fake_summary
@@ -583,15 +595,19 @@ class TestMaybeCompactTruncationAndBudget:
         async def _fake(*a, **k):
             calls.append(k.get("max_tokens"))
             if callable(fake_summary):
-                return fake_summary(k.get("max_tokens"))
-            return fake_summary
+                response = fake_summary(k.get("max_tokens"))
+            else:
+                response = fake_summary
+            if isinstance(response, tuple):
+                return VALID_SUMMARY + "\n" + response[0], response[1]
+            return VALID_SUMMARY + "\n" + response
 
         cc.get_context_length = lambda url, model: 1000
         cc.estimate_tokens = (
             est_tokens if callable(est_tokens) else (lambda msgs: est_tokens)
         )
         cc.llm_call_async = _fake
-        cc.resolve_endpoint = lambda which, owner=None: (None, None, None)
+        cc.resolve_endpoint = lambda which, owner=None, **kwargs: (None, None, None)
         cc._update_session_history = lambda *a, **k: None
 
         def run(messages):
@@ -629,7 +645,7 @@ class TestMaybeCompactTruncationAndBudget:
             run(self._convo())
         finally:
             restore()
-        assert calls == [2500]
+        assert calls == [5000]
 
     def test_budget_capped_at_ceiling(self):
         # 200000 freed tokens -> 25000 raw -> capped at 16384, no more.
@@ -687,7 +703,7 @@ class TestMaybeCompactTruncationAndBudget:
             compacted, _, _ = run(self._convo())
         finally:
             restore()
-        assert calls == [2500]
+        assert calls == [5000]
         joined = " ".join(m.get("content", "") for m in compacted)
         assert "summary-ok" in joined
         assert "truncated" not in joined.lower()
@@ -710,7 +726,7 @@ async def test_deferred_compaction_persists_only_after_route_commit(monkeypatch)
     monkeypatch.setattr(cc, "resolve_endpoint", lambda *args, **kwargs: (None, None, None))
 
     async def fake_summary(*args, **kwargs):
-        return "route-specific summary"
+        return VALID_SUMMARY + "\nroute-specific summary"
 
     monkeypatch.setattr(cc, "llm_call_async", fake_summary)
     monkeypatch.setattr(
@@ -730,7 +746,7 @@ async def test_deferred_compaction_persists_only_after_route_commit(monkeypatch)
 
     assert was_compacted is True
     assert updates == []
-    assert state["summary"] == "route-specific summary"
+    assert "route-specific summary" in state["summary"]
 
     # 2026-08-08 mapping contract: a deferred plan resolves its convo→history
     # split at apply time against the now-available session, so apply needs a

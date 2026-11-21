@@ -6,7 +6,7 @@
 - **called from:**
 - `src/tool_replay.py:81`
 - `src/tool_replay.py:128`
-- `src/tool_replay.py:247`
+- `src/tool_replay.py:253`
 - `tests/test_tool_replay.py:70`
 
 ## `_format_event` — function, line 76
@@ -32,21 +32,22 @@
 
 ## `_stable_call_id` — function, line 166
 - **called from:**
-- `src/tool_replay.py:241`
+- `src/tool_replay.py:247`
 
 ## `_native_args_for_event` — function, line 177
 - **called from:**
-- `src/tool_replay.py:245`
+- `src/tool_replay.py:251`
 
 ## `replay_tool_events_as_native` — function, line 197
 - **called from:**
 - `routes/chat_helpers.py:1536`
+- `src/context_compactor.py:593`
 - `tests/test_temporal_grounding_stamps.py:98`
 
-## `inject_continue_separator` — function, line 301
+## `inject_continue_separator` — function, line 309
 - **called from:**
 - `routes/chat_helpers.py:1595`
 
-## `build_continue_separator_event` — function, line 344
+## `build_continue_separator_event` — function, line 352
 - **called from:**
-- `routes/chat_routes.py:1545`
+- `routes/chat_routes.py:1546`

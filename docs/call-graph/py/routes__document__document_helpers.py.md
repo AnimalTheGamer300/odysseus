@@ -63,10 +63,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_owner_session_filter` — function, line 99
 - **called from:**
-- `routes/chat_routes.py:3374`
-- `routes/chat_routes.py:3415`
-- `routes/chat_routes.py:3423`
-- `routes/chat_routes.py:3438`
+- `routes/chat_routes.py:3375`
+- `routes/chat_routes.py:3416`
+- `routes/chat_routes.py:3424`
+- `routes/chat_routes.py:3439`
 - `routes/document/document_routes.py:547`
 - `routes/document/document_routes.py:557`
 - `routes/document/document_routes.py:566`

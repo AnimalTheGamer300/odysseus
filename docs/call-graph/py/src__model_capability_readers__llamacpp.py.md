@@ -63,8 +63,8 @@
 
 ## `_record` — function, line 247
 - **called from:**
-- `src/agent_loop.py:11010`
-- `src/agent_loop.py:11012`
+- `src/agent_loop.py:11011`
+- `src/agent_loop.py:11013`
 - `src/agent_runtime/owned_resources.py:236`
 - `src/agent_runtime/owned_resources.py:312`
 - `src/agent_runtime/owned_resources.py:342`

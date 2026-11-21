@@ -4,9 +4,9 @@
 
 ## `plan_mode_disabled_tools` — function, line 192
 - **called from:**
-- `routes/chat_routes.py:3761`
-- `src/agent_loop.py:21674`
-- `src/agent_loop.py:21927`
+- `routes/chat_routes.py:3762`
+- `src/agent_loop.py:21675`
+- `src/agent_loop.py:21928`
 - `tests/test_email_registry_sync.py:53`
 - `tests/test_plan_mode.py:31`
 - `tests/test_plan_mode.py:42`
@@ -17,9 +17,9 @@
 
 ## `email_tool_policy_names` — function, line 223
 - **called from:**
-- `src/agent_loop.py:24164`
-- `src/agent_loop.py:28188`
-- `src/agent_loop.py:33597`
+- `src/agent_loop.py:24165`
+- `src/agent_loop.py:28190`
+- `src/agent_loop.py:33599`
 - `src/tool_execution.py:1771`
 - `src/tool_execution.py:2075`
 - `tests/test_email_registry_sync.py:76`
@@ -44,11 +44,11 @@
 
 ## `owner_is_admin_or_single_user` — function, line 260
 - **called from:**
-- `routes/chat_routes.py:1856`
-- `routes/chat_routes.py:1897`
+- `routes/chat_routes.py:1857`
+- `routes/chat_routes.py:1898`
 - `routes/email/email_helpers.py:200`
 - `routes/email/email_helpers.py:1979`
-- `routes/session_routes.py:1717`
+- `routes/session_routes.py:1689`
 - `routes/workspace_routes.py:28`
 - `routes/workspace_routes.py:79`
 - `routes/workspace_routes.py:94`
@@ -62,9 +62,9 @@
 
 ## `blocked_tools_for_owner` — function, line 290
 - **called from:**
-- `routes/chat_routes.py:3843`
-- `routes/session_routes.py:1730`
-- `src/agent_loop.py:21906`
+- `routes/chat_routes.py:3844`
+- `routes/session_routes.py:1702`
+- `src/agent_loop.py:21907`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:75`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:83`
 - `tests/test_edit_file.py:35`
@@ -76,11 +76,11 @@
 
 ## `delegated_credential_blocked_tools` — function, line 297
 - **called from:**
-- `routes/chat_routes.py:3599`
-- `routes/chat_routes.py:3845`
-- `routes/session_routes.py:1732`
-- `src/agent_loop.py:21668`
-- `src/agent_loop.py:21915`
+- `routes/chat_routes.py:3600`
+- `routes/chat_routes.py:3846`
+- `routes/session_routes.py:1704`
+- `src/agent_loop.py:21669`
+- `src/agent_loop.py:21916`
 - `src/clean_agent_preview.py:5672`
 - `tests/test_api_token_tool_authority.py:631`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:78`

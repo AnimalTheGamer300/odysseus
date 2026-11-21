@@ -429,35 +429,35 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/settings.js:3636` → `/api/calendar/test`
 
 ## `POST /api/chat`
-- handler: `chat_endpoint` — `routes/chat_routes.py:2415`
+- handler: `chat_endpoint` — `routes/chat_routes.py:2416`
 - **JS callers:**
   - `static/js/editor/nl-edit.js:12` → `/api/chat`
   - `static/js/slashCommands.js:655` → `/api/chat`
 
 ## `POST /api/chat/finish/{session_id}`
-- handler: `chat_finish` — `routes/chat_routes.py:5632`
+- handler: `chat_finish` — `routes/chat_routes.py:5633`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/chat/reasoning-control`
-- handler: `reasoning_control` — `routes/chat_routes.py:5705`
+- handler: `reasoning_control` — `routes/chat_routes.py:5706`
 - **JS callers:**
   - `static/js/chat.js:7796` → `/api/chat/reasoning-control?model=`
 
 ## `GET /api/chat/resume/{session_id}`
-- handler: `chat_resume` — `routes/chat_routes.py:5605`
+- handler: `chat_resume` — `routes/chat_routes.py:5606`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/chat/stop/{session_id}`
-- handler: `chat_stop` — `routes/chat_routes.py:5625`
+- handler: `chat_stop` — `routes/chat_routes.py:5626`
 - **JS callers:**
   - `static/js/chat.js:1919` → `/api/chat/stop/${encodeURIComponent(sessionId)}`
 
 ## `GET /api/chat/stream_status/{session_id}`
-- handler: `chat_stream_status` — `routes/chat_routes.py:5643`
+- handler: `chat_stream_status` — `routes/chat_routes.py:5644`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/chat_stream`
-- handler: `chat_stream` — `routes/chat_routes.py:2654`
+- handler: `chat_stream` — `routes/chat_routes.py:2655`
 - **JS callers:**
   - `static/js/chat.js:3568` → `/api/chat_stream`
   - `static/js/compare/stream.js:299` → `/api/chat_stream`
@@ -1845,7 +1845,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/admin.js:3746` → `/api/import`
 
 ## `POST /api/inject_context/{session_id}`
-- handler: `inject_context` — `routes/chat_routes.py:5666`
+- handler: `inject_context` — `routes/chat_routes.py:5667`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/mcp/oauth/authorize/{server_id}`
@@ -2438,7 +2438,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/rewrite`
-- handler: `rewrite_message` — `routes/chat_routes.py:5751`
+- handler: `rewrite_message` — `routes/chat_routes.py:5752`
 - **JS callers:**
   - `static/js/chat.js:9261` → `/api/rewrite`
 
@@ -2448,7 +2448,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/admin.js:1892` → `/api/runtime`
 
 ## `GET /api/search`
-- handler: `search_messages` — `routes/chat_routes.py:5681`
+- handler: `search_messages` — `routes/chat_routes.py:5682`
 - **JS callers:**
   - `static/js/compare/index.js:1061` → `/api/search`
   - `static/js/search-chat.js:194` → `/api/search?q=`
@@ -2533,7 +2533,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/chat.js:1184` → `/api/session/${encodeURIComponent(sid)}/context`
 
 ## `GET /api/session/{session_id}/context_info`
-- handler: `get_context_info` — `routes/session_routes.py:1699`
+- handler: `get_context_info` — `routes/session_routes.py:1671`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{session_id}/delete-messages`
@@ -2651,7 +2651,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/sessions.js:3924` → `/api/sessions/archived?`
 
 ## `POST /api/sessions/auto-sort`
-- handler: `auto_sort_sessions` — `routes/session_routes.py:1441`
+- handler: `auto_sort_sessions` — `routes/session_routes.py:1413`
 - **JS callers:**
   - `static/app.js:1477` → `/api/sessions/auto-sort`
   - `static/js/documentLibrary.js:2552` → `/api/sessions/auto-sort`

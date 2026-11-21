@@ -188,7 +188,7 @@
 - `routes/chat_helpers.py:825`
 - `routes/chat_helpers.py:2033`
 - `routes/chat_helpers.py:2041`
-- `routes/chat_routes.py:4254`
+- `routes/chat_routes.py:4255`
 - `routes/cookbook_routes.py:1593`
 - `routes/email/email_pollers.py:1514`
 - `routes/email/email_pollers.py:1577`
@@ -351,7 +351,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_integrations_prompt` — function, line 752
 - **called from:**
-- `src/agent_loop.py:15412`
+- `src/agent_loop.py:15413`
 
 ## `migrate_from_settings` — function, line 778
 - **called from:**

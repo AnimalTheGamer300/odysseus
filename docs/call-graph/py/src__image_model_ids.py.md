@@ -27,7 +27,7 @@
 
 ## `looks_like_image_generation_model` — function, line 52
 - **called from:**
-- `routes/chat_routes.py:2002`
+- `routes/chat_routes.py:2003`
 - `routes/editor_agent_routes.py:2018`
 - `routes/gallery/gallery_routes.py:691`
 - `routes/gallery/gallery_routes.py:724`

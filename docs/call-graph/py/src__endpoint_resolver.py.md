@@ -29,7 +29,7 @@
 
 ## `_rewrite_docker_host_for_native_runtime` — function, line 82
 - **called from:**
-- `src/agent_loop.py:26870`
+- `src/agent_loop.py:26872`
 - `src/endpoint_resolver.py:178`
 - `src/endpoint_resolver.py:187`
 - `tests/test_provider_endpoints_normalization.py:32`
@@ -87,7 +87,7 @@
 
 ## `_endpoint_enabled_models` — function, line 152
 - **called from:**
-- `routes/chat_routes.py:2127`
+- `routes/chat_routes.py:2128`
 - `routes/editor_agent_routes.py:2017`
 - `routes/research/research_routes.py:201`
 - `routes/task/task_routes.py:300`
@@ -105,13 +105,13 @@
 - `routes/chat_helpers.py:666`
 - `routes/chat_helpers.py:734`
 - `routes/chat_helpers.py:1082`
-- `routes/chat_routes.py:2136`
+- `routes/chat_routes.py:2137`
 - `routes/model_routes.py:749`
 - `routes/skills_routes.py:631`
 - `routes/webhook/webhook_routes.py:334`
 - `services/skills/model_selection.py:34`
-- `src/agent_loop.py:8716`
-- `src/agent_loop.py:8808`
+- `src/agent_loop.py:8717`
+- `src/agent_loop.py:8809`
 - `src/agent_tools/model_interaction_tools.py:206`
 - `src/ai_interaction.py:138`
 - `src/chat_helpers.py:372`
@@ -147,7 +147,7 @@
 - `routes/chat_helpers.py:974`
 - `routes/chat_helpers.py:1128`
 - `routes/chat_helpers.py:1144`
-- `routes/chat_routes.py:2237`
+- `routes/chat_routes.py:2238`
 - `routes/compare/compare_routes.py:151`
 - `routes/compare/compare_routes.py:173`
 - `routes/session_routes.py:500`
@@ -156,7 +156,7 @@
 - `routes/webhook/webhook_routes.py:299`
 - `routes/webhook/webhook_routes.py:327`
 - `services/skills/model_selection.py:32`
-- `src/agent_loop.py:8667`
+- `src/agent_loop.py:8668`
 - `src/agent_tools/spawn_agent_tools.py:90`
 - `src/agent_tools/spawn_agent_tools.py:90`
 - `src/agent_tools/spawn_agent_tools.py:91`
@@ -270,8 +270,8 @@
 - `routes/chat_helpers.py:667`
 - `routes/chat_helpers.py:735`
 - `routes/chat_helpers.py:978`
-- `routes/chat_routes.py:1923`
-- `routes/chat_routes.py:2237`
+- `routes/chat_routes.py:1924`
+- `routes/chat_routes.py:2238`
 - `routes/compare/compare_routes.py:173`
 - `routes/model_routes.py:778`
 - `routes/model_routes.py:783`
@@ -363,7 +363,7 @@
 - `routes/chat_helpers.py:668`
 - `routes/chat_helpers.py:736`
 - `routes/chat_helpers.py:1089`
-- `routes/chat_routes.py:2238`
+- `routes/chat_routes.py:2239`
 - `routes/compare/compare_routes.py:178`
 - `routes/model_routes.py:735`
 - `routes/research/research_routes.py:208`
@@ -375,8 +375,8 @@
 - `routes/webhook/webhook_routes.py:343`
 - `routes/webhook/webhook_routes.py:372`
 - `services/skills/model_selection.py:35`
-- `src/agent_loop.py:8719`
-- `src/agent_loop.py:8811`
+- `src/agent_loop.py:8720`
+- `src/agent_loop.py:8812`
 - `src/agent_tools/model_interaction_tools.py:210`
 - `src/agent_tools/spawn_agent_tools.py:91`
 - `src/ai_interaction.py:142`
@@ -423,7 +423,6 @@
 - `routes/email/email_routes.py:6982`
 - `routes/email/email_routes.py:7093`
 - `routes/email/email_routes.py:7099`
-- `routes/history/history_routes.py:1526`
 - `routes/memory/memory_routes.py:372`
 - `routes/note/note_routes.py:217`
 - `routes/note/note_routes.py:219`
@@ -438,12 +437,11 @@
 - `routes/session_routes.py:388`
 - `routes/session_routes.py:400`
 - `routes/session_routes.py:836`
-- `routes/session_routes.py:1364`
 - `routes/skills_routes.py:625`
 - `routes/task/task_routes.py:1204`
 - `routes/task/task_routes.py:1206`
 - `services/skills/model_selection.py:43`
-- `src/context_compactor.py:732`
+- `src/context_compactor.py:648`
 - `src/editor_agent_model.py:390`
 - `src/editor_agent_model.py:434`
 - `src/editor_agent_model.py:574`

@@ -83,4 +83,4 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ChatHandler.handle_memory_command` — method (async), line 358
 - **called from:**
-- `routes/chat_routes.py:2504`
+- `routes/chat_routes.py:2505`

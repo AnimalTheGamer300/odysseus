@@ -194,7 +194,12 @@ def _native_args_for_event(command: str) -> str:
     return json.dumps({"command": text}, ensure_ascii=False)
 
 
-def replay_tool_events_as_native(messages: List[Dict]) -> int:
+def replay_tool_events_as_native(
+    messages: List[Dict],
+    *,
+    max_events_per_turn: int = NATIVE_REPLAY_MAX_EVENTS_PER_TURN,
+    max_chars_per_turn: int = NATIVE_REPLAY_MAX_CHARS_PER_TURN,
+) -> int:
     """Reconstruct persisted metadata.tool_events as native assistant
     tool_calls + role=tool result messages, in place.
 
@@ -231,7 +236,8 @@ def replay_tool_events_as_native(messages: List[Dict]) -> int:
             continue
         # Newest events of the turn win when caps bite; the kept count is
         # deterministic per message, so re-renders stay stable.
-        kept = events[-NATIVE_REPLAY_MAX_EVENTS_PER_TURN:]
+        event_limit = max(1, int(max_events_per_turn))
+        kept = events[-event_limit:]
         content = str(message.get("content") or "")
         calls: List[Dict] = []
         results: List[Dict] = []
@@ -261,12 +267,14 @@ def replay_tool_events_as_native(messages: List[Dict]) -> int:
             results.append(res)
         # Per-turn char budget: drop the oldest kept events until under cap
         # (never below one — a single oversized result still replays).
-        while len(calls) > 1:
+        # Zero disables the char cap for compaction's prune-first source
+        # preparation. Ordinary request replay keeps the configured cap.
+        while max_chars_per_turn and len(calls) > 1:
             total = sum(
                 len(r.get("content") or "") + len(c["function"]["arguments"])
                 for c, r in zip(calls, results)
             )
-            if total <= NATIVE_REPLAY_MAX_CHARS_PER_TURN:
+            if total <= max(1, int(max_chars_per_turn)):
                 break
             calls.pop(0)
             results.pop(0)

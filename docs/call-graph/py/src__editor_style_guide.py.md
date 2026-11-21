@@ -58,7 +58,7 @@
 - `routes/chat_helpers.py:1809`
 - `routes/chat_helpers.py:1825`
 - `routes/chat_helpers.py:1854`
-- `routes/chat_routes.py:307`
+- `routes/chat_routes.py:308`
 - `routes/cookbook_helpers.py:59`
 - `routes/cookbook_helpers.py:67`
 - `routes/cookbook_helpers.py:75`
@@ -93,7 +93,7 @@
 - `routes/email/email_routes.py:3610`
 - `routes/emoji_routes.py:78`
 - `routes/note/note_routes.py:285`
-- … +550 more (grep the name in repo)
+- … +552 more (grep the name in repo)
 
 ## `is_ambiguous` — function, line 315
 - **called from:**

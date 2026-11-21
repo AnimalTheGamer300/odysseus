@@ -28,15 +28,15 @@
 ## `restore` — arrow, line 60
 - **called from:**
 - `scripts/run_sft_environment_expansion.py:726`
-- `tests/test_context_compactor.py:436`
-- `tests/test_context_compactor.py:450`
-- `tests/test_context_compactor.py:466`
-- `tests/test_context_compactor.py:631`
-- `tests/test_context_compactor.py:640`
-- `tests/test_context_compactor.py:651`
-- `tests/test_context_compactor.py:663`
-- `tests/test_context_compactor.py:678`
-- `tests/test_context_compactor.py:689`
+- `tests/test_context_compactor.py:448`
+- `tests/test_context_compactor.py:462`
+- `tests/test_context_compactor.py:478`
+- `tests/test_context_compactor.py:647`
+- `tests/test_context_compactor.py:656`
+- `tests/test_context_compactor.py:667`
+- `tests/test_context_compactor.py:679`
+- `tests/test_context_compactor.py:694`
+- `tests/test_context_compactor.py:705`
 - `static/js/admin.js:1237`
 - `static/js/admin.js:1259`
 - `static/js/admin.js:1268`
@@ -185,10 +185,10 @@
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -204,7 +204,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `_unsubscribeHandledStorageKey` — function, line 212
 - **called from:**

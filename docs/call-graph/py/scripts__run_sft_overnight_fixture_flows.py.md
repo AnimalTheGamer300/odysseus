@@ -143,8 +143,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/session_routes.py:943`
 - `routes/session_routes.py:980`
 - `routes/session_routes.py:981`
-- `routes/session_routes.py:1483`
-- `routes/session_routes.py:1496`
+- `routes/session_routes.py:1455`
+- `routes/session_routes.py:1468`
 - `scripts/run_sft_environment_expansion.py:740`
 - `scripts/run_sft_overnight_fixture_flows.py:580`
 - `src/agent_tools/session_tools.py:404`

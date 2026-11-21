@@ -137,7 +137,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `do_generate_image` — function (async), line 1241
 - **called from:**
-- `routes/chat_routes.py:4444`
+- `routes/chat_routes.py:4445`
 - `routes/gallery/gallery_routes.py:2666`
 - `src/agent_tools/editor_tools.py:664`
 - `src/tool_execution.py:2271`
@@ -184,6 +184,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_call` — function, line 1346
 - **called from:**
+- `tests/test_compaction_fidelity.py:38`
 - `tests/test_contacts_import_nonstring.py:26`
 - `tests/test_contacts_import_nonstring.py:32`
 - `tests/test_contacts_import_nonstring.py:37`
@@ -229,7 +230,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `do_edit_image` — function (async), line 1551
 - **called from:**
-- `routes/chat_routes.py:4434`
+- `routes/chat_routes.py:4435`
 - `src/tool_execution.py:2453`
 - `tests/test_edit_image_tool.py:82`
 - `tests/test_edit_image_tool.py:107`
@@ -272,6 +273,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_call` — function, line 1594
 - **called from:**
+- `tests/test_compaction_fidelity.py:38`
 - `tests/test_contacts_import_nonstring.py:26`
 - `tests/test_contacts_import_nonstring.py:32`
 - `tests/test_contacts_import_nonstring.py:37`
@@ -332,7 +334,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `do_edit_image` — function (async), line 1906
 - **called from:**
-- `routes/chat_routes.py:4434`
+- `routes/chat_routes.py:4435`
 - `src/tool_execution.py:2453`
 - `tests/test_edit_image_tool.py:82`
 - `tests/test_edit_image_tool.py:107`
@@ -354,6 +356,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_call` — function, line 1946
 - **called from:**
+- `tests/test_compaction_fidelity.py:38`
 - `tests/test_contacts_import_nonstring.py:26`
 - `tests/test_contacts_import_nonstring.py:32`
 - `tests/test_contacts_import_nonstring.py:37`

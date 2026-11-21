@@ -5,9 +5,12 @@ Auto-compacts conversation history when approaching context window limits.
 Summarizes older messages via the same LLM, preserving key context.
 """
 
+import copy
 import json
 import logging
 import re
+import shlex
+from dataclasses import dataclass
 from typing import Any, Dict, List, Optional
 
 from src.model_context import estimate_text_tokens, get_context_length, estimate_tokens
@@ -170,20 +173,20 @@ def keep_recent_image_turns(messages: List[Dict], *, keep: int = 2) -> List[Dict
     return trimmed
 
 
-COMPACT_THRESHOLD = 0.85  # Trigger compaction at 85% of context window
-SUMMARY_MAX_TOKENS = 2048  # Floor: small compactions stay cheap and tight.
+COMPACT_THRESHOLD = 0.85  # Backstop when no threshold is configured.
+SUMMARY_MAX_TOKENS = 4096  # High-fidelity floor for coding/session state.
 # Ceiling: the summary must never re-consume a large share of the context it
 # just freed. 16384 tokens ≈ 64KB ≈ 12k words — beyond any session's genuinely
 # non-redundant state (file paths, decisions, todos); past that the marginal
 # bullets are mostly rephrasing. Cranked from 4096 on request 2026-08-09.
 SUMMARY_MAX_TOKENS_HARD = 16384
 # Adaptive budget: scales with how much context the summary replaces, capped at
-# 12.5% of the freed tokens (older // 8) and clamped to [floor, ceiling].
+# 25% of the pruned source tokens (older // 4) and clamped to [floor, ceiling].
 # A big coding-session compaction legitimately gets more room; a small chat
 # stays cheap. Cost is moot (free models), but determinism isn't — an uncapped
 # summary would re-fill the window it just emptied and skew the next
 # compaction's split math.
-SUMMARY_REPLACE_FRACTION = 8
+SUMMARY_REPLACE_FRACTION = 4
 SMALL_CONTEXT_LIMIT = 8192  # Models with context <= this get aggressive trimming
 
 
@@ -194,6 +197,14 @@ def auto_compact_threshold_percent() -> int:
     except (TypeError, ValueError):
         value = int(COMPACT_THRESHOLD * 100)
     return max(50, min(95, value))
+
+
+def mid_message_compact_trigger_tokens() -> int:
+    """Absolute within-turn trigger; zero disables only this extra trigger."""
+    try:
+        return max(0, int(get_setting("agent_mid_message_compact_trigger", 600000) or 0))
+    except (TypeError, ValueError):
+        return 600000
 
 # Cursor-style self-summarization prompt — produces structured, dense summaries
 SELF_SUMMARY_SYSTEM_PROMPT = """You are summarizing a conversation with Ajax, the user's AI assistant, to preserve context after compaction. Produce a structured summary that lets Ajax continue seamlessly. Ajax is the assistant's name; Odysseus is the app name.
@@ -222,7 +233,7 @@ What is the system/code/task state right now? What was the last thing discussed?
 - Important constraints, preferences, or decisions that must not be forgotten
 - Specific values: model names, ports, paths, credentials references, versions
 
-Use the token budget available ({budget} tokens max) — be dense, every token should carry information. Spend more of the budget when the session was long or high-stakes (file paths, function names, decisions, config values); spend less when little happened. Do not include pleasantries or meta-commentary."""
+Use the token budget available ({budget} tokens max) — be dense, every token should carry information. Spend more of the budget when the session was long or high-stakes (file paths, function names, decisions, config values); spend less when little happened. Prior compaction summaries in the input are authoritative state to carry forward, not disposable preamble. Tool calls and outputs are evidence: preserve meaningful mutations, failures, paths, and outcomes; do not copy raw tool dumps. Redundant read-only noise may already have been pruned. Do not include pleasantries or meta-commentary, and always include every required heading even when a section is empty."""
 
 
 _THINK_BLOCK_RE = re.compile(
@@ -266,7 +277,7 @@ def _message_excerpt(text: str, max_chars: int = 1600) -> str:
 
 
 def _build_convo_text(older: List[Dict], max_chars: Optional[int] = None,
-                      per_msg_chars: int = 1600) -> str:
+                      per_msg_chars: int = 4000) -> str:
     """Flatten the older half into the summarizer's input text.
 
     Each message is head+tail truncated (``_message_excerpt``). When
@@ -278,14 +289,48 @@ def _build_convo_text(older: List[Dict], max_chars: Optional[int] = None,
     lines = []
     total = 0
     for msg in older:
-        line = f"{msg.get('role', 'user').upper()}: {_message_excerpt(_content_as_text(msg.get('content')), per_msg_chars)}"
-        lines.append(line)
-        total += len(line) + 1
+        content = _content_as_text(msg.get("content"))
+        tool_calls = msg.get("tool_calls") or []
+        if content or not tool_calls:
+            # A prior summary is already a lossy artifact. Truncating its
+            # middle again before re-compaction defeats the carry-forward
+            # guarantee, so preserve up to the full 16k-token output size.
+            content_limit = (
+                max(65536, per_msg_chars * 16)
+                if _is_compaction_summary_message(msg)
+                else per_msg_chars
+            )
+            line = f"{msg.get('role', 'user').upper()}: {_message_excerpt(content, content_limit)}"
+            lines.append(line)
+            total += len(line) + 1
+        # Arguments are the missing half of native tool history. Without them
+        # the summarizer sees contextless output and cannot preserve which
+        # command or mutation produced a state change.
+        for call in tool_calls:
+            if not isinstance(call, dict):
+                continue
+            function = call.get("function") or {}
+            name = str(function.get("name") or call.get("name") or "tool")
+            arguments = function.get("arguments", call.get("arguments", ""))
+            if not isinstance(arguments, str):
+                arguments = json.dumps(arguments, ensure_ascii=False)
+            limit = per_msg_chars * (4 if not _read_only_tool_call(call) else 1)
+            line = f"ASSISTANT TOOL CALL {name}: {_message_excerpt(arguments, limit)}"
+            lines.append(line)
+            total += len(line) + 1
     if max_chars is not None and max_chars > 0 and total > max_chars:
         # Drop from the OLDEST end: recent context matters more than old.
+        # Prior compaction summaries are the only durable record of already
+        # removed turns; never silently discard them to fit the input budget.
         dropped = 0
         while lines and total > max_chars:
-            removed = lines.pop(0)
+            removable = next((
+                i for i, line in enumerate(lines)
+                if not line.startswith("SYSTEM: [Conversation summary")
+            ), None)
+            if removable is None:
+                break
+            removed = lines.pop(removable)
             total -= len(removed) + 1
             dropped += 1
         if dropped:
@@ -294,6 +339,388 @@ def _build_convo_text(older: List[Dict], max_chars: Optional[int] = None,
                 f"…[{dropped} earliest message(s) omitted — summary input budget reached]…",
             )
     return "\n".join(lines)
+
+
+_READ_ONLY_TOOLS = {
+    "read_file", "grep", "glob", "ls", "web_search", "web_fetch",
+    "extract_text", "pdf_extract", "list_sessions", "search_chats",
+}
+
+
+def _tool_call_parts(call: Dict) -> tuple[str, str, Any]:
+    function = call.get("function") or {}
+    name = str(function.get("name") or call.get("name") or "").strip().lower()
+    raw_args = function.get("arguments", call.get("arguments", ""))
+    parsed = None
+    if isinstance(raw_args, str):
+        try:
+            parsed = json.loads(raw_args)
+        except (TypeError, ValueError):
+            parsed = None
+    elif isinstance(raw_args, dict):
+        parsed = raw_args
+    if isinstance(raw_args, dict):
+        args_text = json.dumps(raw_args, sort_keys=True, ensure_ascii=False)
+    else:
+        args_text = str(raw_args or "")
+    return name, args_text, parsed
+
+
+def _read_only_shell_for_compaction(command: str) -> bool:
+    """Conservative shell whitelist used only to prune redundant old reads.
+
+    Unknown syntax is considered meaningful and retained. This does not
+    execute or authorize commands; execution policy lives elsewhere.
+    """
+    text = str(command or "").strip()
+    if not text or any(marker in text for marker in ("`", "$(", "\n")):
+        return False
+    if re.search(r"\bsed\s+-i\b", text) or re.search(
+        r"\bfind\b[^|;&]*-(?:delete|exec|execdir|ok|okdir|fprintf|fprintf0|fprint|fprint0|fls)\b",
+        text,
+    ):
+        return False
+    try:
+        lexer = shlex.shlex(text, posix=True, punctuation_chars=True)
+        lexer.whitespace_split = True
+        tokens = list(lexer)
+    except ValueError:
+        return False
+    segments: List[List[str]] = [[]]
+    redirection = False
+    for token in tokens:
+        if token in {"&&", "||", ";", "|"}:
+            if not segments[-1]:
+                return False
+            segments.append([])
+            continue
+        if re.fullmatch(r"[<>;&|]+", token):
+            if "<" in token or ">" in token:
+                redirection = True
+            else:
+                return False
+            continue
+        segments[-1].append(token)
+    if redirection or not segments or any(not segment for segment in segments):
+        return False
+    allowed = re.compile(
+        r"^(?:cd|pwd|ls|find|rg|grep|awk|git\s+(?:status|diff|log|show|branch)|"
+        r"sed|head|tail|cat|stat|file|wc|sort|uniq|cut|echo|printf|test|true|false|:)\b",
+        re.IGNORECASE,
+    )
+    for segment in segments:
+        stripped = " ".join(segment).strip()
+        if not allowed.match(stripped):
+            return False
+        command_name = segment[0].lower()
+        if command_name == "git":
+            subcommand = segment[1].lower() if len(segment) > 1 else ""
+            if any(
+                arg == "--output" or arg.startswith("--output=")
+                for arg in segment[2:]
+            ):
+                return False
+            if subcommand == "branch" and any(
+                arg not in {
+                    "-a", "--all", "-v", "-vv", "--verbose", "--list",
+                    "--show-current", "-r", "--remotes",
+                }
+                for arg in segment[2:]
+            ):
+                return False
+        if command_name == "sort" and any(
+            arg == "-o" or arg.startswith("-o") or arg.startswith("--output")
+            for arg in segment[1:]
+        ):
+            return False
+        if command_name == "sed" and re.search(
+            r"(?:^|[0-9,;$/{}\s!])[we](?:\s|$)", stripped,
+        ):
+            return False
+        if re.match(r"^awk\b", stripped, re.IGNORECASE):
+            # Awk programs routinely use NR>=x / NR<=y comparisons. Those
+            # are not shell redirections; only actual writes/subprocesses
+            # disqualify the command from read-only pruning.
+            if re.search(r"\bsystem\s*\(", stripped) or re.search(
+                r"\b(?:print|printf)\b[^;]*>>?", stripped,
+            ) or re.search(r"\bgetline\b[^;]*<", stripped):
+                return False
+            continue
+    return True
+
+
+def _read_only_tool_call(call: Dict) -> bool:
+    name, args_text, parsed = _tool_call_parts(call)
+    if name in _READ_ONLY_TOOLS:
+        return True
+    if name not in {"bash", "shell"}:
+        return False
+    command = ""
+    if isinstance(parsed, dict):
+        command = str(parsed.get("command") or parsed.get("cmd") or "")
+    if not command:
+        command = args_text
+    return _read_only_shell_for_compaction(command)
+
+
+def _spam_signature(record: Dict) -> Optional[tuple]:
+    if not record["read_only"] or record["error"]:
+        return None
+    command = record["args"]
+    if record["name"] in {"bash", "shell"} and isinstance(record["parsed"], dict):
+        command = str(record["parsed"].get("command") or record["parsed"].get("cmd") or "")
+    normalized = re.sub(r"\d+", "#", str(command))
+    if record["name"] in {"bash", "shell"} and re.search(r"\bgit\s+diff\b", normalized):
+        normalized = normalized.split("git diff", 1)[0] + "git diff"
+    return record["epoch"], record["name"], normalized
+
+
+def prune_redundant_tool_noise(messages: List[Dict]) -> tuple[List[Dict], Dict[str, int]]:
+    """Prune demonstrably redundant read-only exchanges from old input only.
+
+    Exact call+output duplicates collapse to the newest copy within the same
+    mutation epoch. Six or more normalized read-only variants collapse to
+    their first and last examples. Mutations, failures, and prose remain.
+    """
+    work = copy.deepcopy(list(messages or []))
+    records: List[Dict] = []
+    result_records: Dict[int, Dict] = {}
+    epoch = 0
+    for index, message in enumerate(work):
+        if not isinstance(message, dict) or message.get("role") != "assistant":
+            continue
+        calls = [c for c in (message.get("tool_calls") or []) if isinstance(c, dict)]
+        if not calls:
+            continue
+        tool_results: List[tuple[int, Dict]] = []
+        cursor = index + 1
+        while cursor < len(work) and isinstance(work[cursor], dict) and work[cursor].get("role") == "tool":
+            tool_results.append((cursor, work[cursor]))
+            cursor += 1
+        by_id = {m.get("tool_call_id"): (mi, m) for mi, m in tool_results if m.get("tool_call_id")}
+        for call_index, call in enumerate(calls):
+            name, args, parsed = _tool_call_parts(call)
+            matched = by_id.get(call.get("id"))
+            if matched is None and call_index < len(tool_results):
+                matched = tool_results[call_index]
+            result_index, result = matched if matched else (None, {})
+            output = _content_as_text(result.get("content"))
+            read_only = _read_only_tool_call(call)
+            if not read_only:
+                epoch += 1
+            record = {
+                "message_index": index, "call_index": call_index,
+                "result_index": result_index, "name": name, "args": args,
+                "parsed": parsed, "output": output, "read_only": read_only,
+                "error": bool(re.search(r"(?:\[exit_code:|\btraceback\b|\berror\b|\bfailed\b)", output, re.I)),
+                "epoch": epoch,
+            }
+            records.append(record)
+            if result_index is not None:
+                result_records[result_index] = record
+
+    pruned: set[tuple[int, int]] = set()
+    latest_exact: Dict[tuple, Dict] = {}
+    for record in records:
+        if not record["read_only"] or record["error"]:
+            continue
+        key = (record["epoch"], record["name"], record["args"], record["output"])
+        previous = latest_exact.get(key)
+        if previous is not None:
+            pruned.add((previous["message_index"], previous["call_index"]))
+        latest_exact[key] = record
+
+    families: Dict[tuple, List[Dict]] = {}
+    for record in records:
+        identity = (record["message_index"], record["call_index"])
+        signature = _spam_signature(record)
+        if identity not in pruned and signature is not None:
+            families.setdefault(signature, []).append(record)
+    for family in families.values():
+        if len(family) < 6:
+            continue
+        for record in family[1:-1]:
+            pruned.add((record["message_index"], record["call_index"]))
+
+    rebuilt: List[Dict] = []
+    for index, message in enumerate(work):
+        if index in result_records:
+            record = result_records[index]
+            if (record["message_index"], record["call_index"]) in pruned:
+                continue
+        if isinstance(message, dict) and message.get("role") == "assistant" and message.get("tool_calls"):
+            kept_calls = [
+                call for call_index, call in enumerate(message["tool_calls"])
+                if (index, call_index) not in pruned
+            ]
+            if len(kept_calls) != len(message["tool_calls"]):
+                message = dict(message)
+                if kept_calls:
+                    message["tool_calls"] = kept_calls
+                else:
+                    message.pop("tool_calls", None)
+                if not kept_calls and not _content_as_text(message.get("content")):
+                    continue
+        rebuilt.append(message)
+    stats = {
+        "pruned_calls": len(pruned),
+        "pruned_results": sum(
+            1 for index, record in result_records.items()
+            if (record["message_index"], record["call_index"]) in pruned
+        ),
+    }
+    return rebuilt, stats
+
+
+def _is_compaction_summary_message(message: Dict) -> bool:
+    metadata = message.get("metadata") if isinstance(message, dict) else None
+    if isinstance(metadata, dict) and metadata.get("compacted"):
+        return True
+    content = _content_as_text(message.get("content")) if isinstance(message, dict) else ""
+    return content.lstrip().startswith("[Conversation summary")
+
+
+def _prepare_summary_source(
+    older: List[Dict], prior_summaries: Optional[List[Dict]] = None,
+) -> tuple[List[Dict], Dict[str, int]]:
+    from src.tool_replay import replay_tool_events_as_native
+
+    raw_source = list(prior_summaries or []) + list(older or [])
+    source = copy.deepcopy([
+        message.to_dict() if hasattr(message, "to_dict") else message
+        for message in raw_source
+    ])
+    replay_tool_events_as_native(
+        source, max_events_per_turn=200, max_chars_per_turn=0,
+    )
+    return prune_redundant_tool_noise(source)
+
+
+def _summary_token_budget(source_tokens: int) -> int:
+    return max(
+        SUMMARY_MAX_TOKENS,
+        min(SUMMARY_MAX_TOKENS_HARD, source_tokens // SUMMARY_REPLACE_FRACTION),
+    )
+
+
+_REQUIRED_SUMMARY_HEADINGS = (
+    "User Goal", "What Was Done", "Current State", "Pending / Next Steps", "Key Context",
+)
+
+
+def _summary_validation_error(summary: str, source_text: str) -> str:
+    if len(summary.strip()) < 40:
+        return "summary is empty or too short to preserve state"
+    for heading in _REQUIRED_SUMMARY_HEADINGS:
+        pattern = rf"(?im)^\s{{0,3}}#{{1,6}}\s+(?:\d+[.)]\s*)?{re.escape(heading)}\s*:?\s*$"
+        if not re.search(pattern, summary):
+            return f"missing required heading: {heading}"
+    compact_summary = re.sub(r"\s+", " ", summary).strip()
+    compact_source = re.sub(r"\s+", " ", source_text).strip()
+    if len(compact_summary) >= 200 and compact_summary in compact_source:
+        return "summary copies the source instead of compacting it"
+    return ""
+
+
+@dataclass
+class CompactionSummaryResult:
+    text: str
+    budget: int
+    source_tokens: int
+    pruned_calls: int = 0
+    pruned_results: int = 0
+    truncated: bool = False
+
+
+async def generate_compaction_summary(
+    older: List[Dict],
+    *,
+    endpoint_url: str,
+    model: str,
+    headers: Optional[Dict] = None,
+    owner: Optional[str] = None,
+    session=None,
+    prior_summaries: Optional[List[Dict]] = None,
+    compaction_count: Optional[int] = None,
+) -> CompactionSummaryResult:
+    """Shared prune-first, high-fidelity summarizer for auto/manual compaction."""
+    prepared, prune_stats = _prepare_summary_source(older, prior_summaries)
+    util_url, util_model, util_headers = resolve_endpoint(
+        "utility", fallback_url=endpoint_url, fallback_model=model,
+        fallback_headers=headers, owner=owner,
+    )
+    compact_url = util_url or endpoint_url
+    compact_model = util_model or model
+    compact_headers = util_headers if util_url else headers
+    summary_context = get_context_length(compact_url, compact_model)
+    input_budget_chars = int(summary_context * 0.55 / 0.3)
+    convo_text = _build_convo_text(prepared, max_chars=input_budget_chars)
+    source_tokens = estimate_tokens(prepared)
+    budget = _summary_token_budget(source_tokens)
+    if not convo_text.strip():
+        return CompactionSummaryResult("", budget, 0, **prune_stats)
+
+    prior_count = compaction_count
+    if prior_count is None:
+        prior_count = sum(1 for m in prepared if _is_compaction_summary_message(m))
+    prompt = SELF_SUMMARY_SYSTEM_PROMPT.replace(
+        "{count}", str(len(older)),
+    ).replace("{n}", str(prior_count + 1)).replace("{budget}", str(budget))
+    base_messages = [
+        {"role": "system", "content": prompt},
+        {"role": "user", "content": convo_text},
+    ]
+
+    async def _summarize(max_tokens: int, repair: bool):
+        messages = base_messages
+        if repair:
+            messages = [dict(base_messages[0]), dict(base_messages[1])]
+            messages[0]["content"] += (
+                "\n\nThe previous answer failed validation. Return a genuine structured "
+                "summary with every required heading; do not echo the transcript or tool output."
+            )
+        result = await llm_call_async(
+            compact_url, compact_model, messages,
+            temperature=0.2, max_tokens=max_tokens, headers=compact_headers,
+            timeout=30,
+            reasoning_effort=effort_for_call(compact_url, compact_model, owner, session),
+            disable_thinking=True, return_finish_reason=True,
+        )
+        return result if isinstance(result, tuple) else (result, None)
+
+    summary = ""
+    finish_reason = None
+    final_budget = budget
+    repair_next = False
+    for attempt in range(2):
+        raw_summary, finish_reason = await _summarize(final_budget, repair=repair_next)
+        summary = normalize_compaction_summary(raw_summary)
+        if not summary:
+            return CompactionSummaryResult("", final_budget, source_tokens, **prune_stats)
+        validation_error = _summary_validation_error(summary, convo_text)
+        truncated = finish_reason in ("length", "max_tokens")
+        if attempt == 0 and truncated and final_budget < SUMMARY_MAX_TOKENS_HARD:
+            final_budget = SUMMARY_MAX_TOKENS_HARD
+            repair_next = False
+            continue
+        if attempt == 0 and validation_error:
+            repair_next = True
+            continue
+        if validation_error:
+            raise ValueError(f"Compaction summary rejected: {validation_error}")
+        break
+
+    truncated = finish_reason in ("length", "max_tokens")
+    if truncated:
+        summary = summary.rstrip() + (
+            "\n\n[Summary truncated at max tokens — some details may be missing]"
+        )
+    return CompactionSummaryResult(
+        summary, final_budget, source_tokens,
+        pruned_calls=prune_stats["pruned_calls"],
+        pruned_results=prune_stats["pruned_results"],
+        truncated=truncated,
+    )
 
 
 def normalize_compaction_summary(summary: str) -> str:
@@ -659,9 +1086,9 @@ async def maybe_compact(
     ``context_length`` lets a caller that already resolved the turn's window
     supply it, so this helper does not query the endpoint a second time.
 
-    With `force_threshold_tokens` set, compaction triggers on the absolute
-    accumulated token count instead of a percentage of the model context
-    window (used by the agent loop to bound a single multi-round request).
+    With `force_threshold_tokens` set, compaction triggers at either the
+    absolute accumulated count or the configured percentage, whichever comes
+    first (used by the agent loop to bound a single multi-round request).
 
 
     Returns (messages, context_length, was_compacted).
@@ -673,14 +1100,12 @@ async def maybe_compact(
     threshold = auto_compact_threshold_percent()
 
 
-    if force_threshold_tokens is not None:
-        if used < force_threshold_tokens:
-            return messages, context_length, False
+    if force_threshold_tokens is not None and force_threshold_tokens > 0 and used >= force_threshold_tokens:
         logger.info(
             f"Context at {used} tokens — force-compacting (threshold={force_threshold_tokens})"
         )
     else:
-        if pct < COMPACT_THRESHOLD * 100:
+        if pct < threshold:
             return messages, context_length, False
         logger.info(
             f"Context at {pct:.1f}% ({used}/{context_length} tokens) — compacting"
@@ -711,13 +1136,16 @@ async def maybe_compact(
         return compacted, context_length, changed
 
     # Split into system preface and conversation
-    system_msgs = []
+    all_system_msgs = []
     convo_msgs = []
     for msg in messages:
         if msg.get("role") == "system":
-            system_msgs.append(msg)
+            all_system_msgs.append(msg)
         else:
             convo_msgs.append(msg)
+
+    prior_summaries = [m for m in all_system_msgs if _is_compaction_summary_message(m)]
+    system_msgs = [m for m in all_system_msgs if not _is_compaction_summary_message(m)]
 
     if len(convo_msgs) < 4:
         return messages, context_length, False
@@ -727,130 +1155,42 @@ async def maybe_compact(
     older = convo_msgs[:split_point]
     recent = convo_msgs[split_point:]
 
-    # Build the text to summarize
-    # Use utility model if configured, otherwise fall back to session model
-    util_url, util_model, util_headers = resolve_endpoint(
-        "utility",
-        fallback_url=endpoint_url,
-        fallback_model=model,
-        fallback_headers=headers,
-        owner=owner,
-    )
-    compact_url = util_url or endpoint_url
-    compact_model = util_model or model
-    compact_headers = util_headers if util_url else headers
-
-    # Cap the summarizer's INPUT so a huge older half can't blow the summary
-    # model's own context window (which would 400 or silently truncate).
-    # Reserve ~45% of the window for the summary prompt + the generated
-    # summary itself; chars ≈ tokens / 0.3 under our estimate.
-    _summary_ctx = get_context_length(compact_url, compact_model)
-    _input_budget_chars = int(_summary_ctx * 0.55 / 0.3)
-    convo_text = _build_convo_text(older, max_chars=_input_budget_chars)
-
-    # Count prior compactions from existing summary messages
-    compaction_count = sum(
-        1 for m in system_msgs
-        if "[Conversation summary" in m.get("content", "")
-    )
-
-
-    # Adaptive summary budget: scale with the size of what's being replaced, so
-    # a big coding-session compaction legitimately gets more room while a small
-    # chat stays cheap. Clamped to [SUMMARY_MAX_TOKENS, SUMMARY_MAX_TOKENS_HARD]
-    # so the summary can never re-consume more than ~12.5% of the context it
-    # just freed.
-    older_tokens = estimate_tokens(older)
-    summary_budget = max(
-        SUMMARY_MAX_TOKENS,
-        min(SUMMARY_MAX_TOKENS_HARD, older_tokens // SUMMARY_REPLACE_FRACTION),
-    )
-
-
-    prompt = SELF_SUMMARY_SYSTEM_PROMPT.replace(
-        "{count}", str(len(older))
-    ).replace(
-        "{n}", str(compaction_count + 1)
-    ).replace(
-        "{budget}", str(summary_budget)
-    )
-    summary_messages = [
-        {"role": "system", "content": prompt},
-        {"role": "user", "content": convo_text},
-    ]
-
     try:
-
-        # finish_reason detection: a summary cut at max_tokens silently
-        # amputates the tail — usually the "Pending / Next Steps" section,
-        # exactly what the next turn needs. Detect it, retry once at the
-        # ceiling when the budget was below it, and if it still truncates,
-        # mark the summary so the incompleteness is visible downstream.
-        async def _summarize(max_tok):
-            _r = await llm_call_async(
-                compact_url,
-                compact_model,
-                summary_messages,
-                temperature=0.2,
-                max_tokens=max_tok,
-                headers=compact_headers,
-                timeout=30,
-                reasoning_effort=effort_for_call(compact_url, compact_model, owner, session),
-                # Never let the summarizer reason: a thinking model emits
-                # chain-of-thought into reasoning_content (content stays
-                # empty), which the old code returned as the "summary" — a
-                # cut-off internal monologue instead of a summary — and it
-                # burns the whole max_tokens budget on thinking before the
-                # real summary is written
-                # (ODYSSEUS_DEEPSEEK_V4_THINKING=1 + reasoning_content
-                # fallback; fixed 2026-08-09).
-                disable_thinking=True,
-                return_finish_reason=True,
-            )
-            if isinstance(_r, tuple):
-                return _r
-            # Defensive: a stubbed/cached caller may return bare text —
-            # treat it as untruncated.
-            return _r, None
-
-        summary, finish_reason = await _summarize(summary_budget)
-        if finish_reason in ("length", "max_tokens") and summary_budget < SUMMARY_MAX_TOKENS_HARD:
-            logger.info(
-                f"Summary truncated at {summary_budget} tokens (finish_reason="
-                f"{finish_reason}) — retrying once at the "
-                f"{SUMMARY_MAX_TOKENS_HARD}-token ceiling"
-            )
-            summary, finish_reason = await _summarize(SUMMARY_MAX_TOKENS_HARD)
-        if finish_reason in ("length", "max_tokens"):
-            logger.warning(
-                f"Compaction summary truncated at {SUMMARY_MAX_TOKENS_HARD} tokens "
-                f"(finish_reason={finish_reason}) — summary may be incomplete"
-            )
-            summary = summary.rstrip() + (
-                "\n\n[Summary truncated at max tokens — some details may be missing]"
-            )
-
+        summary_result = await generate_compaction_summary(
+            older,
+            endpoint_url=endpoint_url,
+            model=model,
+            headers=headers,
+            owner=owner,
+            session=session,
+            prior_summaries=prior_summaries,
+            compaction_count=len(prior_summaries),
+        )
     except Exception as e:
         logger.error(f"Compaction summary failed: {e}")
         # Degrade gracefully: keep the conversation intact rather than
         # silently dropping the older half. was_compacted=False signals the
         # caller nothing was summarized; trim_for_context handles length.
         return messages, context_length, False
-    summary = normalize_compaction_summary(summary)
-    if not summary.strip():
+    summary = summary_result.text
+    if not summary.strip() and summary_result.source_tokens > 0:
         logger.error(
-            "Compaction summary empty (model %s returned no content with "
-            "thinking disabled) — skipping compaction instead of persisting "
-            "an empty summary", compact_model,
+            "Compaction summary empty — skipping compaction instead of "
+            "persisting an empty summary",
         )
         return messages, context_length, False
 
+    prune_stats = {
+        "pruned_calls": summary_result.pruned_calls,
+        "pruned_results": summary_result.pruned_results,
+    }
     summary_msg = {
         "role": "system",
         "content": f"[Conversation summary — earlier messages were compacted]\n{summary}",
+        "metadata": {"compacted": True, "summarized_count": len(older), **prune_stats},
     }
 
-    compacted = system_msgs + [summary_msg] + recent
+    compacted = system_msgs + ([summary_msg] if summary.strip() else []) + recent
 
     # Update session history to match. split_point is indexed against
     # convo_msgs, which mixes ephemeral preface injections (memory, RAG,
@@ -873,18 +1213,20 @@ async def maybe_compact(
             "messages": messages,
             "history_split": history_split,
             "summary": summary,
+            "prune_stats": prune_stats,
             "applied": False,
         })
     if persist:
         if history_split is not None:
-            _update_session_history(session, history_split, summary)
+            _update_session_history(session, history_split, summary, prune_stats=prune_stats)
             if compaction_state is not None:
                 compaction_state["applied"] = True
 
     new_used = estimate_tokens(compacted)
     logger.info(
         f"Compacted: {used} -> {new_used} tokens "
-        f"({len(older)} messages summarized, {len(recent)} kept)"
+        f"({len(older)} messages summarized, {len(recent)} kept; "
+        f"{summary_result.pruned_calls} redundant tool calls pruned)"
     )
 
     return compacted, context_length, True
@@ -962,7 +1304,10 @@ def _map_convo_split_to_history(session, messages, split_point):
     return anchor_idx + count
 
 
-def _update_session_history(session, history_split: int, summary: str):
+def _update_session_history(
+    session, history_split: int, summary: str,
+    *, prune_stats: Optional[Dict[str, int]] = None,
+):
     """Replace the older portion of session.history with the summary.
 
     `history_split` is an index into session.history: everything before it
@@ -980,12 +1325,14 @@ def _update_session_history(session, history_split: int, summary: str):
         return
 
     summary = normalize_compaction_summary(summary)
+    metadata = {"compacted": True, "summarized_count": history_split}
+    metadata.update(prune_stats or {})
     summary_msg = ChatMessage(
         role="system",
         content=f"[Conversation summary]\n{summary}",
-        metadata={"compacted": True, "summarized_count": history_split},
+        metadata=metadata,
     )
-    new_history = [summary_msg] + list(session.history[history_split:])
+    new_history = ([summary_msg] if summary.strip() else []) + list(session.history[history_split:])
     if len(new_history) >= len(session.history):
         logger.warning(
             "Compaction: refusing non-shrinking history rewrite "
@@ -1038,7 +1385,10 @@ def apply_compaction_state(session, compaction_state: Optional[Dict[str, Any]]) 
             )
             return False
         state["history_split"] = history_split
-    _update_session_history(session, history_split, summary)
+    _update_session_history(
+        session, history_split, summary,
+        prune_stats=state.get("prune_stats"),
+    )
     state["applied"] = True
     return True
 

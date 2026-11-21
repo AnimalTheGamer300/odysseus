@@ -56,6 +56,7 @@ from src.context_compactor import (
     apply_compaction_state,
     apply_compaction_state_for_session,
     maybe_compact,
+    mid_message_compact_trigger_tokens,
 )
 from src.settings import get_setting
 from src.prompt_security import untrusted_context_message
@@ -26632,6 +26633,7 @@ async def stream_agent_loop(
                 model,
                 messages,
                 headers,
+                force_threshold_tokens=mid_message_compact_trigger_tokens(),
                 owner=owner,
                 persist=False,
                 compaction_state=_round_compaction_state,

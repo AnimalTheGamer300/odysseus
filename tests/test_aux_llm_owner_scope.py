@@ -38,13 +38,18 @@ def _utility_kwargs(source: str, function_name: str) -> dict:
 
 def test_registered_manual_compaction_uses_session_owner_for_utility_endpoint():
     session_src = _src("routes/session_routes.py")
+    compact_src = _src("src/context_compactor.py")
 
     assert 'owner = getattr(session, "owner", None) or effective_user(request)' in session_src
-    kwargs = _utility_kwargs(session_src, "compact_session")
+    assert "owner=owner" in session_src
+    assert "endpoint_url=session.endpoint_url" in session_src
+    assert "model=session.model" in session_src
+    assert "headers=session.headers" in session_src
+    kwargs = _utility_kwargs(compact_src, "generate_compaction_summary")
     assert kwargs["owner"] == "owner"
-    assert kwargs["fallback_url"] == "getattr(session, 'endpoint_url', None)"
-    assert kwargs["fallback_model"] == "getattr(session, 'model', None)"
-    assert kwargs["fallback_headers"] == "getattr(session, 'headers', None)"
+    assert kwargs["fallback_url"] == "endpoint_url"
+    assert kwargs["fallback_model"] == "model"
+    assert kwargs["fallback_headers"] == "headers"
 
 
 def test_task_name_generation_uses_owner_scoped_session_endpoint():
@@ -63,7 +68,7 @@ def test_auto_compaction_utility_endpoint_keeps_chat_owner():
 
     assert "owner=user" in helper_src
     assert "owner: Optional[str] = None" in compact_src
-    kwargs = _utility_kwargs(compact_src, "maybe_compact")
+    kwargs = _utility_kwargs(compact_src, "generate_compaction_summary")
     assert kwargs["owner"] == "owner"
     assert kwargs["fallback_url"] == "endpoint_url"
     assert kwargs["fallback_model"] == "model"

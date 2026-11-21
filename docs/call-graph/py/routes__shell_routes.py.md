@@ -276,7 +276,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `empty` — function (async), line 1219
 - **called from:**
-- `routes/chat_routes.py:3824`
+- `routes/chat_routes.py:3825`
 - `routes/shell_routes.py:1223`
 - `routes/skills_routes.py:610`
 - `services/skills/agent_runner.py:65`

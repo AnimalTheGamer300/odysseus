@@ -70,11 +70,11 @@
 
 ## `canonical` — function, line 421
 - **called from:**
-- `routes/chat_routes.py:3972`
-- `routes/chat_routes.py:3979`
-- `routes/chat_routes.py:3989`
+- `routes/chat_routes.py:3973`
+- `routes/chat_routes.py:3980`
 - `routes/chat_routes.py:3990`
-- `routes/chat_routes.py:4038`
+- `routes/chat_routes.py:3991`
+- `routes/chat_routes.py:4039`
 - `src/clean_agent_preview.py:303`
 - `src/clean_agent_preview.py:360`
 - `src/clean_agent_preview.py:364`
@@ -1011,7 +1011,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `scope_preview_contract` — function, line 3186
 - **called from:**
-- `routes/chat_routes.py:3992`
+- `routes/chat_routes.py:3993`
 - `tests/test_clean_agent_preview.py:4478`
 - `tests/test_clean_agent_preview.py:4488`
 - `tests/test_clean_agent_preview.py:4505`
@@ -1181,8 +1181,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21699`
-- `src/agent_loop.py:21743`
+- `src/agent_loop.py:21700`
+- `src/agent_loop.py:21744`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
@@ -1951,7 +1951,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/probe_browser_budget.py:61`
 - `scripts/probe_empty_search_recovery.py:50`
 - `scripts/probe_fixed_search_evidence.py:61`
-- `src/agent_loop.py:21714`
+- `src/agent_loop.py:21715`
 - `tests/test_ajax_email_live.py:45`
 - `tests/test_ajax_email_live.py:119`
 - `tests/test_ajax_email_live.py:198`

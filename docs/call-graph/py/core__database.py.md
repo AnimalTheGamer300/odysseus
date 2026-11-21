@@ -21,9 +21,9 @@
 - `routes/session_routes.py:1069`
 - `routes/session_routes.py:1103`
 - `routes/session_routes.py:1307`
-- `routes/session_routes.py:1418`
-- `routes/session_routes.py:1473`
-- `routes/session_routes.py:1675`
+- `routes/session_routes.py:1388`
+- `routes/session_routes.py:1445`
+- `routes/session_routes.py:1647`
 - `src/background_tool_jobs.py:176`
 - `src/chatgpt_subscription.py:433`
 - `tests/test_database_utcnow.py:13`
@@ -163,7 +163,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `property`
 - **called from:**
 - `app.py:1245`
-- `routes/chat_routes.py:5652`
+- `routes/chat_routes.py:5653`
 - `routes/session_routes.py:242`
 - `src/agent_jobs.py:295`
 - `src/bg_monitor.py:161`
@@ -171,33 +171,33 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `Session.to_dict` — method, line 261
 - **called from:**
 - `core/models.py:175`
-- `routes/chat_routes.py:5691`
+- `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
 - `services/memory/skills.py:280`
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28802`
-- `src/agent_loop.py:31370`
-- `src/agent_loop.py:31631`
-- `src/agent_loop.py:31896`
-- `src/agent_loop.py:31936`
-- `src/agent_loop.py:31967`
-- `src/agent_loop.py:32020`
-- `src/agent_loop.py:32353`
-- `src/agent_loop.py:34568`
-- `src/agent_loop.py:36603`
-- `src/agent_loop.py:36926`
-- `src/agent_loop.py:37139`
-- `src/agent_loop.py:37194`
-- `src/agent_loop.py:37251`
-- `src/agent_loop.py:37585`
-- `src/agent_loop.py:37597`
-- `src/agent_loop.py:37703`
-- `src/agent_loop.py:38681`
-- `src/agent_loop.py:38682`
-- `src/agent_loop.py:38687`
+- `src/agent_loop.py:28804`
+- `src/agent_loop.py:31372`
+- `src/agent_loop.py:31633`
+- `src/agent_loop.py:31898`
+- `src/agent_loop.py:31938`
+- `src/agent_loop.py:31969`
+- `src/agent_loop.py:32022`
+- `src/agent_loop.py:32355`
+- `src/agent_loop.py:34570`
+- `src/agent_loop.py:36605`
+- `src/agent_loop.py:36928`
+- `src/agent_loop.py:37141`
+- `src/agent_loop.py:37196`
+- `src/agent_loop.py:37253`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37599`
+- `src/agent_loop.py:37705`
+- `src/agent_loop.py:38683`
+- `src/agent_loop.py:38684`
+- `src/agent_loop.py:38689`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -230,7 +230,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:181`
 - `src/agent_runtime/effects.py:186`
 - `src/agent_runtime/effects.py:271`
-- … +145 more (grep the name in repo)
+- … +146 more (grep the name in repo)
 
 ## `ChatMessage` — class, line 289
 - **called from:**
@@ -239,20 +239,20 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:952`
 - `routes/chat_helpers.py:1964`
 - `routes/chat_helpers.py:1967`
-- `routes/chat_routes.py:1512`
-- `routes/chat_routes.py:1515`
-- `routes/chat_routes.py:2625`
-- `routes/chat_routes.py:4197`
-- `routes/chat_routes.py:4498`
-- `routes/chat_routes.py:5671`
+- `routes/chat_routes.py:1513`
+- `routes/chat_routes.py:1516`
+- `routes/chat_routes.py:2626`
+- `routes/chat_routes.py:4198`
+- `routes/chat_routes.py:4499`
+- `routes/chat_routes.py:5672`
 - `routes/history/history_routes.py:403`
 - `routes/history/history_routes.py:674`
 - `routes/history/history_routes.py:1127`
-- `routes/history/history_routes.py:1554`
-- `routes/history/history_routes.py:1560`
+- `routes/history/history_routes.py:1536`
+- `routes/history/history_routes.py:1546`
 - `routes/research/research_routes.py:882`
 - `routes/session_routes.py:907`
-- `routes/session_routes.py:1412`
+- `routes/session_routes.py:1380`
 - `routes/webhook/webhook_routes.py:377`
 - `routes/webhook/webhook_routes.py:385`
 - `src/agent_jobs.py:326`
@@ -262,7 +262,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:372`
-- `src/context_compactor.py:983`
+- `src/context_compactor.py:1330`
 - `src/task_scheduler.py:1935`
 - `src/task_scheduler.py:1943`
 - `tests/test_api_token_tool_authority.py:408`
@@ -1010,19 +1010,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `routes/chat_helpers.py:1953`
 - `routes/chat_helpers.py:1970`
-- `routes/chat_routes.py:2628`
+- `routes/chat_routes.py:2629`
 - `src/chat_handler.py:377`
 
 ## `get_session_mode` — function, line 3063
 - **called from:**
-- `routes/chat_routes.py:3247`
+- `routes/chat_routes.py:3248`
 - `tests/test_session_mode_helpers.py:74`
 - `tests/test_session_mode_helpers.py:81`
 
 ## `set_session_mode` — function, line 3076
 - **called from:**
-- `routes/chat_routes.py:4088`
-- `routes/chat_routes.py:4167`
+- `routes/chat_routes.py:4089`
+- `routes/chat_routes.py:4168`
 - `tests/test_session_mode_helpers.py:55`
 - `tests/test_session_mode_helpers.py:65`
 

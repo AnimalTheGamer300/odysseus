@@ -13,7 +13,7 @@
 ## `AgentExecutionBridge` — class, line 88
 - decorator: `dataclass(frozen=True)`
 - **called from:**
-- `routes/chat_routes.py:848`
+- `routes/chat_routes.py:849`
 - `tests/test_agent_external_tool_schemas.py:358`
 - `tests/test_agent_external_tool_schemas.py:426`
 - `tests/test_api_token_tool_authority.py:133`
@@ -50,7 +50,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `bind_execution_bridge` — function, line 122
 - decorator: `contextmanager`
 - **called from:**
-- `routes/chat_routes.py:863`
+- `routes/chat_routes.py:864`
 - `tests/test_agent_external_tool_schemas.py:364`
 - `tests/test_agent_external_tool_schemas.py:436`
 - `tests/test_api_token_tool_authority.py:133`
@@ -71,7 +71,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_active_execution_bridge` — function, line 134
 - **called from:**
-- `src/agent_loop.py:21939`
+- `src/agent_loop.py:21940`
 - `src/agent_runtime/remote_resources.py:109`
 - `src/tool_execution.py:2141`
 - `tests/test_execution_bridge.py:120`
@@ -316,7 +316,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_resolve_tool_path_in_workspace` — function, line 1100
 - **called from:**
-- `src/agent_loop.py:17154`
+- `src/agent_loop.py:17155`
 - `src/tool_execution.py:1067`
 - `src/tool_execution.py:1286`
 - `tests/test_workspace_artifact_tool_floor.py:1810`
@@ -360,8 +360,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `vet_workspace` — function, line 1202
 - **called from:**
-- `routes/chat_routes.py:1861`
-- `routes/chat_routes.py:1909`
+- `routes/chat_routes.py:1862`
+- `routes/chat_routes.py:1910`
 - `routes/session_routes.py:148`
 - `routes/workspace_routes.py:65`
 - `routes/workspace_routes.py:82`
@@ -407,12 +407,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_mcp_manager` — function, line 1259
 - **called from:**
-- `routes/chat_routes.py:3842`
+- `routes/chat_routes.py:3843`
 - `routes/task/task_routes.py:1075`
 - `scripts/dump_agent_prompt.py:391`
 - `scripts/ody_eval_email_fixture.py:36`
-- `src/agent_loop.py:21447`
-- `src/agent_loop.py:21852`
+- `src/agent_loop.py:21448`
+- `src/agent_loop.py:21853`
 - `src/agent_runtime/authority.py:390`
 - `src/agent_runtime/authority.py:506`
 - `src/agent_runtime/remote_resources.py:134`
@@ -560,19 +560,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `execute_tool_block` — function (async), line 1692
 - decorator: `record_action`
 - **called from:**
-- `src/agent_loop.py:598`
-- `src/agent_loop.py:22143`
-- `src/agent_loop.py:22252`
-- `src/agent_loop.py:22569`
-- `src/agent_loop.py:25987`
-- `src/agent_loop.py:27230`
-- `src/agent_loop.py:27430`
-- `src/agent_loop.py:27552`
-- `src/agent_loop.py:27864`
-- `src/agent_loop.py:27935`
-- `src/agent_loop.py:34300`
-- `src/agent_loop.py:35637`
-- `src/agent_loop.py:38033`
+- `src/agent_loop.py:599`
+- `src/agent_loop.py:22144`
+- `src/agent_loop.py:22253`
+- `src/agent_loop.py:22570`
+- `src/agent_loop.py:25988`
+- `src/agent_loop.py:27232`
+- `src/agent_loop.py:27432`
+- `src/agent_loop.py:27554`
+- `src/agent_loop.py:27866`
+- `src/agent_loop.py:27937`
+- `src/agent_loop.py:34302`
+- `src/agent_loop.py:35639`
+- `src/agent_loop.py:38035`
 - `src/clean_agent_preview.py:7170`
 - `src/clean_agent_preview.py:7875`
 - `tests/test_api_token_tool_authority.py:33`
@@ -637,9 +637,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `format_tool_result` — function, line 2631
 - **called from:**
-- `src/agent_loop.py:26402`
-- `src/agent_loop.py:36147`
-- `src/agent_loop.py:38079`
+- `src/agent_loop.py:26403`
+- `src/agent_loop.py:36149`
+- `src/agent_loop.py:38081`
 - `tests/test_agent_loop_tool_output_truncation.py:50`
 - `tests/test_agent_loop_tool_output_truncation.py:60`
 - `tests/test_document_read_pagination.py:48`

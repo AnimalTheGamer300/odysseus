@@ -106,19 +106,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/session_routes.py:957`
 - `routes/session_routes.py:1009`
 - `routes/session_routes.py:1143`
-- `routes/session_routes.py:1472`
+- `routes/session_routes.py:1444`
 - `routes/task/task_routes.py:1049`
 - `scripts/build_odysseus_everyday_deepseek_heldout_v3_cases.py:258`
 - `scripts/eval_odysseus_tool_use.py:1238`
 - `scripts/run_sft_overnight_fixture_flows.py:281`
 - `scripts/run_sft_overnight_fixture_flows.py:622`
-- `src/agent_loop.py:10708`
-- `src/agent_loop.py:14514`
-- `src/agent_loop.py:19524`
-- `src/agent_loop.py:19524`
-- `src/agent_loop.py:19524`
-- `src/agent_loop.py:26500`
-- `src/agent_loop.py:30758`
+- `src/agent_loop.py:10709`
+- `src/agent_loop.py:14515`
+- `src/agent_loop.py:19525`
+- `src/agent_loop.py:19525`
+- `src/agent_loop.py:19525`
+- `src/agent_loop.py:26501`
+- `src/agent_loop.py:30760`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
@@ -185,10 +185,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -204,7 +204,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `MemoryVectorStore.add` — method, line 104
 - **called from:**
@@ -249,10 +249,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -268,7 +268,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `MemoryVectorStore.remove` — method, line 122
 - **called from:**
@@ -357,29 +357,29 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`
 - `routes/chat_routes.py:276`
-- `routes/chat_routes.py:291`
-- `routes/chat_routes.py:314`
-- `routes/chat_routes.py:325`
-- `routes/chat_routes.py:346`
+- `routes/chat_routes.py:292`
+- `routes/chat_routes.py:315`
+- `routes/chat_routes.py:326`
 - `routes/chat_routes.py:347`
-- `routes/chat_routes.py:355`
-- `routes/chat_routes.py:359`
-- `routes/chat_routes.py:388`
+- `routes/chat_routes.py:348`
+- `routes/chat_routes.py:356`
+- `routes/chat_routes.py:360`
 - `routes/chat_routes.py:389`
-- `routes/chat_routes.py:1209`
-- `routes/chat_routes.py:1703`
-- `routes/chat_routes.py:1705`
-- `routes/chat_routes.py:1818`
+- `routes/chat_routes.py:390`
+- `routes/chat_routes.py:1210`
+- `routes/chat_routes.py:1704`
+- `routes/chat_routes.py:1706`
 - `routes/chat_routes.py:1819`
-- `routes/chat_routes.py:1822`
-- `routes/chat_routes.py:1893`
-- `routes/chat_routes.py:2776`
-- `routes/chat_routes.py:2782`
-- `routes/chat_routes.py:2798`
-- `routes/chat_routes.py:2801`
-- `routes/chat_routes.py:3466`
-- `routes/chat_routes.py:3616`
+- `routes/chat_routes.py:1820`
+- `routes/chat_routes.py:1823`
+- `routes/chat_routes.py:1894`
+- `routes/chat_routes.py:2777`
+- `routes/chat_routes.py:2783`
+- `routes/chat_routes.py:2799`
+- `routes/chat_routes.py:2802`
+- `routes/chat_routes.py:3467`
 - `routes/chat_routes.py:3617`
+- `routes/chat_routes.py:3618`
 - `routes/contacts/contacts_routes.py:617`
 - `routes/contacts/contacts_routes.py:621`
 - `routes/contacts/contacts_routes.py:625`
@@ -396,7 +396,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- … +2626 more (grep the name in repo)
+- … +2635 more (grep the name in repo)
 
 ## `MemoryVectorStore.find_similar` — method, line 165
 - **called from:**

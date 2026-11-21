@@ -40,19 +40,19 @@
 
 ## `_context_info_skill_inventory` — function, line 73
 - **called from:**
-- `routes/session_routes.py:1710`
+- `routes/session_routes.py:1682`
 - `tests/test_session_context_info_skills.py:29`
 - `tests/test_session_context_info_skills.py:42`
 
 ## `_context_info_tool_inventory` — function, line 119
 - **called from:**
-- `routes/session_routes.py:1711`
+- `routes/session_routes.py:1683`
 - `tests/test_session_context_info_tools.py:27`
 - `tests/test_session_context_info_tools.py:41`
 
 ## `_context_info_agents_md_inventory` — function, line 140
 - **called from:**
-- `routes/session_routes.py:1718`
+- `routes/session_routes.py:1690`
 - `tests/test_session_context_info_agents_md.py:13`
 - `tests/test_session_context_info_agents_md.py:24`
 
@@ -62,21 +62,19 @@
 
 ## `_message_role` — function, line 212
 - **called from:**
-- `routes/history/history_routes.py:1519`
 - `routes/session_routes.py:818`
 - `routes/session_routes.py:868`
 - `services/memory/memory_extractor.py:336`
 
 ## `_message_text` — function, line 220
 - **called from:**
-- `routes/history/history_routes.py:1520`
-- `routes/session_routes.py:1378`
-- `routes/session_routes.py:1429`
+- `routes/session_routes.py:1360`
+- `routes/session_routes.py:1399`
 - `services/memory/memory_extractor.py:338`
 
 ## `_message_metadata` — function, line 230
 - **called from:**
-- `routes/session_routes.py:1378`
+- `routes/session_routes.py:1360`
 
 ## `_reject_compact_during_active_run` — function, line 240
 - **called from:**
@@ -85,14 +83,14 @@
 
 ## `_verify_session_owner` — function, line 246
 - **called from:**
-- `routes/chat_routes.py:2433`
-- `routes/chat_routes.py:2993`
-- `routes/chat_routes.py:5606`
-- `routes/chat_routes.py:5626`
-- `routes/chat_routes.py:5634`
-- `routes/chat_routes.py:5644`
-- `routes/chat_routes.py:5667`
-- `routes/chat_routes.py:5769`
+- `routes/chat_routes.py:2434`
+- `routes/chat_routes.py:2994`
+- `routes/chat_routes.py:5607`
+- `routes/chat_routes.py:5627`
+- `routes/chat_routes.py:5635`
+- `routes/chat_routes.py:5645`
+- `routes/chat_routes.py:5668`
+- `routes/chat_routes.py:5770`
 - `routes/history/history_routes.py:422`
 - `routes/history/history_routes.py:567`
 - `routes/history/history_routes.py:659`
@@ -120,7 +118,7 @@
 - `routes/session_routes.py:1174`
 - `routes/session_routes.py:1296`
 - `routes/session_routes.py:1333`
-- `routes/session_routes.py:1705`
+- `routes/session_routes.py:1677`
 - `tests/test_session_ghost_delete.py:80`
 - `tests/test_session_ghost_delete.py:88`
 - `tests/test_session_ghost_delete.py:96`
@@ -163,7 +161,7 @@
 
 ## `_pick_endpoint_for_sort` — function, line 384
 - **called from:**
-- `routes/session_routes.py:1566`
+- `routes/session_routes.py:1538`
 
 ## `setup_session_routes` — function, line 405
 - **called from:**
@@ -173,7 +171,7 @@
 - `tests/test_chatgpt_session_binding.py:124`
 - `tests/test_chatgpt_session_binding.py:142`
 - `tests/test_codeql_python_residual_security.py:59`
-- `tests/test_history_compact_tool_calls.py:179`
+- `tests/test_history_compact_tool_calls.py:202`
 - `tests/test_history_display_model_hydration.py:162`
 - `tests/test_session_context_info_tools.py:13`
 - `tests/test_session_list_owner_scope.py:69`
@@ -278,8 +276,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/session_routes.py:943`
 - `routes/session_routes.py:980`
 - `routes/session_routes.py:981`
-- `routes/session_routes.py:1483`
-- `routes/session_routes.py:1496`
+- `routes/session_routes.py:1455`
+- `routes/session_routes.py:1468`
 - `scripts/run_sft_environment_expansion.py:740`
 - `scripts/run_sft_overnight_fixture_flows.py:580`
 - `src/agent_tools/session_tools.py:404`
@@ -343,19 +341,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `auto_sort_sessions` — function, line 1441
+## `auto_sort_sessions` — function, line 1413
 - **route:** `POST /sessions/auto-sort`
 - decorator: `router.post("/sessions/auto-sort")`
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_loads_lenient` — function, line 1603
+## `_loads_lenient` — function, line 1575
 - **called from:**
-- `routes/session_routes.py:1614`
-- `routes/session_routes.py:1619`
-- `routes/session_routes.py:1625`
+- `routes/session_routes.py:1586`
+- `routes/session_routes.py:1591`
+- `routes/session_routes.py:1597`
 
-## `get_context_info` — function (async), line 1699
+## `get_context_info` — function (async), line 1671
 - **route:** `GET /session/{session_id}/context_info`
 - decorator: `router.get("/session/{session_id}/context_info")`
 - **called from:**

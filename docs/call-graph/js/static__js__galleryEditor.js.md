@@ -1538,10 +1538,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finish` — arrow, line 4564
 - **called from:**
-- `src/agent_loop.py:32686`
-- `src/agent_loop.py:32699`
-- `src/agent_loop.py:32707`
-- `src/agent_loop.py:34567`
+- `src/agent_loop.py:32688`
+- `src/agent_loop.py:32701`
+- `src/agent_loop.py:32709`
+- `src/agent_loop.py:34569`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -1636,10 +1636,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finish` — arrow, line 4646
 - **called from:**
-- `src/agent_loop.py:32686`
-- `src/agent_loop.py:32699`
-- `src/agent_loop.py:32707`
-- `src/agent_loop.py:34567`
+- `src/agent_loop.py:32688`
+- `src/agent_loop.py:32701`
+- `src/agent_loop.py:32709`
+- `src/agent_loop.py:34569`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -2914,15 +2914,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `restore` — arrow, line 8432
 - **called from:**
 - `scripts/run_sft_environment_expansion.py:726`
-- `tests/test_context_compactor.py:436`
-- `tests/test_context_compactor.py:450`
-- `tests/test_context_compactor.py:466`
-- `tests/test_context_compactor.py:631`
-- `tests/test_context_compactor.py:640`
-- `tests/test_context_compactor.py:651`
-- `tests/test_context_compactor.py:663`
-- `tests/test_context_compactor.py:678`
-- `tests/test_context_compactor.py:689`
+- `tests/test_context_compactor.py:448`
+- `tests/test_context_compactor.py:462`
+- `tests/test_context_compactor.py:478`
+- `tests/test_context_compactor.py:647`
+- `tests/test_context_compactor.py:656`
+- `tests/test_context_compactor.py:667`
+- `tests/test_context_compactor.py:679`
+- `tests/test_context_compactor.py:694`
+- `tests/test_context_compactor.py:705`
 - `static/js/admin.js:1237`
 - `static/js/admin.js:1259`
 - `static/js/admin.js:1268`

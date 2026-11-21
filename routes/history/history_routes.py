@@ -1509,52 +1509,38 @@ def setup_history_routes(session_manager, upload_handler=None) -> APIRouter:
 
             msg_count_before = len(session.history)
 
-            # Keep only last 4 messages, summarize the rest
-            keep_count = 4
+            keep_count = min(8, max(4, len(session.history) // 4))
             older = session.history[:-keep_count]
             recent = session.history[-keep_count:]
 
-            # Build text to summarize
-            convo_text = "\n".join(
-                f"{_message_role(m).upper()}: "
-                f"{_message_text(m)[:2000]}"
-                for m in older
+            from src.context_compactor import (
+                auto_compact_threshold_percent,
+                generate_compaction_summary,
             )
-
-            # Use utility model if available
-            from src.utility_effort import effort_for_call
-            util_url, util_model, util_headers = resolve_endpoint(
-                "utility",
-                fallback_url=getattr(session, "endpoint_url", None),
-                fallback_model=getattr(session, "model", None),
-                fallback_headers=getattr(session, "headers", None),
-                owner=owner or None,
-            )
-            compact_url = util_url or session.endpoint_url
-            compact_model = util_model or session.model
-            compact_headers = util_headers if util_url else session.headers
-
-            from src.context_compactor import SELF_SUMMARY_SYSTEM_PROMPT, normalize_compaction_summary
             compaction_count = sum(1 for m in session.history if isinstance(m, ChatMessage) and "[Conversation summary" in (m.content or ""))
-            sys_prompt = SELF_SUMMARY_SYSTEM_PROMPT.replace("{count}", str(len(older))).replace("{n}", str(compaction_count + 1))
-            summary = await llm_call_async(
-                compact_url, compact_model,
-                [
-                    {"role": "system", "content": sys_prompt},
-                    {"role": "user", "content": convo_text},
-                ],
-                temperature=0.2, max_tokens=1024,
-                headers=compact_headers, timeout=30,
-                reasoning_effort=effort_for_call(compact_url, compact_model, owner, session),
+            summary_result = await generate_compaction_summary(
+                older,
+                endpoint_url=session.endpoint_url,
+                model=session.model,
+                headers=session.headers,
+                owner=owner or None,
+                session=session,
+                compaction_count=compaction_count,
             )
-            summary = normalize_compaction_summary(summary)
+            summary = summary_result.text
+            if not summary.strip() and summary_result.source_tokens > 0:
+                raise ValueError("Compaction produced no summary")
 
             # Replace session history: summary as system message + recent messages
             # System message holds the full summary for AI context
             system_summary = ChatMessage(
                 role="system",
                 content=f"[Conversation summary — {len(older)} earlier messages were compacted]\n\n{summary}",
-                metadata={"compacted": True, "hidden": True},
+                metadata={
+                    "compacted": True, "hidden": True,
+                    "pruned_calls": summary_result.pruned_calls,
+                    "pruned_results": summary_result.pruned_results,
+                },
             )
             # Visible assistant message just shows stats
             summary_msg = ChatMessage(
@@ -1562,7 +1548,7 @@ def setup_history_routes(session_manager, upload_handler=None) -> APIRouter:
                 content=f"**Conversation compacted** — {len(older)} messages summarized, {len(recent)} kept.",
                 metadata={"compacted": True, "messages_removed": len(older)},
             )
-            new_history = [system_summary, summary_msg] + list(recent)
+            new_history = ([system_summary] if summary.strip() else []) + [summary_msg] + list(recent)
             session.history = new_history
             session.message_count = len(session.history)
             logger.info(f"Compact: session {session_id} history now has {len(session.history)} messages (was {msg_count_before})")
@@ -1614,7 +1600,8 @@ def setup_history_routes(session_manager, upload_handler=None) -> APIRouter:
                     meta_data=_json.dumps(system_summary.metadata),
                     timestamp=now,
                 )
-                db.add(db_sys_summary)
+                if summary.strip():
+                    db.add(db_sys_summary)
                 db_summary = DbChatMessage(
                     id=str(uuid.uuid4()),
                     session_id=session_id,
@@ -1659,8 +1646,10 @@ def setup_history_routes(session_manager, upload_handler=None) -> APIRouter:
                 "context_messages": len(messages),
                 "compacted_messages": compacted_messages,
                 "can_compact": can_compact,
-                "should_compact": pct >= 70,
-                "auto_compact_threshold": 85,
+                "should_compact": pct >= auto_compact_threshold_percent(),
+                "auto_compact_threshold": auto_compact_threshold_percent(),
+                "pruned_calls": summary_result.pruned_calls,
+                "pruned_results": summary_result.pruned_results,
             }
         except Exception as e:
             logger.error(f"Context usage error {session_id}: {e}")

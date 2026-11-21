@@ -85,13 +85,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **route:** `POST /api/editor-drafts`
 - decorator: `router.post("/api/editor-drafts")`
 - **called from:**
-- `routes/chat_routes.py:1597`
+- `routes/chat_routes.py:1598`
 
 ## `update_draft` — function (async), line 193
 - **route:** `PUT /api/editor-drafts/{draft_id}`
 - decorator: `router.put("/api/editor-drafts/{draft_id}")`
 - **called from:**
-- `routes/chat_routes.py:1595`
+- `routes/chat_routes.py:1596`
 
 ## `delete_draft` — function (async), line 229
 - **route:** `DELETE /api/editor-drafts/{draft_id}`

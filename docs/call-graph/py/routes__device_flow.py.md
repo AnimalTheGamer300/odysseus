@@ -184,10 +184,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:1612`
 - `routes/calendar_routes.py:1713`
 - `routes/chat_helpers.py:371`
-- `routes/chat_routes.py:1744`
-- `routes/chat_routes.py:3606`
-- `routes/chat_routes.py:3707`
-- `routes/chat_routes.py:3943`
+- `routes/chat_routes.py:1745`
+- `routes/chat_routes.py:3607`
+- `routes/chat_routes.py:3708`
+- `routes/chat_routes.py:3944`
 - `routes/chatgpt_subscription_routes.py:91`
 - `routes/chatgpt_subscription_routes.py:155`
 - `routes/chatgpt_subscription_routes.py:185`
@@ -203,7 +203,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2022 more (grep the name in repo)
+- … +2025 more (grep the name in repo)
 
 ## `PendingDeviceFlowStore.get_payload` — method, line 88
 - **called from:**
@@ -269,14 +269,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:976`
 - `routes/chat_helpers.py:383`
 - `routes/chat_routes.py:206`
-- `routes/chat_routes.py:4269`
-- `routes/chat_routes.py:4341`
-- `routes/chat_routes.py:4414`
-- `routes/chat_routes.py:4419`
-- `routes/chat_routes.py:4502`
-- `routes/chat_routes.py:4975`
-- `routes/chat_routes.py:5551`
-- `routes/chat_routes.py:5562`
+- `routes/chat_routes.py:4270`
+- `routes/chat_routes.py:4342`
+- `routes/chat_routes.py:4415`
+- `routes/chat_routes.py:4420`
+- `routes/chat_routes.py:4503`
+- `routes/chat_routes.py:4976`
+- `routes/chat_routes.py:5552`
+- `routes/chat_routes.py:5563`
 - `routes/codex_routes.py:696`
 - `routes/codex_routes.py:698`
 - `routes/cookbook_routes.py:468`
@@ -301,7 +301,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:2059`
 - `routes/email/email_pollers.py:529`
 - `routes/email/email_routes.py:206`
-- … +658 more (grep the name in repo)
+- … +659 more (grep the name in repo)
 
 ## `_maybe_await` — function (async), line 122
 - **called from:**

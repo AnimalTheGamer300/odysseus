@@ -5,13 +5,13 @@
 ## `WebRecoveryBudget` — class, line 7
 - decorator: `dataclass`
 - **called from:**
-- `src/agent_loop.py:25456`
+- `src/agent_loop.py:25457`
 - `tests/test_web_recovery_budget.py:5`
 - `tests/test_web_recovery_budget.py:21`
 
 ## `WebRecoveryBudget.admit` — method, line 12
 - **called from:**
-- `src/agent_loop.py:33971`
+- `src/agent_loop.py:33973`
 - `tests/test_web_recovery_budget.py:6`
 - `tests/test_web_recovery_budget.py:7`
 - `tests/test_web_recovery_budget.py:8`
@@ -27,7 +27,7 @@
 
 ## `WebRecoveryBudget.instruction` — method, line 30
 - **called from:**
-- `src/agent_loop.py:31739`
-- `src/agent_loop.py:33979`
-- `src/agent_loop.py:34352`
+- `src/agent_loop.py:31741`
+- `src/agent_loop.py:33981`
+- `src/agent_loop.py:34354`
 - `tests/test_web_recovery_budget.py:17`

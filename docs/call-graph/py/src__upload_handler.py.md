@@ -211,7 +211,7 @@
 
 ## `UploadHandler.is_image_file` — method, line 357
 - **called from:**
-- `routes/chat_routes.py:2046`
+- `routes/chat_routes.py:2047`
 - `routes/upload_routes.py:264`
 - `src/chat_handler.py:239`
 - `src/clean_agent_preview.py:4070`
@@ -396,7 +396,7 @@
 ## `UploadHandler.resolve_upload` — method, line 1204
 - **called from:**
 - `routes/chat_helpers.py:898`
-- `routes/chat_routes.py:2037`
+- `routes/chat_routes.py:2038`
 - `routes/document/document_helpers.py:152`
 - `src/agent_runtime/owned_resources.py:89`
 - `src/agent_tools/media_tools.py:454`

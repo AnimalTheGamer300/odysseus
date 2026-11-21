@@ -9,8 +9,8 @@
 
 ## `_normalize_usage_counts` — function, line 49
 - **called from:**
-- `src/agent_loop.py:22832`
-- `src/agent_loop.py:28090`
+- `src/agent_loop.py:22833`
+- `src/agent_loop.py:28092`
 - `src/llm_core.py:3569`
 - `src/llm_core.py:3680`
 - `src/llm_core.py:3851`
@@ -25,10 +25,10 @@
 
 ## `_normalize_http_status` — function, line 75
 - **called from:**
-- `routes/chat_routes.py:1291`
-- `routes/chat_routes.py:5237`
-- `src/agent_loop.py:22910`
-- `src/agent_loop.py:27781`
+- `routes/chat_routes.py:1292`
+- `routes/chat_routes.py:5238`
+- `src/agent_loop.py:22911`
+- `src/agent_loop.py:27783`
 - `src/llm_core.py:2892`
 - `src/llm_core.py:4413`
 - `src/llm_core.py:4867`
@@ -104,7 +104,7 @@
 
 ## `_strip_visible_chat_template_artifacts` — function, line 353
 - **called from:**
-- `src/agent_loop.py:22886`
+- `src/agent_loop.py:22887`
 - `src/llm_core.py:4177`
 
 ## `_harmony_suffix_hold_len` — function, line 357
@@ -482,7 +482,7 @@
 ## `_is_ollama_native_url` — function, line 711
 - **called from:**
 - `scripts/dump_agent_prompt.py:89`
-- `src/agent_loop.py:8744`
+- `src/agent_loop.py:8745`
 - `src/llm_core.py:1143`
 - `src/llm_core.py:1415`
 - `tests/test_ollama_port_detection.py:32`
@@ -504,7 +504,7 @@
 - **called from:**
 - `scripts/dump_agent_prompt.py:90`
 - `scripts/dump_agent_prompt.py:329`
-- `src/agent_loop.py:8745`
+- `src/agent_loop.py:8746`
 - `src/llm_core.py:3172`
 - `src/llm_core.py:3462`
 - `tests/test_llm_core_ollama_thinking.py:79`
@@ -717,7 +717,7 @@
 
 ## `_detect_provider` — function, line 1134
 - **called from:**
-- `routes/chat_routes.py:5721`
+- `routes/chat_routes.py:5722`
 - `routes/gallery/gallery_routes.py:3147`
 - `routes/model_routes.py:715`
 - `scripts/dump_agent_prompt.py:279`
@@ -770,7 +770,7 @@
 
 ## `_is_self_hosted_openai_compatible` — function, line 1176
 - **called from:**
-- `routes/chat_routes.py:5729`
+- `routes/chat_routes.py:5730`
 - `src/llm_core.py:1217`
 - `src/llm_core.py:1995`
 - `src/llm_core.py:2038`
@@ -1056,8 +1056,8 @@
 
 ## `set_request_reasoning` — function, line 1887
 - **called from:**
-- `routes/chat_routes.py:2429`
-- `routes/chat_routes.py:2728`
+- `routes/chat_routes.py:2430`
+- `routes/chat_routes.py:2729`
 - `tests/test_nim_reasoning_control.py:66`
 - `tests/test_nim_reasoning_control.py:71`
 
@@ -1075,7 +1075,7 @@
 
 ## `nim_reasoning_off_value` — function, line 1932
 - **called from:**
-- `routes/chat_routes.py:5726`
+- `routes/chat_routes.py:5727`
 - `src/llm_core.py:2036`
 - `tests/test_nim_reasoning_control.py:31`
 - `tests/test_nim_reasoning_control.py:32`
@@ -1087,7 +1087,7 @@
 
 ## `nim_reasoning_levels` — function, line 1943
 - **called from:**
-- `routes/chat_routes.py:5725`
+- `routes/chat_routes.py:5726`
 - `src/llm_core.py:1952`
 - `tests/test_nim_reasoning_control.py:41`
 - `tests/test_nim_reasoning_control.py:42`
@@ -1323,7 +1323,7 @@
 
 ## `dedupe_model_candidates` — function, line 2793
 - **called from:**
-- `src/agent_loop.py:26883`
+- `src/agent_loop.py:26885`
 - `src/llm_core.py:2817`
 - `src/llm_core.py:2862`
 - `src/llm_core.py:2920`
@@ -1333,7 +1333,7 @@
 
 ## `llm_call_with_fallback` — function, line 2809
 - **called from:**
-- `routes/session_routes.py:1589`
+- `routes/session_routes.py:1561`
 
 ## `_extract_finish_reason` — function, line 2832
 - **called from:**
@@ -1364,7 +1364,7 @@
 
 ## `llm_call_async_with_route_fallback` — function (async), line 2900
 - **called from:**
-- `routes/chat_routes.py:2583`
+- `routes/chat_routes.py:2584`
 - `tests/test_llm_core_fallback.py:757`
 - `tests/test_llm_core_fallback.py:786`
 - `tests/test_llm_core_fallback.py:1334`
@@ -1385,13 +1385,11 @@
 - `routes/email/email_helpers.py:465`
 - `routes/email/email_routes.py:6564`
 - `routes/email/email_routes.py:7156`
-- `routes/history/history_routes.py:1540`
 - `routes/memory/memory_routes.py:267`
 - `routes/memory/memory_routes.py:463`
 - `routes/note/note_routes.py:223`
 - `routes/preset_routes.py:115`
 - `routes/session_routes.py:844`
-- `routes/session_routes.py:1391`
 - `routes/task/task_routes.py:334`
 - `routes/task/task_routes.py:1209`
 - `routes/webhook/webhook_routes.py:381`
@@ -1399,19 +1397,19 @@
 - `services/memory/memory_extractor.py:937`
 - `services/memory/memory_extractor.py:1028`
 - `services/memory/skill_extractor.py:199`
-- `src/agent_loop.py:17245`
-- `src/agent_loop.py:28524`
-- `src/agent_loop.py:30642`
-- `src/agent_loop.py:32401`
-- `src/agent_loop.py:37865`
-- `src/agent_loop.py:38152`
-- `src/agent_loop.py:38216`
+- `src/agent_loop.py:17246`
+- `src/agent_loop.py:28526`
+- `src/agent_loop.py:30644`
+- `src/agent_loop.py:32403`
+- `src/agent_loop.py:37867`
+- `src/agent_loop.py:38154`
+- `src/agent_loop.py:38218`
 - `src/agent_tools/model_interaction_tools.py:55`
 - `src/agent_tools/model_interaction_tools.py:102`
 - `src/agent_tools/session_tools.py:243`
 - `src/ai_interaction.py:305`
 - `src/background_tool_jobs.py:115`
-- `src/context_compactor.py:790`
+- `src/context_compactor.py:682`
 - `src/deep_research.py:631`
 - `src/llm_core.py:2876`
 - `src/llm_core.py:2939`
@@ -1438,7 +1436,7 @@
 
 ## `stream_llm` — function (async), line 3349
 - **called from:**
-- `routes/chat_routes.py:5791`
+- `routes/chat_routes.py:5792`
 - `scripts/eval_qwen_tool_groups_stream.py:167`
 - `src/email_reply_stream.py:28`
 - `src/llm_core.py:3081`
@@ -1562,9 +1560,9 @@
 
 ## `stream_llm_with_fallback` — function (async), line 4900
 - **called from:**
-- `routes/chat_routes.py:4532`
-- `src/agent_loop.py:22799`
-- `src/agent_loop.py:27698`
+- `routes/chat_routes.py:4533`
+- `src/agent_loop.py:22800`
+- `src/agent_loop.py:27700`
 - `tests/test_generation_budget.py:182`
 - `tests/test_generation_budget.py:211`
 - `tests/test_generation_budget.py:262`

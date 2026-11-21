@@ -21,7 +21,7 @@
 
 ## `stamp_chat_session_grant` — function, line 94
 - **called from:**
-- `routes/chat_routes.py:1338`
+- `routes/chat_routes.py:1339`
 - `tests/test_api_token_tool_authority.py:433`
 - `tests/test_api_token_tool_authority.py:456`
 - `tests/test_api_token_tool_authority.py:675`
