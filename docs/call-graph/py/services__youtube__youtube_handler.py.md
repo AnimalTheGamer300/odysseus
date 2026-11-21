@@ -16,7 +16,7 @@
 ## `is_youtube_url` — function, line 61
 - **called from:**
 - `src/chat_handler.py:157`
-- `src/chat_processor.py:495`
+- `src/chat_processor.py:493`
 - `tests/test_is_youtube_url_nonstring.py:7`
 - `tests/test_is_youtube_url_nonstring.py:8`
 - `tests/test_is_youtube_url_nonstring.py:9`

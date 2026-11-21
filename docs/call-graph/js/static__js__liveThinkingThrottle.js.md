@@ -152,7 +152,7 @@
 - `mcp_servers/email_server.py:1272`
 - `mcp_servers/email_server.py:1292`
 - `mcp_servers/email_server.py:1304`
-- … +5860 more (grep the name in repo)
+- … +5868 more (grep the name in repo)
 
 ## `current` — method?, line 155
 - **called from:**
@@ -306,7 +306,7 @@
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +549 more (grep the name in repo)
+- … +550 more (grep the name in repo)
 
 ## `flush` — method?, line 191
 - **called from:**
@@ -337,11 +337,11 @@
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3675`
-- `src/llm_core.py:3693`
-- `src/llm_core.py:3977`
-- `src/llm_core.py:4314`
-- `src/task_scheduler.py:2849`
+- `src/llm_core.py:3690`
+- `src/llm_core.py:3708`
+- `src/llm_core.py:3992`
+- `src/llm_core.py:4329`
+- `src/task_scheduler.py:2848`
 - `src/upload_handler.py:799`
 - `tests/smoke/stub_provider.py:136`
 - `tests/test_atomic_io.py:101`
@@ -395,8 +395,8 @@
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`

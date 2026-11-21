@@ -1747,10 +1747,9 @@ class TaskScheduler:
                     system_prompt = f"{char_prompt}\n\n{system_prompt}"
             except Exception:
                 pass
-        # Provide current date/time as a user-role message so the system prompt
-        # stays byte-identical across runs and doesn't bust the Anthropic prompt
-        # cache on every scheduled tick (see issue #2927 and the identical fix on
-        # the interactive-chat path in src/agent_loop.py).  The message is built
+        # Provide current date/time as a separate dynamic system message. The
+        # payload boundary keeps it outside the stable cached system block on
+        # every scheduled tick (see issue #2927). The message is built
         # once here and shared by both execution paths below (agent loop and the
         # direct fallback) so time grounding is never lost on either path.
         tz_name = _resolve_task_timezone(db, task)
@@ -2021,9 +2020,9 @@ class TaskScheduler:
 
         system_content = system_prompt or "You are a helpful assistant executing a scheduled task. Use available tools to complete the task thoroughly."
         user_content = override_user_message or task.prompt
-        # Build the message list. The datetime context message (user-role) is
-        # inserted immediately before the task prompt so the system prefix stays
-        # byte-identical and cacheable across runs (see issue #2927).
+        # Build the message list. The dynamic datetime SYSTEM message is kept
+        # separate from the stable system prefix; llm_core places it after that
+        # prefix without merging the two (see issue #2927).
         messages: list = [{"role": "system", "content": system_content}]
         if datetime_context_msg:
             messages.append(datetime_context_msg)

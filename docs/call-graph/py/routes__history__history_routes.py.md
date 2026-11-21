@@ -125,7 +125,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `router.post("/api/session/{session_id}/message")`
 - **called from:**
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1967`
+- `routes/chat_helpers.py:1962`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
 - `routes/chat_routes.py:4198`
@@ -144,8 +144,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:371`
-- `src/task_scheduler.py:1914`
-- `src/task_scheduler.py:1922`
+- `src/task_scheduler.py:1913`
+- `src/task_scheduler.py:1921`
 - `tests/test_database_test_isolation.py:45`
 - `tests/test_database_test_isolation.py:46`
 - `tests/test_history_add_message_validation.py:44`

@@ -182,8 +182,8 @@
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`

@@ -237,8 +237,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/session_manager.py:252`
 - `core/session_manager.py:272`
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1964`
-- `routes/chat_helpers.py:1967`
+- `routes/chat_helpers.py:1959`
+- `routes/chat_helpers.py:1962`
 - `routes/chat_routes.py:1513`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
@@ -262,9 +262,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:372`
-- `src/context_compactor.py:1330`
-- `src/task_scheduler.py:1935`
-- `src/task_scheduler.py:1943`
+- `src/context_compactor.py:1331`
+- `src/task_scheduler.py:1934`
+- `src/task_scheduler.py:1942`
 - `tests/test_api_token_tool_authority.py:408`
 - `tests/test_api_token_tool_authority.py:413`
 - `tests/test_api_token_tool_authority.py:436`
@@ -544,7 +544,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `CrewMember` — class, line 761
 - **called from:**
-- `src/task_scheduler.py:2853`
+- `src/task_scheduler.py:2852`
 - `tests/test_endpoint_registered_authority.py:100`
 
 ## `ScheduledTask` — class, line 785
@@ -553,7 +553,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/eval_odysseus_tool_use.py:318`
 - `scripts/odysseus_domain_audit.py:330`
 - `scripts/run_sft_environment_expansion.py:143`
-- `src/task_scheduler.py:2708`
+- `src/task_scheduler.py:2707`
 - `src/tools/system.py:514`
 - `tests/test_endpoint_registered_authority.py:95`
 - `tests/test_manage_tasks_admin_action_policy.py:65`
@@ -1008,8 +1008,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update_session_last_accessed` — function, line 3053
 - **called from:**
-- `routes/chat_helpers.py:1953`
-- `routes/chat_helpers.py:1970`
+- `routes/chat_helpers.py:1948`
+- `routes/chat_helpers.py:1965`
 - `routes/chat_routes.py:2629`
 - `src/chat_handler.py:377`
 

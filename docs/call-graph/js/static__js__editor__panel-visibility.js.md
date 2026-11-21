@@ -72,8 +72,8 @@
 - `routes/api_token_routes.py:45`
 - `routes/auth_routes.py:646`
 - `routes/chat_helpers.py:92`
-- `routes/chat_helpers.py:1555`
-- `routes/chat_helpers.py:1708`
+- `routes/chat_helpers.py:1550`
+- `routes/chat_helpers.py:1703`
 - `routes/chat_routes.py:1402`
 - `routes/chat_routes.py:1496`
 - `routes/chat_routes.py:1498`
@@ -115,7 +115,7 @@
 - `routes/email/email_helpers.py:1504`
 - `routes/email/email_helpers.py:1533`
 - `routes/email/email_helpers.py:1559`
-- … +632 more (grep the name in repo)
+- … +633 more (grep the name in repo)
 
 ## `notify` — function, line 71
 - **called from:**

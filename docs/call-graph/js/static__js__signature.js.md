@@ -187,10 +187,10 @@
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4571`
-- `src/llm_core.py:4572`
-- `src/llm_core.py:4770`
-- `src/llm_core.py:5130`
+- `src/llm_core.py:4586`
+- `src/llm_core.py:4587`
+- `src/llm_core.py:4785`
+- `src/llm_core.py:5145`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`

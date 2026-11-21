@@ -1487,15 +1487,10 @@ async def build_chat_context(
         else:
             messages.append(msg)
 
-    # Current date/time — injected as a standalone *user*-role context message
-    # placed immediately before the latest user turn, NOT folded into the
-    # system prompt. Its text changes every minute, and local OpenAI-compatible
-    # backends (llama.cpp / LM Studio) key their KV-cache prefix off the
-    # system message byte-for-byte; mixing ever-changing timestamp text into
-    # it would invalidate the cached prefix on every request (issue #2927).
-    # Placing it at the tail also keeps it out of the stable
-    # preface+history prefix, so that prefix stays byte-identical turn over
-    # turn (modulo the genuinely new history entries) and the cache survives.
+    # Current date/time — a standalone dynamic SYSTEM message near the tail.
+    # llm_core moves it to a separate second system block at payload time,
+    # after the consolidated static prefix. It never merges into that stable
+    # prefix (issue #2927), and no system role occurs after the first user.
     if not agent_mode:
         try:
             from src.user_time import current_datetime_context_message

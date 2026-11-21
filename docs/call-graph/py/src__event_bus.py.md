@@ -38,7 +38,7 @@
 - `src/agent_tools/session_tools.py:478`
 - `src/ai_interaction.py:460`
 - `src/research_handler.py:789`
-- `src/task_scheduler.py:2326`
+- `src/task_scheduler.py:2325`
 - `src/tools/system.py:145`
 
 ## `_resolve_event_owner` — function, line 56

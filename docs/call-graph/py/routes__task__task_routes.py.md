@@ -248,8 +248,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:877`
 - `src/task_scheduler.py:1066`
 - `src/task_scheduler.py:1218`
-- `src/task_scheduler.py:2453`
-- `src/task_scheduler.py:2459`
+- `src/task_scheduler.py:2452`
+- `src/task_scheduler.py:2458`
 - … +67 more (grep the name in repo)
 
 ## `get_notifications` — function (async), line 576

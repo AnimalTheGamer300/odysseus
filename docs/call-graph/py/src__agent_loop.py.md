@@ -1841,8 +1841,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/dump_agent_prompt.py:90`
 - `scripts/dump_agent_prompt.py:329`
 - `src/agent_loop.py:8746`
-- `src/llm_core.py:3172`
-- `src/llm_core.py:3462`
+- `src/llm_core.py:3198`
+- `src/llm_core.py:3477`
 - `tests/test_llm_core_ollama_thinking.py:79`
 - `tests/test_llm_core_ollama_thinking.py:82`
 - `tests/test_llm_core_ollama_thinking.py:85`
@@ -1938,7 +1938,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_agent_route_tool_mode` — function, line 8674
 - **called from:**
-- `routes/chat_helpers.py:1525`
+- `routes/chat_helpers.py:1520`
 - `src/agent_loop.py:24789`
 - `tests/test_model_tool_modes.py:118`
 - `tests/test_model_tool_modes.py:121`
@@ -2494,7 +2494,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:37798`
 - `src/agent_loop.py:37879`
 - `src/agent_loop.py:38246`
-- `src/context_compactor.py:735`
+- `src/context_compactor.py:736`
 - `tests/test_context_compactor.py:321`
 - `tests/test_context_compactor.py:328`
 - `tests/test_context_compactor.py:334`
@@ -3389,7 +3389,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_strip_agent_injected_messages` — function, line 14370
 - **called from:**
 - `src/agent_loop.py:24964`
-- `tests/test_user_time.py:239`
+- `tests/test_user_time.py:245`
 
 ## `_prepend_agent_directive` — function, line 14385
 - **called from:**
@@ -3561,8 +3561,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_skill_index_prompt_injection.py:186`
 - `tests/test_skill_index_prompt_injection.py:190`
 - `tests/test_tool_policy.py:1694`
-- `tests/test_user_time.py:200`
-- `tests/test_user_time.py:230`
+- `tests/test_user_time.py:198`
+- `tests/test_user_time.py:236`
 - `tests/test_workspace_confine.py:472`
 
 ## `_active_skill_is_eligible` — function, line 15320
@@ -4897,7 +4897,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/skills/agent_runner.py:209`
 - `src/agent_tools/spawn_agent_tools.py:195`
 - `src/bg_monitor.py:72`
-- `src/task_scheduler.py:2079`
+- `src/task_scheduler.py:2078`
 - `src/teacher_escalation.py:708`
 - `tests/test_agent_evidence_loop.py:96`
 - `tests/test_agent_external_tool_schemas.py:35`

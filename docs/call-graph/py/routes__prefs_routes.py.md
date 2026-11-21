@@ -127,7 +127,7 @@
 - `src/foreground_model_routing.py:48`
 - `src/settings.py:350`
 - `src/settings.py:360`
-- `src/task_scheduler.py:2512`
+- `src/task_scheduler.py:2511`
 - `tests/test_editor_generation_model_routing.py:482`
 - `tests/test_editor_generation_model_routing.py:495`
 - `tests/test_foreground_model_routing.py:2101`

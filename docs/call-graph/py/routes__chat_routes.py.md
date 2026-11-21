@@ -111,7 +111,7 @@
 - `services/skills/audit_workflow.py:119`
 - `services/skills/audit_workflow.py:153`
 - `services/skills/job_coordinator.py:24`
-- `src/task_scheduler.py:2134`
+- `src/task_scheduler.py:2133`
 - `tests/test_agent_render_ownership.py:23`
 - `tests/test_agent_render_ownership.py:24`
 - `tests/test_agent_render_ownership.py:31`

@@ -18,8 +18,8 @@
 - **called from:**
 - `src/clean_agent_preview.py:5548`
 - `src/generation_budget.py:151`
-- `src/llm_core.py:4641`
-- `src/llm_core.py:4722`
+- `src/llm_core.py:4656`
+- `src/llm_core.py:4737`
 - `tests/test_generation_budget.py:18`
 
 ## `estimate_tool_schema_tokens` — function, line 78
@@ -27,16 +27,16 @@
 - `src/clean_agent_preview.py:5544`
 - `src/generation_budget.py:120`
 - `src/generation_budget.py:148`
-- `src/llm_core.py:4629`
-- `src/llm_core.py:4693`
+- `src/llm_core.py:4644`
+- `src/llm_core.py:4708`
 - `tests/test_generation_budget.py:34`
 
 ## `estimate_multimodal_image_tokens` — function, line 90
 - **called from:**
 - `src/clean_agent_preview.py:5545`
 - `src/generation_budget.py:119`
-- `src/llm_core.py:4634`
-- `src/llm_core.py:4713`
+- `src/llm_core.py:4649`
+- `src/llm_core.py:4728`
 - `tests/test_generation_budget.py:52`
 - `tests/test_generation_budget.py:279`
 
@@ -52,8 +52,8 @@
 - `src/agent_loop.py:30648`
 - `src/agent_loop.py:32409`
 - `src/generation_budget.py:248`
-- `src/llm_core.py:3049`
-- `src/llm_core.py:4998`
+- `src/llm_core.py:3075`
+- `src/llm_core.py:5013`
 - `tests/test_generation_budget.py:32`
 - `tests/test_generation_budget.py:50`
 - `tests/test_generation_budget.py:66`
@@ -74,7 +74,7 @@
 ## `plan_context_recovery` — function, line 188
 - **called from:**
 - `src/clean_agent_preview.py:5567`
-- `src/llm_core.py:4677`
+- `src/llm_core.py:4692`
 - `tests/test_generation_budget.py:111`
 - `tests/test_generation_budget.py:123`
 - `tests/test_generation_budget.py:143`

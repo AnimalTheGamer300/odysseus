@@ -69,8 +69,8 @@
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`
@@ -243,8 +243,8 @@
 ## `end` — method?, line 72
 - **called from:**
 - `mcp_servers/email_server.py:2023`
-- `routes/chat_helpers.py:1715`
-- `routes/chat_helpers.py:1727`
+- `routes/chat_helpers.py:1710`
+- `routes/chat_helpers.py:1722`
 - `routes/chat_routes.py:348`
 - `routes/cookbook_helpers.py:778`
 - `routes/email/email_helpers.py:409`

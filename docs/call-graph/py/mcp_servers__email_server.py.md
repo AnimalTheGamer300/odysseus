@@ -913,7 +913,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:3348`
 - `routes/email/email_routes.py:5890`
 - `routes/email/email_routes.py:6162`
-- `src/task_scheduler.py:1991`
+- `src/task_scheduler.py:1990`
 
 ## `_smtp_connect` — function, line 2521
 - **called from:**
@@ -1079,7 +1079,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `mcp_servers/rag_server.py:68`
 - `src/mcp_manager.py:639`
 - `src/task_scheduler.py:1628`
-- `src/task_scheduler.py:2436`
+- `src/task_scheduler.py:2435`
 - `src/tool_execution.py:1486`
 - `src/tool_execution.py:2524`
 - `src/tool_execution.py:2547`

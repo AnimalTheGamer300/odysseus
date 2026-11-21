@@ -68,8 +68,8 @@
 - `routes/chat_helpers.py:152`
 - `routes/chat_helpers.py:698`
 - `routes/chat_helpers.py:1379`
-- `routes/chat_helpers.py:1776`
-- `routes/chat_helpers.py:1804`
+- `routes/chat_helpers.py:1771`
+- `routes/chat_helpers.py:1799`
 - `routes/chat_routes.py:247`
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`
@@ -159,7 +159,7 @@
 - `src/research_handler.py:382`
 - `src/research_handler.py:406`
 - `src/research_handler.py:1074`
-- `src/task_scheduler.py:2275`
+- `src/task_scheduler.py:2274`
 - `tests/test_deep_research_action_planning.py:490`
 - `tests/test_tts_cache_stats.py:10`
 - `tests/test_tts_speed_malformed.py:22`

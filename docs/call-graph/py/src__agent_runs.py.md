@@ -112,11 +112,11 @@
 - `src/containment.py:1168`
 - `src/llm_core.py:380`
 - `src/llm_core.py:383`
-- `tests/test_kv_cache_invalidation_2927.py:407`
-- `tests/test_kv_cache_invalidation_2927.py:408`
-- `tests/test_kv_cache_invalidation_2927.py:409`
-- `tests/test_kv_cache_invalidation_2927.py:438`
-- `tests/test_kv_cache_invalidation_2927.py:459`
+- `tests/test_kv_cache_invalidation_2927.py:418`
+- `tests/test_kv_cache_invalidation_2927.py:419`
+- `tests/test_kv_cache_invalidation_2927.py:420`
+- `tests/test_kv_cache_invalidation_2927.py:449`
+- `tests/test_kv_cache_invalidation_2927.py:470`
 - `tests/test_model_routes.py:1169`
 - `tests/test_model_routes.py:1206`
 
@@ -135,10 +135,10 @@
 - `routes/auth_routes.py:895`
 - `routes/chat_helpers.py:94`
 - `routes/chat_helpers.py:94`
-- `routes/chat_helpers.py:1714`
-- `routes/chat_helpers.py:1777`
-- `routes/chat_helpers.py:1778`
-- `routes/chat_helpers.py:1779`
+- `routes/chat_helpers.py:1709`
+- `routes/chat_helpers.py:1772`
+- `routes/chat_helpers.py:1773`
+- `routes/chat_helpers.py:1774`
 - `routes/chat_routes.py:5590`
 - `routes/cookbook_routes.py:3584`
 - `routes/email/email_helpers.py:411`
@@ -293,8 +293,8 @@
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`

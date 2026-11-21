@@ -329,7 +329,7 @@
 
 ## `MemoryManager.increment_uses` — method, line 297
 - **called from:**
-- `src/chat_processor.py:388`
+- `src/chat_processor.py:386`
 - `tests/test_memory_store_unreadable_no_wipe.py:151`
 
 ## `MemoryManager.find_duplicates` — method, line 317

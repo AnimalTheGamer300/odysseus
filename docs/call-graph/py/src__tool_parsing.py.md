@@ -332,7 +332,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `strip_tool_blocks` — function, line 2143
 - **called from:**
-- `routes/chat_helpers.py:1926`
+- `routes/chat_helpers.py:1921`
 - `src/agent_loop.py:565`
 - `src/agent_loop.py:6405`
 - `src/agent_loop.py:14507`

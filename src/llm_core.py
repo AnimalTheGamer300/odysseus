@@ -2130,9 +2130,12 @@ def _convert_openai_content_to_anthropic(content):
 def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=False, tools=None):
     """Convert OpenAI-style messages to Anthropic format."""
     system_parts = []
+    dynamic_system_parts = []
     chat_messages = []
     for m in messages:
-        if m.get("role") == "system":
+        if _is_dynamic_time_system_message(m):
+            dynamic_system_parts.append(m.get("content") or "")
+        elif m.get("role") == "system":
             system_parts.append(m.get("content") or "")
         elif m.get("role") == "tool":
             # Convert OpenAI tool result to Anthropic format
@@ -2182,7 +2185,8 @@ def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=Fa
     # returns HTTP 400. Omit it for those models; older Claude models still take it.
     if not _anthropic_rejects_temperature(model):
         payload["temperature"] = temperature
-    if system_parts:
+    if system_parts or dynamic_system_parts:
+        system_blocks = []
         system_text = "\n\n".join(system_parts)
         # Send `system` as a structured text block so we can attach a prompt-cache
         # breakpoint. The agent loop re-sends this same large prefix every round;
@@ -2190,10 +2194,19 @@ def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=Fa
         # instead of re-billing it. Skip caching tiny one-off prompts, where the
         # cache-WRITE premium wouldn't pay back (no reuse). Presence of `tools`
         # means an agentic/multi-round call, where the prefix is always reused.
-        system_block = {"type": "text", "text": system_text}
-        if tools or len(system_text) > 4000:
-            system_block["cache_control"] = {"type": "ephemeral"}
-        payload["system"] = [system_block]
+        if system_parts:
+            system_block = {"type": "text", "text": system_text}
+            if tools or len(system_text) > 4000:
+                system_block["cache_control"] = {"type": "ephemeral"}
+            system_blocks.append(system_block)
+        if dynamic_system_parts:
+            # Fresh time context must not sit inside Anthropic's cached static
+            # block. It remains a separate, uncached system text block.
+            system_blocks.append({
+                "type": "text",
+                "text": "\n\n".join(dynamic_system_parts),
+            })
+        payload["system"] = system_blocks
     if stream:
         payload["stream"] = True
     # Convert OpenAI-format tools to Anthropic format
@@ -2451,6 +2464,39 @@ def _sanitize_llm_messages(messages: List[Dict], provider: str = None) -> List[D
     return merged
 
 
+_DYNAMIC_TIME_SYSTEM_PREFIX = "[Context — current date/time"
+
+
+def _is_dynamic_time_system_message(message: Dict) -> bool:
+    content = message.get("content") if isinstance(message, dict) else ""
+    return (
+        message.get("role") == "system"
+        and isinstance(content, str)
+        and content.startswith(_DYNAMIC_TIME_SYSTEM_PREFIX)
+    )
+
+
+def _consolidate_system_messages_for_payload(messages: List[Dict]) -> List[Dict]:
+    """Keep static instructions and fresh time in separate leading blocks."""
+    stable_parts: List[str] = []
+    dynamic_parts: List[str] = []
+    non_system: List[Dict] = []
+    for message in messages or []:
+        if _is_dynamic_time_system_message(message):
+            dynamic_parts.append(message.get("content") or "")
+        elif message.get("role") == "system":
+            stable_parts.append(message.get("content") or "")
+        else:
+            non_system.append(message)
+    result: List[Dict] = []
+    if stable_parts:
+        result.append({"role": "system", "content": "\n\n".join(stable_parts)})
+    if dynamic_parts:
+        result.append({"role": "system", "content": "\n\n".join(dynamic_parts)})
+    result.extend(non_system)
+    return result
+
+
 def _normalize_anthropic_url(url: str) -> str:
     """Ensure Anthropic URL points to /v1/messages."""
     url = url.rstrip("/")
@@ -2643,18 +2689,8 @@ def llm_call(url: str, model: str, messages: List[Dict], temperature: float = LL
     _reasoning_override = _request_reasoning()
     no_think = _thinking_setting_off() or _reasoning_override == "off"
 
-    # Consolidate multiple system messages into one at the start.
-    sys_parts = []
-    non_sys = []
-    for m in messages_copy:
-        if m.get("role") == "system":
-            sys_parts.append(m.get('content') or '')
-        else:
-            non_sys.append(m)
-    if sys_parts:
-        messages_copy = [{"role": "system", "content": "\n\n".join(sys_parts)}] + non_sys
-    else:
-        messages_copy = non_sys
+    # Keep the static system prefix stable; dynamic time gets its own block.
+    messages_copy = _consolidate_system_messages_for_payload(messages_copy)
 
     provider = _detect_provider(url)
     cache_key = _get_cache_key(
@@ -3025,18 +3061,8 @@ async def llm_call_async(
     provider = _detect_provider(url)
     messages_copy = _sanitize_llm_messages(messages, provider=provider)
 
-    # Consolidate multiple system messages into one at the start.
-    sys_parts = []
-    non_sys = []
-    for m in messages_copy:
-        if m.get("role") == "system":
-            sys_parts.append(m.get('content') or '')
-        else:
-            non_sys.append(m)
-    if sys_parts:
-        messages_copy = [{"role": "system", "content": "\n\n".join(sys_parts)}] + non_sys
-    else:
-        messages_copy = non_sys
+    # Keep the static system prefix stable; dynamic time gets its own block.
+    messages_copy = _consolidate_system_messages_for_payload(messages_copy)
 
     # Non-streaming background callers historically inherited the 32k global
     # default even when the selected local endpoint exposed a smaller context
@@ -3394,19 +3420,8 @@ async def _stream_llm_inner(url: str, model: str, messages: List[Dict], temperat
     _reasoning_override = _request_reasoning()
     no_think = _thinking_setting_off() or _reasoning_override == "off"
 
-    # Consolidate multiple system messages into one at the start.
-    # Some models (e.g. Qwen3.5) reject system messages that aren't first.
-    sys_parts = []
-    non_sys = []
-    for m in messages_copy:
-        if m.get("role") == "system":
-            sys_parts.append(m.get('content') or '')
-        else:
-            non_sys.append(m)
-    if sys_parts:
-        messages_copy = [{"role": "system", "content": "\n\n".join(sys_parts)}] + non_sys
-    else:
-        messages_copy = non_sys
+    # Keep static and dynamic system blocks separate, ahead of other roles.
+    messages_copy = _consolidate_system_messages_for_payload(messages_copy)
 
     if provider == "anthropic":
         target_url = _normalize_anthropic_url(url)

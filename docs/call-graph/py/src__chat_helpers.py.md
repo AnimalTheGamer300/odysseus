@@ -5,7 +5,7 @@
 ## `extract_urls` — function, line 29
 - **called from:**
 - `src/chat_handler.py:152`
-- `src/chat_processor.py:494`
+- `src/chat_processor.py:492`
 - `tests/test_extract_urls.py:13`
 - `tests/test_extract_urls.py:20`
 - `tests/test_extract_urls.py:24`

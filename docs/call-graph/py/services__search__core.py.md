@@ -248,7 +248,7 @@
 - `src/agent_tools/web_tools.py:404`
 - `src/agent_tools/web_tools_prewave3.py:354`
 - `src/agent_tools/web_tools_prewave3.py:408`
-- `src/chat_processor.py:480`
+- `src/chat_processor.py:478`
 - `src/research_handler.py:1181`
 - `tests/test_search_content_block_source_index.py:44`
 - `tests/test_search_content_block_source_index.py:61`

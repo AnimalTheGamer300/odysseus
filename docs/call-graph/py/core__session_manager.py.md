@@ -94,7 +94,7 @@
 ## `SessionManager._db_to_session` — method, line 211
 - **called from:**
 - `core/session_manager.py:886`
-- `src/task_scheduler.py:2298`
+- `src/task_scheduler.py:2297`
 - `tests/test_chatgpt_session_binding.py:54`
 
 ## `SessionManager._draft_ok` — method, line 215
@@ -105,7 +105,7 @@
 ## `SessionManager.add_message` — method, line 322
 - **called from:**
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1967`
+- `routes/chat_helpers.py:1962`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
 - `routes/chat_routes.py:4198`
@@ -124,8 +124,8 @@
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:371`
-- `src/task_scheduler.py:1914`
-- `src/task_scheduler.py:1922`
+- `src/task_scheduler.py:1913`
+- `src/task_scheduler.py:1921`
 - `tests/test_database_test_isolation.py:45`
 - `tests/test_database_test_isolation.py:46`
 - `tests/test_history_add_message_validation.py:44`
@@ -189,7 +189,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `SessionManager.promote_draft` — method, line 514
 - **called from:**
-- `routes/chat_helpers.py:1963`
+- `routes/chat_helpers.py:1958`
 - `routes/chat_routes.py:1512`
 
 ## `SessionManager.finalize_orphan_draft` — method, line 586
@@ -209,7 +209,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `SessionManager.replace_messages` — method, line 669
 - **called from:**
 - `routes/session_routes.py:1392`
-- `src/context_compactor.py:1349`
+- `src/context_compactor.py:1350`
 - `tests/test_parse_msg_content_jsonlike_string.py:55`
 - `tests/test_parse_msg_content_jsonlike_string.py:84`
 - `tests/test_replace_messages_multimodal.py:62`
@@ -272,7 +272,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/background_tool_jobs.py:100`
 - `src/bg_monitor.py:138`
 - `src/chat_helpers.py:758`
-- `src/context_compactor.py:1407`
+- `src/context_compactor.py:1408`
 - `src/topic_analyzer.py:54`
 - `tests/test_database_test_isolation.py:69`
 - `tests/test_history_add_message_validation.py:47`
@@ -388,8 +388,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `SessionManager.save_sessions` — method, line 1100
 - **called from:**
-- `routes/chat_helpers.py:1954`
-- `routes/chat_helpers.py:1971`
+- `routes/chat_helpers.py:1949`
+- `routes/chat_helpers.py:1966`
 - `routes/chat_routes.py:1508`
 - `routes/chat_routes.py:1517`
 - `routes/chat_routes.py:1549`
@@ -419,7 +419,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `SessionManager.ensure_task_session` — method, line 1103
 - **called from:**
 - `src/task_scheduler.py:1718`
-- `src/task_scheduler.py:1898`
+- `src/task_scheduler.py:1897`
 
 ## `SessionManager.cleanup_empty_sessions` — method, line 1122
 - **called from:**

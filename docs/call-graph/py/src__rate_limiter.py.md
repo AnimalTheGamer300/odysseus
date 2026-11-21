@@ -61,9 +61,9 @@
 - `routes/auth_routes.py:152`
 - `routes/auth_routes.py:171`
 - `routes/auth_routes.py:191`
-- `src/llm_core.py:3551`
-- `src/llm_core.py:4171`
-- `src/llm_core.py:4180`
+- `src/llm_core.py:3566`
+- `src/llm_core.py:4186`
+- `src/llm_core.py:4195`
 - `tests/markdown_browser_check.py:80`
 - `tests/markdown_browser_check.py:82`
 - `tests/markdown_browser_check.py:84`

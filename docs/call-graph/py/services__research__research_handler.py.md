@@ -182,7 +182,7 @@
 - `src/research_handler.py:411`
 - `src/research_handler.py:538`
 - `src/research_handler.py:743`
-- `src/task_scheduler.py:2313`
+- `src/task_scheduler.py:2312`
 - `tests/test_research_handler_sources_nondict.py:14`
 - `tests/test_research_source_metadata.py:8`
 - `tests/test_services_research_low_quality_sources.py:44`

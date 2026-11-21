@@ -194,26 +194,162 @@ def _native_args_for_event(command: str) -> str:
     return json.dumps({"command": text}, ensure_ascii=False)
 
 
+_REPLAY_ALWAYS_EXCLUDED_TOOLS = {"get_current_datetime"}
+
+
+def _event_round(event: Dict) -> int:
+    try:
+        return max(0, int(event.get("round") or 0))
+    except (TypeError, ValueError):
+        return 0
+
+
+def _event_failed(event: Dict) -> bool:
+    return event.get("exit_code") not in (None, 0, "0")
+
+
+def _native_pair(event: Dict, content: str, index: int) -> Dict:
+    tool = str(event.get("tool") or "").strip()
+    command = str(event.get("command") or "")
+    call_id = _stable_call_id(content, tool, index, command)
+    call = {
+        "id": call_id,
+        "type": "function",
+        "function": {"name": tool, "arguments": _native_args_for_event(command)},
+    }
+    out = _format_output(event.get("output")) or "(no output persisted)"
+    if _event_failed(event):
+        out = f"{out}\n[exit_code: {event.get('exit_code')}]"
+    result = {"role": "tool", "tool_call_id": call_id, "content": out}
+    meta = {}
+    if event.get("ts"):
+        meta["ts"] = event["ts"]
+    if event.get("duration_ms") is not None:
+        meta["duration_ms"] = event["duration_ms"]
+    if meta:
+        result["metadata"] = meta
+    return {
+        "index": index,
+        "round": _event_round(event),
+        "event": event,
+        "call": call,
+        "result": result,
+    }
+
+
+def _read_only_pair(pair: Dict) -> bool:
+    if _event_failed(pair["event"]):
+        return False
+    try:
+        # Lazy import avoids a module cycle: the compactor calls this replay
+        # module while preparing its own prune-first summary source.
+        from src.context_compactor import _read_only_tool_call
+        return bool(_read_only_tool_call(pair["call"]))
+    except Exception:
+        return False
+
+
+def _prune_pairs_by_round(pairs: List[Dict]) -> List[Dict]:
+    """Reuse compaction's conservative spam pruning inside each real round.
+
+    Unique parallel reads, mutations, failures, and assistant prose survive.
+    Only exact duplicates and large near-identical read-only families lose
+    redundant middle observations. Failure to import the helper fails open.
+    """
+    groups: Dict[int, List[Dict]] = {}
+    for pair in pairs:
+        groups.setdefault(pair["round"], []).append(pair)
+    kept: List[Dict] = []
+    try:
+        from src.context_compactor import prune_redundant_tool_noise
+    except Exception:
+        return pairs
+    for round_num, group in groups.items():
+        native = [{
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [pair["call"] for pair in group],
+        }] + [pair["result"] for pair in group]
+        try:
+            pruned = prune_redundant_tool_noise(native)[0]
+        except Exception:
+            kept.extend(group)
+            continue
+        kept_ids = {
+            str(call.get("id"))
+            for message in pruned
+            for call in (message.get("tool_calls") or [])
+            if isinstance(call, dict)
+        }
+        kept.extend(pair for pair in group if pair["call"]["id"] in kept_ids)
+    return sorted(kept, key=lambda pair: pair["index"])
+
+
+def _select_replay_pairs(
+    pairs: List[Dict], max_events: int, max_chars: int, prune_spam: bool,
+) -> List[Dict]:
+    """Apply the existing turn budgets without letting spam crowd out state.
+
+    Mutations and failures get first claim on the event budget. Read-only
+    observations fill what remains, newest first. Final rendering restores
+    chronological order. This is history selection only — live tool execution
+    is neither capped nor filtered here.
+    """
+    if prune_spam:
+        pairs = _prune_pairs_by_round(pairs)
+    limit = max(1, int(max_events))
+    if len(pairs) > limit:
+        important = [pair for pair in pairs if not _read_only_pair(pair)]
+        if len(important) >= limit:
+            pairs = important[-limit:]
+        else:
+            important_ids = {pair["index"] for pair in important}
+            optional = [pair for pair in pairs if pair["index"] not in important_ids]
+            pairs = important + optional[-(limit - len(important)):]
+        pairs.sort(key=lambda pair: pair["index"])
+    while max_chars and len(pairs) > 1:
+        total = sum(
+            len(pair["result"].get("content") or "")
+            + len(pair["call"]["function"]["arguments"])
+            for pair in pairs
+        )
+        if total <= max(1, int(max_chars)):
+            break
+        pairs.pop(0)
+    return pairs
+
+
 def replay_tool_events_as_native(
     messages: List[Dict],
     *,
     max_events_per_turn: int = NATIVE_REPLAY_MAX_EVENTS_PER_TURN,
     max_chars_per_turn: int = NATIVE_REPLAY_MAX_CHARS_PER_TURN,
+    respect_disabled_tools: bool = True,
+    excluded_tools: Optional[set] = None,
+    prune_spam: bool = True,
 ) -> int:
-    """Reconstruct persisted metadata.tool_events as native assistant
-    tool_calls + role=tool result messages, in place.
+    """Replay persisted tool history without teaching malformed batch shapes.
 
-    For each assistant turn carrying tool_events, attach a tool_calls list
-    built from the newest events (per-turn caps above) and splice matching
-    role=tool result messages right after it. Deterministic per message:
-    stable call ids, fixed truncation, fixed event selection — so rendered
-    history stays byte-identical across requests.
+    Real round boundaries and round_texts are restored instead of gluing every
+    call in a multi-round turn onto one assistant message. Disabled tools,
+    synthetic datetime calls, and __error__ placeholder invocations are not
+    demonstrated as reusable behavior. Meaningful failures remain as evidence.
 
-    Returns the number of assistant messages augmented. Request-only:
-    nothing here mutates saved history.
+    Selection and rendering are deterministic and request-only. No live tool
+    execution limit or policy is changed by this function.
     """
     if not messages:
         return 0
+    excluded = set(excluded_tools or ()) | _REPLAY_ALWAYS_EXCLUDED_TOOLS
+    if respect_disabled_tools:
+        try:
+            from src.settings import get_setting
+            disabled = get_setting("disabled_tools", [])
+            if isinstance(disabled, (list, tuple, set)):
+                excluded.update(str(name) for name in disabled)
+        except Exception:
+            pass
+
     built: List[Dict] = []
     augmented = 0
     for message in messages:
@@ -221,73 +357,84 @@ def replay_tool_events_as_native(
         if not isinstance(message, dict) or message.get("role") != "assistant":
             continue
         if message.get("tool_calls"):
-            continue  # already native — never double-replay
+            continue
         metadata = message.get("metadata")
         if not isinstance(metadata, dict):
             continue
         raw = metadata.get("tool_events")
         if not isinstance(raw, list):
             continue
-        events = [
-            e for e in raw
-            if isinstance(e, dict) and str(e.get("tool") or "").strip()
-        ]
+        events = []
+        for event in raw:
+            if not isinstance(event, dict) or not str(event.get("tool") or "").strip():
+                continue
+            tool = str(event.get("tool") or "").strip()
+            command = str(event.get("command") or "")
+            if tool in excluded or "__error__" in command.lower():
+                continue
+            events.append(event)
         if not events:
             continue
-        # Newest events of the turn win when caps bite; the kept count is
-        # deterministic per message, so re-renders stay stable.
-        event_limit = max(1, int(max_events_per_turn))
-        kept = events[-event_limit:]
+
         content = str(message.get("content") or "")
-        calls: List[Dict] = []
-        results: List[Dict] = []
-        for ei, ev in enumerate(kept):
-            tool = str(ev.get("tool")).strip()
-            command = str(ev.get("command") or "")
-            call_id = _stable_call_id(content, tool, ei, command)
-            calls.append({
-                "id": call_id,
-                "type": "function",
-                "function": {"name": tool, "arguments": _native_args_for_event(command)},
-            })
-            out = _format_output(ev.get("output")) or "(no output persisted)"
-            exit_code = ev.get("exit_code")
-            if exit_code not in (None, 0, "0"):
-                out = f"{out}\n[exit_code: {exit_code}]"
-            # (2026-11-01) ts/duration ride in metadata (never in content); the
-            # LLM payload boundary injects them as structured fields.
-            res = {"role": "tool", "tool_call_id": call_id, "content": out}
-            _meta = {}
-            if ev.get("ts"):
-                _meta["ts"] = ev["ts"]
-            if ev.get("duration_ms") is not None:
-                _meta["duration_ms"] = ev["duration_ms"]
-            if _meta:
-                res["metadata"] = _meta
-            results.append(res)
-        # Per-turn char budget: drop the oldest kept events until under cap
-        # (never below one — a single oversized result still replays).
-        # Zero disables the char cap for compaction's prune-first source
-        # preparation. Ordinary request replay keeps the configured cap.
-        while max_chars_per_turn and len(calls) > 1:
-            total = sum(
-                len(r.get("content") or "") + len(c["function"]["arguments"])
-                for c, r in zip(calls, results)
-            )
-            if total <= max(1, int(max_chars_per_turn)):
-                break
-            calls.pop(0)
-            results.pop(0)
-        if not calls:
+        pairs = _select_replay_pairs(
+            [_native_pair(event, content, index) for index, event in enumerate(events)],
+            max_events_per_turn,
+            max_chars_per_turn,
+            prune_spam,
+        )
+        if not pairs:
             continue
-        message["tool_calls"] = calls
         augmented += 1
-        built.extend(results)
+
+        # Legacy rows without round metadata keep their original shape.
+        if not any(pair["round"] > 0 for pair in pairs):
+            message["tool_calls"] = [pair["call"] for pair in pairs]
+            built.extend(pair["result"] for pair in pairs)
+            continue
+
+        # Replace the original final assistant row with chronological native
+        # rounds. Constructed rows intentionally omit persisted metadata so a
+        # second replay pass cannot recursively expand them.
+        built.pop()
+        by_round: Dict[int, List[Dict]] = {}
+        for pair in pairs:
+            by_round.setdefault(pair["round"], []).append(pair)
+        round_texts = metadata.get("round_texts")
+        if not isinstance(round_texts, list):
+            round_texts = []
+        round_texts = [str(text or "") for text in round_texts]
+        max_round = max(len(round_texts), max(by_round) if by_round else 0)
+
+        if 0 in by_round:
+            group = by_round[0]
+            built.append({
+                "role": "assistant", "content": "",
+                "tool_calls": [pair["call"] for pair in group],
+            })
+            built.extend(pair["result"] for pair in group)
+        for round_num in range(1, max_round + 1):
+            text = round_texts[round_num - 1] if round_num <= len(round_texts) else ""
+            group = by_round.get(round_num, [])
+            if group:
+                built.append({
+                    "role": "assistant", "content": text,
+                    "tool_calls": [pair["call"] for pair in group],
+                })
+                built.extend(pair["result"] for pair in group)
+            elif text:
+                built.append({"role": "assistant", "content": text})
+
+        joined_round_text = "\n".join(text for text in round_texts if text).strip()
+        content_represented = (
+            content.strip() in {text.strip() for text in round_texts if text}
+            or (joined_round_text and content.strip() == joined_round_text)
+        )
+        if content and not content_represented:
+            built.append({"role": "assistant", "content": content})
     if augmented:
         messages[:] = built
     return augmented
-
-
 # --- Continue separator ------------------------------------------------------
 # Synthetic tool pair injected on Continue (agent mode) so a stopped assistant
 # row is never glued directly to the resumed generation: two adjacent

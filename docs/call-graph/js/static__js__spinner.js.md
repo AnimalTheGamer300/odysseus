@@ -145,10 +145,10 @@
 - `routes/auth_routes.py:895`
 - `routes/chat_helpers.py:94`
 - `routes/chat_helpers.py:94`
-- `routes/chat_helpers.py:1714`
-- `routes/chat_helpers.py:1777`
-- `routes/chat_helpers.py:1778`
-- `routes/chat_helpers.py:1779`
+- `routes/chat_helpers.py:1709`
+- `routes/chat_helpers.py:1772`
+- `routes/chat_helpers.py:1773`
+- `routes/chat_helpers.py:1774`
 - `routes/chat_routes.py:5590`
 - `routes/cookbook_routes.py:3584`
 - `routes/email/email_helpers.py:411`

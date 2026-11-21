@@ -44,9 +44,9 @@
 - `routes/auth_routes.py:119`
 - `routes/calendar_routes.py:829`
 - `routes/chat_helpers.py:789`
-- `routes/chat_helpers.py:1729`
-- `routes/chat_helpers.py:1749`
-- `routes/chat_helpers.py:1761`
+- `routes/chat_helpers.py:1724`
+- `routes/chat_helpers.py:1744`
+- `routes/chat_helpers.py:1756`
 - `routes/chat_routes.py:346`
 - `routes/chat_routes.py:568`
 - `routes/chat_routes.py:587`

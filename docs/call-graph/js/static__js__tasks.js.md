@@ -494,8 +494,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`
@@ -890,7 +890,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:7333`
 - `routes/email/email_routes.py:7771`
 - `routes/email/email_routes.py:7782`
-- … +490 more (grep the name in repo)
+- … +491 more (grep the name in repo)
 
 ## `_isChatModel` — arrow, line 2686
 - **called from:**

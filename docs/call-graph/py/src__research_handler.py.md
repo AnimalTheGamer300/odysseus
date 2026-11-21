@@ -336,7 +336,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/research_handler.py:411`
 - `src/research_handler.py:538`
 - `src/research_handler.py:743`
-- `src/task_scheduler.py:2313`
+- `src/task_scheduler.py:2312`
 - `tests/test_research_handler_sources_nondict.py:14`
 - `tests/test_research_source_metadata.py:8`
 - `tests/test_services_research_low_quality_sources.py:44`
@@ -353,7 +353,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/research_handler.py:412`
 - `src/research_handler.py:557`
 - `src/research_handler.py:744`
-- `src/task_scheduler.py:2314`
+- `src/task_scheduler.py:2313`
 - `tests/test_research_handler_raw_nondict.py:13`
 - `tests/test_research_source_metadata.py:31`
 

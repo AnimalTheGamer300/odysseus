@@ -9,8 +9,8 @@
 
 ## `get_session_manager_instance` — function, line 31
 - **called from:**
-- `src/context_compactor.py:1345`
-- `src/context_compactor.py:1406`
+- `src/context_compactor.py:1346`
+- `src/context_compactor.py:1407`
 
 ## `_history_grants_chat_session_approval` — function, line 41
 - **called from:**
@@ -22,8 +22,8 @@
 - `core/session_manager.py:252`
 - `core/session_manager.py:272`
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1964`
-- `routes/chat_helpers.py:1967`
+- `routes/chat_helpers.py:1959`
+- `routes/chat_helpers.py:1962`
 - `routes/chat_routes.py:1513`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
@@ -47,9 +47,9 @@
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:372`
-- `src/context_compactor.py:1330`
-- `src/task_scheduler.py:1935`
-- `src/task_scheduler.py:1943`
+- `src/context_compactor.py:1331`
+- `src/task_scheduler.py:1934`
+- `src/task_scheduler.py:1942`
 - `tests/test_api_token_tool_authority.py:408`
 - `tests/test_api_token_tool_authority.py:413`
 - `tests/test_api_token_tool_authority.py:436`
@@ -207,7 +207,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16980 more (grep the name in repo)
+- … +16995 more (grep the name in repo)
 
 ## `Session` — class, line 98
 - decorator: `dataclass`
@@ -293,7 +293,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `Session.add_message` — method, line 149
 - **called from:**
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1967`
+- `routes/chat_helpers.py:1962`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
 - `routes/chat_routes.py:4198`
@@ -312,8 +312,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:371`
-- `src/task_scheduler.py:1914`
-- `src/task_scheduler.py:1922`
+- `src/task_scheduler.py:1913`
+- `src/task_scheduler.py:1921`
 - `tests/test_database_test_isolation.py:45`
 - `tests/test_database_test_isolation.py:46`
 - `tests/test_history_add_message_validation.py:44`
@@ -446,7 +446,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16980 more (grep the name in repo)
+- … +16995 more (grep the name in repo)
 
 ## `Session.__getitem__` — method, line 219
 - **called from:**

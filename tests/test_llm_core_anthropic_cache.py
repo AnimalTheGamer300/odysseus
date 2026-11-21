@@ -30,3 +30,17 @@ def test_tiny_tool_less_prompt_not_cached():
 def test_large_system_only_is_cached():
     p = _payload(system="z" * 5000, tools=None)
     assert p["system"][0].get("cache_control") == {"type": "ephemeral"}
+
+
+def test_dynamic_time_is_separate_and_not_part_of_cached_prefix():
+    messages = [
+        {"role": "system", "content": "STABLE SYSTEM " * 500},
+        {"role": "system", "content": "[Context — current date/time]\nToday is 2026-11-20, 23:20."},
+        {"role": "user", "content": "inspect the logs"},
+    ]
+    p = llm_core._build_anthropic_payload("claude", messages, 0.0, 1000, stream=True)
+    assert len(p["system"]) == 2
+    assert "STABLE SYSTEM" in p["system"][0]["text"]
+    assert p["system"][0].get("cache_control") == {"type": "ephemeral"}
+    assert "23:20" in p["system"][1]["text"]
+    assert "cache_control" not in p["system"][1]

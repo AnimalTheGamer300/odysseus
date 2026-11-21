@@ -422,7 +422,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/admin_tools.py:327`
 - `src/agent_tools/admin_tools.py:371`
 - `src/task_scheduler.py:1602`
-- `src/task_scheduler.py:2388`
+- `src/task_scheduler.py:2387`
 - `src/tool_capabilities.py:382`
 - `src/tool_capabilities.py:389`
 - `src/tool_execution.py:1261`
@@ -483,7 +483,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_normalize_mcp_text_error` — function, line 1453
 - **called from:**
-- `src/task_scheduler.py:2439`
+- `src/task_scheduler.py:2438`
 - `src/tool_execution.py:1491`
 - `src/tool_execution.py:2547`
 - `tests/test_mcp_text_error_normalization.py:5`

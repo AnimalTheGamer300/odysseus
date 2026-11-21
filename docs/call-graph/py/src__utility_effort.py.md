@@ -44,7 +44,7 @@
 - `services/memory/memory_extractor.py:953`
 - `services/memory/memory_extractor.py:1041`
 - `services/memory/skill_extractor.py:208`
-- `src/context_compactor.py:686`
+- `src/context_compactor.py:687`
 - `tests/test_utility_reasoning_effort.py:206`
 - `tests/test_utility_reasoning_effort.py:207`
 - `tests/test_utility_reasoning_effort.py:212`

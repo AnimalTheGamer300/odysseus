@@ -316,7 +316,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16980 more (grep the name in repo)
+- … +16995 more (grep the name in repo)
 
 ## `PresetManager.update_custom` — method, line 372
 - **called from:**
@@ -361,7 +361,7 @@
 
 ## `PresetManager.update_persona_memory` — method, line 559
 - **called from:**
-- `routes/chat_helpers.py:2122`
+- `routes/chat_helpers.py:2117`
 - `services/memory/memory_extractor.py:966`
 - `tests/test_preset_atomic_save.py:73`
 - `tests/test_preset_prompt_file.py:306`

@@ -161,10 +161,9 @@ def test_chat_preface_excludes_current_time_for_non_agent_chat():
     assert all("## Current date and time" not in (msg.get("content") or "") for msg in preface)
 
 
-def test_current_datetime_context_message_is_user_role_not_system():
-    """KV-cache regression guard: the per-turn date/time block must be a
-    ``user``-role message (so it can sit outside the cached system prefix),
-    not a ``system``-role one."""
+def test_current_datetime_context_message_is_dynamic_system_role():
+    """The time block is SYSTEM context, kept separate from the stable system
+    prefix at the payload boundary."""
     from src.user_time import current_datetime_context_message
 
     clear_user_time_context()
@@ -173,16 +172,15 @@ def test_current_datetime_context_message_is_user_role_not_system():
 
     msg = current_datetime_context_message(datetime(2026, 6, 1, 9, 16, tzinfo=timezone.utc))
 
-    assert msg["role"] == "user"
+    assert msg["role"] == "system"
     assert "## Current date and time" in msg["content"]
     assert "Australia/Brisbane, UTC+10:00" in msg["content"]
 
 
 def test_agent_system_prompt_includes_shared_current_time(monkeypatch):
-    """The agent system prompt must stay byte-stable turn over turn — the
-    current-time block is injected as a separate *user*-role message (not
-    prepended into the system message), so local OpenAI-compatible backends
-    can keep reusing their cached KV prefix across turns (issue #2927).
+    """The stable system prompt must stay byte-stable turn over turn. The
+    dynamic time SYSTEM message is separate and is not merged into that prefix,
+    so local OpenAI-compatible backends keep their cached KV prefix (#2927).
     Regression guard for a prior version that did
     ``agent_prompt = current_datetime_prompt() + agent_prompt``, which made
     the system message change every single minute."""
@@ -207,11 +205,19 @@ def test_agent_system_prompt_includes_shared_current_time(monkeypatch):
     system_messages = [m for m in messages if m["role"] == "system"]
     assert system_messages, "expected at least one system message"
     assert system_messages[0]["content"] == "BASE PROMPT"
-    assert all("## Current date and time" not in (m.get("content") or "") for m in system_messages)
+    dynamic = [m for m in system_messages if "## Current date and time" in (m.get("content") or "")]
+    assert len(dynamic) == 1
+    from src.llm_core import _consolidate_system_messages_for_payload
+    payload = _consolidate_system_messages_for_payload(messages)
+    assert payload[0] == {"role": "system", "content": "BASE PROMPT"}
+    assert payload[1]["role"] == "system"
+    assert "## Current date and time" in payload[1]["content"]
 
-    datetime_messages = [m for m in messages if m["role"] == "user" and "## Current date and time" in (m.get("content") or "")]
-    assert len(datetime_messages) == 1
-    assert "Australia/Brisbane, UTC+10:00" in datetime_messages[0]["content"]
+    assert "Australia/Brisbane, UTC+10:00" in payload[1]["content"]
+    assert all(
+        "## Current date and time" not in (m.get("content") or "")
+        for m in messages if m["role"] == "user"
+    )
 
 
 def test_route_prompt_rebuild_restores_leading_user_system_message(monkeypatch):

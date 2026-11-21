@@ -231,7 +231,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7434`
 - `src/clean_agent_preview.py:7803`
 - `src/task_scheduler.py:1388`
-- `src/task_scheduler.py:2196`
+- `src/task_scheduler.py:2195`
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`
@@ -428,7 +428,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7434`
 - `src/clean_agent_preview.py:7803`
 - `src/task_scheduler.py:1388`
-- `src/task_scheduler.py:2196`
+- `src/task_scheduler.py:2195`
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`
@@ -476,7 +476,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:633`
 - `src/bg_monitor.py:185`
 - `src/task_scheduler.py:1386`
-- `src/task_scheduler.py:2195`
+- `src/task_scheduler.py:2194`
 - `src/tool_execution.py:1755`
 - `tests/test_request_authority.py:141`
 - `tests/test_request_authority.py:143`
@@ -753,7 +753,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_runtime/authority.py:634`
 - `src/task_scheduler.py:1416`
-- `src/task_scheduler.py:2271`
+- `src/task_scheduler.py:2270`
 - `src/tool_execution.py:1951`
 - `src/tool_execution.py:1981`
 - `tests/process_resource_helpers.py:18`
@@ -805,7 +805,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_runtime/authority.py:655`
 - `src/task_scheduler.py:1387`
-- `src/task_scheduler.py:2196`
+- `src/task_scheduler.py:2195`
 - `tests/test_request_authority.py:136`
 - `tests/test_request_authority.py:137`
 - `tests/test_request_authority.py:219`
@@ -814,7 +814,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `seal_task_authority` — function, line 653
 - **called from:**
 - `routes/task/task_routes.py:34`
-- `src/task_scheduler.py:2714`
+- `src/task_scheduler.py:2713`
 - `src/tools/system.py:519`
 - `src/tools/system.py:596`
 - `tests/test_request_authority.py:134`
@@ -830,8 +830,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `restore_task_authority` — function, line 684
 - **called from:**
 - `src/task_scheduler.py:1382`
-- `src/task_scheduler.py:2075`
-- `src/task_scheduler.py:2192`
+- `src/task_scheduler.py:2074`
+- `src/task_scheduler.py:2191`
 - `tests/test_request_authority.py:135`
 - `tests/test_request_authority.py:209`
 - `tests/test_request_authority.py:212`

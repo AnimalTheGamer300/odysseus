@@ -98,7 +98,7 @@
 - `routes/calendar_routes.py:1600`
 - `routes/calendar_routes.py:1644`
 - `routes/chat_helpers.py:1060`
-- `routes/chat_helpers.py:1643`
+- `routes/chat_helpers.py:1638`
 - `routes/chat_routes.py:1357`
 - `routes/chat_routes.py:1950`
 - `routes/chat_routes.py:1955`

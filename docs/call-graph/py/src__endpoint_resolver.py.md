@@ -121,8 +121,8 @@
 - `src/endpoint_resolver.py:507`
 - `src/endpoint_resolver.py:561`
 - `src/task_endpoint.py:59`
-- `src/task_scheduler.py:2043`
-- `src/task_scheduler.py:2248`
+- `src/task_scheduler.py:2042`
+- `src/task_scheduler.py:2247`
 - `tests/test_endpoint_registered_authority.py:118`
 
 ## `_resolve_tailscale_host` — function, line 198
@@ -214,9 +214,9 @@
 - `src/endpoint_resolver.py:330`
 - `src/task_endpoint.py:58`
 - `src/task_scheduler.py:1692`
-- `src/task_scheduler.py:2042`
-- `src/task_scheduler.py:2213`
-- `src/task_scheduler.py:2247`
+- `src/task_scheduler.py:2041`
+- `src/task_scheduler.py:2212`
+- `src/task_scheduler.py:2246`
 - `tests/test_endpoint_registered_authority.py:116`
 - `tests/test_endpoint_registered_authority.py:150`
 - `tests/test_endpoint_registered_authority.py:164`
@@ -297,8 +297,8 @@
 - `src/endpoint_resolver.py:565`
 - `src/task_endpoint.py:60`
 - `src/task_scheduler.py:379`
-- `src/task_scheduler.py:2044`
-- `src/task_scheduler.py:2249`
+- `src/task_scheduler.py:2043`
+- `src/task_scheduler.py:2248`
 - `tests/test_endpoint_owner_scope_followup.py:229`
 - `tests/test_endpoint_owner_scope_followup.py:314`
 - `tests/test_endpoint_registered_authority.py:112`
@@ -336,7 +336,7 @@
 - `src/agent_runtime/context_resolution.py:265`
 - `src/agent_tools/model_interaction_tools.py:217`
 - `src/ai_interaction.py:157`
-- `src/llm_core.py:2561`
+- `src/llm_core.py:2607`
 - `src/model_context.py:438`
 - `src/model_context.py:533`
 - `tests/test_endpoint_resolver_urls.py:80`
@@ -385,8 +385,8 @@
 - `src/endpoint_resolver.py:512`
 - `src/endpoint_resolver.py:566`
 - `src/task_endpoint.py:60`
-- `src/task_scheduler.py:2045`
-- `src/task_scheduler.py:2250`
+- `src/task_scheduler.py:2044`
+- `src/task_scheduler.py:2249`
 - `tests/test_copilot.py:64`
 - `tests/test_copilot.py:68`
 - `tests/test_endpoint_owner_scope_followup.py:315`
@@ -441,7 +441,7 @@
 - `routes/task/task_routes.py:1204`
 - `routes/task/task_routes.py:1206`
 - `services/skills/model_selection.py:43`
-- `src/context_compactor.py:648`
+- `src/context_compactor.py:649`
 - `src/editor_agent_model.py:390`
 - `src/editor_agent_model.py:434`
 - `src/editor_agent_model.py:574`
@@ -449,7 +449,7 @@
 - `src/task_endpoint.py:19`
 - `src/task_endpoint.py:68`
 - `src/task_endpoint.py:69`
-- `src/task_scheduler.py:2218`
+- `src/task_scheduler.py:2217`
 - `src/teacher_escalation.py:475`
 - `src/utility_effort.py:25`
 - `tests/test_resolve_endpoint_fallbacks.py:95`

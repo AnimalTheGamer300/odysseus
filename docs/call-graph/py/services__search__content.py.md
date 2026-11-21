@@ -103,7 +103,7 @@
 - `services/search/service.py:98`
 - `src/agent_tools/web_tools.py:763`
 - `src/agent_tools/web_tools_prewave3.py:767`
-- `src/chat_processor.py:500`
+- `src/chat_processor.py:498`
 - `tests/test_search_content_extraction_parity.py:47`
 - `tests/test_search_content_extraction_parity.py:99`
 - `tests/test_search_content_extraction_parity.py:109`

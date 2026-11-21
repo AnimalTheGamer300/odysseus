@@ -62,6 +62,13 @@
 - `tests/test_headless_completion_consumers.py:141`
 - `tests/test_headless_completion_consumers.py:148`
 - `tests/test_headless_completion_consumers.py:149`
+- `tests/test_native_replay_hygiene.py:35`
+- `tests/test_native_replay_hygiene.py:36`
+- `tests/test_native_replay_hygiene.py:37`
+- `tests/test_native_replay_hygiene.py:57`
+- `tests/test_native_replay_hygiene.py:58`
+- `tests/test_native_replay_hygiene.py:59`
+- … +11 more (grep the name in repo)
 
 ## `_run_case` — function (async), line 86
 - **called from:**

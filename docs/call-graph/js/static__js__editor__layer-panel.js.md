@@ -186,8 +186,8 @@
 ## `end` — arrow, line 566
 - **called from:**
 - `mcp_servers/email_server.py:2023`
-- `routes/chat_helpers.py:1715`
-- `routes/chat_helpers.py:1727`
+- `routes/chat_helpers.py:1710`
+- `routes/chat_helpers.py:1722`
 - `routes/chat_routes.py:348`
 - `routes/cookbook_helpers.py:778`
 - `routes/email/email_helpers.py:409`

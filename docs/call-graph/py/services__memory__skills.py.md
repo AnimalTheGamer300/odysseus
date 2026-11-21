@@ -451,7 +451,7 @@
 - `routes/skills_routes.py:340`
 - `routes/skills_routes.py:537`
 - `src/agent_loop.py:15647`
-- `src/chat_processor.py:551`
+- `src/chat_processor.py:549`
 - `tests/test_skill_index_local_model_gating.py:66`
 - `tests/test_skill_index_local_model_gating.py:75`
 - `tests/test_skill_index_local_model_gating.py:77`

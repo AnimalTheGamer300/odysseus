@@ -1029,7 +1029,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:2877`
 - `routes/cookbook_routes.py:3326`
 - `routes/cookbook_routes.py:3872`
-- … +2023 more (grep the name in repo)
+- … +2024 more (grep the name in repo)
 
 ## `dist` — arrow, line 2684
 - **called from:**

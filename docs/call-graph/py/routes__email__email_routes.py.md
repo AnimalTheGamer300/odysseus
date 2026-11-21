@@ -495,7 +495,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:3348`
 - `routes/email/email_routes.py:5890`
 - `routes/email/email_routes.py:6162`
-- `src/task_scheduler.py:1991`
+- `src/task_scheduler.py:1990`
 
 ## `_store_email_flag` — function, line 1482
 - **called from:**

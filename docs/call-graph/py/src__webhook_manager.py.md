@@ -47,18 +47,18 @@
 - `src/task_scheduler.py:1503`
 - `src/task_scheduler.py:1710`
 - `src/task_scheduler.py:1711`
+- `src/task_scheduler.py:1889`
 - `src/task_scheduler.py:1890`
-- `src/task_scheduler.py:1891`
-- `src/task_scheduler.py:1940`
-- `src/task_scheduler.py:1948`
+- `src/task_scheduler.py:1939`
+- `src/task_scheduler.py:1947`
+- `src/task_scheduler.py:2289`
 - `src/task_scheduler.py:2290`
-- `src/task_scheduler.py:2291`
-- `src/task_scheduler.py:2624`
-- `src/task_scheduler.py:2652`
-- `src/task_scheduler.py:2687`
-- `src/task_scheduler.py:2705`
+- `src/task_scheduler.py:2623`
+- `src/task_scheduler.py:2651`
+- `src/task_scheduler.py:2686`
+- `src/task_scheduler.py:2704`
+- `src/task_scheduler.py:2844`
 - `src/task_scheduler.py:2845`
-- `src/task_scheduler.py:2846`
 - `src/webhook_manager.py:418`
 - `src/webhook_manager.py:432`
 - `src/webhook_manager.py:441`
@@ -180,8 +180,8 @@
 - `launcher.py:121`
 - `routes/chat_helpers.py:821`
 - `routes/chat_helpers.py:825`
-- `routes/chat_helpers.py:2033`
-- `routes/chat_helpers.py:2041`
+- `routes/chat_helpers.py:2028`
+- `routes/chat_helpers.py:2036`
 - `routes/chat_routes.py:4255`
 - `routes/cookbook_routes.py:1593`
 - `routes/email/email_pollers.py:1514`
@@ -411,7 +411,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `WebhookManager.fire_and_forget` — method, line 360
 - **called from:**
 - `routes/chat_helpers.py:959`
-- `routes/chat_helpers.py:2182`
+- `routes/chat_helpers.py:2177`
 - `routes/session_routes.py:679`
 - `routes/webhook/webhook_routes.py:388`
 

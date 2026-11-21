@@ -292,4 +292,4 @@
 - `src/endpoint_resolver.py:500`
 - `src/endpoint_resolver.py:556`
 - `src/endpoint_resolver.py:645`
-- `src/llm_core.py:2517`
+- `src/llm_core.py:2563`

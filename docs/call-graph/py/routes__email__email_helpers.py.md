@@ -319,7 +319,7 @@
 - `routes/email/email_routes.py:5923`
 - `routes/email/email_routes.py:6254`
 - `routes/note/note_routes.py:392`
-- `src/task_scheduler.py:2005`
+- `src/task_scheduler.py:2004`
 - `tests/test_codeql_python_residual_followup.py:142`
 - `tests/test_email_account_host_ssrf.py:344`
 - `tests/test_email_account_host_ssrf.py:370`
@@ -695,7 +695,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:7246`
 - `routes/note/note_routes.py:316`
 - `routes/note/note_routes.py:329`
-- `src/task_scheduler.py:2399`
+- `src/task_scheduler.py:2398`
 - `tests/test_email_ownerless_account_owner_scope.py:105`
 - `tests/test_email_ownerless_account_owner_scope.py:116`
 

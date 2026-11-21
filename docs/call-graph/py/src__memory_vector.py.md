@@ -133,7 +133,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:518`
 - `src/agent_tools/web_tools_prewave3.py:522`
 - `src/app_initializer.py:109`
-- … +316 more (grep the name in repo)
+- … +317 more (grep the name in repo)
 
 ## `MemoryVectorStore._collections_for_delete` — method, line 74
 - **called from:**
@@ -351,8 +351,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:152`
 - `routes/chat_helpers.py:698`
 - `routes/chat_helpers.py:1379`
-- `routes/chat_helpers.py:1776`
-- `routes/chat_helpers.py:1804`
+- `routes/chat_helpers.py:1771`
+- `routes/chat_helpers.py:1799`
 - `routes/chat_routes.py:247`
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`
@@ -421,7 +421,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/research_handler.py:382`
 - `src/research_handler.py:406`
 - `src/research_handler.py:1074`
-- `src/task_scheduler.py:2275`
+- `src/task_scheduler.py:2274`
 - `tests/test_deep_research_action_planning.py:490`
 - `tests/test_tts_cache_stats.py:10`
 - `tests/test_tts_speed_malformed.py:22`

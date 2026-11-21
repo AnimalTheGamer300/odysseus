@@ -2308,7 +2308,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/clean_agent_preview.py:7434`
 - `src/clean_agent_preview.py:7803`
 - `src/task_scheduler.py:1388`
-- `src/task_scheduler.py:2196`
+- `src/task_scheduler.py:2195`
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`

@@ -545,7 +545,7 @@ def test_invalid_backend_workspace_tools_collapse_to_one_host_action():
 def test_host_bridge_coding_rules_do_not_conflict_with_backend_workspace_rules():
     rules = _workspace_coding_rules("/host/home/project", host_bridge=True)
     assert "host bridge owns" in rules
-    assert "do not call backend `get_workspace`" in rules
+    assert "rather than backend workspace/file tools" in rules
     assert "Start by orienting with `get_workspace`" not in rules
 
 

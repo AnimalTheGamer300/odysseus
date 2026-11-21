@@ -5,16 +5,16 @@
 ## `TaskEndpointAuthorityError` — class, line 24
 - **called from:**
 - `src/task_scheduler.py:30`
-- `src/task_scheduler.py:2049`
-- `src/task_scheduler.py:2252`
+- `src/task_scheduler.py:2048`
+- `src/task_scheduler.py:2251`
 
 ## `_require_task_owner` — function, line 28
 - **called from:**
 - `src/task_scheduler.py:1377`
 - `src/task_scheduler.py:1667`
-- `src/task_scheduler.py:2018`
-- `src/task_scheduler.py:2205`
-- `src/task_scheduler.py:2386`
+- `src/task_scheduler.py:2017`
+- `src/task_scheduler.py:2204`
+- `src/task_scheduler.py:2385`
 
 ## `_is_sft_fixture_owner` — function, line 33
 - **called from:**
@@ -77,18 +77,18 @@
 - `src/task_scheduler.py:1503`
 - `src/task_scheduler.py:1710`
 - `src/task_scheduler.py:1711`
+- `src/task_scheduler.py:1889`
 - `src/task_scheduler.py:1890`
-- `src/task_scheduler.py:1891`
-- `src/task_scheduler.py:1940`
-- `src/task_scheduler.py:1948`
+- `src/task_scheduler.py:1939`
+- `src/task_scheduler.py:1947`
+- `src/task_scheduler.py:2289`
 - `src/task_scheduler.py:2290`
-- `src/task_scheduler.py:2291`
-- `src/task_scheduler.py:2624`
-- `src/task_scheduler.py:2652`
-- `src/task_scheduler.py:2687`
-- `src/task_scheduler.py:2705`
+- `src/task_scheduler.py:2623`
+- `src/task_scheduler.py:2651`
+- `src/task_scheduler.py:2686`
+- `src/task_scheduler.py:2704`
+- `src/task_scheduler.py:2844`
 - `src/task_scheduler.py:2845`
-- `src/task_scheduler.py:2846`
 - `src/webhook_manager.py:418`
 - `src/webhook_manager.py:432`
 - `src/webhook_manager.py:441`
@@ -137,10 +137,10 @@
 - `src/task_scheduler.py:1132`
 - `src/task_scheduler.py:1160`
 - `src/task_scheduler.py:1258`
-- `src/task_scheduler.py:2622`
-- `src/task_scheduler.py:2649`
-- `src/task_scheduler.py:2684`
-- `src/task_scheduler.py:2703`
+- `src/task_scheduler.py:2621`
+- `src/task_scheduler.py:2648`
+- `src/task_scheduler.py:2683`
+- `src/task_scheduler.py:2702`
 - `src/tools/system.py:498`
 - `src/tools/system.py:624`
 - `src/tools/system.py:663`
@@ -171,10 +171,10 @@
 - `src/task_scheduler.py:1165`
 - `src/task_scheduler.py:1263`
 - `src/task_scheduler.py:1491`
-- `src/task_scheduler.py:1756`
-- `src/task_scheduler.py:2625`
-- `src/task_scheduler.py:2653`
-- `src/task_scheduler.py:2688`
+- `src/task_scheduler.py:1755`
+- `src/task_scheduler.py:2624`
+- `src/task_scheduler.py:2652`
+- `src/task_scheduler.py:2687`
 
 ## `_digest_windows` — function, line 314
 - **called from:**
@@ -195,8 +195,8 @@
 ## `_normalize_chat_endpoint` — function, line 351
 - **called from:**
 - `src/task_scheduler.py:1693`
-- `src/task_scheduler.py:1878`
-- `src/task_scheduler.py:2253`
+- `src/task_scheduler.py:1877`
+- `src/task_scheduler.py:2252`
 - `tests/test_task_endpoint_normalization.py:16`
 - `tests/test_task_endpoint_normalization.py:23`
 - `tests/test_task_endpoint_normalization.py:25`
@@ -209,7 +209,7 @@
 
 ## `_resolve_research_settings` — function, line 387
 - **called from:**
-- `src/task_scheduler.py:2256`
+- `src/task_scheduler.py:2255`
 - `tests/test_scheduler_research_settings_guard.py:41`
 - `tests/test_scheduler_research_settings_guard.py:53`
 - `tests/test_scheduler_research_settings_guard.py:65`
@@ -288,10 +288,10 @@
 - `src/task_scheduler.py:855`
 - `src/task_scheduler.py:937`
 - `src/task_scheduler.py:1306`
-- `src/task_scheduler.py:2338`
-- `src/task_scheduler.py:2455`
-- `src/task_scheduler.py:2472`
-- `src/task_scheduler.py:2488`
+- `src/task_scheduler.py:2337`
+- `src/task_scheduler.py:2454`
+- `src/task_scheduler.py:2471`
+- `src/task_scheduler.py:2487`
 
 ## `TaskScheduler._set_run_progress` — method, line 456
 - **called from:**
@@ -333,10 +333,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/auth_routes.py:895`
 - `routes/chat_helpers.py:94`
 - `routes/chat_helpers.py:94`
-- `routes/chat_helpers.py:1714`
-- `routes/chat_helpers.py:1777`
-- `routes/chat_helpers.py:1778`
-- `routes/chat_helpers.py:1779`
+- `routes/chat_helpers.py:1709`
+- `routes/chat_helpers.py:1772`
+- `routes/chat_helpers.py:1773`
+- `routes/chat_helpers.py:1774`
 - `routes/chat_routes.py:5590`
 - `routes/cookbook_routes.py:3584`
 - `routes/email/email_helpers.py:411`
@@ -463,9 +463,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `TaskScheduler._execute_task` — method (async), line 881
 - **called from:**
 - `src/task_scheduler.py:877`
-- `src/task_scheduler.py:2342`
-- `src/task_scheduler.py:2453`
-- `src/task_scheduler.py:2459`
+- `src/task_scheduler.py:2341`
+- `src/task_scheduler.py:2452`
+- `src/task_scheduler.py:2458`
 - `tests/test_task_scheduler_cancel.py:83`
 - `tests/test_task_scheduler_cancel.py:151`
 
@@ -528,25 +528,25 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_task_scheduler_endpoint_authority.py:70`
 - `tests/test_task_shell_tools.py:138`
 
-## `TaskScheduler._deliver_task_result` — method (async), line 1831
+## `TaskScheduler._deliver_task_result` — method (async), line 1830
 - **called from:**
 - `src/task_scheduler.py:1087`
 - `tests/test_task_scheduler_session_delivery.py:69`
 - `tests/test_task_scheduler_session_delivery.py:101`
 
-## `TaskScheduler._is_email_output_target` — method, line 1956
+## `TaskScheduler._is_email_output_target` — method, line 1955
 - decorator: `staticmethod`
+- **called from:**
+- `src/task_scheduler.py:1851`
+
+## `TaskScheduler._deliver_via_email` — method (async), line 1963
 - **called from:**
 - `src/task_scheduler.py:1852`
 
-## `TaskScheduler._deliver_via_email` — method (async), line 1964
-- **called from:**
-- `src/task_scheduler.py:1853`
-
-## `TaskScheduler._run_agent_loop` — method (async), line 2011
+## `TaskScheduler._run_agent_loop` — method (async), line 2010
 - **called from:**
 - `src/task_scheduler.py:1657`
-- `src/task_scheduler.py:1796`
+- `src/task_scheduler.py:1795`
 - `tests/test_headless_completion_consumers.py:75`
 - `tests/test_headless_completion_consumers.py:115`
 - `tests/test_headless_completion_consumers.py:160`
@@ -554,36 +554,36 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_scheduler_prompt_cache_time.py:110`
 - `tests/test_task_scheduler_endpoint_authority.py:72`
 
-## `TaskScheduler._execute_research_task` — method (async), line 2188
+## `TaskScheduler._execute_research_task` — method (async), line 2187
 - **called from:**
 - `src/task_scheduler.py:1075`
 - `tests/test_task_scheduler_endpoint_authority.py:75`
 
-## `TaskScheduler._run_chained` — method (async), line 2334
+## `TaskScheduler._run_chained` — method (async), line 2333
 - **called from:**
 - `src/task_scheduler.py:1218`
 
-## `TaskScheduler._has_chain_cycle` — method, line 2344
+## `TaskScheduler._has_chain_cycle` — method, line 2343
 - **called from:**
 - `src/task_scheduler.py:1216`
 - `tests/test_task_chain_owner_scope.py:125`
 
-## `TaskScheduler._resolve_defaults` — method, line 2361
+## `TaskScheduler._resolve_defaults` — method, line 2360
 - **called from:**
 - `src/task_scheduler.py:1685`
-- `src/task_scheduler.py:1872`
-- `src/task_scheduler.py:2234`
-- `src/task_scheduler.py:2776`
+- `src/task_scheduler.py:1871`
+- `src/task_scheduler.py:2233`
+- `src/task_scheduler.py:2775`
 
-## `TaskScheduler._deliver_via_mcp` — method (async), line 2376
+## `TaskScheduler._deliver_via_mcp` — method (async), line 2375
 - **called from:**
-- `src/task_scheduler.py:1849`
+- `src/task_scheduler.py:1848`
 - `tests/test_task_mcp_delivery.py:18`
 - `tests/test_task_mcp_delivery.py:39`
 - `tests/test_task_mcp_delivery.py:49`
 - `tests/test_task_mcp_delivery.py:72`
 
-## `TaskScheduler.run_task_now` — method (async), line 2450
+## `TaskScheduler.run_task_now` — method (async), line 2449
 - **called from:**
 - `routes/assistant_routes.py:296`
 - `routes/task/task_routes.py:942`
@@ -592,7 +592,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tools/system.py:688`
 - `tests/test_task_scheduler_cancel.py:212`
 
-## `TaskScheduler.stop_task` — method (async), line 2462
+## `TaskScheduler.stop_task` — method (async), line 2461
 - **called from:**
 - `routes/task/task_routes.py:959`
 - `tests/test_task_scheduler_cancel.py:98`
@@ -600,12 +600,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_task_scheduler_cancel.py:164`
 - `tests/test_task_scheduler_cancel.py:218`
 
-## `TaskScheduler.stop_background_tasks_for_foreground` — method (async), line 2480
+## `TaskScheduler.stop_background_tasks_for_foreground` — method (async), line 2479
 - **called from:**
 - `app.py:249`
 - `tests/test_task_scheduler_cancel.py:162`
 
-## `TaskScheduler.ensure_defaults` — method (async), line 2507
+## `TaskScheduler.ensure_defaults` — method (async), line 2506
 - **called from:**
 - `app.py:1385`
 - `routes/task/task_routes.py:355`
@@ -613,12 +613,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/task/task_routes.py:401`
 - `tests/test_request_authority.py:405`
 
-## `TaskScheduler._score` — method, line 2587
+## `TaskScheduler._score` — method, line 2586
 - **called from:**
 - `src/agent_tools/web_tools.py:2242`
 - `src/agent_tools/web_tools_prewave3.py:2246`
 
-## `TaskScheduler.ensure_assistant_defaults` — method (async), line 2750
+## `TaskScheduler.ensure_assistant_defaults` — method (async), line 2749
 - **called from:**
 - `routes/assistant_routes.py:113`
-- `src/task_scheduler.py:2746`
+- `src/task_scheduler.py:2745`

@@ -68,7 +68,7 @@
 - **called from:**
 - `services/research/research_handler.py:278`
 - `src/research_handler.py:1066`
-- `src/task_scheduler.py:2272`
+- `src/task_scheduler.py:2271`
 - `tests/test_deep_research_full_loop_navigation.py:115`
 - `tests/test_research_service.py:70`
 - `tests/test_research_service.py:75`
@@ -142,8 +142,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`

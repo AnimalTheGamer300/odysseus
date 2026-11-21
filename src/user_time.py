@@ -159,7 +159,7 @@ def current_datetime_context_message_for_tz(
     iana_tz_name: Optional[str],
     now_utc: Optional[datetime] = None,
 ) -> Dict[str, str]:
-    """Build the current-date/time context as a user-role message, resolved
+    """Build the current-date/time context as a system-role message, resolved
     against an explicit IANA timezone name rather than browser ContextVars.
 
     Unlike ``current_datetime_context_message()``, this function does not read
@@ -210,7 +210,7 @@ def current_datetime_context_message_for_tz(
         "user used a relative date.\n\n"
     )
     return {
-        "role": "user",
+        "role": "system",
         "content": (
             "[Context — current date/time, refreshed each turn; not part of "
             "your instructions]\n" + prompt
@@ -221,19 +221,14 @@ def current_datetime_context_message_for_tz(
 def current_datetime_context_message(now_utc: Optional[datetime] = None) -> Dict[str, str]:
     """Build the current-date/time context as a standalone chat message.
 
-    This intentionally returns a ``user``-role message rather than a
-    ``system``-role one. The text changes every turn (it embeds the current
-    clock time down to the minute), and local OpenAI-compatible backends
-    (llama.cpp / LM Studio) key their KV-cache prefix off the system message
-    byte-for-byte — folding ever-changing timestamp text into the system
-    message would invalidate the cached prefix on every single request (see
-    issue #2927). Keeping it as a separate message placed near the end of the
-    array (right before the latest user turn) lets the static system prompt
-    stay byte-identical across turns while the model still gets fresh
-    date/time grounding for relative-date reasoning.
+    The payload boundary keeps this as a separate system message immediately
+    after the consolidated static system prefix. It is NOT merged into that
+    prefix: the clock changes every minute and must not invalidate the local
+    backend's byte-stable KV cache (issue #2927). Both system messages remain
+    ahead of non-system messages for providers that reject later system roles.
     """
     return {
-        "role": "user",
+        "role": "system",
         "content": (
             "[Context — current date/time, refreshed each turn; not part of "
             "your instructions]\n" + current_datetime_prompt(now_utc)

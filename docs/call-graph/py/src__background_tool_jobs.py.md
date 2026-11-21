@@ -136,7 +136,7 @@
 
 ## `BackgroundToolJobs._summarize` — method (async), line 96
 - **called from:**
-- `src/context_compactor.py:696`
+- `src/context_compactor.py:697`
 - `tests/cli/test_research_cli_preview.py:23`
 - `tests/test_background_tool_jobs.py:188`
 

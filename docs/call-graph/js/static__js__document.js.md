@@ -769,10 +769,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4571`
-- `src/llm_core.py:4572`
-- `src/llm_core.py:4770`
-- `src/llm_core.py:5130`
+- `src/llm_core.py:4586`
+- `src/llm_core.py:4587`
+- `src/llm_core.py:4785`
+- `src/llm_core.py:5145`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
@@ -1594,7 +1594,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:2877`
 - `routes/cookbook_routes.py:3326`
 - `routes/cookbook_routes.py:3872`
-- … +2023 more (grep the name in repo)
+- … +2024 more (grep the name in repo)
 
 ## `dropdownActive` — arrow, line 4299
 - **called from:**
@@ -2838,8 +2838,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_oauth.py:83`
 - `src/research_handler.py:504`
 - `src/task_scheduler.py:1144`
-- `src/task_scheduler.py:2466`
-- `src/task_scheduler.py:2493`
+- `src/task_scheduler.py:2465`
+- `src/task_scheduler.py:2492`
 - `tests/test_agent_editor_routes.py:1960`
 - `tests/test_agent_editor_routes.py:1961`
 - `tests/test_agent_editor_routes.py:1970`
@@ -2960,8 +2960,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_oauth.py:83`
 - `src/research_handler.py:504`
 - `src/task_scheduler.py:1144`
-- `src/task_scheduler.py:2466`
-- `src/task_scheduler.py:2493`
+- `src/task_scheduler.py:2465`
+- `src/task_scheduler.py:2492`
 - `tests/test_agent_editor_routes.py:1960`
 - `tests/test_agent_editor_routes.py:1961`
 - `tests/test_agent_editor_routes.py:1970`
@@ -3082,8 +3082,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_oauth.py:83`
 - `src/research_handler.py:504`
 - `src/task_scheduler.py:1144`
-- `src/task_scheduler.py:2466`
-- `src/task_scheduler.py:2493`
+- `src/task_scheduler.py:2465`
+- `src/task_scheduler.py:2492`
 - `tests/test_agent_editor_routes.py:1960`
 - `tests/test_agent_editor_routes.py:1961`
 - `tests/test_agent_editor_routes.py:1970`

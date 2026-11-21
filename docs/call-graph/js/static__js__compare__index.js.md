@@ -217,7 +217,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/auth_routes.py:607`
 - `routes/auth_routes.py:895`
 - `routes/chat_helpers.py:92`
-- `routes/chat_helpers.py:1775`
+- `routes/chat_helpers.py:1770`
 - `routes/cookbook_routes.py:864`
 - `routes/email/email_pollers.py:1392`
 - `routes/email/email_pollers.py:1394`

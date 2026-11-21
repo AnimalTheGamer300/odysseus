@@ -8,8 +8,8 @@
 
 ## `_spawn_bg` — function, line 100
 - **called from:**
-- `routes/chat_helpers.py:2174`
-- `routes/chat_helpers.py:2189`
+- `routes/chat_helpers.py:2169`
+- `routes/chat_helpers.py:2184`
 - `src/builtin_mcp.py:198`
 - `src/builtin_mcp.py:256`
 - `tests/test_builtin_mcp_bg_tasks.py:57`

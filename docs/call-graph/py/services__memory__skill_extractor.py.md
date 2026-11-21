@@ -26,7 +26,7 @@
 
 ## `maybe_extract_skill` — function (async), line 126
 - **called from:**
-- `routes/chat_helpers.py:2166`
+- `routes/chat_helpers.py:2161`
 - `tests/test_skill_extractor_stray_brace.py:47`
 - `tests/test_skill_extractor_stray_brace.py:82`
 - `tests/test_skill_extractor_stray_brace.py:105`

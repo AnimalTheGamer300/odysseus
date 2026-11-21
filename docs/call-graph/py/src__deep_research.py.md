@@ -25,7 +25,7 @@
 - **called from:**
 - `services/research/research_handler.py:265`
 - `src/research_handler.py:1045`
-- `src/task_scheduler.py:2259`
+- `src/task_scheduler.py:2258`
 - `tests/test_deep_research_extraction_controls.py:69`
 - `tests/test_deep_research_extraction_controls.py:103`
 - `tests/test_deep_research_extraction_controls.py:114`
@@ -112,8 +112,8 @@
 - `src/task_scheduler.py:741`
 - `src/task_scheduler.py:1063`
 - `src/task_scheduler.py:1145`
-- `src/task_scheduler.py:2470`
-- `src/task_scheduler.py:2495`
+- `src/task_scheduler.py:2469`
+- `src/task_scheduler.py:2494`
 - `tests/test_agent_editor_routes.py:1008`
 - `tests/test_agent_editor_routes.py:1962`
 - `tests/test_agent_editor_routes.py:1971`
@@ -157,7 +157,7 @@
 - **called from:**
 - `services/research/research_handler.py:278`
 - `src/research_handler.py:1066`
-- `src/task_scheduler.py:2272`
+- `src/task_scheduler.py:2271`
 - `tests/test_deep_research_full_loop_navigation.py:115`
 - `tests/test_research_service.py:70`
 - `tests/test_research_service.py:75`
@@ -492,7 +492,7 @@
 - `src/research_handler.py:382`
 - `src/research_handler.py:406`
 - `src/research_handler.py:1074`
-- `src/task_scheduler.py:2275`
+- `src/task_scheduler.py:2274`
 - `tests/test_deep_research_action_planning.py:490`
 - `tests/test_tts_cache_stats.py:10`
 - `tests/test_tts_speed_malformed.py:22`

@@ -117,7 +117,7 @@
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +549 more (grep the name in repo)
+- … +550 more (grep the name in repo)
 
 ## `close` — arrow, line 213
 - **called from:**

@@ -77,8 +77,8 @@
 - `routes/chat_helpers.py:152`
 - `routes/chat_helpers.py:698`
 - `routes/chat_helpers.py:1379`
-- `routes/chat_helpers.py:1776`
-- `routes/chat_helpers.py:1804`
+- `routes/chat_helpers.py:1771`
+- `routes/chat_helpers.py:1799`
 - `routes/chat_routes.py:247`
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`

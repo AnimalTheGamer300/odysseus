@@ -67,7 +67,7 @@ async def test_scheduler_agent_loop_path(monkeypatch):
     assert len(msgs) == 3, f"expected 3 messages, got {len(msgs)}"
     assert msgs[0]["role"] == "system"
     assert "Current time:" not in msgs[0]["content"]
-    assert msgs[1]["role"] == "user"
+    assert msgs[1]["role"] == "system"
     assert "## Current date and time" in msgs[1]["content"]
     assert msgs[2]["role"] == "user"
     assert msgs[2]["content"] == "run the digest"
@@ -149,7 +149,7 @@ async def test_scheduler_fallback_path(monkeypatch):
     assert len(msgs) == 3, f"expected 3 messages, got {len(msgs)}"
     assert msgs[0]["role"] == "system"
     assert "Current time:" not in msgs[0]["content"]
-    assert msgs[1]["role"] == "user"
+    assert msgs[1]["role"] == "system"
     assert "## Current date and time" in msgs[1]["content"]
     assert msgs[2]["role"] == "user"
     assert msgs[2]["content"] == "send the digest"
@@ -171,7 +171,7 @@ def test_datetime_context_message_for_tz(monkeypatch):
 
     # Explicit IANA timezone
     msg = current_datetime_context_message_for_tz("America/New_York", fixed)
-    assert msg["role"] == "user"
+    assert msg["role"] == "system"
     assert "America/New_York" in msg["content"]
     assert "UTC-04:00" in msg["content"]
     assert "2:00 PM" in msg["content"]

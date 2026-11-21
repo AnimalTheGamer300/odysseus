@@ -62,15 +62,15 @@
 
 ## `get_context_length` — function, line 335
 - **called from:**
-- `routes/chat_helpers.py:1567`
+- `routes/chat_helpers.py:1562`
 - `routes/history/history_routes.py:1212`
 - `routes/history/history_routes.py:1502`
 - `routes/session_routes.py:1730`
 - `scripts/dump_agent_prompt.py:303`
-- `src/context_compactor.py:655`
-- `src/context_compactor.py:1097`
-- `src/llm_core.py:3051`
-- `src/llm_core.py:5000`
+- `src/context_compactor.py:656`
+- `src/context_compactor.py:1098`
+- `src/llm_core.py:3077`
+- `src/llm_core.py:5015`
 - `tests/test_budget_auto_sentinel.py:82`
 - `tests/test_context_cache_per_endpoint.py:24`
 - `tests/test_context_cache_per_endpoint.py:26`
@@ -90,9 +90,9 @@
 
 ## `get_context_length_known` — function, line 345
 - **called from:**
-- `src/llm_core.py:2677`
-- `src/llm_core.py:3148`
-- `src/llm_core.py:3420`
+- `src/llm_core.py:2713`
+- `src/llm_core.py:3174`
+- `src/llm_core.py:3435`
 - `src/model_context.py:365`
 - `tests/test_budget_auto_sentinel.py:74`
 - `tests/test_budget_auto_sentinel.py:77`
@@ -141,11 +141,11 @@
 
 ## `estimate_text_tokens` — function, line 568
 - **called from:**
-- `src/context_compactor.py:790`
-- `src/context_compactor.py:803`
-- `src/context_compactor.py:814`
-- `src/context_compactor.py:824`
-- `src/context_compactor.py:859`
+- `src/context_compactor.py:791`
+- `src/context_compactor.py:804`
+- `src/context_compactor.py:815`
+- `src/context_compactor.py:825`
+- `src/context_compactor.py:860`
 - `src/model_context.py:602`
 - `src/model_context.py:606`
 - `src/model_context.py:622`
@@ -154,8 +154,8 @@
 
 ## `estimate_tokens` — function, line 585
 - **called from:**
-- `routes/chat_helpers.py:1576`
-- `routes/chat_helpers.py:1580`
+- `routes/chat_helpers.py:1571`
+- `routes/chat_helpers.py:1575`
 - `routes/chat_routes.py:1418`
 - `routes/chat_routes.py:1419`
 - `routes/chat_routes.py:4660`
@@ -186,23 +186,23 @@
 - `src/agent_loop.py:30683`
 - `src/agent_loop.py:32434`
 - `src/agent_loop.py:38583`
-- `src/context_compactor.py:658`
-- `src/context_compactor.py:852`
-- `src/context_compactor.py:909`
-- `src/context_compactor.py:929`
-- `src/context_compactor.py:965`
-- `src/context_compactor.py:970`
-- `src/context_compactor.py:984`
-- `src/context_compactor.py:1030`
-- `src/context_compactor.py:1034`
-- `src/context_compactor.py:1042`
-- `src/context_compactor.py:1045`
-- `src/context_compactor.py:1055`
-- `src/context_compactor.py:1061`
-- `src/context_compactor.py:1065`
-- `src/context_compactor.py:1098`
-- `src/context_compactor.py:1132`
-- `src/context_compactor.py:1225`
+- `src/context_compactor.py:659`
+- `src/context_compactor.py:853`
+- `src/context_compactor.py:910`
+- `src/context_compactor.py:930`
+- `src/context_compactor.py:966`
+- `src/context_compactor.py:971`
+- `src/context_compactor.py:985`
+- `src/context_compactor.py:1031`
+- `src/context_compactor.py:1035`
+- `src/context_compactor.py:1043`
+- `src/context_compactor.py:1046`
+- `src/context_compactor.py:1056`
+- `src/context_compactor.py:1062`
+- `src/context_compactor.py:1066`
+- `src/context_compactor.py:1099`
+- `src/context_compactor.py:1133`
+- `src/context_compactor.py:1226`
 - `src/generation_budget.py:118`
 - `tests/test_compact_truncate_tool_call_args.py:45`
 - `tests/test_compact_truncate_tool_call_args.py:45`

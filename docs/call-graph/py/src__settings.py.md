@@ -123,8 +123,8 @@
 - `src/settings.py:344`
 - `src/settings.py:365`
 - `src/task_scheduler.py:1386`
-- `src/task_scheduler.py:1782`
-- `src/task_scheduler.py:2195`
+- `src/task_scheduler.py:1781`
+- `src/task_scheduler.py:2194`
 - `src/teacher_escalation.py:547`
 - `src/teacher_escalation.py:549`
 - `src/teacher_escalation.py:564`
@@ -132,8 +132,8 @@
 - `src/teacher_escalation.py:624`
 - `src/teacher_escalation.py:649`
 - `src/tool_execution.py:1023`
-- `tests/test_agent_tool_budget_nonnumeric.py:67`
-- … +3 more (grep the name in repo)
+- `src/tool_replay.py:347`
+- … +4 more (grep the name in repo)
 
 ## `is_setting_overridden` — function, line 300
 - **called from:**

@@ -568,11 +568,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/containment.py:1168`
 - `src/llm_core.py:380`
 - `src/llm_core.py:383`
-- `tests/test_kv_cache_invalidation_2927.py:407`
-- `tests/test_kv_cache_invalidation_2927.py:408`
-- `tests/test_kv_cache_invalidation_2927.py:409`
-- `tests/test_kv_cache_invalidation_2927.py:438`
-- `tests/test_kv_cache_invalidation_2927.py:459`
+- `tests/test_kv_cache_invalidation_2927.py:418`
+- `tests/test_kv_cache_invalidation_2927.py:419`
+- `tests/test_kv_cache_invalidation_2927.py:420`
+- `tests/test_kv_cache_invalidation_2927.py:449`
+- `tests/test_kv_cache_invalidation_2927.py:470`
 - `tests/test_model_routes.py:1169`
 - `tests/test_model_routes.py:1206`
 

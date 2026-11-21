@@ -18,10 +18,10 @@
 - `tests/test_user_time.py:70`
 - `tests/test_user_time.py:91`
 - `tests/test_user_time.py:147`
-- `tests/test_user_time.py:171`
-- `tests/test_user_time.py:192`
-- `tests/test_user_time.py:254`
-- `tests/test_user_time.py:275`
+- `tests/test_user_time.py:170`
+- `tests/test_user_time.py:190`
+- `tests/test_user_time.py:260`
+- `tests/test_user_time.py:281`
 
 ## `get_user_tz_offset` — function, line 32
 - **called from:**
@@ -45,10 +45,10 @@
 - `tests/test_user_time.py:82`
 - `tests/test_user_time.py:92`
 - `tests/test_user_time.py:148`
-- `tests/test_user_time.py:172`
-- `tests/test_user_time.py:193`
-- `tests/test_user_time.py:255`
-- `tests/test_user_time.py:276`
+- `tests/test_user_time.py:171`
+- `tests/test_user_time.py:191`
+- `tests/test_user_time.py:261`
+- `tests/test_user_time.py:282`
 
 ## `set_user_timezone` — function, line 47
 - **called from:**
@@ -70,9 +70,9 @@
 - **called from:**
 - `routes/calendar_routes.py:1825`
 - `routes/chat_routes.py:2305`
-- `tests/test_kv_cache_invalidation_2927.py:131`
-- `tests/test_kv_cache_invalidation_2927.py:182`
-- `tests/test_kv_cache_invalidation_2927.py:228`
+- `tests/test_kv_cache_invalidation_2927.py:142`
+- `tests/test_kv_cache_invalidation_2927.py:193`
+- `tests/test_kv_cache_invalidation_2927.py:239`
 - `tests/test_parse_due_time_first.py:26`
 - `tests/test_parse_due_time_first.py:32`
 - `tests/test_tool_policy.py:1442`
@@ -88,10 +88,10 @@
 - `tests/test_user_time.py:111`
 - `tests/test_user_time.py:127`
 - `tests/test_user_time.py:146`
-- `tests/test_user_time.py:170`
-- `tests/test_user_time.py:191`
-- `tests/test_user_time.py:253`
-- `tests/test_user_time.py:274`
+- `tests/test_user_time.py:169`
+- `tests/test_user_time.py:189`
+- `tests/test_user_time.py:259`
+- `tests/test_user_time.py:280`
 
 ## `format_utc_offset` — function, line 64
 - **called from:**
@@ -131,7 +131,7 @@
 - `src/tools/notes.py:284`
 - `src/user_time.py:122`
 - `src/user_time.py:139`
-- `src/user_time.py:274`
+- `src/user_time.py:269`
 
 ## `_date_label` — function, line 110
 - **called from:**
@@ -139,23 +139,23 @@
 - `src/user_time.py:146`
 - `src/user_time.py:203`
 - `src/user_time.py:206`
-- `src/user_time.py:276`
+- `src/user_time.py:271`
 
 ## `_clock_label` — function, line 114
 - **called from:**
 - `src/user_time.py:144`
 - `src/user_time.py:204`
-- `src/user_time.py:276`
+- `src/user_time.py:271`
 
 ## `timezone_label` — function, line 119
 - **called from:**
 - `src/user_time.py:144`
-- `src/user_time.py:277`
+- `src/user_time.py:272`
 
 ## `current_datetime_prompt` — function, line 130
 - **called from:**
 - `routes/calendar_routes.py:1843`
-- `src/user_time.py:239`
+- `src/user_time.py:234`
 - `tests/test_user_time.py:24`
 - `tests/test_user_time.py:39`
 - `tests/test_user_time.py:51`
@@ -165,36 +165,36 @@
 
 ## `current_datetime_context_message_for_tz` — function, line 158
 - **called from:**
-- `src/task_scheduler.py:1759`
+- `src/task_scheduler.py:1758`
 - `tests/test_scheduler_prompt_cache_time.py:173`
 - `tests/test_scheduler_prompt_cache_time.py:180`
 - `tests/test_scheduler_prompt_cache_time.py:185`
 
 ## `current_datetime_context_message` — function, line 221
 - **called from:**
-- `routes/chat_helpers.py:1502`
+- `routes/chat_helpers.py:1497`
 - `scripts/eval_odysseus_everyday_live_hard.py:251`
 - `scripts/eval_odysseus_live_hard_examples.py:258`
 - `src/agent_loop.py:14906`
-- `tests/test_kv_cache_invalidation_2927.py:229`
-- `tests/test_user_time.py:174`
+- `tests/test_kv_cache_invalidation_2927.py:240`
+- `tests/test_user_time.py:173`
 
-## `now_iso` — function, line 254
+## `now_iso` — function, line 249
 - **called from:**
 - `src/agent_loop.py:16411`
 - `src/agent_loop.py:16501`
 - `src/agent_loop.py:16527`
-- `src/llm_core.py:2317`
+- `src/llm_core.py:2330`
 - `tests/test_temporal_grounding_stamps.py:120`
 
-## `current_datetime_line` — function, line 266
+## `current_datetime_line` — function, line 261
 - **called from:**
 - `src/agent_loop.py:16500`
 - `src/agent_loop.py:16519`
 - `src/tool_execution.py:1723`
 - `src/tool_execution.py:2579`
 
-## `parse_message_timestamp` — function, line 282
+## `parse_message_timestamp` — function, line 277
 - **called from:**
 - `tests/test_temporal_grounding_stamps.py:113`
 - `tests/test_temporal_grounding_stamps.py:114`

@@ -5,9 +5,9 @@
 ## `resolve_task_endpoint` — function, line 12
 - **called from:**
 - `routes/chat_helpers.py:714`
-- `routes/chat_helpers.py:2099`
-- `routes/chat_helpers.py:2119`
-- `routes/chat_helpers.py:2162`
+- `routes/chat_helpers.py:2094`
+- `routes/chat_helpers.py:2114`
+- `routes/chat_helpers.py:2157`
 - `routes/document/document_routes.py:1200`
 - `routes/memory/memory_routes.py:260`
 - `routes/memory/memory_routes.py:312`
@@ -28,7 +28,7 @@
 - `src/builtin_actions.py:2145`
 - `src/builtin_actions.py:2645`
 - `src/task_endpoint.py:100`
-- `src/task_scheduler.py:2065`
+- `src/task_scheduler.py:2064`
 - `tests/test_review_endpoint_credentials.py:33`
 - `tests/test_review_endpoint_credentials.py:76`
 
@@ -60,6 +60,6 @@
 - `routes/email/email_pollers.py:1459`
 - `src/builtin_actions.py:1291`
 - `src/session_actions.py:141`
-- `src/task_scheduler.py:1811`
-- `src/task_scheduler.py:2169`
+- `src/task_scheduler.py:1810`
+- `src/task_scheduler.py:2168`
 - `tests/test_utility_reasoning_effort.py:62`

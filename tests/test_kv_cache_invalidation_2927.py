@@ -71,8 +71,9 @@ def _build_context_harness(monkeypatch, chat_helpers, history):
 
     def fake_add_user_message(sess, chat_handler, preprocessed, incognito=False, **kwargs):
         sess.messages.append({"role": "user", "content": preprocessed.user_content})
+        sess.history.append(SimpleNamespace(role="user", content=preprocessed.user_content, metadata={}))
 
-    async def fake_maybe_compact(sess, endpoint_url, model, messages, headers, owner=None):
+    async def fake_maybe_compact(sess, endpoint_url, model, messages, headers, owner=None, force_threshold_tokens=None):
         return messages, 8192, False
 
     monkeypatch.setattr(chat_helpers, "preprocess", fake_preprocess)
@@ -84,11 +85,17 @@ def _build_context_harness(monkeypatch, chat_helpers, history):
     monkeypatch.setattr(chat_helpers, "maybe_compact", fake_maybe_compact)
     monkeypatch.setattr(chat_helpers, "trim_for_context", lambda messages, context_length: messages)
 
+    message_history = list(history)
+    object_history = [
+        SimpleNamespace(role=m["role"], content=m.get("content"), metadata=m.get("metadata") or {})
+        for m in message_history
+    ]
     sess = SimpleNamespace(
         endpoint_url="http://192.168.1.50:1234/v1",
         model="test-model",
         headers={},
-        messages=list(history),
+        messages=message_history,
+        history=object_history,
         get_context_messages=lambda: list(sess.messages),
     )
 
@@ -113,7 +120,11 @@ def _build_context_harness(monkeypatch, chat_helpers, history):
 def _consolidated_system_text(messages):
     """Mirror llm_core's "consolidate system messages into one" step so the
     test asserts on exactly what gets sent over the wire."""
-    return "\n\n".join(m.get("content") or "" for m in messages if m.get("role") == "system")
+    return "\n\n".join(
+        m.get("content") or "" for m in messages
+        if m.get("role") == "system"
+        and not (m.get("content") or "").startswith("[Context — current date/time")
+    )
 
 
 @pytest.mark.asyncio
@@ -132,7 +143,7 @@ async def test_static_system_prefix_is_byte_identical_across_turns(monkeypatch):
     sess, request, chat_handler, chat_processor = _build_context_harness(monkeypatch, chat_helpers, history=[])
     monkeypatch.setattr(
         user_time, "current_datetime_context_message",
-        lambda now_utc=None: {"role": "user", "content": "[Context — current date/time]\nToday is 2026-06-07, 09:16 UTC."},
+        lambda now_utc=None: {"role": "system", "content": "[Context — current date/time]\nToday is 2026-06-07, 09:16 UTC."},
         raising=False,
     )
 
@@ -145,7 +156,7 @@ async def test_static_system_prefix_is_byte_identical_across_turns(monkeypatch):
     # Turn 2: clock has moved on to 09:17 — a real per-turn drift source.
     monkeypatch.setattr(
         user_time, "current_datetime_context_message",
-        lambda now_utc=None: {"role": "user", "content": "[Context — current date/time]\nToday is 2026-06-07, 09:17 UTC."},
+        lambda now_utc=None: {"role": "system", "content": "[Context — current date/time]\nToday is 2026-06-07, 09:17 UTC."},
         raising=False,
     )
     ctx2 = await chat_helpers.build_chat_context(
@@ -164,11 +175,11 @@ async def test_static_system_prefix_is_byte_identical_across_turns(monkeypatch):
     # The dynamic timestamp must NOT appear in any system-role message...
     assert "09:16" not in sys1 and "09:17" not in sys1
     assert "09:16" not in sys2 and "09:17" not in sys2
-    # ...it must show up as a user-role context message instead.
-    user_blobs = "\n".join(m.get("content") or "" for m in ctx1.messages if m.get("role") == "user")
-    assert "09:16" in user_blobs
-    user_blobs2 = "\n".join(m.get("content") or "" for m in ctx2.messages if m.get("role") == "user")
-    assert "09:17" in user_blobs2
+    dynamic1 = [m for m in ctx1.messages if m.get("role") == "system" and (m.get("content") or "").startswith("[Context — current date/time")]
+    dynamic2 = [m for m in ctx2.messages if m.get("role") == "system" and (m.get("content") or "").startswith("[Context — current date/time")]
+    assert len(dynamic1) == len(dynamic2) == 1
+    assert "09:16" in dynamic1[0]["content"]
+    assert "09:17" in dynamic2[0]["content"]
 
 
 @pytest.mark.asyncio
@@ -184,7 +195,7 @@ async def test_changed_instructions_do_change_the_system_prefix(monkeypatch):
     sess, request, chat_handler, chat_processor = _build_context_harness(monkeypatch, chat_helpers, history=[])
     monkeypatch.setattr(
         user_time, "current_datetime_context_message",
-        lambda now_utc=None: {"role": "user", "content": "[Context — current date/time]\nToday is 2026-06-07."},
+        lambda now_utc=None: {"role": "system", "content": "[Context — current date/time]\nToday is 2026-06-07."},
         raising=False,
     )
 
@@ -221,13 +232,13 @@ async def test_changed_instructions_do_change_the_system_prefix(monkeypatch):
 # 2. current_datetime_context_message returns a user-role message
 # --------------------------------------------------------------------------- #
 
-def test_current_datetime_is_user_role_message_not_system():
+def test_current_datetime_is_dynamic_system_message():
     from datetime import datetime, timezone
     from src.user_time import current_datetime_context_message, clear_user_time_context
 
     clear_user_time_context()
     msg = current_datetime_context_message(datetime(2026, 6, 7, 9, 16, tzinfo=timezone.utc))
-    assert msg["role"] == "user"
+    assert msg["role"] == "system"
     assert "Current date and time" in msg["content"]
 
 

@@ -4,7 +4,7 @@
 
 ## `_clean_search_query` — function, line 16
 - **called from:**
-- `src/chat_processor.py:476`
+- `src/chat_processor.py:474`
 - `tests/test_web_search_query_sanitization.py:36`
 - `tests/test_web_search_query_sanitization.py:50`
 - `tests/test_web_search_query_sanitization.py:62`
@@ -80,12 +80,12 @@
 
 ## `ChatProcessor._select_pinned_memories` — method, line 116
 - **called from:**
-- `src/chat_processor.py:353`
+- `src/chat_processor.py:351`
 
 ## `ChatProcessor._is_memory_management_request` — method, line 156
 - decorator: `staticmethod`
 - **called from:**
-- `src/chat_processor.py:346`
+- `src/chat_processor.py:344`
 - `tests/test_chat_processor_pinned_memory.py:203`
 - `tests/test_chat_processor_pinned_memory.py:204`
 - `tests/test_chat_processor_pinned_memory.py:205`
@@ -93,7 +93,7 @@
 ## `ChatProcessor._hybrid_retrieve` — method, line 167
 - **called from:**
 - `src/chat_processor.py:139`
-- `src/chat_processor.py:370`
+- `src/chat_processor.py:368`
 
 ## `ChatProcessor._bm25_score` — method, line 208
 - **called from:**

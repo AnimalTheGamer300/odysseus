@@ -12,7 +12,7 @@
 - `src/research_handler.py:208`
 - `src/research_handler.py:1081`
 - `src/research_handler.py:1135`
-- `src/task_scheduler.py:2312`
+- `src/task_scheduler.py:2311`
 - `src/visual_report.py:2750`
 - `tests/test_research_utils.py:9`
 - `tests/test_research_utils.py:13`

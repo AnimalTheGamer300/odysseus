@@ -207,7 +207,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/research_handler.py:382`
 - `src/research_handler.py:406`
 - `src/research_handler.py:1074`
-- `src/task_scheduler.py:2275`
+- `src/task_scheduler.py:2274`
 - `tests/test_deep_research_action_planning.py:490`
 - `tests/test_tts_cache_stats.py:10`
 - `tests/test_tts_speed_malformed.py:22`

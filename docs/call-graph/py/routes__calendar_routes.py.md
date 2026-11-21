@@ -203,8 +203,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_parse_due_time_first.py:62`
 - `tests/test_redos_residual_python.py:170`
 - `tests/test_redos_residual_python.py:171`
-- `tests/test_user_time.py:258`
-- `tests/test_user_time.py:279`
+- `tests/test_user_time.py:264`
+- `tests/test_user_time.py:285`
 
 ## `_parse_time` — function, line 423
 - **called from:**

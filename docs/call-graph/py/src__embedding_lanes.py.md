@@ -150,7 +150,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:518`
 - `src/agent_tools/web_tools_prewave3.py:522`
 - `src/app_initializer.py:109`
-- … +316 more (grep the name in repo)
+- … +317 more (grep the name in repo)
 
 ## `EmbeddingLane.stats` — method, line 48
 - **called from:**

@@ -592,6 +592,7 @@ def _prepare_summary_source(
     ])
     replay_tool_events_as_native(
         source, max_events_per_turn=200, max_chars_per_turn=0,
+        respect_disabled_tools=False, prune_spam=False,
     )
     return prune_redundant_tool_noise(source)
 

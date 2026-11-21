@@ -15,8 +15,8 @@
 
 ## `normalize_thinking_markup` — function, line 117
 - **called from:**
-- `routes/chat_helpers.py:1668`
-- `routes/chat_helpers.py:1800`
+- `routes/chat_helpers.py:1663`
+- `routes/chat_helpers.py:1795`
 - `src/text_helpers.py:173`
 - `tests/test_redos_llm_parsers.py:43`
 - `tests/test_redos_llm_parsers.py:56`
@@ -34,7 +34,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/memory_extractor.py:958`
 - `src/builtin_actions.py:736`
 - `src/research_utils.py:23`
-- `src/task_scheduler.py:1825`
+- `src/task_scheduler.py:1824`
 - `src/text_helpers.py:195`
 - `tests/test_redos_llm_parsers.py:42`
 - `tests/test_redos_llm_parsers.py:48`
@@ -71,7 +71,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/research_handler.py:208`
 - `src/research_handler.py:1081`
 - `src/research_handler.py:1135`
-- `src/task_scheduler.py:2312`
+- `src/task_scheduler.py:2311`
 - `src/visual_report.py:2750`
 - `tests/test_research_utils.py:9`
 - `tests/test_research_utils.py:13`
