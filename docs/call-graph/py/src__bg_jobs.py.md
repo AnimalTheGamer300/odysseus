@@ -112,7 +112,7 @@
 ## `launch` — function, line 82
 - decorator: `store_transaction(lambda: _STORE)`
 - **called from:**
-- `src/tool_execution.py:2240`
+- `src/tool_execution.py:2233`
 - `tests/markdown_browser_check.py:66`
 - `tests/markdown_screenshot.py:80`
 - `tests/process_resource_helpers.py:25`
@@ -338,7 +338,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16995 more (grep the name in repo)
+- … +16992 more (grep the name in repo)
 
 ## `kill` — function, line 408
 - decorator: `store_transaction(lambda: _STORE)`

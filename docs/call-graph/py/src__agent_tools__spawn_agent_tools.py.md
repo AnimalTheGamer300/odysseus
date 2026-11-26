@@ -31,6 +31,7 @@
 
 ## `SpawnAgentTool` — class, line 266
 - **called from:**
+- `src/agent_tools/__init__.py:72`
 - `tests/test_spawn_agent.py:182`
 - `tests/test_spawn_agent.py:200`
 
@@ -100,6 +101,7 @@
 
 ## `CheckAgentsTool` — class, line 307
 - **called from:**
+- `src/agent_tools/__init__.py:73`
 - `tests/test_spawn_agent.py:212`
 - `tests/test_spawn_agent.py:215`
 

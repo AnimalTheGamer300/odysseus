@@ -93,7 +93,7 @@
 - `routes/email/email_routes.py:3610`
 - `routes/emoji_routes.py:78`
 - `routes/note/note_routes.py:285`
-- … +552 more (grep the name in repo)
+- … +551 more (grep the name in repo)
 
 ## `is_ambiguous` — function, line 315
 - **called from:**

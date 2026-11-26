@@ -22,8 +22,8 @@
 
 ## `_record` — function, line 49
 - **called from:**
-- `src/agent_loop.py:11011`
-- `src/agent_loop.py:11013`
+- `src/agent_loop.py:10997`
+- `src/agent_loop.py:10999`
 - `src/agent_runtime/owned_resources.py:236`
 - `src/agent_runtime/owned_resources.py:312`
 - `src/agent_runtime/owned_resources.py:342`
@@ -75,26 +75,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28804`
-- `src/agent_loop.py:31372`
-- `src/agent_loop.py:31633`
+- `src/agent_loop.py:28764`
+- `src/agent_loop.py:31332`
+- `src/agent_loop.py:31593`
+- `src/agent_loop.py:31858`
 - `src/agent_loop.py:31898`
-- `src/agent_loop.py:31938`
-- `src/agent_loop.py:31969`
-- `src/agent_loop.py:32022`
-- `src/agent_loop.py:32355`
-- `src/agent_loop.py:34570`
-- `src/agent_loop.py:36605`
-- `src/agent_loop.py:36928`
-- `src/agent_loop.py:37141`
-- `src/agent_loop.py:37196`
-- `src/agent_loop.py:37253`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37599`
-- `src/agent_loop.py:37705`
-- `src/agent_loop.py:38683`
-- `src/agent_loop.py:38684`
-- `src/agent_loop.py:38689`
+- `src/agent_loop.py:31929`
+- `src/agent_loop.py:31982`
+- `src/agent_loop.py:32315`
+- `src/agent_loop.py:34530`
+- `src/agent_loop.py:36565`
+- `src/agent_loop.py:36888`
+- `src/agent_loop.py:37101`
+- `src/agent_loop.py:37156`
+- `src/agent_loop.py:37213`
+- `src/agent_loop.py:37547`
+- `src/agent_loop.py:37559`
+- `src/agent_loop.py:37665`
+- `src/agent_loop.py:38643`
+- `src/agent_loop.py:38644`
+- `src/agent_loop.py:38649`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -185,26 +185,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28804`
-- `src/agent_loop.py:31372`
-- `src/agent_loop.py:31633`
+- `src/agent_loop.py:28764`
+- `src/agent_loop.py:31332`
+- `src/agent_loop.py:31593`
+- `src/agent_loop.py:31858`
 - `src/agent_loop.py:31898`
-- `src/agent_loop.py:31938`
-- `src/agent_loop.py:31969`
-- `src/agent_loop.py:32022`
-- `src/agent_loop.py:32355`
-- `src/agent_loop.py:34570`
-- `src/agent_loop.py:36605`
-- `src/agent_loop.py:36928`
-- `src/agent_loop.py:37141`
-- `src/agent_loop.py:37196`
-- `src/agent_loop.py:37253`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37599`
-- `src/agent_loop.py:37705`
-- `src/agent_loop.py:38683`
-- `src/agent_loop.py:38684`
-- `src/agent_loop.py:38689`
+- `src/agent_loop.py:31929`
+- `src/agent_loop.py:31982`
+- `src/agent_loop.py:32315`
+- `src/agent_loop.py:34530`
+- `src/agent_loop.py:36565`
+- `src/agent_loop.py:36888`
+- `src/agent_loop.py:37101`
+- `src/agent_loop.py:37156`
+- `src/agent_loop.py:37213`
+- `src/agent_loop.py:37547`
+- `src/agent_loop.py:37559`
+- `src/agent_loop.py:37665`
+- `src/agent_loop.py:38643`
+- `src/agent_loop.py:38644`
+- `src/agent_loop.py:38649`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -298,15 +298,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_execution.py:1236`
 - `src/tool_execution.py:1620`
 - `src/tool_execution.py:1658`
-- `src/tool_execution.py:1974`
-- `src/tool_execution.py:2144`
-- `src/tool_execution.py:2147`
+- `src/tool_execution.py:1967`
+- `src/tool_execution.py:2137`
+- `src/tool_execution.py:2140`
 - … +28 more (grep the name in repo)
 
 ## `needs_owned_binding` — function, line 241
 - **called from:**
 - `src/tool_approvals.py:445`
-- `src/tool_execution.py:1841`
+- `src/tool_execution.py:1834`
 - `tests/test_runtime_resource_integration.py:342`
 
 ## `resolve_owned_operation` — function, line 275
@@ -329,7 +329,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `admit_owned_operation` — function, line 412
 - **called from:**
-- `src/tool_execution.py:1844`
+- `src/tool_execution.py:1837`
 - `tests/test_owned_resource_identity.py:289`
 
 ## `active_owned_operation` — function, line 429
@@ -340,7 +340,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_execution.py:1618`
 - `src/tool_execution.py:1631`
 - `src/tool_execution.py:1656`
-- `src/tool_execution.py:2145`
+- `src/tool_execution.py:2138`
 - `src/tools/notes.py:81`
 - `src/tools/vault.py:72`
 - `tests/test_owned_resource_identity.py:97`
@@ -352,7 +352,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `bind_owned_operation` — function, line 434
 - decorator: `contextmanager`
 - **called from:**
-- `src/tool_execution.py:1982`
+- `src/tool_execution.py:1975`
 - `tests/test_owned_resource_identity.py:229`
 - `tests/test_owned_resource_identity.py:297`
 

@@ -92,26 +92,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28804`
-- `src/agent_loop.py:31372`
-- `src/agent_loop.py:31633`
+- `src/agent_loop.py:28764`
+- `src/agent_loop.py:31332`
+- `src/agent_loop.py:31593`
+- `src/agent_loop.py:31858`
 - `src/agent_loop.py:31898`
-- `src/agent_loop.py:31938`
-- `src/agent_loop.py:31969`
-- `src/agent_loop.py:32022`
-- `src/agent_loop.py:32355`
-- `src/agent_loop.py:34570`
-- `src/agent_loop.py:36605`
-- `src/agent_loop.py:36928`
-- `src/agent_loop.py:37141`
-- `src/agent_loop.py:37196`
-- `src/agent_loop.py:37253`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37599`
-- `src/agent_loop.py:37705`
-- `src/agent_loop.py:38683`
-- `src/agent_loop.py:38684`
-- `src/agent_loop.py:38689`
+- `src/agent_loop.py:31929`
+- `src/agent_loop.py:31982`
+- `src/agent_loop.py:32315`
+- `src/agent_loop.py:34530`
+- `src/agent_loop.py:36565`
+- `src/agent_loop.py:36888`
+- `src/agent_loop.py:37101`
+- `src/agent_loop.py:37156`
+- `src/agent_loop.py:37213`
+- `src/agent_loop.py:37547`
+- `src/agent_loop.py:37559`
+- `src/agent_loop.py:37665`
+- `src/agent_loop.py:38643`
+- `src/agent_loop.py:38644`
+- `src/agent_loop.py:38649`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -205,14 +205,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_execution.py:1236`
 - `src/tool_execution.py:1620`
 - `src/tool_execution.py:1658`
-- `src/tool_execution.py:1974`
-- `src/tool_execution.py:2144`
-- `src/tool_execution.py:2147`
+- `src/tool_execution.py:1967`
+- `src/tool_execution.py:2137`
+- `src/tool_execution.py:2140`
 - … +28 more (grep the name in repo)
 
 ## `bind_backend_for_operation` — function, line 194
 - **called from:**
-- `src/tool_execution.py:1817`
+- `src/tool_execution.py:1810`
 - `tests/test_remote_resource_identity.py:172`
 - `tests/test_remote_resource_identity.py:242`
 - `tests/test_wave3_local_control.py:163`
@@ -225,7 +225,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/integrations.py:521`
 - `src/mcp_manager.py:588`
 - `src/tool_execution.py:1470`
-- `src/tool_execution.py:2142`
+- `src/tool_execution.py:2135`
 - `src/tools/system.py:730`
 - `tests/test_owned_resource_identity.py:292`
 - `tests/test_owned_resource_identity.py:304`
@@ -237,7 +237,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `bind_backend_operation` — function, line 231
 - decorator: `contextmanager`
 - **called from:**
-- `src/tool_execution.py:1982`
+- `src/tool_execution.py:1975`
 - `tests/test_remote_resource_identity.py:176`
 - `tests/test_remote_resource_identity.py:243`
 - `tests/test_wave3_local_control.py:165`

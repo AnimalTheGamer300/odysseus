@@ -29,11 +29,11 @@
 - **called from:**
 - `scripts/odysseus_domain_audit.py:346`
 - `scripts/odysseus_domain_audit.py:374`
-- `src/agent_loop.py:10646`
-- `src/agent_loop.py:14820`
-- `src/agent_loop.py:15275`
-- `src/agent_loop.py:15645`
-- `src/agent_loop.py:23386`
+- `src/agent_loop.py:10632`
+- `src/agent_loop.py:14806`
+- `src/agent_loop.py:15261`
+- `src/agent_loop.py:15631`
+- `src/agent_loop.py:23346`
 - `src/app_initializer.py:91`
 - `src/builtin_actions.py:2138`
 - `src/builtin_actions.py:2271`
@@ -418,7 +418,7 @@
 - **called from:**
 - `routes/skills_routes.py:549`
 - `services/memory/skills.py:418`
-- `src/agent_loop.py:15348`
+- `src/agent_loop.py:15334`
 - `tests/test_skills_manager_owner_isolation.py:264`
 
 ## `SkillsManager.read_skill_md` — method, line 631
@@ -450,7 +450,7 @@
 - `routes/skills_routes.py:327`
 - `routes/skills_routes.py:340`
 - `routes/skills_routes.py:537`
-- `src/agent_loop.py:15647`
+- `src/agent_loop.py:15633`
 - `src/chat_processor.py:549`
 - `tests/test_skill_index_local_model_gating.py:66`
 - `tests/test_skill_index_local_model_gating.py:75`
@@ -474,9 +474,9 @@
 ## `SkillsManager.get_relevant_skills` — method, line 761
 - **called from:**
 - `routes/skills_routes.py:872`
-- `src/agent_loop.py:10648`
-- `src/agent_loop.py:15307`
-- `src/agent_loop.py:23395`
+- `src/agent_loop.py:10634`
+- `src/agent_loop.py:15293`
+- `src/agent_loop.py:23355`
 - `src/tools/system.py:236`
 - `tests/test_skill_index_toolset_gating.py:133`
 - `tests/test_skill_index_toolset_gating.py:150`

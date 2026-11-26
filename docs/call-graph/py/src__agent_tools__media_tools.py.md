@@ -189,7 +189,7 @@
 
 ## `ExtractTextTool` — class, line 424
 - **called from:**
-- `src/agent_tools/__init__.py:50`
+- `src/agent_tools/__init__.py:51`
 - `src/agent_tools/media_tools.py:917`
 - `tests/test_extract_text_tool.py:35`
 - `tests/test_extract_text_tool.py:36`
@@ -272,7 +272,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `InspectMediaTool` — class, line 531
 - **called from:**
-- `src/agent_tools/__init__.py:49`
+- `src/agent_tools/__init__.py:50`
 - `tests/test_extract_text_tool.py:133`
 - `tests/test_extract_text_tool.py:134`
 - `tests/test_inspect_media_percent_ranges.py:33`
@@ -404,7 +404,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TranscribeMediaTool` — class, line 2124
 - **called from:**
-- `src/agent_tools/__init__.py:51`
+- `src/agent_tools/__init__.py:52`
 - `tests/test_inspect_media_tool.py:1689`
 - `tests/test_inspect_media_tool.py:1729`
 - `tests/test_inspect_media_tool.py:1762`

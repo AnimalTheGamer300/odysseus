@@ -351,7 +351,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_integrations_prompt` — function, line 752
 - **called from:**
-- `src/agent_loop.py:15413`
+- `src/agent_loop.py:15399`
 
 ## `migrate_from_settings` — function, line 778
 - **called from:**

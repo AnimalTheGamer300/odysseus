@@ -120,7 +120,7 @@ def test_parse_message_timestamp_variants():
     assert TS_RE.match(now_iso())
 
 
-# --- Synthetic per-round datetime tool call (2026-11-01) -------------------
+# --- Tool-round message hygiene -------------------------------------------
 
 def _native_round():
     from src.agent_loop import _append_tool_results
@@ -137,42 +137,31 @@ def _native_round():
     return messages
 
 
-def test_native_round_appends_synthetic_datetime_call_and_result():
-    from src.user_time import DATETIME_TOOL_NAME
+def test_native_round_contains_only_model_requested_calls():
     msgs = _native_round()
     assistants = [m for m in msgs if m.get("role") == "assistant"]
     assert len(assistants) == 1
     calls = assistants[0]["tool_calls"]
-    # real call + synthetic datetime call
-    assert [c["function"]["name"] for c in calls] == ["bash", DATETIME_TOOL_NAME]
-    dt_call = calls[-1]
-    assert dt_call["id"] == "call_dt_1"
-    # matching tool result with a natural-language clock line (not a [HH:MM:SS] stamp)
+    assert [c["function"]["name"] for c in calls] == ["bash"]
     tools = [m for m in msgs if m.get("role") == "tool"]
-    dt_result = [m for m in tools if m.get("tool_call_id") == dt_call["id"]]
-    assert len(dt_result) == 1
-    assert "Current date/time:" in dt_result[0]["content"]
-    assert not re.match(r"^\[\d{2}:\d{2}:\d{2}", dt_result[0]["content"])
-    assert dt_result[0]["metadata"].get("synthetic") == "datetime"
+    assert [m["tool_call_id"] for m in tools] == ["call_1"]
     # real tool result content untouched
     real = [m for m in tools if m.get("tool_call_id") == "call_1"][0]
     assert real["content"] == "Sun Nov 1 22:02:33 MST 2026"
     assert real["metadata"]["duration_ms"] == 621
 
 
-def test_synthetic_pair_survives_sanitize_with_fields():
+def test_native_round_sanitize_preserves_real_tool_fields():
     from src.llm_core import _sanitize_llm_messages
     out = _sanitize_llm_messages(_native_round())
     tools = [m for m in out if m.get("role") == "tool"]
-    dt = [m for m in tools if m.get("tool_call_id", "").startswith("call_dt_")][0]
-    assert "timestamp" in dt
-    assert "Current date/time:" in dt["content"]
+    assert len(tools) == 1
     real = [m for m in tools if m.get("tool_call_id") == "call_1"][0]
     assert real.get("duration_ms") == 621
     assert real["content"] == "Sun Nov 1 22:02:33 MST 2026"
 
 
-def test_fenced_round_gets_datetime_line_in_tool_output():
+def test_fenced_round_does_not_inject_datetime_tool_output():
     from src.agent_loop import _append_tool_results
     messages = [{"role": "user", "content": "run it"}]
     _append_tool_results(
@@ -182,13 +171,10 @@ def test_fenced_round_gets_datetime_line_in_tool_output():
     )
     user_msgs = [m for m in messages if m.get("role") == "user" and "tool execution results" in str(m.get("content"))]
     assert user_msgs, "expected the untrusted tool-output block"
-    assert "Current date/time:" in user_msgs[-1]["content"]
-    # and it stays inside the guard markers
-    c = user_msgs[-1]["content"]
-    assert c.index("<<<UNTRUSTED_SOURCE_DATA>>>") < c.index("Current date/time:")
+    assert "Current date/time:" not in user_msgs[-1]["content"]
 
 
-def test_datetime_tool_dispatcher_returns_real_time():
+def test_datetime_tool_is_not_executable():
     import asyncio
     from src.tool_execution import execute_tool_block, NO_TOOL_SECURITY_CONTEXT
     from src.agent_tools import ToolBlock
@@ -196,5 +182,6 @@ def test_datetime_tool_dispatcher_returns_real_time():
     desc, result = asyncio.run(
         execute_tool_block(block, security_context=NO_TOOL_SECURITY_CONTEXT)
     )
-    assert result.get("exit_code") == 0
-    assert "Current date/time:" in result.get("stdout", "")
+    assert desc == "unknown: get_current_datetime"
+    assert result.get("exit_code") == 1
+    assert "Unknown tool" in result.get("error", "")

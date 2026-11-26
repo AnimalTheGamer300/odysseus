@@ -15,7 +15,7 @@
 - `src/agent_runtime/effect_adapters.py:163`
 - `src/agent_tools/filesystem_tools.py:429`
 - `src/tool_execution.py:759`
-- `src/tool_execution.py:2194`
+- `src/tool_execution.py:2187`
 
 ## `_glob_to_regex` — function, line 70
 - **called from:**
@@ -47,7 +47,7 @@
 
 ## `EditFileTool` — class, line 209
 - **called from:**
-- `src/agent_tools/__init__.py:54`
+- `src/agent_tools/__init__.py:55`
 - `tests/test_edit_file.py:76`
 - `tests/test_edit_file.py:87`
 - `tests/test_edit_file.py:96`
@@ -129,7 +129,7 @@
 
 ## `ReadFileTool` — class, line 278
 - **called from:**
-- `src/agent_tools/__init__.py:52`
+- `src/agent_tools/__init__.py:53`
 - `src/agent_tools/web_tools.py:720`
 - `src/agent_tools/web_tools_prewave3.py:724`
 - `tests/test_filesystem_tool_argument_validation.py:12`
@@ -322,11 +322,11 @@
 - `src/agent_tools/filesystem_tools.py:419`
 - `src/agent_tools/filesystem_tools.py:420`
 - `src/tool_execution.py:756`
-- `src/tool_execution.py:2191`
+- `src/tool_execution.py:2184`
 
 ## `WriteFileTool` — class, line 412
 - **called from:**
-- `src/agent_tools/__init__.py:53`
+- `src/agent_tools/__init__.py:54`
 - `tests/test_filesystem_tool_argument_validation.py:14`
 - `tests/test_filesystem_tool_argument_validation.py:15`
 - `tests/test_filesystem_tool_argument_validation.py:55`
@@ -496,7 +496,7 @@
 
 ## `ApplyPatchTool` — class, line 550
 - **called from:**
-- `src/agent_tools/__init__.py:55`
+- `src/agent_tools/__init__.py:56`
 - `tests/test_apply_patch_transaction.py:49`
 
 ## `ApplyPatchTool.execute` — method (async), line 551
@@ -576,7 +576,7 @@
 
 ## `LsTool` — class, line 786
 - **called from:**
-- `src/agent_tools/__init__.py:57`
+- `src/agent_tools/__init__.py:58`
 - `tests/test_agent_state_dir_confinement.py:240`
 - `tests/test_agent_state_dir_confinement.py:279`
 - `tests/test_agent_state_dir_confinement.py:760`
@@ -651,7 +651,7 @@
 
 ## `GlobTool` — class, line 840
 - **called from:**
-- `src/agent_tools/__init__.py:58`
+- `src/agent_tools/__init__.py:59`
 - `tests/test_agent_state_dir_confinement.py:243`
 - `tests/test_agent_state_dir_confinement.py:280`
 - `tests/test_agent_state_dir_confinement.py:601`
@@ -727,7 +727,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `GrepTool` — class, line 947
 - **called from:**
-- `src/agent_tools/__init__.py:59`
+- `src/agent_tools/__init__.py:60`
 - `tests/test_agent_state_dir_confinement.py:246`
 - `tests/test_agent_state_dir_confinement.py:281`
 - `tests/test_agent_state_dir_confinement.py:604`
@@ -854,7 +854,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `GetWorkspaceTool` — class, line 1353
 - **called from:**
-- `src/agent_tools/__init__.py:65`
+- `src/agent_tools/__init__.py:66`
 
 ## `GetWorkspaceTool.execute` — method (async), line 1356
 - **called from:**

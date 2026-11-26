@@ -194,6 +194,8 @@ def _native_args_for_event(command: str) -> str:
     return json.dumps({"command": text}, ensure_ascii=False)
 
 
+# Older development builds briefly persisted this synthetic call. Keep it out
+# of reconstructed native history even though current builds never create it.
 _REPLAY_ALWAYS_EXCLUDED_TOOLS = {"get_current_datetime"}
 
 

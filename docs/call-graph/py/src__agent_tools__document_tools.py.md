@@ -22,8 +22,8 @@
 - **called from:**
 - `mcp_servers/email_server.py:2863`
 - `mcp_servers/email_server.py:2910`
-- `src/agent_loop.py:14925`
-- `src/agent_loop.py:15065`
+- `src/agent_loop.py:14911`
+- `src/agent_loop.py:15051`
 - `src/agent_tools/document_tools.py:495`
 - `src/agent_tools/document_tools.py:612`
 - `src/agent_tools/document_tools.py:659`
@@ -60,11 +60,11 @@
 
 ## `set_active_model` — function, line 65
 - **called from:**
-- `src/agent_loop.py:14889`
+- `src/agent_loop.py:14875`
 
 ## `get_active_model` — function, line 71
 - **called from:**
-- `src/agent_loop.py:4903`
+_no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
 ## `get_active_document` — function, line 76
 - **called from:**
@@ -205,7 +205,7 @@
 
 ## `CreateDocumentTool` — class, line 507
 - **called from:**
-- `src/agent_tools/__init__.py:60`
+- `src/agent_tools/__init__.py:61`
 
 ## `CreateDocumentTool.execute` — method (async), line 508
 - **called from:**
@@ -273,7 +273,7 @@
 
 ## `UpdateDocumentTool` — class, line 633
 - **called from:**
-- `src/agent_tools/__init__.py:61`
+- `src/agent_tools/__init__.py:62`
 - `tests/test_tool_approvals.py:385`
 
 ## `UpdateDocumentTool.execute` — method (async), line 634
@@ -412,7 +412,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `EditDocumentTool` — class, line 791
 - **called from:**
-- `src/agent_tools/__init__.py:62`
+- `src/agent_tools/__init__.py:63`
 - `tests/test_upload_handler_cleanup.py:692`
 
 ## `EditDocumentTool.execute` — method (async), line 792
@@ -481,7 +481,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `SuggestDocumentTool` — class, line 994
 - **called from:**
-- `src/agent_tools/__init__.py:63`
+- `src/agent_tools/__init__.py:64`
 
 ## `SuggestDocumentTool.execute` — method (async), line 995
 - **called from:**
@@ -549,7 +549,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ManageDocumentTool` — class, line 1075
 - **called from:**
-- `src/agent_tools/__init__.py:64`
+- `src/agent_tools/__init__.py:65`
 
 ## `ManageDocumentTool.execute` — method (async), line 1076
 - **called from:**

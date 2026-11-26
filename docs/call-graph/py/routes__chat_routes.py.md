@@ -270,7 +270,7 @@
 ## `_mentions_pdf_url` — function, line 339
 - **called from:**
 - `routes/chat_routes.py:359`
-- `src/agent_loop.py:7636`
+- `src/agent_loop.py:7622`
 - `tests/test_redos_core_parsers.py:259`
 - `tests/test_redos_residual_python.py:121`
 
@@ -373,7 +373,7 @@
 
 ## `route_tool` — function (async), line 827
 - **called from:**
-- `src/tool_execution.py:2200`
+- `src/tool_execution.py:2193`
 
 ## `_stream_agent_with_execution_bridge` — function (async), line 858
 - **called from:**

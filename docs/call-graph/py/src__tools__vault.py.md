@@ -25,12 +25,12 @@
 
 ## `do_vault_search` — function (async), line 47
 - **called from:**
-- `src/tool_execution.py:2471`
+- `src/tool_execution.py:2464`
 
 ## `do_vault_get` — function (async), line 96
 - **called from:**
-- `src/tool_execution.py:2474`
+- `src/tool_execution.py:2467`
 
 ## `do_vault_unlock` — function (async), line 154
 - **called from:**
-- `src/tool_execution.py:2477`
+- `src/tool_execution.py:2470`

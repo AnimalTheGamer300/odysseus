@@ -40,7 +40,7 @@
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2014`
+- `src/tool_execution.py:2007`
 - `src/turn_contract.py:6640`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
@@ -152,7 +152,7 @@
 - `mcp_servers/email_server.py:1272`
 - `mcp_servers/email_server.py:1292`
 - `mcp_servers/email_server.py:1304`
-- … +5868 more (grep the name in repo)
+- … +5866 more (grep the name in repo)
 
 ## `current` — method?, line 155
 - **called from:**
@@ -190,7 +190,7 @@
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2014`
+- `src/tool_execution.py:2007`
 - `src/turn_contract.py:6640`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`
@@ -371,8 +371,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26025`
-- `src/agent_loop.py:34033`
+- `src/agent_loop.py:25985`
+- `src/agent_loop.py:33993`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`

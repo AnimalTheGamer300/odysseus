@@ -9,8 +9,8 @@
 
 ## `_normalize_usage_counts` — function, line 49
 - **called from:**
-- `src/agent_loop.py:22833`
-- `src/agent_loop.py:28092`
+- `src/agent_loop.py:22793`
+- `src/agent_loop.py:28052`
 - `src/llm_core.py:3584`
 - `src/llm_core.py:3695`
 - `src/llm_core.py:3866`
@@ -27,8 +27,8 @@
 - **called from:**
 - `routes/chat_routes.py:1292`
 - `routes/chat_routes.py:5238`
-- `src/agent_loop.py:22911`
-- `src/agent_loop.py:27783`
+- `src/agent_loop.py:22871`
+- `src/agent_loop.py:27743`
 - `src/llm_core.py:2928`
 - `src/llm_core.py:4428`
 - `src/llm_core.py:4882`
@@ -104,7 +104,7 @@
 
 ## `_strip_visible_chat_template_artifacts` — function, line 353
 - **called from:**
-- `src/agent_loop.py:22887`
+- `src/agent_loop.py:22847`
 - `src/llm_core.py:4192`
 
 ## `_harmony_suffix_hold_len` — function, line 357
@@ -482,7 +482,7 @@
 ## `_is_ollama_native_url` — function, line 711
 - **called from:**
 - `scripts/dump_agent_prompt.py:89`
-- `src/agent_loop.py:8745`
+- `src/agent_loop.py:8731`
 - `src/llm_core.py:1143`
 - `src/llm_core.py:1415`
 - `tests/test_ollama_port_detection.py:32`
@@ -504,7 +504,7 @@
 - **called from:**
 - `scripts/dump_agent_prompt.py:90`
 - `scripts/dump_agent_prompt.py:329`
-- `src/agent_loop.py:8746`
+- `src/agent_loop.py:8732`
 - `src/llm_core.py:3198`
 - `src/llm_core.py:3477`
 - `tests/test_llm_core_ollama_thinking.py:79`
@@ -1235,7 +1235,7 @@
 - `tests/test_temporal_grounding_stamps.py:66`
 - `tests/test_temporal_grounding_stamps.py:85`
 - `tests/test_temporal_grounding_stamps.py:106`
-- `tests/test_temporal_grounding_stamps.py:165`
+- `tests/test_temporal_grounding_stamps.py:156`
 
 ## `_is_dynamic_time_system_message` — function, line 2470
 - **called from:**
@@ -1336,7 +1336,7 @@
 
 ## `dedupe_model_candidates` — function, line 2829
 - **called from:**
-- `src/agent_loop.py:26885`
+- `src/agent_loop.py:26845`
 - `src/llm_core.py:2853`
 - `src/llm_core.py:2898`
 - `src/llm_core.py:2956`
@@ -1410,13 +1410,13 @@
 - `services/memory/memory_extractor.py:937`
 - `services/memory/memory_extractor.py:1028`
 - `services/memory/skill_extractor.py:199`
-- `src/agent_loop.py:17246`
-- `src/agent_loop.py:28526`
-- `src/agent_loop.py:30644`
-- `src/agent_loop.py:32403`
-- `src/agent_loop.py:37867`
-- `src/agent_loop.py:38154`
-- `src/agent_loop.py:38218`
+- `src/agent_loop.py:17206`
+- `src/agent_loop.py:28486`
+- `src/agent_loop.py:30604`
+- `src/agent_loop.py:32363`
+- `src/agent_loop.py:37827`
+- `src/agent_loop.py:38114`
+- `src/agent_loop.py:38178`
 - `src/agent_tools/model_interaction_tools.py:55`
 - `src/agent_tools/model_interaction_tools.py:102`
 - `src/agent_tools/session_tools.py:243`
@@ -1574,8 +1574,8 @@
 ## `stream_llm_with_fallback` — function (async), line 4915
 - **called from:**
 - `routes/chat_routes.py:4533`
-- `src/agent_loop.py:22800`
-- `src/agent_loop.py:27700`
+- `src/agent_loop.py:22760`
+- `src/agent_loop.py:27660`
 - `tests/test_generation_budget.py:182`
 - `tests/test_generation_budget.py:211`
 - `tests/test_generation_budget.py:262`

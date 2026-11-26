@@ -4892,20 +4892,6 @@ def _remaining_checklist_name(value: str) -> str | None:
     return fields[0] if fields is not None else None
 
 
-def _inject_datetime_tool_call() -> bool:
-    """Whether to append the synthetic per-round datetime tool call.
-
-    Skipped for Gemini 3: its endpoint 400s on assistant tool_calls that lack
-    the thought_signature it returned, and a server-injected call has none.
-    """
-    try:
-        from src.agent_tools.document_tools import get_active_model
-        model = (get_active_model() or "").lower()
-    except Exception:
-        model = ""
-    return "gemini" not in model
-
-
 def _parse_simple_notes_tool_request(text: str) -> Optional[tuple[str, str]]:
     """Deterministic fallback for obvious notes commands when a model stalls."""
     value = str(text or "").strip()
@@ -16383,8 +16369,7 @@ def _append_tool_results(
             block for index, block in enumerate(image_blocks)
             if index in selected
         ]
-    from src.user_time import now_iso, current_datetime_line, DATETIME_TOOL_NAME
-    _inject_dt = _inject_datetime_tool_call()
+    from src.user_time import now_iso
     # Most models need only the newest reasoning turn and can otherwise grow
     # context without bound. DeepSeek is stricter: every historical assistant
     # tool-call message must retain the reasoning_content returned with it.
@@ -16431,16 +16416,6 @@ def _append_tool_results(
             }
             for j, tc in enumerate(native_tool_calls)
         ]
-        if _inject_dt:
-            # (2026-11-01) synthetic per-round datetime call: fresh clock for
-            # long tool loops. Request-only - never persisted as a tool event.
-            assistant_msg["tool_calls"].append(
-                {
-                    "id": f"call_dt_{round_num}",
-                    "type": "function",
-                    "function": {"name": DATETIME_TOOL_NAME, "arguments": "{}"},
-                }
-            )
         messages.append(assistant_msg)
         for j, tc in enumerate(native_tool_calls):
             result_text = tool_result_texts[j] if j < len(tool_result_texts) else ""
@@ -16482,7 +16457,7 @@ def _append_tool_results(
                 }
             # (2026-11-01) ts/duration ride in metadata; the payload boundary turns
             # them into structured timestamp/duration_ms fields on the tool message.
-            if _inject_dt and (record.get("ts") or record.get("duration_ms") is not None):
+            if record.get("ts") or record.get("duration_ms") is not None:
                 _meta = dict(result_message.get("metadata") or {})
                 if record.get("ts"):
                     _meta["ts"] = record["ts"]
@@ -16490,17 +16465,6 @@ def _append_tool_results(
                     _meta["duration_ms"] = record["duration_ms"]
                 result_message["metadata"] = _meta
             messages.append(result_message)
-        if _inject_dt:
-            # (2026-11-01) matching result for the synthetic datetime call -
-            # request-only, never persisted, never rendered as a tool card.
-            messages.append(
-                {
-                    "role": "tool",
-                    "tool_call_id": f"call_dt_{round_num}",
-                    "content": current_datetime_line(),
-                    "metadata": {"ts": now_iso(), "synthetic": "datetime"},
-                }
-            )
         if image_blocks:
             visual_evidence = untrusted_context_message(
                 "tool visual evidence",
@@ -16513,10 +16477,6 @@ def _append_tool_results(
             messages.append(visual_evidence)
     else:
         tool_output_text = "\n\n".join(tool_results)
-        if _inject_dt:
-            # (2026-11-01) fenced models get the same per-round clock as a plain
-            # line inside the untrusted tool-output block (request-only).
-            tool_output_text += "\n\n" + current_datetime_line()
         # An approved-action replay injects the sealed tool result with no
         # assistant prose for that round, which used to append an assistant turn
         # whose content was "". Anthropic's Messages API rejects a non-final

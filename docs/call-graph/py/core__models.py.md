@@ -91,26 +91,26 @@
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28804`
-- `src/agent_loop.py:31372`
-- `src/agent_loop.py:31633`
+- `src/agent_loop.py:28764`
+- `src/agent_loop.py:31332`
+- `src/agent_loop.py:31593`
+- `src/agent_loop.py:31858`
 - `src/agent_loop.py:31898`
-- `src/agent_loop.py:31938`
-- `src/agent_loop.py:31969`
-- `src/agent_loop.py:32022`
-- `src/agent_loop.py:32355`
-- `src/agent_loop.py:34570`
-- `src/agent_loop.py:36605`
-- `src/agent_loop.py:36928`
-- `src/agent_loop.py:37141`
-- `src/agent_loop.py:37196`
-- `src/agent_loop.py:37253`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37599`
-- `src/agent_loop.py:37705`
-- `src/agent_loop.py:38683`
-- `src/agent_loop.py:38684`
-- `src/agent_loop.py:38689`
+- `src/agent_loop.py:31929`
+- `src/agent_loop.py:31982`
+- `src/agent_loop.py:32315`
+- `src/agent_loop.py:34530`
+- `src/agent_loop.py:36565`
+- `src/agent_loop.py:36888`
+- `src/agent_loop.py:37101`
+- `src/agent_loop.py:37156`
+- `src/agent_loop.py:37213`
+- `src/agent_loop.py:37547`
+- `src/agent_loop.py:37559`
+- `src/agent_loop.py:37665`
+- `src/agent_loop.py:38643`
+- `src/agent_loop.py:38644`
+- `src/agent_loop.py:38649`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -207,7 +207,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16995 more (grep the name in repo)
+- … +16992 more (grep the name in repo)
 
 ## `Session` — class, line 98
 - decorator: `dataclass`
@@ -359,7 +359,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/memory_extractor.py:916`
 - `services/memory/skill_extractor.py:155`
 - `src/agent_jobs.py:315`
-- `src/agent_loop.py:25291`
+- `src/agent_loop.py:25251`
 - `src/agent_tools/session_tools.py:221`
 - `src/agent_tools/session_tools.py:469`
 - `src/bg_monitor.py:183`
@@ -446,7 +446,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16995 more (grep the name in repo)
+- … +16992 more (grep the name in repo)
 
 ## `Session.__getitem__` — method, line 219
 - **called from:**

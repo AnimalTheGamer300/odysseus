@@ -140,7 +140,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:4445`
 - `routes/gallery/gallery_routes.py:2666`
 - `src/agent_tools/editor_tools.py:664`
-- `src/tool_execution.py:2271`
+- `src/tool_execution.py:2264`
 - `tests/test_ai_image_url_safety.py:71`
 - `tests/test_ai_image_url_safety.py:98`
 - `tests/test_editor_generation_model_routing.py:321`
@@ -231,7 +231,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `do_edit_image` — function (async), line 1551
 - **called from:**
 - `routes/chat_routes.py:4435`
-- `src/tool_execution.py:2453`
+- `src/tool_execution.py:2446`
 - `tests/test_edit_image_tool.py:82`
 - `tests/test_edit_image_tool.py:107`
 - `tests/test_edit_image_tool.py:117`
@@ -335,7 +335,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `do_edit_image` — function (async), line 1906
 - **called from:**
 - `routes/chat_routes.py:4435`
-- `src/tool_execution.py:2453`
+- `src/tool_execution.py:2446`
 - `tests/test_edit_image_tool.py:82`
 - `tests/test_edit_image_tool.py:107`
 - `tests/test_edit_image_tool.py:117`
@@ -418,5 +418,5 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `dispatch_ai_tool` — function (async), line 2171
 - **called from:**
 - `src/ai_interaction.py:223`
-- `src/tool_execution.py:2382`
+- `src/tool_execution.py:2375`
 - `tests/test_ai_interaction_owner_scope.py:60`

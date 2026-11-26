@@ -44,7 +44,7 @@
 - `src/clean_agent_preview.py:7892`
 - `src/teacher_escalation.py:86`
 - `src/tool_execution.py:131`
-- `src/tool_execution.py:2014`
+- `src/tool_execution.py:2007`
 - `src/turn_contract.py:6640`
 - `tests/test_agent_state_dir_confinement.py:70`
 - `tests/test_agent_state_dir_confinement.py:161`

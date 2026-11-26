@@ -430,7 +430,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/search/ranking.py:17`
 - `src/agent_loop.py:1744`
 - `src/agent_loop.py:1746`
-- … +415 more (grep the name in repo)
+- … +414 more (grep the name in repo)
 
 ## `mark` — method?, line 1232
 - **called from:**

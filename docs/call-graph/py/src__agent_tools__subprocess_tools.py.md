@@ -75,8 +75,8 @@
 ## `is_host_shell_bridge_url_allowed` — function, line 203
 - **called from:**
 - `routes/chat_routes.py:807`
-- `src/agent_loop.py:9508`
-- `src/agent_loop.py:9554`
+- `src/agent_loop.py:9494`
+- `src/agent_loop.py:9540`
 - `src/agent_tools/subprocess_tools.py:79`
 - `src/agent_tools/subprocess_tools.py:689`
 - `src/tool_execution.py:162`
@@ -176,7 +176,7 @@
 
 ## `BashTool` — class, line 607
 - **called from:**
-- `src/agent_tools/__init__.py:40`
+- `src/agent_tools/__init__.py:41`
 - `tests/test_agent_bash_tmux_env.py:39`
 - `tests/test_agent_bash_tmux_env.py:64`
 - `tests/test_agent_bash_tmux_env.py:84`
@@ -270,7 +270,7 @@
 
 ## `HostShellTool` — class, line 665
 - **called from:**
-- `src/agent_tools/__init__.py:41`
+- `src/agent_tools/__init__.py:42`
 - `tests/test_host_shell_polling.py:94`
 - `tests/test_host_shell_polling.py:142`
 - `tests/test_host_shell_polling.py:186`
@@ -360,7 +360,7 @@
 
 ## `PythonTool` — class, line 909
 - **called from:**
-- `src/agent_tools/__init__.py:42`
+- `src/agent_tools/__init__.py:43`
 - `tests/test_containment_enforcement.py:112`
 - `tests/test_containment_enforcement.py:207`
 - `tests/test_containment_enforcement.py:289`

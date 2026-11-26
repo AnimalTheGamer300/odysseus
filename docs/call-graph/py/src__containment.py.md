@@ -123,26 +123,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28804`
-- `src/agent_loop.py:31372`
-- `src/agent_loop.py:31633`
+- `src/agent_loop.py:28764`
+- `src/agent_loop.py:31332`
+- `src/agent_loop.py:31593`
+- `src/agent_loop.py:31858`
 - `src/agent_loop.py:31898`
-- `src/agent_loop.py:31938`
-- `src/agent_loop.py:31969`
-- `src/agent_loop.py:32022`
-- `src/agent_loop.py:32355`
-- `src/agent_loop.py:34570`
-- `src/agent_loop.py:36605`
-- `src/agent_loop.py:36928`
-- `src/agent_loop.py:37141`
-- `src/agent_loop.py:37196`
-- `src/agent_loop.py:37253`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37599`
-- `src/agent_loop.py:37705`
-- `src/agent_loop.py:38683`
-- `src/agent_loop.py:38684`
-- `src/agent_loop.py:38689`
+- `src/agent_loop.py:31929`
+- `src/agent_loop.py:31982`
+- `src/agent_loop.py:32315`
+- `src/agent_loop.py:34530`
+- `src/agent_loop.py:36565`
+- `src/agent_loop.py:36888`
+- `src/agent_loop.py:37101`
+- `src/agent_loop.py:37156`
+- `src/agent_loop.py:37213`
+- `src/agent_loop.py:37547`
+- `src/agent_loop.py:37559`
+- `src/agent_loop.py:37665`
+- `src/agent_loop.py:38643`
+- `src/agent_loop.py:38644`
+- `src/agent_loop.py:38649`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -528,7 +528,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_tools/subprocess_tools.py:551`
 - `src/containment_worker.py:105`
-- `src/tool_execution.py:2242`
+- `src/tool_execution.py:2235`
 - `tests/test_containment_contract.py:132`
 
 ## `_dir_chain` — function, line 847
@@ -785,10 +785,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finish` — function, line 1499
 - **called from:**
-- `src/agent_loop.py:32688`
-- `src/agent_loop.py:32701`
-- `src/agent_loop.py:32709`
-- `src/agent_loop.py:34569`
+- `src/agent_loop.py:32648`
+- `src/agent_loop.py:32661`
+- `src/agent_loop.py:32669`
+- `src/agent_loop.py:34529`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`

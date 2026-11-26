@@ -185,7 +185,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_action_menu_order.py:292`
 - `tests/test_action_menu_order.py:302`
 - `tests/test_action_menu_order.py:303`
-- … +1069 more (grep the name in repo)
+- … +1067 more (grep the name in repo)
 
 ## `DocsService.add_document` — method (async), line 111
 - **called from:**

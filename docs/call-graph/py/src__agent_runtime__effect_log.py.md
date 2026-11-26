@@ -381,7 +381,7 @@
 - `src/agent_runtime/effect_adapters.py:263`
 - `src/agent_runtime/journal.py:89`
 - `src/agent_runtime/process_resources.py:424`
-- `src/tool_execution.py:1931`
+- `src/tool_execution.py:1924`
 - `tests/test_effect_journal_persistence.py:26`
 - `tests/test_effect_journal_persistence.py:39`
 - `tests/test_effect_journal_persistence.py:53`

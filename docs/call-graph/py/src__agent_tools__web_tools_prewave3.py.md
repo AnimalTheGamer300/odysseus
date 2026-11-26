@@ -142,7 +142,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `WebSearchTool` — class, line 308
 - **called from:**
 - `scripts/probe_empty_search_recovery.py:40`
-- `src/agent_tools/__init__.py:43`
+- `src/agent_tools/__init__.py:44`
 - `tests/test_clean_agent_preview.py:6312`
 - `tests/test_search_publication_intent.py:102`
 - `tests/test_search_publication_intent.py:114`
@@ -224,7 +224,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `WebFetchTool` — class, line 446
 - **called from:**
-- `src/agent_tools/__init__.py:45`
+- `src/agent_tools/__init__.py:46`
 - `src/agent_tools/web_tools.py:1865`
 - `src/agent_tools/web_tools.py:1927`
 - `src/agent_tools/web_tools_prewave3.py:1869`
@@ -244,7 +244,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `WebFetchTool._query_from_request` — method, line 451
 - decorator: `staticmethod`
 - **called from:**
-- `src/agent_loop.py:18563`
+- `src/agent_loop.py:18523`
 - `src/agent_tools/web_tools.py:741`
 - `src/agent_tools/web_tools_prewave3.py:745`
 
@@ -338,7 +338,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `PdfExtractTool` — class, line 823
 - **called from:**
-- `src/agent_tools/__init__.py:46`
+- `src/agent_tools/__init__.py:47`
 - `tests/test_workspace_artifact_tool_floor.py:873`
 - `tests/test_workspace_artifact_tool_floor.py:903`
 - `tests/test_workspace_artifact_tool_floor.py:1846`
@@ -598,7 +598,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `YouTubeTool` — class, line 1942
 - **called from:**
-- `src/agent_tools/__init__.py:47`
+- `src/agent_tools/__init__.py:48`
 - `tests/test_private_browser_tool.py:241`
 - `tests/test_private_browser_tool.py:291`
 - `tests/test_private_browser_tool.py:345`
@@ -770,7 +770,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `PrivateBrowserTool` — class, line 2341
 - **called from:**
 - `scripts/probe_browser_budget.py:80`
-- `src/agent_tools/__init__.py:48`
+- `src/agent_tools/__init__.py:49`
 - `src/research_navigator.py:212`
 - `src/tool_execution.py:1593`
 - `tests/test_browser_identity_transport.py:122`

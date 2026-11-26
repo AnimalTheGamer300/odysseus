@@ -1,6 +1,6 @@
 # `src/user_time.py` — definitions & call sites
 
-19 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
+18 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
 ## `set_user_tz_offset` — function, line 19
 - **called from:**
@@ -110,9 +110,9 @@
 - `scripts/eval_odysseus_everyday_live_hard.py:467`
 - `src/agent_loop.py:1744`
 - `src/agent_loop.py:1834`
-- `src/agent_loop.py:5602`
-- `src/agent_loop.py:5603`
-- `src/agent_loop.py:35484`
+- `src/agent_loop.py:5588`
+- `src/agent_loop.py:5589`
+- `src/agent_loop.py:35444`
 - `src/user_time.py:107`
 
 ## `now_user_local` — function, line 101
@@ -124,14 +124,13 @@
 - `src/agent_loop.py:1506`
 - `src/agent_loop.py:1572`
 - `src/agent_loop.py:4138`
-- `src/agent_loop.py:5774`
-- `src/agent_loop.py:5849`
-- `src/agent_loop.py:5990`
-- `src/agent_loop.py:6107`
+- `src/agent_loop.py:5760`
+- `src/agent_loop.py:5835`
+- `src/agent_loop.py:5976`
+- `src/agent_loop.py:6093`
 - `src/tools/notes.py:284`
 - `src/user_time.py:122`
 - `src/user_time.py:139`
-- `src/user_time.py:269`
 
 ## `_date_label` — function, line 110
 - **called from:**
@@ -139,18 +138,15 @@
 - `src/user_time.py:146`
 - `src/user_time.py:203`
 - `src/user_time.py:206`
-- `src/user_time.py:271`
 
 ## `_clock_label` — function, line 114
 - **called from:**
 - `src/user_time.py:144`
 - `src/user_time.py:204`
-- `src/user_time.py:271`
 
 ## `timezone_label` — function, line 119
 - **called from:**
 - `src/user_time.py:144`
-- `src/user_time.py:272`
 
 ## `current_datetime_prompt` — function, line 130
 - **called from:**
@@ -175,26 +171,18 @@
 - `routes/chat_helpers.py:1497`
 - `scripts/eval_odysseus_everyday_live_hard.py:251`
 - `scripts/eval_odysseus_live_hard_examples.py:258`
-- `src/agent_loop.py:14906`
+- `src/agent_loop.py:14892`
 - `tests/test_kv_cache_invalidation_2927.py:240`
 - `tests/test_user_time.py:173`
 
 ## `now_iso` — function, line 249
 - **called from:**
-- `src/agent_loop.py:16411`
-- `src/agent_loop.py:16501`
-- `src/agent_loop.py:16527`
+- `src/agent_loop.py:16396`
+- `src/agent_loop.py:16487`
 - `src/llm_core.py:2330`
 - `tests/test_temporal_grounding_stamps.py:120`
 
-## `current_datetime_line` — function, line 261
-- **called from:**
-- `src/agent_loop.py:16500`
-- `src/agent_loop.py:16519`
-- `src/tool_execution.py:1723`
-- `src/tool_execution.py:2579`
-
-## `parse_message_timestamp` — function, line 277
+## `parse_message_timestamp` — function, line 254
 - **called from:**
 - `tests/test_temporal_grounding_stamps.py:113`
 - `tests/test_temporal_grounding_stamps.py:114`

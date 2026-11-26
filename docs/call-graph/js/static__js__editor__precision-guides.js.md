@@ -92,8 +92,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26025`
-- `src/agent_loop.py:34033`
+- `src/agent_loop.py:25985`
+- `src/agent_loop.py:33993`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -145,10 +145,10 @@
 
 ## `finish` — arrow, line 211
 - **called from:**
-- `src/agent_loop.py:32688`
-- `src/agent_loop.py:32701`
-- `src/agent_loop.py:32709`
-- `src/agent_loop.py:34569`
+- `src/agent_loop.py:32648`
+- `src/agent_loop.py:32661`
+- `src/agent_loop.py:32669`
+- `src/agent_loop.py:34529`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -241,21 +241,21 @@
 - `src/agent_loop.py:4882`
 - `src/agent_loop.py:4887`
 - `src/agent_loop.py:4891`
-- `src/agent_loop.py:9135`
-- `src/agent_loop.py:9135`
+- `src/agent_loop.py:9121`
+- `src/agent_loop.py:9121`
+- `src/agent_loop.py:13310`
+- `src/agent_loop.py:13311`
 - `src/agent_loop.py:13324`
-- `src/agent_loop.py:13325`
-- `src/agent_loop.py:13338`
-- `src/agent_loop.py:13341`
-- `src/agent_loop.py:13353`
-- `src/agent_loop.py:13863`
-- `src/agent_loop.py:13866`
-- `src/agent_loop.py:13866`
-- `src/agent_loop.py:14167`
-- `src/agent_loop.py:18334`
-- `src/agent_loop.py:18336`
-- `src/agent_loop.py:18442`
-- `src/agent_loop.py:25744`
+- `src/agent_loop.py:13327`
+- `src/agent_loop.py:13339`
+- `src/agent_loop.py:13849`
+- `src/agent_loop.py:13852`
+- `src/agent_loop.py:13852`
+- `src/agent_loop.py:14153`
+- `src/agent_loop.py:18294`
+- `src/agent_loop.py:18296`
+- `src/agent_loop.py:18402`
+- `src/agent_loop.py:25704`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

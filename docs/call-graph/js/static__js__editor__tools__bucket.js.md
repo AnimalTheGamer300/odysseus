@@ -20,9 +20,9 @@
 
 ## `matches` — function, line 20
 - **called from:**
-- `src/agent_loop.py:25959`
+- `src/agent_loop.py:25919`
 - `src/model_capabilities.py:903`
-- `src/tool_execution.py:1758`
+- `src/tool_execution.py:1751`
 - `tests/test_calendar_cli_overlap.py:85`
 - `tests/test_foreground_model_routing.py:358`
 - `tests/test_owned_resource_identity.py:364`

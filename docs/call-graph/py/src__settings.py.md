@@ -87,20 +87,20 @@
 - `services/skills/model_selection.py:66`
 - `services/skills/model_selection.py:67`
 - `services/skills/publication.py:20`
-- `src/agent_loop.py:8477`
-- `src/agent_loop.py:10630`
-- `src/agent_loop.py:10640`
-- `src/agent_loop.py:15296`
-- `src/agent_loop.py:15302`
-- `src/agent_loop.py:15598`
-- `src/agent_loop.py:17391`
-- `src/agent_loop.py:21873`
-- `src/agent_loop.py:22807`
-- `src/agent_loop.py:24613`
-- `src/agent_loop.py:24620`
-- `src/agent_loop.py:25848`
-- `src/agent_loop.py:26789`
-- `src/agent_loop.py:31386`
+- `src/agent_loop.py:8463`
+- `src/agent_loop.py:10616`
+- `src/agent_loop.py:10626`
+- `src/agent_loop.py:15282`
+- `src/agent_loop.py:15288`
+- `src/agent_loop.py:15584`
+- `src/agent_loop.py:17351`
+- `src/agent_loop.py:21833`
+- `src/agent_loop.py:22767`
+- `src/agent_loop.py:24573`
+- `src/agent_loop.py:24580`
+- `src/agent_loop.py:25808`
+- `src/agent_loop.py:26749`
+- `src/agent_loop.py:31346`
 - `src/agent_tools/admin_tools.py:777`
 - `src/agent_tools/model_interaction_tools.py:92`
 - `src/agent_tools/spawn_agent_tools.py:112`
@@ -132,7 +132,7 @@
 - `src/teacher_escalation.py:624`
 - `src/teacher_escalation.py:649`
 - `src/tool_execution.py:1023`
-- `src/tool_replay.py:347`
+- `src/tool_replay.py:349`
 - … +4 more (grep the name in repo)
 
 ## `is_setting_overridden` — function, line 300

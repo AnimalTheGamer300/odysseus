@@ -79,7 +79,7 @@
 
 ## `CreateSessionTool` — class, line 499
 - **called from:**
-- `src/agent_tools/__init__.py:72`
+- `src/agent_tools/__init__.py:75`
 - `tests/test_session_tools_registry.py:76`
 - `tests/test_session_tools_registry.py:104`
 
@@ -149,7 +149,7 @@
 
 ## `ListSessionsTool` — class, line 504
 - **called from:**
-- `src/agent_tools/__init__.py:73`
+- `src/agent_tools/__init__.py:76`
 - `tests/test_session_tools_registry.py:38`
 - `tests/test_session_tools_registry.py:167`
 
@@ -219,7 +219,7 @@
 
 ## `SendToSessionTool` — class, line 509
 - **called from:**
-- `src/agent_tools/__init__.py:74`
+- `src/agent_tools/__init__.py:77`
 
 ## `SendToSessionTool.execute` — method (async), line 510
 - **called from:**
@@ -287,7 +287,7 @@
 
 ## `ManageSessionTool` — class, line 514
 - **called from:**
-- `src/agent_tools/__init__.py:75`
+- `src/agent_tools/__init__.py:78`
 - `tests/test_session_tools_registry.py:57`
 - `tests/test_session_tools_registry.py:157`
 

@@ -89,7 +89,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `classmethod`
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34568`
+- `src/agent_loop.py:34528`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -118,7 +118,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_approvals.py:410`
 - `src/tool_approvals.py:467`
 - `src/tool_capabilities.py:1028`
-- `src/tool_execution.py:1751`
+- `src/tool_execution.py:1744`
 - `src/upload_handler.py:23`
 - `tests/process_resource_helpers.py:17`
 - `tests/process_resource_helpers.py:50`
@@ -212,12 +212,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:502`
 - `src/agent_loop.py:526`
 - `src/agent_loop.py:605`
-- `src/agent_loop.py:22005`
-- `src/agent_loop.py:22006`
-- `src/agent_loop.py:22039`
-- `src/agent_loop.py:23557`
-- `src/agent_loop.py:32775`
-- `src/agent_loop.py:33612`
+- `src/agent_loop.py:21965`
+- `src/agent_loop.py:21966`
+- `src/agent_loop.py:21999`
+- `src/agent_loop.py:23517`
+- `src/agent_loop.py:32735`
+- `src/agent_loop.py:33572`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -235,9 +235,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`
-- `src/tool_execution.py:1761`
-- `src/tool_execution.py:1782`
-- `src/tool_execution.py:2106`
+- `src/tool_execution.py:1754`
+- `src/tool_execution.py:1775`
+- `src/tool_execution.py:2099`
 - `tests/test_background_resource_identity.py:152`
 - `tests/test_chat_route_tool_policy.py:340`
 - `tests/test_chat_route_tool_policy.py:362`
@@ -276,7 +276,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:247`
 - `src/agent_runtime/authority.py:577`
 - `src/agent_runtime/authority.py:671`
-- `src/tool_execution.py:1749`
+- `src/tool_execution.py:1742`
 - `tests/test_background_resource_identity.py:130`
 - `tests/test_background_resource_identity.py:135`
 - `tests/test_browser_identity_transport.py:131`
@@ -394,14 +394,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `RequestAuthority.bound_to` — method, line 213
 - **called from:**
-- `src/tool_execution.py:1752`
+- `src/tool_execution.py:1745`
 - `tests/test_request_authority.py:465`
 
 ## `RequestAuthority.restricted` — method, line 217
 - **called from:**
 - `src/agent_runtime/authority.py:223`
-- `src/tool_execution.py:1757`
-- `src/tool_execution.py:1773`
+- `src/tool_execution.py:1750`
+- `src/tool_execution.py:1766`
 
 ## `RequestAuthority.permits` — method, line 222
 - **called from:**
@@ -409,12 +409,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:502`
 - `src/agent_loop.py:526`
 - `src/agent_loop.py:605`
-- `src/agent_loop.py:22005`
-- `src/agent_loop.py:22006`
-- `src/agent_loop.py:22039`
-- `src/agent_loop.py:23557`
-- `src/agent_loop.py:32775`
-- `src/agent_loop.py:33612`
+- `src/agent_loop.py:21965`
+- `src/agent_loop.py:21966`
+- `src/agent_loop.py:21999`
+- `src/agent_loop.py:23517`
+- `src/agent_loop.py:32735`
+- `src/agent_loop.py:33572`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -432,9 +432,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
 - `src/tool_capabilities.py:1029`
-- `src/tool_execution.py:1761`
-- `src/tool_execution.py:1782`
-- `src/tool_execution.py:2106`
+- `src/tool_execution.py:1754`
+- `src/tool_execution.py:1775`
+- `src/tool_execution.py:2099`
 - `tests/test_background_resource_identity.py:152`
 - `tests/test_chat_route_tool_policy.py:340`
 - `tests/test_chat_route_tool_policy.py:362`
@@ -477,7 +477,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:185`
 - `src/task_scheduler.py:1386`
 - `src/task_scheduler.py:2194`
-- `src/tool_execution.py:1755`
+- `src/tool_execution.py:1748`
 - `tests/test_request_authority.py:141`
 - `tests/test_request_authority.py:143`
 - `tests/test_request_authority.py:226`
@@ -488,7 +488,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:247`
 - `src/agent_runtime/authority.py:577`
 - `src/agent_runtime/authority.py:671`
-- `src/tool_execution.py:1749`
+- `src/tool_execution.py:1742`
 - `tests/test_background_resource_identity.py:130`
 - `tests/test_background_resource_identity.py:135`
 - `tests/test_browser_identity_transport.py:131`
@@ -526,26 +526,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28804`
-- `src/agent_loop.py:31372`
-- `src/agent_loop.py:31633`
+- `src/agent_loop.py:28764`
+- `src/agent_loop.py:31332`
+- `src/agent_loop.py:31593`
+- `src/agent_loop.py:31858`
 - `src/agent_loop.py:31898`
-- `src/agent_loop.py:31938`
-- `src/agent_loop.py:31969`
-- `src/agent_loop.py:32022`
-- `src/agent_loop.py:32355`
-- `src/agent_loop.py:34570`
-- `src/agent_loop.py:36605`
-- `src/agent_loop.py:36928`
-- `src/agent_loop.py:37141`
-- `src/agent_loop.py:37196`
-- `src/agent_loop.py:37253`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37599`
-- `src/agent_loop.py:37705`
-- `src/agent_loop.py:38683`
-- `src/agent_loop.py:38684`
-- `src/agent_loop.py:38689`
+- `src/agent_loop.py:31929`
+- `src/agent_loop.py:31982`
+- `src/agent_loop.py:32315`
+- `src/agent_loop.py:34530`
+- `src/agent_loop.py:36565`
+- `src/agent_loop.py:36888`
+- `src/agent_loop.py:37101`
+- `src/agent_loop.py:37156`
+- `src/agent_loop.py:37213`
+- `src/agent_loop.py:37547`
+- `src/agent_loop.py:37559`
+- `src/agent_loop.py:37665`
+- `src/agent_loop.py:38643`
+- `src/agent_loop.py:38644`
+- `src/agent_loop.py:38649`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -693,8 +693,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `active_request_authority` — function, line 547
 - **called from:**
 - `services/skills/agent_runner.py:213`
-- `src/agent_loop.py:33920`
-- `src/agent_loop.py:38713`
+- `src/agent_loop.py:33880`
+- `src/agent_loop.py:38673`
 - `src/agent_runtime/authority.py:608`
 - `src/agent_runtime/authority.py:667`
 - `src/agent_runtime/local_model_control.py:49`
@@ -705,8 +705,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/builtin_actions.py:886`
 - `src/tool_capabilities.py:1022`
 - `src/tool_execution.py:1629`
-- `src/tool_execution.py:1746`
-- `src/tool_execution.py:1747`
+- `src/tool_execution.py:1739`
+- `src/tool_execution.py:1740`
 - `src/turn_contract.py:6527`
 - `tests/process_resource_helpers.py:73`
 - `tests/test_request_authority.py:179`
@@ -754,8 +754,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/authority.py:634`
 - `src/task_scheduler.py:1416`
 - `src/task_scheduler.py:2270`
-- `src/tool_execution.py:1951`
-- `src/tool_execution.py:1981`
+- `src/tool_execution.py:1944`
+- `src/tool_execution.py:1974`
 - `tests/process_resource_helpers.py:18`
 - `tests/test_bg_job_tools.py:69`
 - `tests/test_effect_resource_bindings.py:467`

@@ -223,8 +223,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/skills/job_coordinator.py:189`
 - `src/agent_jobs.py:181`
 - `src/agent_jobs.py:363`
-- `src/agent_loop.py:26003`
-- `src/agent_loop.py:34010`
+- `src/agent_loop.py:25963`
+- `src/agent_loop.py:33970`
 - `src/agent_runs.py:97`
 - `src/agent_runs.py:213`
 - `src/agent_tools/subprocess_tools.py:790`

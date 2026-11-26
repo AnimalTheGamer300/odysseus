@@ -137,15 +137,15 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `do_download_model` — function (async), line 734
 - **called from:**
-- `src/tool_execution.py:2406`
+- `src/tool_execution.py:2399`
 
 ## `do_serve_model` — function (async), line 804
 - **called from:**
-- `src/tool_execution.py:2409`
+- `src/tool_execution.py:2402`
 
 ## `do_list_served_models` — function (async), line 921
 - **called from:**
-- `src/tool_execution.py:2412`
+- `src/tool_execution.py:2405`
 
 ## `_rank` — function, line 971
 - **called from:**
@@ -181,7 +181,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `do_stop_served_model` — function (async), line 1314
 - **called from:**
-- `src/tool_execution.py:2415`
+- `src/tool_execution.py:2408`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:51`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:75`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:88`
@@ -196,49 +196,49 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `do_tail_serve_output` — function (async), line 1331
 - **called from:**
-- `src/tool_execution.py:2418`
+- `src/tool_execution.py:2411`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:166`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:190`
 
 ## `do_list_downloads` — function (async), line 1470
 - **called from:**
-- `src/tool_execution.py:2421`
+- `src/tool_execution.py:2414`
 
 ## `do_cancel_download` — function (async), line 1494
 - **called from:**
-- `src/tool_execution.py:2424`
+- `src/tool_execution.py:2417`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:129`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:153`
 
 ## `do_search_hf_models` — function (async), line 1511
 - **called from:**
-- `src/tool_execution.py:2427`
+- `src/tool_execution.py:2420`
 - `tests/test_search_hf_models_tool.py:66`
 - `tests/test_search_hf_models_tool.py:88`
 - `tests/test_search_hf_models_tool.py:97`
 
 ## `do_adopt_served_model` — function (async), line 1601
 - **called from:**
-- `src/tool_execution.py:2442`
+- `src/tool_execution.py:2435`
 - `tests/test_cookbook_agent_tool_ssh_validation.py:203`
 - `tests/test_cookbook_tool_dry_run.py:32`
 
 ## `do_list_cookbook_servers` — function (async), line 1774
 - **called from:**
-- `src/tool_execution.py:2445`
+- `src/tool_execution.py:2438`
 
 ## `do_list_serve_presets` — function (async), line 1798
 - **called from:**
-- `src/tool_execution.py:2436`
+- `src/tool_execution.py:2429`
 
 ## `do_serve_preset` — function (async), line 1839
 - **called from:**
-- `src/tool_execution.py:2439`
+- `src/tool_execution.py:2432`
 - `tests/test_cookbook_tool_dry_run.py:56`
 
 ## `do_list_cached_models` — function (async), line 1942
 - **called from:**
-- `src/tool_execution.py:2430`
+- `src/tool_execution.py:2423`
 - `tests/test_cached_model_scan_failures.py:20`
 - `tests/test_cached_model_scan_failures.py:39`
 - `tests/test_cached_model_scan_failures.py:57`

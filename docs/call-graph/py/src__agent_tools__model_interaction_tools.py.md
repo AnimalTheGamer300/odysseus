@@ -19,7 +19,7 @@
 
 ## `ChatWithModelTool` — class, line 259
 - **called from:**
-- `src/agent_tools/__init__.py:68`
+- `src/agent_tools/__init__.py:69`
 - `tests/test_model_interaction_registry.py:42`
 
 ## `ChatWithModelTool.execute` — method (async), line 260
@@ -88,7 +88,7 @@
 
 ## `AskTeacherTool` — class, line 264
 - **called from:**
-- `src/agent_tools/__init__.py:69`
+- `src/agent_tools/__init__.py:70`
 - `tests/test_model_interaction_registry.py:64`
 
 ## `AskTeacherTool.execute` — method (async), line 265
@@ -157,7 +157,7 @@
 
 ## `ListModelsTool` — class, line 269
 - **called from:**
-- `src/agent_tools/__init__.py:70`
+- `src/agent_tools/__init__.py:71`
 - `tests/test_model_interaction_registry.py:89`
 
 ## `ListModelsTool.execute` — method (async), line 270

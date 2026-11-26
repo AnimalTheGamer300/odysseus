@@ -4,7 +4,7 @@
 
 ## `do_manage_research` — function (async), line 18
 - **called from:**
-- `src/tool_execution.py:2462`
+- `src/tool_execution.py:2455`
 - `tests/test_research_report_read.py:44`
 - `tests/test_research_report_read.py:55`
 
@@ -75,5 +75,5 @@
 
 ## `do_trigger_research` — function (async), line 109
 - **called from:**
-- `src/tool_execution.py:2459`
+- `src/tool_execution.py:2452`
 - `tests/test_background_tool_jobs.py:167`

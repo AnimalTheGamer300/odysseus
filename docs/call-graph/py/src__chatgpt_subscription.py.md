@@ -421,7 +421,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16995 more (grep the name in repo)
+- … +16992 more (grep the name in repo)
 
 ## `UsageCache.put` — method, line 717
 - **called from:**
@@ -458,10 +458,10 @@
 - `routes/upload_routes.py:614`
 - `services/shell/service.py:119`
 - `services/shell/service.py:121`
-- `src/agent_loop.py:25984`
-- `src/agent_loop.py:26001`
-- `src/agent_loop.py:33954`
-- `src/agent_loop.py:34008`
+- `src/agent_loop.py:25944`
+- `src/agent_loop.py:25961`
+- `src/agent_loop.py:33914`
+- `src/agent_loop.py:33968`
 - `src/agent_tools/filesystem_tools.py:128`
 - `src/agent_tools/filesystem_tools.py:151`
 - `src/agent_tools/filesystem_tools.py:158`

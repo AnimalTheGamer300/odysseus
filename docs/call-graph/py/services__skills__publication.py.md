@@ -16,8 +16,8 @@
 - **called from:**
 - `services/skills/publication.py:55`
 - `services/skills/publication.py:55`
-- `src/agent_loop.py:20543`
-- `src/agent_loop.py:20561`
+- `src/agent_loop.py:20503`
+- `src/agent_loop.py:20521`
 - `tests/test_process_lifecycle.py:319`
 - `tests/test_process_lifecycle.py:325`
 - `tests/test_process_lifecycle.py:330`
@@ -121,20 +121,20 @@
 - `src/agent_loop.py:2663`
 - `src/agent_loop.py:2668`
 - `src/agent_loop.py:4878`
-- `src/agent_loop.py:5271`
-- `src/agent_loop.py:5272`
-- `src/agent_loop.py:5279`
-- `src/agent_loop.py:5287`
-- `src/agent_loop.py:5290`
-- `src/agent_loop.py:5362`
-- `src/agent_loop.py:5365`
-- `src/agent_loop.py:5368`
-- `src/agent_loop.py:5416`
-- `src/agent_loop.py:5429`
-- `src/agent_loop.py:5441`
-- `src/agent_loop.py:5448`
-- `src/agent_loop.py:5540`
-- `src/agent_loop.py:5549`
+- `src/agent_loop.py:5257`
+- `src/agent_loop.py:5258`
+- `src/agent_loop.py:5265`
+- `src/agent_loop.py:5273`
+- `src/agent_loop.py:5276`
+- `src/agent_loop.py:5348`
+- `src/agent_loop.py:5351`
+- `src/agent_loop.py:5354`
+- `src/agent_loop.py:5402`
+- `src/agent_loop.py:5415`
+- `src/agent_loop.py:5427`
+- `src/agent_loop.py:5434`
+- `src/agent_loop.py:5526`
+- `src/agent_loop.py:5535`
 - … +618 more (grep the name in repo)
 
 ## `unite` — function, line 186

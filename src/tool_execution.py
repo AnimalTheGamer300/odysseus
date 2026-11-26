@@ -1714,13 +1714,6 @@ async def execute_tool_block(
     cwd confine to it) for the duration of this call, then delegate. Reset on the
     way out so the binding never leaks to the next tool call.
     """
-    if getattr(block, "tool_type", "") == "get_current_datetime":
-        # Synthetic per-round datetime call injected by the agent loop (and
-        # any model mimic of it) - answer with the real current date/time.
-        # Always permitted: it reads the server clock and touches nothing,
-        # so no request-authority admission applies.
-        from src.user_time import current_datetime_line
-        return "get_current_datetime", {"stdout": current_datetime_line(), "exit_code": 0}
     if security_context is _MISSING_TOOL_SECURITY_CONTEXT:
         raise TypeError(
             "execute_tool_block requires security_context; pass a "
@@ -2570,13 +2563,6 @@ async def _execute_tool_block_impl(
             desc, result = res
         else:
             result = res or {"error": f"{tool}: execution failed", "exit_code": 1}
-
-    elif tool == "get_current_datetime":
-        # Synthetic per-round datetime call injected by the agent loop (and any
-        # model mimic of it) — answer with the real current date/time.
-        from src.user_time import current_datetime_line
-        desc = "get_current_datetime"
-        result = {"stdout": current_datetime_line(), "exit_code": 0}
 
     else:
         desc = f"unknown: {tool}"

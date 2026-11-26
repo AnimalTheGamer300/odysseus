@@ -275,9 +275,9 @@
 - `routes/task/task_routes.py:295`
 - `routes/webhook/webhook_routes.py:40`
 - `services/skills/model_selection.py:31`
-- `src/agent_loop.py:8701`
-- `src/agent_loop.py:8785`
-- `src/agent_loop.py:8793`
+- `src/agent_loop.py:8687`
+- `src/agent_loop.py:8771`
+- `src/agent_loop.py:8779`
 - `src/agent_tools/model_interaction_tools.py:196`
 - `src/agent_tools/spawn_agent_tools.py:88`
 - `src/ai_interaction.py:129`

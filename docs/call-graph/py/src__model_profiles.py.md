@@ -22,8 +22,8 @@
 ## `tool_schema_profile` — function, line 30
 - **called from:**
 - `routes/chat_routes.py:139`
-- `src/agent_loop.py:8686`
-- `src/agent_loop.py:8829`
+- `src/agent_loop.py:8672`
+- `src/agent_loop.py:8815`
 - `tests/test_model_tool_modes.py:135`
 - `tests/test_model_tool_modes.py:136`
 - `tests/test_model_tool_modes.py:138`
@@ -34,9 +34,9 @@
 - `src/agent_loop.py:216`
 - `src/agent_loop.py:241`
 - `src/agent_loop.py:885`
-- `src/agent_loop.py:14638`
-- `src/agent_loop.py:22709`
-- `src/agent_loop.py:22715`
+- `src/agent_loop.py:14624`
+- `src/agent_loop.py:22669`
+- `src/agent_loop.py:22675`
 - `src/clean_agent_preview.py:5646`
 - `src/clean_agent_preview.py:6062`
 - `src/llm_core.py:1256`

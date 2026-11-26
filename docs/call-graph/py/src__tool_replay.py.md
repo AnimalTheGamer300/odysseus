@@ -6,7 +6,7 @@
 - **called from:**
 - `src/tool_replay.py:81`
 - `src/tool_replay.py:128`
-- `src/tool_replay.py:220`
+- `src/tool_replay.py:222`
 - `tests/test_tool_replay.py:70`
 
 ## `_format_event` — function, line 76
@@ -32,38 +32,38 @@
 
 ## `_stable_call_id` — function, line 166
 - **called from:**
-- `src/tool_replay.py:214`
+- `src/tool_replay.py:216`
 
 ## `_native_args_for_event` — function, line 177
 - **called from:**
-- `src/tool_replay.py:218`
+- `src/tool_replay.py:220`
 
-## `_event_round` — function, line 200
+## `_event_round` — function, line 202
 - **called from:**
-- `src/tool_replay.py:233`
+- `src/tool_replay.py:235`
 
-## `_event_failed` — function, line 207
+## `_event_failed` — function, line 209
 - **called from:**
-- `src/tool_replay.py:221`
-- `src/tool_replay.py:241`
+- `src/tool_replay.py:223`
+- `src/tool_replay.py:243`
 
-## `_native_pair` — function, line 211
+## `_native_pair` — function, line 213
 - **called from:**
-- `src/tool_replay.py:381`
+- `src/tool_replay.py:383`
 
-## `_read_only_pair` — function, line 240
+## `_read_only_pair` — function, line 242
 - **called from:**
-- `src/tool_replay.py:302`
+- `src/tool_replay.py:304`
 
-## `_prune_pairs_by_round` — function, line 252
+## `_prune_pairs_by_round` — function, line 254
 - **called from:**
-- `src/tool_replay.py:299`
+- `src/tool_replay.py:301`
 
-## `_select_replay_pairs` — function, line 288
+## `_select_replay_pairs` — function, line 290
 - **called from:**
-- `src/tool_replay.py:380`
+- `src/tool_replay.py:382`
 
-## `replay_tool_events_as_native` — function, line 322
+## `replay_tool_events_as_native` — function, line 324
 - **called from:**
 - `routes/chat_helpers.py:1531`
 - `src/context_compactor.py:593`
@@ -77,10 +77,10 @@
 - `tests/test_native_replay_hygiene.py:137`
 - `tests/test_temporal_grounding_stamps.py:98`
 
-## `inject_continue_separator` — function, line 456
+## `inject_continue_separator` — function, line 458
 - **called from:**
 - `routes/chat_helpers.py:1590`
 
-## `build_continue_separator_event` — function, line 499
+## `build_continue_separator_event` — function, line 501
 - **called from:**
 - `routes/chat_routes.py:1546`

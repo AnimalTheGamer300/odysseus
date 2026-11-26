@@ -3,7 +3,7 @@
 Excludes dunders/private, route handlers (framework-called), and tests/.
 Caveat: dynamic dispatch (getattr, registries, decorators, `eval`, JS `window.x`) won't show — verify before deleting.
 
-233 candidates:
+234 candidates:
 
 - `scheduleFirstTokenWaitMessages` (arrow) — `static/js/chat.js:2976` [js]
 - `updateJob` (arrow) — `static/js/galleryEditor.js:3063` [js]
@@ -121,7 +121,7 @@ Caveat: dynamic dispatch (getattr, registries, decorators, `eval`, JS `window.x`
 - `TTSService.set_voice` (method) — `services/tts/tts_service.py:250` [py]
 - `EvidenceKind` (class) — `src/agent_evidence.py:54` [py]
 - `CompletionStatus` (class) — `src/agent_evidence.py:62` [py]
-- `score_hit` (function) — `src/agent_loop.py:19596` [py]
+- `score_hit` (function) — `src/agent_loop.py:19556` [py]
 - `with_request_authority` (function) — `src/agent_runtime/authority.py:600` [py]
 - `wrapped` (function) — `src/agent_runtime/authority.py:604` [py]
 - `with_completion_gate` (function) — `src/agent_runtime/completion.py:206` [py]
@@ -143,6 +143,7 @@ Caveat: dynamic dispatch (getattr, registries, decorators, `eval`, JS `window.x`
 - `FilesystemRoot` (class) — `src/agent_runtime/resources.py:301` [py]
 - `FilesystemResource` (class) — `src/agent_runtime/resources.py:353` [py]
 - `do_manage_tokens` (function) — `src/agent_tools/admin_tools.py:459` [py]
+- `get_active_model` (function) — `src/agent_tools/document_tools.py:71` [py]
 - `SourceTags.handle_startendtag` (method) — `src/agent_tools/document_tools.py:767` [py]
 - `GrepTool.read_stdout` (method) — `src/agent_tools/filesystem_tools.py:1130` [py]
 - `GrepTool.read_stderr` (method) — `src/agent_tools/filesystem_tools.py:1139` [py]

@@ -32,7 +32,7 @@
 
 ## `document_content_digest` — function, line 107
 - **called from:**
-- `src/agent_loop.py:33905`
+- `src/agent_loop.py:33865`
 - `src/agent_runtime/owned_resources.py:315`
 - `src/agent_tools/document_tools.py:143`
 - `tests/test_external_context_tool_gate.py:1344`
@@ -55,7 +55,7 @@
 
 ## `PendingToolApproval.public_payload` — method, line 196
 - **called from:**
-- `src/agent_loop.py:33928`
+- `src/agent_loop.py:33888`
 - `src/teacher_escalation.py:848`
 - `tests/test_remote_resource_identity.py:139`
 - `tests/test_request_authority.py:281`
@@ -89,9 +89,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ExactToolApproval.matches` — method, line 312
 - **called from:**
-- `src/agent_loop.py:25959`
+- `src/agent_loop.py:25919`
 - `src/model_capabilities.py:903`
-- `src/tool_execution.py:1758`
+- `src/tool_execution.py:1751`
 - `tests/test_calendar_cli_overlap.py:85`
 - `tests/test_foreground_model_routing.py:358`
 - `tests/test_owned_resource_identity.py:364`
@@ -147,7 +147,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effect_adapters.py:263`
 - `src/agent_runtime/journal.py:89`
 - `src/agent_runtime/process_resources.py:424`
-- `src/tool_execution.py:1931`
+- `src/tool_execution.py:1924`
 - `tests/test_effect_journal_persistence.py:26`
 - `tests/test_effect_journal_persistence.py:39`
 - `tests/test_effect_journal_persistence.py:53`
@@ -300,7 +300,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5310`
 - `routes/email/email_routes.py:5373`
 - `scripts/demo_email/seed_demo_emails.py:318`
-- `src/agent_loop.py:33895`
+- `src/agent_loop.py:33855`
 - `src/teacher_escalation.py:837`
 - `tests/test_agent_rounds_exhausted.py:3577`
 - `tests/test_daily_brief_local_calendar.py:39`

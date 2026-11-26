@@ -150,7 +150,7 @@
 
 ## `PlanEditTool` — class, line 360
 - **called from:**
-- `src/agent_tools/__init__.py:76`
+- `src/agent_tools/__init__.py:79`
 
 ## `PlanEditTool.execute` — method (async), line 363
 - **called from:**
@@ -218,7 +218,7 @@
 
 ## `RunEditorCommandTool` — class, line 388
 - **called from:**
-- `src/agent_tools/__init__.py:77`
+- `src/agent_tools/__init__.py:80`
 - `tests/test_agent_editor_routes.py:1892`
 - `tests/test_agent_editor_routes.py:1910`
 
@@ -288,7 +288,7 @@
 
 ## `GetEditorScreenshotTool` — class, line 438
 - **called from:**
-- `src/agent_tools/__init__.py:78`
+- `src/agent_tools/__init__.py:81`
 - `src/agent_tools/editor_tools.py:501`
 
 ## `GetEditorScreenshotTool.execute` — method (async), line 441
@@ -357,7 +357,7 @@
 
 ## `AiEditImageTool` — class, line 464
 - **called from:**
-- `src/agent_tools/__init__.py:79`
+- `src/agent_tools/__init__.py:82`
 - `tests/test_agent_editor_routes.py:594`
 - `tests/test_agent_editor_routes.py:1174`
 - `tests/test_agent_editor_routes.py:1201`

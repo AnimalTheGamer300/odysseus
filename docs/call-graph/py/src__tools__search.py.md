@@ -4,5 +4,5 @@
 
 ## `do_search_chats` — function (async), line 13
 - **called from:**
-- `src/tool_execution.py:2346`
+- `src/tool_execution.py:2339`
 - `tests/test_session_search.py:365`

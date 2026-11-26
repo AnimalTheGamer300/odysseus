@@ -47,7 +47,7 @@
 
 ## `ManageBgJobsTool` — class, line 65
 - **called from:**
-- `src/agent_tools/__init__.py:71`
+- `src/agent_tools/__init__.py:74`
 - `tests/test_bg_job_tools.py:70`
 - `tests/test_bg_job_tools.py:108`
 

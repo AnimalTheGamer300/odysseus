@@ -4,7 +4,7 @@
 
 ## `do_manage_skills` — function (async), line 24
 - **called from:**
-- `src/tool_execution.py:2388`
+- `src/tool_execution.py:2381`
 - `tests/test_builtin_skills.py:132`
 - `tests/test_manage_skills_action_required.py:19`
 - `tests/test_manage_skills_action_required.py:30`
@@ -39,7 +39,7 @@
 
 ## `do_manage_tasks` — function (async), line 348
 - **called from:**
-- `src/tool_execution.py:2385`
+- `src/tool_execution.py:2378`
 - `tests/test_manage_tasks_admin_action_policy.py:95`
 - `tests/test_manage_tasks_admin_action_policy.py:106`
 - `tests/test_manage_tasks_admin_action_policy.py:116`
@@ -90,12 +90,12 @@
 
 ## `do_api_call` — function (async), line 709
 - **called from:**
-- `src/tool_execution.py:2392`
+- `src/tool_execution.py:2385`
 
 ## `do_app_api` — function (async), line 810
 - **called from:**
 - `src/agent_tools/model_interaction_tools.py:146`
-- `src/tool_execution.py:2433`
+- `src/tool_execution.py:2426`
 - `tests/test_manage_settings_denylist_hard.py:115`
 - `tests/test_manage_settings_denylist_hard.py:180`
 - `tests/test_review_regressions.py:724`

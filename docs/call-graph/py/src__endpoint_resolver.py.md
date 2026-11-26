@@ -29,7 +29,7 @@
 
 ## `_rewrite_docker_host_for_native_runtime` — function, line 82
 - **called from:**
-- `src/agent_loop.py:26872`
+- `src/agent_loop.py:26832`
 - `src/endpoint_resolver.py:178`
 - `src/endpoint_resolver.py:187`
 - `tests/test_provider_endpoints_normalization.py:32`
@@ -110,8 +110,8 @@
 - `routes/skills_routes.py:631`
 - `routes/webhook/webhook_routes.py:334`
 - `services/skills/model_selection.py:34`
-- `src/agent_loop.py:8717`
-- `src/agent_loop.py:8809`
+- `src/agent_loop.py:8703`
+- `src/agent_loop.py:8795`
 - `src/agent_tools/model_interaction_tools.py:206`
 - `src/ai_interaction.py:138`
 - `src/chat_helpers.py:372`
@@ -156,7 +156,7 @@
 - `routes/webhook/webhook_routes.py:299`
 - `routes/webhook/webhook_routes.py:327`
 - `services/skills/model_selection.py:32`
-- `src/agent_loop.py:8668`
+- `src/agent_loop.py:8654`
 - `src/agent_tools/spawn_agent_tools.py:90`
 - `src/agent_tools/spawn_agent_tools.py:90`
 - `src/agent_tools/spawn_agent_tools.py:91`
@@ -375,8 +375,8 @@
 - `routes/webhook/webhook_routes.py:343`
 - `routes/webhook/webhook_routes.py:372`
 - `services/skills/model_selection.py:35`
-- `src/agent_loop.py:8720`
-- `src/agent_loop.py:8812`
+- `src/agent_loop.py:8706`
+- `src/agent_loop.py:8798`
 - `src/agent_tools/model_interaction_tools.py:210`
 - `src/agent_tools/spawn_agent_tools.py:91`
 - `src/ai_interaction.py:142`

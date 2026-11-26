@@ -2818,8 +2818,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:361`
-- `src/agent_loop.py:26024`
-- `src/agent_loop.py:34032`
+- `src/agent_loop.py:25984`
+- `src/agent_loop.py:33992`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -2940,8 +2940,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:361`
-- `src/agent_loop.py:26024`
-- `src/agent_loop.py:34032`
+- `src/agent_loop.py:25984`
+- `src/agent_loop.py:33992`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -3062,8 +3062,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:361`
-- `src/agent_loop.py:26024`
-- `src/agent_loop.py:34032`
+- `src/agent_loop.py:25984`
+- `src/agent_loop.py:33992`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
