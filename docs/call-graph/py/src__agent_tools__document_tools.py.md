@@ -22,8 +22,8 @@
 - **called from:**
 - `mcp_servers/email_server.py:2863`
 - `mcp_servers/email_server.py:2910`
-- `src/agent_loop.py:14915`
-- `src/agent_loop.py:15055`
+- `src/agent_loop.py:14921`
+- `src/agent_loop.py:15061`
 - `src/agent_tools/document_tools.py:495`
 - `src/agent_tools/document_tools.py:612`
 - `src/agent_tools/document_tools.py:659`
@@ -60,7 +60,7 @@
 
 ## `set_active_model` — function, line 65
 - **called from:**
-- `src/agent_loop.py:14879`
+- `src/agent_loop.py:14885`
 
 ## `get_active_model` — function, line 71
 - **called from:**

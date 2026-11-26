@@ -175,10 +175,10 @@
 - `src/agent_loop.py:9121`
 - `src/agent_loop.py:9121`
 - `src/agent_loop.py:9167`
-- `src/agent_loop.py:12039`
-- `src/agent_loop.py:12042`
-- `src/agent_loop.py:14158`
-- `src/agent_loop.py:14162`
+- `src/agent_loop.py:12045`
+- `src/agent_loop.py:12048`
+- `src/agent_loop.py:14164`
+- `src/agent_loop.py:14168`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`
@@ -352,7 +352,7 @@
 - `routes/email/email_routes.py:5310`
 - `routes/email/email_routes.py:5373`
 - `scripts/demo_email/seed_demo_emails.py:318`
-- `src/agent_loop.py:33883`
+- `src/agent_loop.py:33890`
 - `src/teacher_escalation.py:837`
 - `tests/test_agent_rounds_exhausted.py:3577`
 - `tests/test_daily_brief_local_calendar.py:39`

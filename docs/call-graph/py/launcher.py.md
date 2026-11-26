@@ -101,10 +101,10 @@
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3723`
-- `src/llm_core.py:3741`
-- `src/llm_core.py:4025`
-- `src/llm_core.py:4362`
+- `src/llm_core.py:3749`
+- `src/llm_core.py:3767`
+- `src/llm_core.py:4051`
+- `src/llm_core.py:4388`
 - `src/task_scheduler.py:2848`
 - `src/upload_handler.py:799`
 - `tests/smoke/stub_provider.py:136`

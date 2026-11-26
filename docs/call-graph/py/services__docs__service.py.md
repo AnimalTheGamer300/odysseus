@@ -140,7 +140,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/document_tools.py:897`
 - `src/agent_tools/document_tools.py:1036`
 - `src/builtin_mcp.py:267`
-- `src/llm_core.py:1956`
+- `src/llm_core.py:1963`
 - `src/report_math.py:40`
 - `src/tools/system.py:323`
 - `src/webhook_manager.py:292`

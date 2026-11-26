@@ -634,7 +634,7 @@
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -742,7 +742,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -850,7 +850,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -973,7 +973,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -1076,7 +1076,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -1162,7 +1162,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -1250,7 +1250,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -1359,7 +1359,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`
@@ -1474,7 +1474,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/diffusion_server.py:1452`
 - `src/clean_agent_preview.py:5442`
 - `src/document_processor.py:569`
-- `src/tools/image.py:176`
+- `src/tools/image.py:206`
 - `static/app.js:3742`
 - `static/js/calendar.js:1731`
 - `static/js/documentLibrary.js:3468`

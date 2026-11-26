@@ -136,7 +136,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +17023 more (grep the name in repo)
+- … +17024 more (grep the name in repo)
 
 ## `set` — function, line 72
 - **called from:**
@@ -240,7 +240,7 @@
 - `src/preset_manager.py:521`
 - `src/preset_manager.py:601`
 - `src/readiness.py:50`
-- `src/tools/image.py:188`
+- `src/tools/image.py:218`
 - `src/upload_handler.py:719`
 - `tests/test_cleanup_transcript_preservation.py:152`
 - `tests/test_cleanup_transcript_preservation.py:214`

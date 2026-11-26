@@ -19,8 +19,8 @@
 - `routes/model_routes.py:1223`
 - `routes/model_routes.py:1231`
 - `routes/model_routes.py:2702`
-- `src/llm_core.py:666`
-- `src/llm_core.py:1041`
+- `src/llm_core.py:673`
+- `src/llm_core.py:1048`
 - `tests/test_tls_overrides_scope.py:130`
 - `tests/test_tls_overrides_scope.py:132`
 - `tests/test_tls_overrides_scope.py:147`

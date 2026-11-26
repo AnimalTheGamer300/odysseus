@@ -95,26 +95,26 @@
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28792`
-- `src/agent_loop.py:31360`
-- `src/agent_loop.py:31621`
-- `src/agent_loop.py:31886`
-- `src/agent_loop.py:31926`
-- `src/agent_loop.py:31957`
-- `src/agent_loop.py:32010`
-- `src/agent_loop.py:32343`
-- `src/agent_loop.py:34558`
-- `src/agent_loop.py:36593`
-- `src/agent_loop.py:36916`
-- `src/agent_loop.py:37129`
-- `src/agent_loop.py:37184`
-- `src/agent_loop.py:37241`
-- `src/agent_loop.py:37575`
-- `src/agent_loop.py:37587`
-- `src/agent_loop.py:37693`
-- `src/agent_loop.py:38671`
-- `src/agent_loop.py:38672`
-- `src/agent_loop.py:38677`
+- `src/agent_loop.py:28799`
+- `src/agent_loop.py:31367`
+- `src/agent_loop.py:31628`
+- `src/agent_loop.py:31893`
+- `src/agent_loop.py:31933`
+- `src/agent_loop.py:31964`
+- `src/agent_loop.py:32017`
+- `src/agent_loop.py:32350`
+- `src/agent_loop.py:34565`
+- `src/agent_loop.py:36600`
+- `src/agent_loop.py:36923`
+- `src/agent_loop.py:37136`
+- `src/agent_loop.py:37191`
+- `src/agent_loop.py:37248`
+- `src/agent_loop.py:37582`
+- `src/agent_loop.py:37594`
+- `src/agent_loop.py:37700`
+- `src/agent_loop.py:38678`
+- `src/agent_loop.py:38679`
+- `src/agent_loop.py:38684`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -211,7 +211,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +17023 more (grep the name in repo)
+- … +17024 more (grep the name in repo)
 
 ## `Session` — class, line 98
 - decorator: `dataclass`
@@ -365,7 +365,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/memory_extractor.py:916`
 - `services/memory/skill_extractor.py:155`
 - `src/agent_jobs.py:316`
-- `src/agent_loop.py:25279`
+- `src/agent_loop.py:25286`
 - `src/agent_tools/session_tools.py:221`
 - `src/agent_tools/session_tools.py:469`
 - `src/bg_monitor.py:183`
@@ -452,7 +452,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +17023 more (grep the name in repo)
+- … +17024 more (grep the name in repo)
 
 ## `Session.__getitem__` — method, line 223
 - **called from:**

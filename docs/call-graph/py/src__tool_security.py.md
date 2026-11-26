@@ -5,8 +5,8 @@
 ## `plan_mode_disabled_tools` — function, line 192
 - **called from:**
 - `routes/chat_routes.py:3762`
-- `src/agent_loop.py:21639`
-- `src/agent_loop.py:21916`
+- `src/agent_loop.py:21645`
+- `src/agent_loop.py:21923`
 - `tests/test_email_registry_sync.py:53`
 - `tests/test_plan_mode.py:31`
 - `tests/test_plan_mode.py:42`
@@ -17,9 +17,9 @@
 
 ## `email_tool_policy_names` — function, line 223
 - **called from:**
-- `src/agent_loop.py:24153`
-- `src/agent_loop.py:28178`
-- `src/agent_loop.py:33587`
+- `src/agent_loop.py:24160`
+- `src/agent_loop.py:28185`
+- `src/agent_loop.py:33594`
 - `src/tool_execution.py:1764`
 - `src/tool_execution.py:2068`
 - `tests/test_email_registry_sync.py:76`
@@ -64,7 +64,7 @@
 - **called from:**
 - `routes/chat_routes.py:3844`
 - `routes/session_routes.py:1715`
-- `src/agent_loop.py:21895`
+- `src/agent_loop.py:21902`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:75`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:83`
 - `tests/test_edit_file.py:35`
@@ -79,8 +79,8 @@
 - `routes/chat_routes.py:3600`
 - `routes/chat_routes.py:3846`
 - `routes/session_routes.py:1717`
-- `src/agent_loop.py:21633`
-- `src/agent_loop.py:21904`
+- `src/agent_loop.py:21639`
+- `src/agent_loop.py:21911`
 - `src/clean_agent_preview.py:5672`
 - `tests/test_api_token_tool_authority.py:631`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:78`

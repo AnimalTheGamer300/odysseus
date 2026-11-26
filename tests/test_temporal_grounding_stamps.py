@@ -67,6 +67,27 @@ def test_sanitize_history_prefix_is_byte_stable_across_calls():
     assert a == b, "stored timestamps must produce identical payload bytes (KV-cache)"
 
 
+def test_response_cache_key_ignores_volatile_timing_metadata():
+    base = {"role": "user", "content": "same request"}
+    first = llm_core._get_cache_key(
+        "https://same.example/v1", "same-model",
+        [{**base, "timestamp": "2026-11-01T00:00:00+00:00", "duration_ms": 10}],
+        0.7, 100,
+    )
+    second = llm_core._get_cache_key(
+        "https://same.example/v1", "same-model",
+        [{**base, "timestamp": "2026-11-01T00:01:00+00:00", "duration_ms": 999}],
+        0.7, 100,
+    )
+    changed_content = llm_core._get_cache_key(
+        "https://same.example/v1", "same-model",
+        [{**base, "content": "different request", "timestamp": "2026-11-01T00:00:00+00:00"}],
+        0.7, 100,
+    )
+    assert first == second
+    assert first != changed_content
+
+
 def test_append_tool_results_attaches_metadata_not_content_stamps():
     messages = [{"role": "user", "content": "run it"}]
     calls = [{"id": "call_0_0", "type": "function", "function": {"name": "bash", "arguments": "{}"}}]

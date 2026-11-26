@@ -562,7 +562,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/preset_manager.py:521`
 - `src/preset_manager.py:601`
 - `src/readiness.py:50`
-- `src/tools/image.py:188`
+- `src/tools/image.py:218`
 - `src/upload_handler.py:719`
 - `tests/test_cleanup_transcript_preservation.py:152`
 - `tests/test_cleanup_transcript_preservation.py:214`

@@ -262,7 +262,14 @@ def _get_cache_key(url: str, model: str, messages: List[Dict],
     """Generate a cache key partitioned by endpoint and credential identity."""
     hashable_messages = []
     for msg in messages:
-        sorted_items = tuple(sorted(msg.items()))
+        # Payload sanitization supplies now_iso() for live messages without a
+        # stored timestamp. Hashing that volatile transport metadata made
+        # every otherwise-identical sync/async request a cache miss. Timing
+        # fields remain in the provider payload; they are not response identity.
+        sorted_items = tuple(sorted(
+            (key, value) for key, value in msg.items()
+            if key not in {"timestamp", "duration_ms"}
+        ))
         hashable_messages.append(sorted_items)
     
     content = json.dumps({
@@ -2160,36 +2167,55 @@ def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=Fa
             system_parts.append(_message_content_as_text(m.get("content")))
         elif role == "tool":
             # Convert OpenAI tool result to Anthropic format
+            tool_content = m.get("content", "")
+            if isinstance(tool_content, list):
+                tool_content = _convert_openai_content_to_anthropic(tool_content)
+            elif tool_content is None:
+                tool_content = ""
+            elif not isinstance(tool_content, str):
+                tool_content = str(tool_content)
             chat_messages.append({
                 "role": "user",
                 "content": [{
                     "type": "tool_result",
                     "tool_use_id": m.get("tool_call_id", ""),
-                    "content": m.get("content", ""),
+                    "content": tool_content,
                 }],
             })
-        elif role == "assistant" and isinstance(m.get("tool_calls"), list):
+        elif role == "assistant" and m.get("tool_calls"):
             # Convert OpenAI assistant tool_calls to Anthropic format
             content = []
-            if m.get("content"):
+            assistant_text = _message_content_as_text(m.get("content"))
+            if assistant_text:
                 content.append({
                     "type": "text",
-                    "text": _message_content_as_text(m["content"]),
+                    "text": assistant_text,
                 })
             for tc in m["tool_calls"]:
+                if not isinstance(tc, dict):
+                    continue
                 fn = tc.get("function") or {}
+                if not isinstance(fn, dict):
+                    continue
+                call_id = tc.get("id")
+                name = fn.get("name")
+                if not call_id or not name:
+                    continue
                 args_str = fn.get("arguments") or "{}"
                 try:
                     args = json.loads(args_str) if isinstance(args_str, str) else args_str
                 except (json.JSONDecodeError, TypeError):
                     args = {}
+                if not isinstance(args, dict):
+                    args = {}
                 content.append({
                     "type": "tool_use",
-                    "id": tc.get("id", ""),
-                    "name": fn.get("name", ""),
+                    "id": call_id,
+                    "name": name,
                     "input": args,
                 })
-            chat_messages.append({"role": "assistant", "content": content})
+            if content:
+                chat_messages.append({"role": "assistant", "content": content})
         elif role in {"user", "assistant"}:
             # Anthropic accepts only user/assistant conversation roles. Do not
             # forward an unknown or provider-specific role into a guaranteed

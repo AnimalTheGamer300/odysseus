@@ -152,7 +152,7 @@
 - `mcp_servers/email_server.py:1272`
 - `mcp_servers/email_server.py:1292`
 - `mcp_servers/email_server.py:1304`
-- … +5871 more (grep the name in repo)
+- … +5872 more (grep the name in repo)
 
 ## `current` — method?, line 155
 - **called from:**
@@ -337,10 +337,10 @@
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3723`
-- `src/llm_core.py:3741`
-- `src/llm_core.py:4025`
-- `src/llm_core.py:4362`
+- `src/llm_core.py:3749`
+- `src/llm_core.py:3767`
+- `src/llm_core.py:4051`
+- `src/llm_core.py:4388`
 - `src/task_scheduler.py:2848`
 - `src/upload_handler.py:799`
 - `tests/smoke/stub_provider.py:136`
@@ -371,8 +371,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26013`
-- `src/agent_loop.py:34021`
+- `src/agent_loop.py:26020`
+- `src/agent_loop.py:34028`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -416,7 +416,7 @@
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`
 - `tests/test_email_urgency_checkpoint.py:592`
-- `tests/test_host_shell_polling.py:198`
+- `tests/test_host_shell_polling.py:211`
 - `tests/test_nested_invocation_ownership.py:93`
 - `tests/test_nested_invocation_ownership.py:96`
 - `tests/test_nested_invocation_ownership.py:448`

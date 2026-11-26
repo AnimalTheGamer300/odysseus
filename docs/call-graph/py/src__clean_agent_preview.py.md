@@ -1181,8 +1181,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21664`
-- `src/agent_loop.py:21708`
+- `src/agent_loop.py:21670`
+- `src/agent_loop.py:21714`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
@@ -1951,7 +1951,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/probe_browser_budget.py:61`
 - `scripts/probe_empty_search_recovery.py:50`
 - `scripts/probe_fixed_search_evidence.py:61`
-- `src/agent_loop.py:21679`
+- `src/agent_loop.py:21685`
 - `tests/test_ajax_email_live.py:45`
 - `tests/test_ajax_email_live.py:119`
 - `tests/test_ajax_email_live.py:198`

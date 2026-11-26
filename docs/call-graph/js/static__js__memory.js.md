@@ -168,7 +168,7 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +503 more (grep the name in repo)
+- … +504 more (grep the name in repo)
 
 ## `_ensureNewMemoryCategorySelect` — function, line 102
 - **called from:**

@@ -6,7 +6,7 @@
 ## `normalize` — arrow, line 7
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34556`
+- `src/agent_loop.py:34563`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`

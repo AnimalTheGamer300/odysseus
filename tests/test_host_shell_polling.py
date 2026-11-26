@@ -78,6 +78,19 @@ def test_bridge_transport_failure_is_terminal_for_the_turn():
     )
 
 
+@pytest.mark.parametrize("channel", ["output", "stdout", "stderr"])
+def test_successful_tool_output_mentioning_bridge_failure_is_not_terminal(channel):
+    result = {
+        channel: (
+            'tests/test_tui_round_cap.py:56: '
+            '{"error": "host bridge unavailable", "exit_code": 1}'
+        ),
+        "exit_code": 0,
+    }
+
+    assert not _is_host_bridge_failure_result(result)
+
+
 def test_bridge_transport_failure_response_is_concise_and_actionable():
     response = _host_bridge_failure_response()
     assert "unavailable" in response

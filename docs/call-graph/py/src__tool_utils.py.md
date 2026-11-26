@@ -26,8 +26,8 @@
 - `routes/task/task_routes.py:1075`
 - `scripts/dump_agent_prompt.py:391`
 - `scripts/ody_eval_email_fixture.py:36`
-- `src/agent_loop.py:21412`
-- `src/agent_loop.py:21817`
+- `src/agent_loop.py:21418`
+- `src/agent_loop.py:21823`
 - `src/agent_runtime/authority.py:390`
 - `src/agent_runtime/authority.py:506`
 - `src/agent_runtime/remote_resources.py:134`
@@ -66,31 +66,31 @@
 - `src/clean_agent_preview.py:4050`
 - `src/tools/calendar.py:602`
 - `src/tools/calendar.py:701`
-- `src/tools/image.py:120`
+- `src/tools/image.py:150`
 - `src/tools/notes.py:378`
 - `src/tools/notes.py:450`
 
 ## `_truncate` — function, line 47
 - **called from:**
-- `src/agent_loop.py:22579`
-- `src/agent_loop.py:26248`
-- `src/agent_loop.py:26370`
-- `src/agent_loop.py:27257`
-- `src/agent_loop.py:27278`
-- `src/agent_loop.py:27457`
-- `src/agent_loop.py:27476`
-- `src/agent_loop.py:27580`
-- `src/agent_loop.py:27598`
-- `src/agent_loop.py:27889`
-- `src/agent_loop.py:27960`
-- `src/agent_loop.py:34303`
-- `src/agent_loop.py:34506`
-- `src/agent_loop.py:34510`
-- `src/agent_loop.py:34514`
-- `src/agent_loop.py:35654`
-- `src/agent_loop.py:35670`
-- `src/agent_loop.py:38059`
-- `src/agent_loop.py:38086`
+- `src/agent_loop.py:22586`
+- `src/agent_loop.py:26255`
+- `src/agent_loop.py:26377`
+- `src/agent_loop.py:27264`
+- `src/agent_loop.py:27285`
+- `src/agent_loop.py:27464`
+- `src/agent_loop.py:27483`
+- `src/agent_loop.py:27587`
+- `src/agent_loop.py:27605`
+- `src/agent_loop.py:27896`
+- `src/agent_loop.py:27967`
+- `src/agent_loop.py:34310`
+- `src/agent_loop.py:34513`
+- `src/agent_loop.py:34517`
+- `src/agent_loop.py:34521`
+- `src/agent_loop.py:35661`
+- `src/agent_loop.py:35677`
+- `src/agent_loop.py:38066`
+- `src/agent_loop.py:38093`
 - `src/agent_tools/filesystem_tools.py:838`
 - `src/agent_tools/filesystem_tools.py:945`
 - `src/agent_tools/filesystem_tools.py:1351`
@@ -124,9 +124,9 @@
 
 ## `truncate_tool_output` — function, line 75
 - **called from:**
-- `src/agent_loop.py:34516`
-- `src/agent_loop.py:34518`
-- `src/agent_loop.py:34532`
+- `src/agent_loop.py:34523`
+- `src/agent_loop.py:34525`
+- `src/agent_loop.py:34539`
 
 ## `_parse_tool_args` — function, line 106
 - **called from:**
@@ -152,8 +152,8 @@
 - `src/tools/cookbook.py:1620`
 - `src/tools/cookbook.py:1847`
 - `src/tools/cookbook.py:1952`
-- `src/tools/image.py:29`
-- `src/tools/image.py:103`
+- `src/tools/image.py:30`
+- `src/tools/image.py:133`
 - `src/tools/notes.py:40`
 - `src/tools/research.py:25`
 - `src/tools/research.py:117`

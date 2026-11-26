@@ -146,8 +146,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `src/agent_loop.py:486`
 - `src/agent_loop.py:535`
-- `src/agent_loop.py:16447`
-- `src/agent_loop.py:33904`
+- `src/agent_loop.py:16453`
+- `src/agent_loop.py:33911`
 - `src/agent_runtime/effect_adapters.py:239`
 - `src/clean_agent_preview.py:3780`
 - `src/clean_agent_preview.py:3820`
@@ -211,59 +211,59 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:6826`
 - `src/agent_loop.py:6937`
 - `src/agent_loop.py:6947`
-- `src/agent_loop.py:14101`
-- `src/agent_loop.py:14187`
-- `src/agent_loop.py:14486`
-- `src/agent_loop.py:17440`
-- `src/agent_loop.py:19375`
-- `src/agent_loop.py:20050`
-- `src/agent_loop.py:20087`
-- `src/agent_loop.py:22584`
-- `src/agent_loop.py:26127`
-- `src/agent_loop.py:26146`
-- `src/agent_loop.py:26166`
-- `src/agent_loop.py:26181`
-- `src/agent_loop.py:26230`
-- `src/agent_loop.py:26290`
-- `src/agent_loop.py:26411`
-- `src/agent_loop.py:26432`
-- `src/agent_loop.py:28031`
-- `src/agent_loop.py:34035`
-- `src/agent_loop.py:34102`
-- `src/agent_loop.py:34150`
-- `src/agent_loop.py:34432`
-- `src/agent_loop.py:35145`
-- `src/agent_loop.py:35402`
-- `src/agent_loop.py:35572`
-- `src/agent_loop.py:35603`
-- `src/agent_loop.py:35688`
-- `src/agent_loop.py:35707`
-- `src/agent_loop.py:35878`
-- `src/agent_loop.py:35890`
-- `src/agent_loop.py:35926`
-- `src/agent_loop.py:35964`
-- `src/agent_loop.py:35999`
-- `src/agent_loop.py:36032`
-- `src/agent_loop.py:36078`
-- `src/agent_loop.py:36099`
-- `src/agent_loop.py:36158`
-- `src/agent_loop.py:36175`
-- `src/agent_loop.py:36184`
-- `src/agent_loop.py:36202`
-- `src/agent_loop.py:36210`
-- `src/agent_loop.py:36238`
-- `src/agent_loop.py:36255`
-- `src/agent_loop.py:36278`
-- `src/agent_loop.py:36296`
-- `src/agent_loop.py:36304`
-- `src/agent_loop.py:36316`
-- `src/agent_loop.py:36334`
+- `src/agent_loop.py:14107`
+- `src/agent_loop.py:14193`
+- `src/agent_loop.py:14492`
+- `src/agent_loop.py:17446`
+- `src/agent_loop.py:19381`
+- `src/agent_loop.py:20056`
+- `src/agent_loop.py:20093`
+- `src/agent_loop.py:22591`
+- `src/agent_loop.py:26134`
+- `src/agent_loop.py:26153`
+- `src/agent_loop.py:26173`
+- `src/agent_loop.py:26188`
+- `src/agent_loop.py:26237`
+- `src/agent_loop.py:26297`
+- `src/agent_loop.py:26418`
+- `src/agent_loop.py:26439`
+- `src/agent_loop.py:28038`
+- `src/agent_loop.py:34042`
+- `src/agent_loop.py:34109`
+- `src/agent_loop.py:34157`
+- `src/agent_loop.py:34439`
+- `src/agent_loop.py:35152`
+- `src/agent_loop.py:35409`
+- `src/agent_loop.py:35579`
+- `src/agent_loop.py:35610`
+- `src/agent_loop.py:35695`
+- `src/agent_loop.py:35714`
+- `src/agent_loop.py:35885`
+- `src/agent_loop.py:35897`
+- `src/agent_loop.py:35933`
+- `src/agent_loop.py:35971`
+- `src/agent_loop.py:36006`
+- `src/agent_loop.py:36039`
+- `src/agent_loop.py:36085`
+- `src/agent_loop.py:36106`
+- `src/agent_loop.py:36165`
+- `src/agent_loop.py:36182`
+- `src/agent_loop.py:36191`
+- `src/agent_loop.py:36209`
+- `src/agent_loop.py:36217`
+- `src/agent_loop.py:36245`
+- `src/agent_loop.py:36262`
+- `src/agent_loop.py:36285`
+- `src/agent_loop.py:36303`
+- `src/agent_loop.py:36311`
+- `src/agent_loop.py:36323`
+- `src/agent_loop.py:36341`
 - … +24 more (grep the name in repo)
 
 ## `tool_result_should_arm_gate` — function, line 829
 - **called from:**
-- `src/agent_loop.py:16448`
-- `src/agent_loop.py:16502`
+- `src/agent_loop.py:16454`
+- `src/agent_loop.py:16508`
 - `src/tool_capabilities.py:1266`
 - `tests/test_external_context_tool_gate.py:266`
 - `tests/test_external_context_tool_gate.py:294`
@@ -296,7 +296,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `messages_contain_external_untrusted_context` — function, line 935
 - **called from:**
-- `src/agent_loop.py:21785`
+- `src/agent_loop.py:21791`
 - `src/tool_capabilities.py:1182`
 - `tests/test_external_context_tool_gate.py:499`
 - `tests/test_external_context_tool_gate.py:512`
@@ -310,8 +310,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `delegated_tool_is_blocked` — function, line 964
 - **called from:**
-- `src/agent_loop.py:25078`
-- `src/agent_loop.py:25754`
+- `src/agent_loop.py:25085`
+- `src/agent_loop.py:25761`
 - `src/clean_agent_preview.py:5678`
 - `src/tool_capabilities.py:1190`
 - `src/tool_execution.py:1735`
@@ -323,7 +323,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `ToolRunSecurityContext` — class, line 1120
 - decorator: `dataclass`
 - **called from:**
-- `src/agent_loop.py:21778`
+- `src/agent_loop.py:21784`
 - `src/clean_agent_preview.py:5867`
 - `tests/test_api_token_tool_authority.py:46`
 - `tests/test_api_token_tool_authority.py:94`
@@ -391,8 +391,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolRunSecurityContext.observe_messages` — method, line 1152
 - **called from:**
-- `src/agent_loop.py:25348`
-- `src/agent_loop.py:26934`
+- `src/agent_loop.py:25355`
+- `src/agent_loop.py:26941`
 - `src/clean_agent_preview.py:5874`
 - `tests/test_api_token_tool_authority.py:233`
 - `tests/test_api_token_tool_authority.py:417`
@@ -409,8 +409,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolRunSecurityContext.decision_for` — method, line 1186
 - **called from:**
-- `src/agent_loop.py:33579`
-- `src/agent_loop.py:33657`
+- `src/agent_loop.py:33586`
+- `src/agent_loop.py:33664`
 - `src/tool_execution.py:1736`
 - `src/tool_execution.py:1945`
 - `src/tool_execution.py:1950`
@@ -473,10 +473,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolRunSecurityContext.observe_tool_result` — method, line 1260
 - **called from:**
-- `src/agent_loop.py:27290`
-- `src/agent_loop.py:27486`
-- `src/agent_loop.py:27608`
-- `src/agent_loop.py:34099`
+- `src/agent_loop.py:27297`
+- `src/agent_loop.py:27493`
+- `src/agent_loop.py:27615`
+- `src/agent_loop.py:34106`
 - `src/tool_execution.py:1993`
 - `tests/test_external_context_tool_gate.py:159`
 - `tests/test_external_context_tool_gate.py:214`

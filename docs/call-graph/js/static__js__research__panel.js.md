@@ -804,7 +804,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +503 more (grep the name in repo)
+- … +504 more (grep the name in repo)
 
 ## `_researchPickerIcon` — function, line 1452
 - **called from:**
@@ -995,7 +995,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +503 more (grep the name in repo)
+- … +504 more (grep the name in repo)
 
 ## `selectValue` — arrow, line 1523
 - **called from:**
@@ -1034,7 +1034,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_jobs.py:395`
 - `src/chatgpt_subscription.py:425`
 - `src/chatgpt_subscription.py:435`
-- `src/tools/image.py:85`
+- `src/tools/image.py:115`
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`

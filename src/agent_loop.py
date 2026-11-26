@@ -9299,6 +9299,12 @@ def _is_host_bridge_failure_result(result: object) -> bool:
     """Detect a transport failure that cannot improve by retrying the same call."""
     if not isinstance(result, dict):
         return False
+    # Command output is data, not a transport status. In particular, a
+    # successful grep/read_file over this module or its tests can legitimately
+    # print the failure phrases below. Only an explicit error may override a
+    # successful exit status.
+    if not str(result.get("error") or "").strip() and result.get("exit_code") == 0:
+        return False
     text = " ".join(
         str(result.get(key) or "")
         for key in ("error", "output", "stderr", "stdout")
@@ -26273,7 +26279,11 @@ async def stream_agent_loop(
                 f"data:{approved_image['mimeType']};base64,{approved_image['data']}"
             )
         yield "data: " + json.dumps(approved_event) + "\n\n"
-        if approved.tool_name == "host_shell" and _is_host_bridge_failure_result(approved_result):
+        if (
+            approved.tool_name == "host_shell"
+            and _is_host_bridge_failure_result(approved_result)
+            and _tui_local_execution_turn
+        ):
             # Approval continuations are new HTTP requests, so the normal
             # per-turn bridge-failure flag does not survive from the original
             # proposal. Stop here explicitly instead of letting a compact

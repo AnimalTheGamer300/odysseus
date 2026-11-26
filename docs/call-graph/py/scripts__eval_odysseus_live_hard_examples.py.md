@@ -31,8 +31,8 @@
 - `src/tools/cookbook.py:1620`
 - `src/tools/cookbook.py:1847`
 - `src/tools/cookbook.py:1952`
-- `src/tools/image.py:29`
-- `src/tools/image.py:103`
+- `src/tools/image.py:30`
+- `src/tools/image.py:133`
 - `src/tools/notes.py:40`
 - `src/tools/research.py:25`
 - `src/tools/research.py:117`

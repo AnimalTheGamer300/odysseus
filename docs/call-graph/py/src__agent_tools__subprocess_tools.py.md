@@ -75,8 +75,8 @@
 ## `is_host_shell_bridge_url_allowed` — function, line 203
 - **called from:**
 - `routes/chat_routes.py:807`
-- `src/agent_loop.py:9494`
-- `src/agent_loop.py:9540`
+- `src/agent_loop.py:9500`
+- `src/agent_loop.py:9546`
 - `src/agent_tools/subprocess_tools.py:79`
 - `src/agent_tools/subprocess_tools.py:689`
 - `src/tool_execution.py:162`
@@ -271,9 +271,9 @@
 ## `HostShellTool` — class, line 665
 - **called from:**
 - `src/agent_tools/__init__.py:42`
-- `tests/test_host_shell_polling.py:94`
-- `tests/test_host_shell_polling.py:142`
-- `tests/test_host_shell_polling.py:186`
+- `tests/test_host_shell_polling.py:107`
+- `tests/test_host_shell_polling.py:155`
+- `tests/test_host_shell_polling.py:199`
 - `tests/test_production_external_bridge.py:54`
 - `tests/test_production_external_bridge.py:92`
 - `tests/test_tool_execution_bridge_security.py:153`

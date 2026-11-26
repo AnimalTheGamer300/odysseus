@@ -321,8 +321,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/pr_blocker_audit.py:362`
 - `scripts/pr_blocker_audit.py:381`
 - `scripts/pr_blocker_audit.py:584`
-- `src/agent_loop.py:18988`
-- `src/agent_loop.py:18989`
+- `src/agent_loop.py:18994`
+- `src/agent_loop.py:18995`
 - `static/js/editor/look-recipes.js:30`
 
 ## `title_keywords` — function, line 583

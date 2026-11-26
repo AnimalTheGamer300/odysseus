@@ -122,7 +122,7 @@ Caveat: dynamic dispatch (getattr, registries, decorators, `eval`, JS `window.x`
 - `TTSService.set_voice` (method) — `services/tts/tts_service.py:250` [py]
 - `EvidenceKind` (class) — `src/agent_evidence.py:54` [py]
 - `CompletionStatus` (class) — `src/agent_evidence.py:62` [py]
-- `score_hit` (function) — `src/agent_loop.py:19560` [py]
+- `score_hit` (function) — `src/agent_loop.py:19566` [py]
 - `with_request_authority` (function) — `src/agent_runtime/authority.py:600` [py]
 - `wrapped` (function) — `src/agent_runtime/authority.py:604` [py]
 - `wrapped` (function) — `src/agent_runtime/completion.py:210` [py]

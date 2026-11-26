@@ -75,7 +75,7 @@
 - `tests/test_native_replay_hygiene.py:118`
 - `tests/test_native_replay_hygiene.py:121`
 - `tests/test_native_replay_hygiene.py:137`
-- `tests/test_temporal_grounding_stamps.py:98`
+- `tests/test_temporal_grounding_stamps.py:119`
 
 ## `inject_continue_separator` — function, line 458
 - **called from:**

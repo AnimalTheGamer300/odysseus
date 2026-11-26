@@ -140,7 +140,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/document_processor.py:658`
 - `src/markitdown_runtime.py:99`
 - `src/media_ingress.py:183`
-- `src/tools/image.py:168`
+- `src/tools/image.py:198`
 - `tests/test_clean_v3_native_workspace.py:115`
 - `tests/test_gallery_cloud_inpaint.py:271`
 - `tests/test_inspect_media_tool.py:123`

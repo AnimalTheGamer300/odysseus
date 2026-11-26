@@ -70,10 +70,10 @@
 
 ## `finish` — arrow, line 194
 - **called from:**
-- `src/agent_loop.py:32676`
-- `src/agent_loop.py:32689`
-- `src/agent_loop.py:32697`
-- `src/agent_loop.py:34557`
+- `src/agent_loop.py:32683`
+- `src/agent_loop.py:32696`
+- `src/agent_loop.py:32704`
+- `src/agent_loop.py:34564`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`

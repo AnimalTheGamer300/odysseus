@@ -52,8 +52,8 @@
 - `routes/model_routes.py:2332`
 - `routes/model_routes.py:2943`
 - `routes/session_routes.py:686`
-- `src/llm_core.py:1162`
-- `src/llm_core.py:1397`
+- `src/llm_core.py:1169`
+- `src/llm_core.py:1404`
 
 ## `chatgpt_headers` — function, line 91
 - **called from:**
@@ -421,7 +421,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +17023 more (grep the name in repo)
+- … +17024 more (grep the name in repo)
 
 ## `UsageCache.put` — method, line 717
 - **called from:**
@@ -458,10 +458,10 @@
 - `routes/upload_routes.py:614`
 - `services/shell/service.py:119`
 - `services/shell/service.py:121`
-- `src/agent_loop.py:25972`
-- `src/agent_loop.py:25989`
-- `src/agent_loop.py:33942`
-- `src/agent_loop.py:33996`
+- `src/agent_loop.py:25979`
+- `src/agent_loop.py:25996`
+- `src/agent_loop.py:33949`
+- `src/agent_loop.py:34003`
 - `src/agent_tools/filesystem_tools.py:128`
 - `src/agent_tools/filesystem_tools.py:151`
 - `src/agent_tools/filesystem_tools.py:158`
@@ -528,10 +528,10 @@
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4619`
-- `src/llm_core.py:4620`
-- `src/llm_core.py:4818`
-- `src/llm_core.py:5178`
+- `src/llm_core.py:4645`
+- `src/llm_core.py:4646`
+- `src/llm_core.py:4844`
+- `src/llm_core.py:5204`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
@@ -588,5 +588,5 @@
 
 ## `build_responses_input` — function, line 803
 - **called from:**
-- `src/llm_core.py:1630`
+- `src/llm_core.py:1637`
 - `tests/test_chatgpt_zero_native_tools.py:225`

@@ -40,8 +40,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26013`
-- `src/agent_loop.py:34021`
+- `src/agent_loop.py:26020`
+- `src/agent_loop.py:34028`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -85,7 +85,7 @@
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`
 - `tests/test_email_urgency_checkpoint.py:592`
-- `tests/test_host_shell_polling.py:198`
+- `tests/test_host_shell_polling.py:211`
 - `tests/test_nested_invocation_ownership.py:93`
 - `tests/test_nested_invocation_ownership.py:96`
 - `tests/test_nested_invocation_ownership.py:448`

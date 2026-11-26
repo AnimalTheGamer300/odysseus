@@ -769,10 +769,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4619`
-- `src/llm_core.py:4620`
-- `src/llm_core.py:4818`
-- `src/llm_core.py:5178`
+- `src/llm_core.py:4645`
+- `src/llm_core.py:4646`
+- `src/llm_core.py:4844`
+- `src/llm_core.py:5204`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
@@ -2818,8 +2818,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:362`
-- `src/agent_loop.py:26012`
-- `src/agent_loop.py:34020`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34027`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -2940,8 +2940,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:362`
-- `src/agent_loop.py:26012`
-- `src/agent_loop.py:34020`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34027`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -3062,8 +3062,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:362`
-- `src/agent_loop.py:26012`
-- `src/agent_loop.py:34020`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34027`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`

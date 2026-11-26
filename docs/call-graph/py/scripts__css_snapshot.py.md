@@ -155,7 +155,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/document_processor.py:379`
 - `src/document_processor.py:822`
 - `src/media_ingress.py:199`
-- `src/tools/image.py:53`
+- `src/tools/image.py:83`
 - `src/upload_handler.py:353`
 - `src/upload_handler.py:1076`
 - `tests/conftest.py:209`

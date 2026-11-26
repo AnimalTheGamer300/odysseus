@@ -22,10 +22,10 @@
 - `scripts/run_sft_overnight_fixture_flows.py:236`
 - `scripts/sft_email_overseer.py:533`
 - `src/clean_agent_preview.py:5556`
-- `src/llm_core.py:3557`
-- `src/llm_core.py:3678`
-- `src/llm_core.py:3777`
-- `src/llm_core.py:3985`
+- `src/llm_core.py:3583`
+- `src/llm_core.py:3704`
+- `src/llm_core.py:3803`
+- `src/llm_core.py:4011`
 - `src/outbound_fetch.py:296`
 - `tests/smoke/test_chat_smoke.py:37`
 - `tests/smoke/test_compare_smoke.py:21`

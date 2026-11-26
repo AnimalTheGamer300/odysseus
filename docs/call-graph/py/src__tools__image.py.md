@@ -2,11 +2,14 @@
 
 2 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
-## `do_fetch_image` — function (async), line 21
+## `do_fetch_image` — function (async), line 22
 - **called from:**
 - `src/tool_execution.py:2441`
+- `tests/test_fetch_image_arguments.py:17`
+- `tests/test_fetch_image_arguments.py:38`
+- `tests/test_fetch_image_arguments.py:64`
 
-## `do_edit_image` — function (async), line 100
+## `do_edit_image` — function (async), line 130
 - **called from:**
 - `routes/chat_routes.py:4435`
 - `src/tool_execution.py:2446`

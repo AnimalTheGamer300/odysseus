@@ -179,10 +179,10 @@
 
 ## `finish` — arrow, line 228
 - **called from:**
-- `src/agent_loop.py:32676`
-- `src/agent_loop.py:32689`
-- `src/agent_loop.py:32697`
-- `src/agent_loop.py:34557`
+- `src/agent_loop.py:32683`
+- `src/agent_loop.py:32696`
+- `src/agent_loop.py:32704`
+- `src/agent_loop.py:34564`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -376,7 +376,7 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +503 more (grep the name in repo)
+- … +504 more (grep the name in repo)
 
 ## `close` — function, line 489
 - **called from:**

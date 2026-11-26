@@ -6,6 +6,7 @@ Holds the edit_image (gallery) tool.
 ``_INTERNAL_BASE`` still lives in tool_implementations.py and is pulled back
 function-locally here.
 """
+import asyncio
 import hashlib
 import io
 import uuid
@@ -32,24 +33,53 @@ async def do_fetch_image(content: str, owner: Optional[str] = None) -> Dict:
 
     url = args.get("url", "")
     path = args.get("path", "")
-    save_to_gallery = bool(args.get("save_to_gallery", False))
+    # Only the schema's literal JSON boolean true opts into a durable write.
+    # bool("false") is True in Python and used to create an unexpected gallery
+    # row while the capability classifier correctly saw no write requested.
+    save_to_gallery = args.get("save_to_gallery", False) is True
 
     if not url and not path:
         return {"error": "url or path is required", "exit_code": 1}
 
     try:
+        from src.media_ingress import limits_from_env
+
+        max_image_bytes = limits_from_env().max_image_source_bytes
         if url:
-            async with httpx.AsyncClient(timeout=60) as client:
-                resp = await client.get(url, follow_redirects=True)
-                resp.raise_for_status()
-                raw = resp.content
-                content_type = resp.headers.get("content-type", "").split(";")[0].strip() or "application/octet-stream"
-                suggested_name = Path(url).name or "fetched_image"
+            from src.outbound_fetch import _get_public_url
+
+            # Use the canonical SSRF-guarded, DNS-pinned redirect reader. The
+            # previous direct AsyncClient followed redirects to private hosts
+            # and buffered an unbounded response before the model ever saw it.
+            resp = await asyncio.to_thread(
+                _get_public_url,
+                url,
+                headers={"Accept": "image/*"},
+                timeout=60,
+                max_bytes=max_image_bytes,
+            )
+            resp.raise_for_status()
+            if resp.truncated:
+                return {
+                    "error": f"Image exceeds the {max_image_bytes}-byte source limit",
+                    "exit_code": 1,
+                }
+            raw = resp.content
+            content_type = resp.headers.get("content-type", "").split(";")[0].strip() or "application/octet-stream"
+            suggested_name = Path(url).name or "fetched_image"
         else:
             p = Path(path).expanduser()
             if not p.is_file():
                 return {"error": f"Image file not found: {path}", "exit_code": 1}
-            raw = p.read_bytes()
+            # Bound local reads as well; read one extra byte to detect an
+            # oversized/racing file without buffering the whole thing first.
+            with p.open("rb") as source:
+                raw = source.read(max_image_bytes + 1)
+            if len(raw) > max_image_bytes:
+                return {
+                    "error": f"Image exceeds the {max_image_bytes}-byte source limit",
+                    "exit_code": 1,
+                }
             content_type = mimetypes.guess_type(str(p))[0] or "application/octet-stream"
             suggested_name = p.name
 

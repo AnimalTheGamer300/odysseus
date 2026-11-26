@@ -28,11 +28,11 @@
 ## `_is_casual_low_signal` — function, line 142
 - **called from:**
 - `routes/chat_helpers.py:1326`
-- `src/agent_loop.py:10969`
-- `src/agent_loop.py:11145`
-- `src/agent_loop.py:12755`
-- `src/agent_loop.py:17826`
-- `src/agent_loop.py:22414`
+- `src/agent_loop.py:10975`
+- `src/agent_loop.py:11151`
+- `src/agent_loop.py:12761`
+- `src/agent_loop.py:17832`
+- `src/agent_loop.py:22421`
 
 ## `_truthy_request_flag` — function, line 158
 - **called from:**

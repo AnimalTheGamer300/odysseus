@@ -16,8 +16,8 @@
 - **called from:**
 - `services/skills/publication.py:55`
 - `services/skills/publication.py:55`
-- `src/agent_loop.py:20507`
-- `src/agent_loop.py:20525`
+- `src/agent_loop.py:20513`
+- `src/agent_loop.py:20531`
 - `tests/test_process_lifecycle.py:319`
 - `tests/test_process_lifecycle.py:325`
 - `tests/test_process_lifecycle.py:330`

@@ -119,8 +119,8 @@
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21664`
-- `src/agent_loop.py:21708`
+- `src/agent_loop.py:21670`
+- `src/agent_loop.py:21714`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`

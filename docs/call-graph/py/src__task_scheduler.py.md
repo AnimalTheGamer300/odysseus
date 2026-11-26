@@ -363,10 +363,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:9121`
 - `src/agent_loop.py:9121`
 - `src/agent_loop.py:9167`
-- `src/agent_loop.py:12039`
-- `src/agent_loop.py:12042`
-- `src/agent_loop.py:14158`
-- `src/agent_loop.py:14162`
+- `src/agent_loop.py:12045`
+- `src/agent_loop.py:12048`
+- `src/agent_loop.py:14164`
+- `src/agent_loop.py:14168`
 - `src/agent_runtime/completion.py:90`
 - `src/agent_runtime/completion.py:93`
 - `src/agent_runtime/completion.py:93`

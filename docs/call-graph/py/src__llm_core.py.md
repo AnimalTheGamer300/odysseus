@@ -5,16 +5,16 @@
 ## `_is_managed_stream_endpoint` — function, line 26
 - **called from:**
 - `src/llm_core.py:232`
-- `src/llm_core.py:4385`
+- `src/llm_core.py:4411`
 
 ## `_normalize_usage_counts` — function, line 49
 - **called from:**
-- `src/agent_loop.py:22821`
-- `src/agent_loop.py:28080`
-- `src/llm_core.py:3617`
-- `src/llm_core.py:3728`
-- `src/llm_core.py:3899`
-- `src/llm_core.py:4160`
+- `src/agent_loop.py:22828`
+- `src/agent_loop.py:28087`
+- `src/llm_core.py:3643`
+- `src/llm_core.py:3754`
+- `src/llm_core.py:3925`
+- `src/llm_core.py:4186`
 
 ## `_count` — function, line 52
 - **called from:**
@@ -27,11 +27,11 @@
 - **called from:**
 - `routes/chat_routes.py:1292`
 - `routes/chat_routes.py:5238`
-- `src/agent_loop.py:22899`
-- `src/agent_loop.py:27771`
-- `src/llm_core.py:2961`
-- `src/llm_core.py:4461`
-- `src/llm_core.py:4915`
+- `src/agent_loop.py:22906`
+- `src/agent_loop.py:27778`
+- `src/llm_core.py:2987`
+- `src/llm_core.py:4487`
+- `src/llm_core.py:4941`
 
 ## `_local_model_gate_enabled` — function, line 96
 - **called from:**
@@ -49,8 +49,8 @@
 ## `_local_model_slot` — function (async), line 113
 - decorator: `asynccontextmanager`
 - **called from:**
-- `src/llm_core.py:3260`
-- `src/llm_core.py:3415`
+- `src/llm_core.py:3286`
+- `src/llm_core.py:3441`
 - `tests/test_email_summary_llm.py:156`
 - `tests/test_email_summary_llm.py:177`
 - `tests/test_email_summary_llm.py:209`
@@ -65,58 +65,61 @@
 
 ## `_FallbackIneligibleHTTPException` — class, line 200
 - **called from:**
-- `src/llm_core.py:2987`
-- `src/llm_core.py:3324`
-- `src/llm_core.py:3357`
-- `src/llm_core.py:3368`
-- `src/llm_core.py:3379`
-- `src/llm_core.py:3392`
+- `src/llm_core.py:3013`
+- `src/llm_core.py:3350`
+- `src/llm_core.py:3383`
+- `src/llm_core.py:3394`
+- `src/llm_core.py:3405`
+- `src/llm_core.py:3418`
 
 ## `_call_timeout` — function, line 206
 - **called from:**
-- `src/llm_core.py:3254`
+- `src/llm_core.py:3280`
 - `tests/test_llm_core_connect_timeout.py:26`
 - `tests/test_llm_core_connect_timeout.py:46`
 
 ## `_stream_timeout` — function, line 211
 - **called from:**
-- `src/llm_core.py:3540`
+- `src/llm_core.py:3566`
 - `tests/test_llm_core_connect_timeout.py:35`
 - `tests/test_llm_core_connect_timeout.py:47`
 
 ## `_first_token_timeout` — function, line 216
 - **called from:**
-- `src/llm_core.py:3993`
+- `src/llm_core.py:4019`
 - `tests/test_llm_core_streaming.py:254`
 - `tests/test_llm_core_streaming.py:255`
 
 ## `_cache_header_identity` — function, line 238
 - **called from:**
-- `src/llm_core.py:285`
+- `src/llm_core.py:292`
 
 ## `_get_cache_key` — function, line 257
 - **called from:**
-- `src/llm_core.py:2729`
-- `src/llm_core.py:3118`
+- `src/llm_core.py:2755`
+- `src/llm_core.py:3144`
 - `tests/test_llm_core_fallback.py:565`
 - `tests/test_prompt_controls_regressions.py:56`
 - `tests/test_prompt_controls_regressions.py:56`
+- `tests/test_temporal_grounding_stamps.py:72`
+- `tests/test_temporal_grounding_stamps.py:77`
+- `tests/test_temporal_grounding_stamps.py:82`
 
-## `_strip_visible_chat_template_artifacts` — function, line 353
+## `_strip_visible_chat_template_artifacts` — function, line 360
 - **called from:**
-- `src/agent_loop.py:22875`
-- `src/llm_core.py:4225`
+- `src/agent_loop.py:22882`
+- `src/llm_core.py:4251`
 
-## `_harmony_suffix_hold_len` — function, line 357
+## `_harmony_suffix_hold_len` — function, line 364
 - **called from:**
-- `src/llm_core.py:420`
+- `src/llm_core.py:427`
 
-## `_HarmonyStreamRouter` — class, line 367
+## `_HarmonyStreamRouter` — class, line 374
 - **called from:**
-- `src/llm_core.py:3673`
-- `src/llm_core.py:3952`
+- `src/llm_core.py:3699`
+- `src/llm_core.py:3978`
 
-## `_HarmonyStreamRouter.__init__` — method, line 370
+## `_HarmonyStreamRouter.__init__` — method, line 377
 - **called from:**
 - `core/exceptions.py:8`
 - `core/exceptions.py:15`
@@ -159,18 +162,18 @@
 - `tests/test_upload_multifile.py:154`
 - `static/js/cookbookDownload.js:155`
 
-## `_HarmonyStreamRouter.feed` — method, line 376
+## `_HarmonyStreamRouter.feed` — method, line 383
 - **called from:**
 - `routes/email/email_routes.py:1712`
 - `src/agent_tools/document_tools.py:771`
-- `src/llm_core.py:3712`
-- `src/llm_core.py:4240`
-- `src/llm_core.py:4345`
-- `src/llm_core.py:4350`
+- `src/llm_core.py:3738`
+- `src/llm_core.py:4266`
+- `src/llm_core.py:4371`
+- `src/llm_core.py:4376`
 - `src/report_math.py:48`
 - `tests/test_chat_attachment_picker.py:24`
 
-## `_HarmonyStreamRouter.flush` — method, line 382
+## `_HarmonyStreamRouter.flush` — method, line 389
 - **called from:**
 - `core/atomic_io.py:43`
 - `core/atomic_io.py:76`
@@ -199,10 +202,10 @@
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3723`
-- `src/llm_core.py:3741`
-- `src/llm_core.py:4025`
-- `src/llm_core.py:4362`
+- `src/llm_core.py:3749`
+- `src/llm_core.py:3767`
+- `src/llm_core.py:4051`
+- `src/llm_core.py:4388`
 - `src/task_scheduler.py:2848`
 - `src/upload_handler.py:799`
 - `tests/smoke/stub_provider.py:136`
@@ -220,22 +223,22 @@
 - `static/js/liveThinkingThrottle.js:18`
 - `static/js/liveThinkingThrottle.js:191`
 
-## `_HarmonyStreamRouter._append_text` — method, line 385
+## `_HarmonyStreamRouter._append_text` — method, line 392
 - **called from:**
-- `src/llm_core.py:416`
 - `src/llm_core.py:423`
+- `src/llm_core.py:430`
 
-## `_HarmonyStreamRouter._handle_marker` — method, line 397
+## `_HarmonyStreamRouter._handle_marker` — method, line 404
 - **called from:**
-- `src/llm_core.py:417`
+- `src/llm_core.py:424`
 
-## `_HarmonyStreamRouter._drain` — method, line 410
+## `_HarmonyStreamRouter._drain` — method, line 417
 - **called from:**
 - `src/agent_runs.py:213`
 - `src/containment.py:1137`
 - `src/containment.py:1168`
-- `src/llm_core.py:380`
-- `src/llm_core.py:383`
+- `src/llm_core.py:387`
+- `src/llm_core.py:390`
 - `tests/test_kv_cache_invalidation_2927.py:418`
 - `tests/test_kv_cache_invalidation_2927.py:419`
 - `tests/test_kv_cache_invalidation_2927.py:420`
@@ -244,26 +247,26 @@
 - `tests/test_model_routes.py:1169`
 - `tests/test_model_routes.py:1206`
 
-## `_stream_delta_event` — function, line 427
+## `_stream_delta_event` — function, line 434
 - **called from:**
-- `src/llm_core.py:3709`
-- `src/llm_core.py:3713`
-- `src/llm_core.py:3724`
-- `src/llm_core.py:3742`
-- `src/llm_core.py:3971`
-- `src/llm_core.py:3979`
-- `src/llm_core.py:4223`
+- `src/llm_core.py:3735`
+- `src/llm_core.py:3739`
+- `src/llm_core.py:3750`
+- `src/llm_core.py:3768`
+- `src/llm_core.py:3997`
+- `src/llm_core.py:4005`
+- `src/llm_core.py:4249`
 
-## `_is_numeric_token` — function, line 442
+## `_is_numeric_token` — function, line 449
 - **called from:**
-- `src/llm_core.py:507`
-- `src/llm_core.py:512`
+- `src/llm_core.py:514`
 - `src/llm_core.py:519`
-- `src/llm_core.py:557`
+- `src/llm_core.py:526`
+- `src/llm_core.py:564`
 
-## `_DegenerateStreamGuard` — class, line 448
+## `_DegenerateStreamGuard` — class, line 455
 - **called from:**
-- `src/llm_core.py:3546`
+- `src/llm_core.py:3572`
 - `tests/test_llm_core_fallback.py:1047`
 - `tests/test_llm_core_fallback.py:1055`
 - `tests/test_llm_core_fallback.py:1065`
@@ -276,7 +279,7 @@
 - `tests/test_llm_core_fallback.py:1176`
 - `tests/test_llm_core_fallback.py:1196`
 
-## `_DegenerateStreamGuard.__init__` — method, line 459
+## `_DegenerateStreamGuard.__init__` — method, line 466
 - **called from:**
 - `core/exceptions.py:8`
 - `core/exceptions.py:15`
@@ -319,14 +322,14 @@
 - `tests/test_upload_multifile.py:154`
 - `static/js/cookbookDownload.js:155`
 
-## `_DegenerateStreamGuard.check` — method, line 469
+## `_DegenerateStreamGuard.check` — method, line 476
 - **called from:**
 - `routes/auth_routes.py:152`
 - `routes/auth_routes.py:171`
 - `routes/auth_routes.py:191`
-- `src/llm_core.py:3599`
-- `src/llm_core.py:4219`
-- `src/llm_core.py:4228`
+- `src/llm_core.py:3625`
+- `src/llm_core.py:4245`
+- `src/llm_core.py:4254`
 - `tests/markdown_browser_check.py:80`
 - `tests/markdown_browser_check.py:82`
 - `tests/markdown_browser_check.py:84`
@@ -374,117 +377,117 @@
 - `static/js/editor/text-layer.js:55`
 - `static/js/skills.js:1632`
 
-## `_model_activity_key` — function, line 575
+## `_model_activity_key` — function, line 582
 - **called from:**
-- `src/llm_core.py:608`
-- `src/llm_core.py:612`
+- `src/llm_core.py:615`
+- `src/llm_core.py:619`
 
-## `_same_model_identity` — function, line 578
+## `_same_model_identity` — function, line 585
 - **called from:**
-- `src/llm_core.py:589`
-- `src/llm_core.py:599`
-- `src/llm_core.py:4119`
-- `src/llm_core.py:4189`
-
-## `_reported_model_name` — function, line 581
-- **called from:**
-- `src/llm_core.py:588`
 - `src/llm_core.py:596`
-- `src/llm_core.py:3586`
-- `src/llm_core.py:3698`
-- `src/llm_core.py:3825`
+- `src/llm_core.py:606`
+- `src/llm_core.py:4145`
+- `src/llm_core.py:4215`
 
-## `_model_actual_event` — function, line 586
+## `_reported_model_name` — function, line 588
 - **called from:**
-- `src/llm_core.py:3592`
-- `src/llm_core.py:3702`
-- `src/llm_core.py:3833`
+- `src/llm_core.py:595`
+- `src/llm_core.py:603`
+- `src/llm_core.py:3612`
+- `src/llm_core.py:3724`
+- `src/llm_core.py:3851`
 
-## `_annotate_usage_model` — function, line 594
+## `_model_actual_event` — function, line 593
 - **called from:**
-- `src/llm_core.py:3627`
-- `src/llm_core.py:3733`
-- `src/llm_core.py:3904`
+- `src/llm_core.py:3618`
+- `src/llm_core.py:3728`
+- `src/llm_core.py:3859`
 
-## `note_model_activity` — function, line 604
+## `_annotate_usage_model` — function, line 601
 - **called from:**
-- `src/llm_core.py:2781`
-- `src/llm_core.py:3261`
-- `src/llm_core.py:3545`
+- `src/llm_core.py:3653`
+- `src/llm_core.py:3759`
+- `src/llm_core.py:3930`
 
-## `seconds_since_model_activity` — function, line 610
+## `note_model_activity` — function, line 611
+- **called from:**
+- `src/llm_core.py:2807`
+- `src/llm_core.py:3287`
+- `src/llm_core.py:3571`
+
+## `seconds_since_model_activity` — function, line 617
 - **called from:**
 - `src/builtin_actions.py:2293`
 
-## `_host_key` — function, line 617
+## `_host_key` — function, line 624
 - **called from:**
-- `src/llm_core.py:623`
-- `src/llm_core.py:638`
-- `src/llm_core.py:648`
-- `src/llm_core.py:3252`
-- `src/llm_core.py:3334`
-- `src/llm_core.py:3543`
-- `src/llm_core.py:3654`
-- `src/llm_core.py:3748`
-- `src/llm_core.py:3925`
-- `src/llm_core.py:4373`
-- `src/llm_core.py:4389`
-- `src/llm_core.py:4546`
+- `src/llm_core.py:630`
+- `src/llm_core.py:645`
+- `src/llm_core.py:655`
+- `src/llm_core.py:3278`
+- `src/llm_core.py:3360`
+- `src/llm_core.py:3569`
+- `src/llm_core.py:3680`
+- `src/llm_core.py:3774`
+- `src/llm_core.py:3951`
+- `src/llm_core.py:4399`
+- `src/llm_core.py:4415`
+- `src/llm_core.py:4572`
 - `tests/test_llm_core_concurrency.py:51`
 
-## `_is_host_dead` — function, line 622
+## `_is_host_dead` — function, line 629
 - **called from:**
-- `src/llm_core.py:3251`
-- `src/llm_core.py:3542`
+- `src/llm_core.py:3277`
+- `src/llm_core.py:3568`
 
-## `_mark_host_dead` — function, line 633
+## `_mark_host_dead` — function, line 640
 - **called from:**
-- `src/llm_core.py:3329`
-- `src/llm_core.py:3651`
-- `src/llm_core.py:3745`
-- `src/llm_core.py:3922`
-- `src/llm_core.py:4370`
+- `src/llm_core.py:3355`
+- `src/llm_core.py:3677`
+- `src/llm_core.py:3771`
+- `src/llm_core.py:3948`
+- `src/llm_core.py:4396`
 - `tests/test_llm_core_concurrency.py:68`
 
-## `_clear_host_dead` — function, line 647
+## `_clear_host_dead` — function, line 654
 - **called from:**
-- `src/llm_core.py:3276`
-- `src/llm_core.py:3558`
-- `src/llm_core.py:3679`
-- `src/llm_core.py:3778`
-- `src/llm_core.py:3986`
+- `src/llm_core.py:3302`
+- `src/llm_core.py:3584`
+- `src/llm_core.py:3705`
+- `src/llm_core.py:3804`
+- `src/llm_core.py:4012`
 
-## `_get_http_client` — function, line 660
+## `_get_http_client` — function, line 667
 - **called from:**
-- `src/llm_core.py:3262`
-- `src/llm_core.py:3556`
-- `src/llm_core.py:3677`
-- `src/llm_core.py:3776`
-- `src/llm_core.py:3983`
+- `src/llm_core.py:3288`
+- `src/llm_core.py:3582`
+- `src/llm_core.py:3703`
+- `src/llm_core.py:3802`
+- `src/llm_core.py:4009`
 
-## `_get_cached_response` — function, line 670
+## `_get_cached_response` — function, line 677
 - **called from:**
-- `src/llm_core.py:2735`
-- `src/llm_core.py:3124`
+- `src/llm_core.py:2761`
+- `src/llm_core.py:3150`
 
-## `_get_cached_response_model` — function, line 675
+## `_get_cached_response_model` — function, line 682
 - **called from:**
-- `src/llm_core.py:3131`
+- `src/llm_core.py:3157`
 
-## `_set_cached_response` — function, line 681
+## `_set_cached_response` — function, line 688
 - **called from:**
-- `src/llm_core.py:2805`
-- `src/llm_core.py:3164`
-- `src/llm_core.py:3191`
-- `src/llm_core.py:3313`
+- `src/llm_core.py:2831`
+- `src/llm_core.py:3190`
+- `src/llm_core.py:3217`
+- `src/llm_core.py:3339`
 - `tests/test_llm_core_concurrency.py:38`
 
-## `_is_ollama_native_url` — function, line 711
+## `_is_ollama_native_url` — function, line 718
 - **called from:**
 - `scripts/dump_agent_prompt.py:89`
 - `src/agent_loop.py:8731`
-- `src/llm_core.py:1143`
-- `src/llm_core.py:1415`
+- `src/llm_core.py:1150`
+- `src/llm_core.py:1422`
 - `tests/test_ollama_port_detection.py:32`
 - `tests/test_ollama_port_detection.py:35`
 - `tests/test_ollama_port_detection.py:38`
@@ -500,13 +503,13 @@
 - `tests/test_ollama_port_detection.py:74`
 - `tests/test_tool_support_heuristic.py:43`
 
-## `_is_ollama_openai_compat_url` — function, line 728
+## `_is_ollama_openai_compat_url` — function, line 735
 - **called from:**
 - `scripts/dump_agent_prompt.py:90`
 - `scripts/dump_agent_prompt.py:329`
 - `src/agent_loop.py:8732`
-- `src/llm_core.py:3231`
-- `src/llm_core.py:3510`
+- `src/llm_core.py:3257`
+- `src/llm_core.py:3536`
 - `tests/test_llm_core_ollama_thinking.py:79`
 - `tests/test_llm_core_ollama_thinking.py:82`
 - `tests/test_llm_core_ollama_thinking.py:85`
@@ -524,41 +527,41 @@
 - `tests/test_llm_core_ollama_thinking.py:126`
 - `tests/test_tool_support_heuristic.py:44`
 
-## `_ollama_api_root` — function, line 746
+## `_ollama_api_root` — function, line 753
 - **called from:**
 - `src/endpoint_resolver.py:375`
 - `src/endpoint_resolver.py:399`
-- `src/llm_core.py:769`
-- `src/llm_core.py:2636`
+- `src/llm_core.py:776`
+- `src/llm_core.py:2662`
 - `tests/test_provider_endpoints_normalization.py:62`
 
-## `_normalize_ollama_url` — function, line 767
+## `_normalize_ollama_url` — function, line 774
 - **called from:**
 - `scripts/dump_agent_prompt.py:300`
-- `src/llm_core.py:2745`
-- `src/llm_core.py:3203`
-- `src/llm_core.py:3402`
-- `src/llm_core.py:3464`
+- `src/llm_core.py:2771`
+- `src/llm_core.py:3229`
+- `src/llm_core.py:3428`
+- `src/llm_core.py:3490`
 
-## `_normalize_openai_chat_url` — function, line 773
+## `_normalize_openai_chat_url` — function, line 780
 - **called from:**
 - `scripts/dump_agent_prompt.py:309`
-- `src/llm_core.py:2753`
-- `src/llm_core.py:3214`
-- `src/llm_core.py:3405`
-- `src/llm_core.py:3482`
+- `src/llm_core.py:2779`
+- `src/llm_core.py:3240`
+- `src/llm_core.py:3431`
+- `src/llm_core.py:3508`
 
-## `_ollama_normalize_messages` — function, line 785
+## `_ollama_normalize_messages` — function, line 792
 - **called from:**
-- `src/llm_core.py:912`
+- `src/llm_core.py:919`
 
-## `_build_ollama_payload` — function, line 881
+## `_build_ollama_payload` — function, line 888
 - **called from:**
 - `routes/model_routes.py:781`
 - `scripts/dump_agent_prompt.py:301`
-- `src/llm_core.py:2747`
-- `src/llm_core.py:3208`
-- `src/llm_core.py:3469`
+- `src/llm_core.py:2773`
+- `src/llm_core.py:3234`
+- `src/llm_core.py:3495`
 - `tests/test_llm_core_ollama.py:159`
 - `tests/test_llm_core_ollama.py:176`
 - `tests/test_llm_core_ollama.py:186`
@@ -574,12 +577,12 @@
 - `tests/test_ollama_multimodal.py:93`
 - `tests/test_ollama_multimodal.py:106`
 
-## `_parse_ollama_response` — function, line 938
+## `_parse_ollama_response` — function, line 945
 - **called from:**
-- `src/llm_core.py:2792`
-- `src/llm_core.py:3296`
+- `src/llm_core.py:2818`
+- `src/llm_core.py:3322`
 
-## `_host_match` — function, line 943
+## `_host_match` — function, line 950
 - **called from:**
 - `routes/model_routes.py:433`
 - `routes/model_routes.py:435`
@@ -596,40 +599,40 @@
 - `routes/model_routes.py:2437`
 - `routes/model_routes.py:2656`
 - `src/endpoint_resolver.py:363`
-- `src/llm_core.py:720`
-- `src/llm_core.py:761`
-- `src/llm_core.py:980`
-- `src/llm_core.py:1145`
-- `src/llm_core.py:1147`
-- `src/llm_core.py:1149`
-- `src/llm_core.py:1151`
-- `src/llm_core.py:1153`
-- `src/llm_core.py:1155`
-- `src/llm_core.py:1159`
-- `src/llm_core.py:1159`
-- `src/llm_core.py:1167`
-- `src/llm_core.py:1169`
-- `src/llm_core.py:1171`
-- `src/llm_core.py:1193`
-- `src/llm_core.py:1388`
-- `src/llm_core.py:1389`
-- `src/llm_core.py:1390`
-- `src/llm_core.py:1391`
-- `src/llm_core.py:1392`
-- `src/llm_core.py:1393`
-- `src/llm_core.py:1394`
+- `src/llm_core.py:727`
+- `src/llm_core.py:768`
+- `src/llm_core.py:987`
+- `src/llm_core.py:1152`
+- `src/llm_core.py:1154`
+- `src/llm_core.py:1156`
+- `src/llm_core.py:1158`
+- `src/llm_core.py:1160`
+- `src/llm_core.py:1162`
+- `src/llm_core.py:1166`
+- `src/llm_core.py:1166`
+- `src/llm_core.py:1174`
+- `src/llm_core.py:1176`
+- `src/llm_core.py:1178`
+- `src/llm_core.py:1200`
 - `src/llm_core.py:1395`
+- `src/llm_core.py:1396`
+- `src/llm_core.py:1397`
+- `src/llm_core.py:1398`
+- `src/llm_core.py:1399`
 - `src/llm_core.py:1400`
 - `src/llm_core.py:1401`
-- `src/llm_core.py:1403`
-- `src/llm_core.py:1404`
-- `src/llm_core.py:1405`
-- `src/llm_core.py:1406`
+- `src/llm_core.py:1402`
 - `src/llm_core.py:1407`
 - `src/llm_core.py:1408`
-- `src/llm_core.py:1409`
-- `src/llm_core.py:1438`
-- `src/llm_core.py:1533`
+- `src/llm_core.py:1410`
+- `src/llm_core.py:1411`
+- `src/llm_core.py:1412`
+- `src/llm_core.py:1413`
+- `src/llm_core.py:1414`
+- `src/llm_core.py:1415`
+- `src/llm_core.py:1416`
+- `src/llm_core.py:1445`
+- `src/llm_core.py:1540`
 - `tests/test_provider_detection_host_match.py:14`
 - `tests/test_provider_detection_host_match.py:17`
 - `tests/test_provider_detection_host_match.py:20`
@@ -640,82 +643,82 @@
 - `tests/test_provider_detection_host_match.py:36`
 - `tests/test_provider_detection_host_match.py:37`
 
-## `_is_kimi_code_url` — function, line 979
+## `_is_kimi_code_url` — function, line 986
 - **called from:**
 - `src/endpoint_resolver.py:435`
-- `src/llm_core.py:1012`
-- `src/llm_core.py:1028`
-- `src/llm_core.py:1059`
-- `src/llm_core.py:1088`
-- `src/llm_core.py:1104`
-- `src/llm_core.py:1120`
-- `src/llm_core.py:1157`
+- `src/llm_core.py:1019`
+- `src/llm_core.py:1035`
+- `src/llm_core.py:1066`
+- `src/llm_core.py:1095`
+- `src/llm_core.py:1111`
+- `src/llm_core.py:1127`
+- `src/llm_core.py:1164`
 
-## `_kimi_code_base_key` — function, line 988
+## `_kimi_code_base_key` — function, line 995
 - **called from:**
-- `src/llm_core.py:1014`
-- `src/llm_core.py:1022`
-- `src/llm_core.py:1030`
-- `src/llm_core.py:1061`
+- `src/llm_core.py:1021`
+- `src/llm_core.py:1029`
+- `src/llm_core.py:1037`
+- `src/llm_core.py:1068`
 - `tests/test_kimi_code_user_agent.py:74`
 - `tests/test_kimi_code_user_agent.py:131`
 - `tests/test_kimi_code_user_agent.py:166`
 - `tests/test_kimi_code_user_agent.py:211`
 
-## `_is_kimi_code_access_denied` — function, line 999
+## `_is_kimi_code_access_denied` — function, line 1006
 - **called from:**
-- `src/llm_core.py:1044`
-- `src/llm_core.py:1074`
-- `src/llm_core.py:1095`
-- `src/llm_core.py:1111`
-- `src/llm_core.py:1127`
+- `src/llm_core.py:1051`
+- `src/llm_core.py:1081`
+- `src/llm_core.py:1102`
+- `src/llm_core.py:1118`
+- `src/llm_core.py:1134`
 - `tests/test_kimi_code_user_agent.py:57`
 - `tests/test_kimi_code_user_agent.py:60`
 
-## `_kimi_code_ua_candidates` — function, line 1011
+## `_kimi_code_ua_candidates` — function, line 1018
 - **called from:**
-- `src/llm_core.py:1091`
-- `src/llm_core.py:1107`
-- `src/llm_core.py:1123`
+- `src/llm_core.py:1098`
+- `src/llm_core.py:1114`
+- `src/llm_core.py:1130`
 - `tests/test_kimi_code_user_agent.py:65`
 - `tests/test_kimi_code_user_agent.py:71`
 
-## `_remember_kimi_code_user_agent` — function, line 1021
+## `_remember_kimi_code_user_agent` — function, line 1028
 - **called from:**
-- `src/llm_core.py:1048`
-- `src/llm_core.py:1078`
-- `src/llm_core.py:1097`
-- `src/llm_core.py:1113`
-- `src/llm_core.py:1129`
+- `src/llm_core.py:1055`
+- `src/llm_core.py:1085`
+- `src/llm_core.py:1104`
+- `src/llm_core.py:1120`
+- `src/llm_core.py:1136`
 - `tests/test_kimi_code_user_agent.py:64`
 
-## `apply_kimi_code_headers` — function, line 1025
+## `apply_kimi_code_headers` — function, line 1032
 - **called from:**
-- `src/llm_core.py:1087`
-- `src/llm_core.py:1103`
+- `src/llm_core.py:1094`
+- `src/llm_core.py:1110`
 
-## `apply_kimi_code_headers_async` — function (async), line 1056
+## `apply_kimi_code_headers_async` — function (async), line 1063
 - **called from:**
-- `src/llm_core.py:1119`
-- `src/llm_core.py:3984`
+- `src/llm_core.py:1126`
+- `src/llm_core.py:4010`
 
-## `httpx_get_kimi_aware` — function, line 1086
+## `httpx_get_kimi_aware` — function, line 1093
 - **called from:**
 - `routes/model_routes.py:1067`
-- `src/llm_core.py:2641`
+- `src/llm_core.py:2667`
 
-## `httpx_post_kimi_aware` — function, line 1102
+## `httpx_post_kimi_aware` — function, line 1109
 - **called from:**
-- `src/llm_core.py:2782`
+- `src/llm_core.py:2808`
 - `tests/test_kimi_code_user_agent.py:90`
 
-## `httpx_post_kimi_aware_async` — function (async), line 1118
+## `httpx_post_kimi_aware_async` — function (async), line 1125
 - **called from:**
-- `src/llm_core.py:3263`
+- `src/llm_core.py:3289`
 - `tests/test_kimi_code_user_agent.py:121`
 - `tests/test_kimi_code_user_agent.py:157`
 
-## `_detect_provider` — function, line 1134
+## `_detect_provider` — function, line 1141
 - **called from:**
 - `routes/chat_routes.py:5722`
 - `routes/gallery/gallery_routes.py:3147`
@@ -726,16 +729,16 @@
 - `src/endpoint_resolver.py:371`
 - `src/endpoint_resolver.py:395`
 - `src/endpoint_resolver.py:417`
-- `src/llm_core.py:1193`
-- `src/llm_core.py:1978`
-- `src/llm_core.py:2024`
-- `src/llm_core.py:2628`
-- `src/llm_core.py:2706`
-- `src/llm_core.py:2718`
-- `src/llm_core.py:2728`
-- `src/llm_core.py:3094`
-- `src/llm_core.py:3398`
-- `src/llm_core.py:3449`
+- `src/llm_core.py:1200`
+- `src/llm_core.py:1985`
+- `src/llm_core.py:2031`
+- `src/llm_core.py:2654`
+- `src/llm_core.py:2732`
+- `src/llm_core.py:2744`
+- `src/llm_core.py:2754`
+- `src/llm_core.py:3120`
+- `src/llm_core.py:3424`
+- `src/llm_core.py:3475`
 - `tests/test_cerebras_cache_affinity.py:12`
 - `tests/test_copilot.py:26`
 - `tests/test_copilot.py:27`
@@ -768,95 +771,95 @@
 - `tests/test_provider_detection_detect.py:44`
 - `tests/test_provider_detection_detect.py:47`
 
-## `_is_self_hosted_openai_compatible` — function, line 1176
+## `_is_self_hosted_openai_compatible` — function, line 1183
 - **called from:**
 - `routes/chat_routes.py:5730`
-- `src/llm_core.py:1217`
-- `src/llm_core.py:1995`
-- `src/llm_core.py:2038`
+- `src/llm_core.py:1224`
+- `src/llm_core.py:2002`
+- `src/llm_core.py:2045`
 - `tests/test_cerebras_cache_affinity.py:18`
 - `tests/test_featherless_provider.py:75`
 - `tests/test_featherless_provider.py:80`
 
-## `_apply_local_cache_affinity` — function, line 1199
+## `_apply_local_cache_affinity` — function, line 1206
 - **called from:**
 - `scripts/dump_agent_prompt.py:332`
-- `src/llm_core.py:3242`
-- `src/llm_core.py:3520`
+- `src/llm_core.py:3268`
+- `src/llm_core.py:3546`
 - `tests/test_cache_affinity_local_only.py:20`
 - `tests/test_cache_affinity_local_only.py:71`
 - `tests/test_cerebras_cache_affinity.py:25`
 
-## `_is_local_minimax_mlx_request` — function, line 1223
+## `_is_local_minimax_mlx_request` — function, line 1230
 - **called from:**
-- `src/llm_core.py:1340`
+- `src/llm_core.py:1347`
 
-## `_is_odysseus_qwen_native_model` — function, line 1242
+## `_is_odysseus_qwen_native_model` — function, line 1249
 - **called from:**
-- `src/llm_core.py:1334`
+- `src/llm_core.py:1341`
 - `tests/test_qwen_native_model_family.py:21`
 - `tests/test_qwen_native_model_family.py:38`
 
-## `_is_odysseus_qwen_tool_router_model` — function, line 1248
+## `_is_odysseus_qwen_tool_router_model` — function, line 1255
 - **called from:**
-- `src/llm_core.py:1287`
-- `src/llm_core.py:1323`
-- `src/llm_core.py:3233`
-- `src/llm_core.py:3512`
+- `src/llm_core.py:1294`
+- `src/llm_core.py:1330`
+- `src/llm_core.py:3259`
+- `src/llm_core.py:3538`
 
-## `_normalize_thinking_mode` — function, line 1264
+## `_normalize_thinking_mode` — function, line 1271
 - **called from:**
-- `src/llm_core.py:275`
-- `src/llm_core.py:1282`
-- `src/llm_core.py:1303`
-- `src/llm_core.py:1528`
-- `src/llm_core.py:3708`
-- `src/llm_core.py:3948`
-- `src/llm_core.py:4216`
+- `src/llm_core.py:282`
+- `src/llm_core.py:1289`
+- `src/llm_core.py:1310`
+- `src/llm_core.py:1535`
+- `src/llm_core.py:3734`
+- `src/llm_core.py:3974`
+- `src/llm_core.py:4242`
 
-## `_apply_local_qwen_thinking_mode` — function, line 1269
+## `_apply_local_qwen_thinking_mode` — function, line 1276
 - **called from:**
-- `src/llm_core.py:2768`
-- `src/llm_core.py:3244`
-- `src/llm_core.py:3522`
+- `src/llm_core.py:2794`
+- `src/llm_core.py:3270`
+- `src/llm_core.py:3548`
 - `tests/test_model_tool_modes.py:103`
 
-## `_apply_hosted_thinking_mode` — function, line 1296
+## `_apply_hosted_thinking_mode` — function, line 1303
 - **called from:**
-- `src/llm_core.py:2769`
-- `src/llm_core.py:3245`
-- `src/llm_core.py:3523`
+- `src/llm_core.py:2795`
+- `src/llm_core.py:3271`
+- `src/llm_core.py:3549`
 - `tests/test_kimi_thinking_toggle.py:12`
 - `tests/test_prompt_controls_regressions.py:10`
 - `tests/test_prompt_controls_regressions.py:18`
 - `tests/test_prompt_controls_regressions.py:26`
 - `tests/test_prompt_controls_regressions.py:34`
 
-## `_openrouter_requires_reasoning` — function, line 1316
+## `_openrouter_requires_reasoning` — function, line 1323
 - **called from:**
-- `src/llm_core.py:1308`
+- `src/llm_core.py:1315`
 
-## `_apply_local_generation_stability` — function, line 1322
+## `_apply_local_generation_stability` — function, line 1329
 - **called from:**
 - `scripts/dump_agent_prompt.py:333`
-- `src/llm_core.py:2767`
-- `src/llm_core.py:3243`
-- `src/llm_core.py:3521`
+- `src/llm_core.py:2793`
+- `src/llm_core.py:3269`
+- `src/llm_core.py:3547`
 - `tests/test_llm_core_temperature_reasoning.py:92`
 - `tests/test_llm_core_temperature_reasoning.py:105`
 - `tests/test_llm_core_temperature_reasoning.py:123`
 - `tests/test_qwen_native_model_family.py:45`
 
-## `_provider_headers` — function, line 1366
+## `_provider_headers` — function, line 1373
 - **called from:**
-- `src/llm_core.py:2706`
-- `src/llm_core.py:3215`
-- `src/llm_core.py:3476`
-- `src/llm_core.py:3529`
+- `src/llm_core.py:2732`
+- `src/llm_core.py:3241`
+- `src/llm_core.py:3502`
+- `src/llm_core.py:3555`
 
-## `_provider_label` — function, line 1384
+## `_provider_label` — function, line 1391
 - **called from:**
-- `src/llm_core.py:1684`
+- `src/llm_core.py:1691`
 - `tests/test_featherless_provider.py:74`
 - `tests/test_featherless_provider.py:79`
 - `tests/test_provider_classification.py:94`
@@ -865,88 +868,88 @@
 - `tests/test_provider_classification.py:115`
 - `tests/test_provider_label_js.py:54`
 
-## `_is_openai_hosted_chat_url` — function, line 1432
+## `_is_openai_hosted_chat_url` — function, line 1439
 - **called from:**
-- `src/llm_core.py:1501`
+- `src/llm_core.py:1508`
 
-## `_model_disallows_reasoning_effort_with_chat_tools` — function, line 1441
+## `_model_disallows_reasoning_effort_with_chat_tools` — function, line 1448
 - **called from:**
-- `src/llm_core.py:1503`
-- `src/llm_core.py:1986`
+- `src/llm_core.py:1510`
+- `src/llm_core.py:1993`
 
-## `_is_harmony_model` — function, line 1471
+## `_is_harmony_model` — function, line 1478
 - **called from:**
-- `src/llm_core.py:1478`
-- `src/llm_core.py:1493`
+- `src/llm_core.py:1485`
+- `src/llm_core.py:1500`
 - `tests/test_harmony_tool_aliasing.py:69`
 - `tests/test_harmony_tool_aliasing.py:70`
 - `tests/test_harmony_tool_aliasing.py:71`
 - `tests/test_harmony_tool_aliasing.py:72`
 - `tests/test_harmony_tool_aliasing.py:73`
 
-## `_alias_harmony_tools` — function, line 1476
+## `_alias_harmony_tools` — function, line 1483
 - **called from:**
-- `src/llm_core.py:934`
-- `src/llm_core.py:3497`
+- `src/llm_core.py:941`
+- `src/llm_core.py:3523`
 - `tests/test_harmony_tool_aliasing.py:37`
 - `tests/test_harmony_tool_aliasing.py:44`
 - `tests/test_harmony_tool_aliasing.py:51`
 - `tests/test_harmony_tool_aliasing.py:77`
 - `tests/test_harmony_tool_aliasing.py:78`
 
-## `_unalias_harmony_tool_name` — function, line 1491
+## `_unalias_harmony_tool_name` — function, line 1498
 - **called from:**
-- `src/llm_core.py:3719`
-- `src/llm_core.py:4332`
+- `src/llm_core.py:3745`
+- `src/llm_core.py:4358`
 - `tests/test_harmony_tool_aliasing.py:56`
 - `tests/test_harmony_tool_aliasing.py:57`
 - `tests/test_harmony_tool_aliasing.py:59`
 - `tests/test_harmony_tool_aliasing.py:65`
 
-## `_scrub_openai_chat_tool_reasoning` — function, line 1498
+## `_scrub_openai_chat_tool_reasoning` — function, line 1505
 - **called from:**
 - `scripts/dump_agent_prompt.py:334`
-- `src/llm_core.py:3527`
+- `src/llm_core.py:3553`
 - `tests/test_llm_core_openai_reasoning_tools.py:18`
 - `tests/test_llm_core_openai_reasoning_tools.py:31`
 - `tests/test_llm_core_openai_reasoning_tools.py:43`
 - `tests/test_llm_core_openai_reasoning_tools.py:55`
 - `tests/test_llm_core_openai_reasoning_tools.py:67`
 
-## `_apply_deepseek_v4_reasoning_defaults` — function, line 1508
+## `_apply_deepseek_v4_reasoning_defaults` — function, line 1515
 - **called from:**
-- `src/llm_core.py:2770`
-- `src/llm_core.py:3246`
-- `src/llm_core.py:3524`
+- `src/llm_core.py:2796`
+- `src/llm_core.py:3272`
+- `src/llm_core.py:3550`
 - `tests/test_llm_core_openai_reasoning_tools.py:79`
 - `tests/test_llm_core_openai_reasoning_tools.py:92`
 - `tests/test_llm_core_openai_reasoning_tools.py:104`
 
-## `_normalize_chatgpt_subscription_url` — function, line 1541
+## `_normalize_chatgpt_subscription_url` — function, line 1548
 - **called from:**
 - `scripts/dump_agent_prompt.py:305`
-- `src/llm_core.py:3404`
-- `src/llm_core.py:3475`
+- `src/llm_core.py:3430`
+- `src/llm_core.py:3501`
 
-## `_message_content_as_text` — function, line 1548
+## `_message_content_as_text` — function, line 1555
 - **called from:**
-- `src/llm_core.py:1569`
-- `src/llm_core.py:2158`
-- `src/llm_core.py:2160`
-- `src/llm_core.py:2177`
-- `src/llm_core.py:2198`
-- `src/llm_core.py:2437`
-- `src/llm_core.py:2519`
-- `src/llm_core.py:2521`
+- `src/llm_core.py:1576`
+- `src/llm_core.py:2165`
+- `src/llm_core.py:2167`
+- `src/llm_core.py:2188`
+- `src/llm_core.py:2224`
+- `src/llm_core.py:2463`
+- `src/llm_core.py:2545`
+- `src/llm_core.py:2547`
 
-## `_chatgpt_subscription_instructions` — function, line 1567
+## `_chatgpt_subscription_instructions` — function, line 1574
 - **called from:**
-- `src/llm_core.py:1629`
+- `src/llm_core.py:1636`
 
-## `_build_chatgpt_responses_payload` — function, line 1606
+## `_build_chatgpt_responses_payload` — function, line 1613
 - **called from:**
 - `scripts/dump_agent_prompt.py:306`
-- `src/llm_core.py:3477`
+- `src/llm_core.py:3503`
 - `tests/test_chatgpt_reasoning_and_grouping.py:205`
 - `tests/test_chatgpt_zero_native_tools.py:37`
 - `tests/test_chatgpt_zero_native_tools.py:54`
@@ -958,27 +961,27 @@
 - `tests/test_utility_reasoning_effort.py:139`
 - `tests/test_utility_reasoning_effort.py:143`
 
-## `_strip_chatgpt_native_tool_surfaces` — function, line 1650
+## `_strip_chatgpt_native_tool_surfaces` — function, line 1657
 - **called from:**
-- `src/llm_core.py:1642`
+- `src/llm_core.py:1649`
 - `tests/test_chatgpt_zero_native_tools.py:69`
 
-## `_chatgpt_safe_error` — function, line 1655
+## `_chatgpt_safe_error` — function, line 1662
 - **called from:**
-- `src/llm_core.py:3561`
-- `src/llm_core.py:3647`
+- `src/llm_core.py:3587`
+- `src/llm_core.py:3673`
 
-## `_format_chatgpt_subscription_error` — function, line 1665
+## `_format_chatgpt_subscription_error` — function, line 1672
 - **called from:**
-- `src/llm_core.py:3561`
+- `src/llm_core.py:3587`
 
-## `_format_upstream_error` — function, line 1673
+## `_format_upstream_error` — function, line 1680
 - **called from:**
-- `src/llm_core.py:1670`
-- `src/llm_core.py:3266`
-- `src/llm_core.py:3682`
-- `src/llm_core.py:3781`
-- `src/llm_core.py:3989`
+- `src/llm_core.py:1677`
+- `src/llm_core.py:3292`
+- `src/llm_core.py:3708`
+- `src/llm_core.py:3807`
+- `src/llm_core.py:4015`
 - `tests/test_provider_classification_errors.py:21`
 - `tests/test_provider_classification_errors.py:29`
 - `tests/test_provider_classification_errors.py:36`
@@ -990,100 +993,100 @@
 - `tests/test_provider_classification_errors.py:64`
 - `tests/test_provider_classification_errors.py:70`
 
-## `_uses_max_completion_tokens` — function, line 1717
+## `_uses_max_completion_tokens` — function, line 1724
 - **called from:**
 - `routes/email/email_pollers.py:1318`
 - `routes/gallery/gallery_routes.py:3171`
 - `routes/model_routes.py:787`
 - `scripts/dump_agent_prompt.py:321`
-- `src/llm_core.py:1984`
-- `src/llm_core.py:2029`
-- `src/llm_core.py:2765`
-- `src/llm_core.py:3227`
-- `src/llm_core.py:3494`
+- `src/llm_core.py:1991`
+- `src/llm_core.py:2036`
+- `src/llm_core.py:2791`
+- `src/llm_core.py:3253`
+- `src/llm_core.py:3520`
 - `tests/test_provider_classification_token_params.py:26`
 - `tests/test_provider_classification_token_params.py:34`
 
-## `_restricts_temperature` — function, line 1733
+## `_restricts_temperature` — function, line 1740
 - **called from:**
 - `routes/gallery/gallery_routes.py:3185`
 - `routes/model_routes.py:791`
-- `src/llm_core.py:1757`
+- `src/llm_core.py:1764`
 - `tests/test_llm_core_temperature_reasoning.py:20`
 - `tests/test_llm_core_temperature_reasoning.py:29`
 
-## `_moonshot_rejects_custom_temperature` — function, line 1747
+## `_moonshot_rejects_custom_temperature` — function, line 1754
 - **called from:**
-- `src/llm_core.py:1757`
+- `src/llm_core.py:1764`
 - `tests/test_llm_core_temperature_moonshot.py:24`
 - `tests/test_llm_core_temperature_moonshot.py:38`
 
-## `_omit_temperature` — function, line 1755
+## `_omit_temperature` — function, line 1762
 - **called from:**
 - `scripts/dump_agent_prompt.py:316`
-- `src/llm_core.py:2762`
-- `src/llm_core.py:3224`
-- `src/llm_core.py:3489`
+- `src/llm_core.py:2788`
+- `src/llm_core.py:3250`
+- `src/llm_core.py:3515`
 
-## `_anthropic_rejects_temperature` — function, line 1767
+## `_anthropic_rejects_temperature` — function, line 1774
 - **called from:**
-- `src/llm_core.py:2219`
+- `src/llm_core.py:2245`
 - `tests/test_llm_core_anthropic_temp_omit.py:42`
 - `tests/test_llm_core_anthropic_temp_omit.py:71`
 - `tests/test_llm_core_anthropic_temp_omit.py:78`
 
-## `_disable_deepseek_v4_thinking` — function, line 1818
+## `_disable_deepseek_v4_thinking` — function, line 1825
 - **called from:**
 - `scripts/dump_agent_prompt.py:331`
-- `src/llm_core.py:2775`
-- `src/llm_core.py:3238`
-- `src/llm_core.py:3515`
+- `src/llm_core.py:2801`
+- `src/llm_core.py:3264`
+- `src/llm_core.py:3541`
 - `tests/test_sanitize_promotes_metadata_thinking.py:75`
 - `tests/test_sanitize_promotes_metadata_thinking.py:85`
 - `tests/test_sanitize_promotes_metadata_thinking.py:94`
 - `tests/test_thinking_toggle.py:132`
 - `tests/test_thinking_toggle.py:142`
 
-## `_thinking_setting_off` — function, line 1844
+## `_thinking_setting_off` — function, line 1851
 - **called from:**
-- `src/llm_core.py:2723`
-- `src/llm_core.py:3092`
-- `src/llm_core.py:3454`
+- `src/llm_core.py:2749`
+- `src/llm_core.py:3118`
+- `src/llm_core.py:3480`
 - `tests/test_thinking_toggle.py:46`
 - `tests/test_thinking_toggle.py:54`
 - `tests/test_thinking_toggle.py:65`
 
-## `normalize_reasoning_override` — function, line 1873
+## `normalize_reasoning_override` — function, line 1880
 - **called from:**
-- `src/llm_core.py:1889`
+- `src/llm_core.py:1896`
 - `tests/test_nim_reasoning_control.py:59`
 - `tests/test_nim_reasoning_control.py:60`
 - `tests/test_nim_reasoning_control.py:61`
 - `tests/test_nim_reasoning_control.py:62`
 
-## `set_request_reasoning` — function, line 1887
+## `set_request_reasoning` — function, line 1894
 - **called from:**
 - `routes/chat_routes.py:2430`
 - `routes/chat_routes.py:2729`
 - `tests/test_nim_reasoning_control.py:66`
 - `tests/test_nim_reasoning_control.py:71`
 
-## `_request_reasoning` — function, line 1892
+## `_request_reasoning` — function, line 1899
 - **called from:**
-- `src/llm_core.py:1975`
-- `src/llm_core.py:2722`
-- `src/llm_core.py:3091`
-- `src/llm_core.py:3453`
+- `src/llm_core.py:1982`
+- `src/llm_core.py:2748`
+- `src/llm_core.py:3117`
+- `src/llm_core.py:3479`
 - `tests/test_nim_reasoning_control.py:68`
 
-## `_nim_model_family` — function, line 1924
+## `_nim_model_family` — function, line 1931
 - **called from:**
-- `src/llm_core.py:1946`
+- `src/llm_core.py:1953`
 
-## `nim_reasoning_off_value` — function, line 1932
+## `nim_reasoning_off_value` — function, line 1939
 - **called from:**
 - `routes/chat_routes.py:5727`
-- `src/llm_core.py:2036`
+- `src/llm_core.py:2043`
 - `tests/test_nim_reasoning_control.py:31`
 - `tests/test_nim_reasoning_control.py:32`
 - `tests/test_nim_reasoning_control.py:33`
@@ -1092,10 +1095,10 @@
 - `tests/test_nim_reasoning_control.py:36`
 - `tests/test_nim_reasoning_control.py:37`
 
-## `nim_reasoning_levels` — function, line 1943
+## `nim_reasoning_levels` — function, line 1950
 - **called from:**
 - `routes/chat_routes.py:5726`
-- `src/llm_core.py:1952`
+- `src/llm_core.py:1959`
 - `tests/test_nim_reasoning_control.py:41`
 - `tests/test_nim_reasoning_control.py:42`
 - `tests/test_nim_reasoning_control.py:43`
@@ -1103,9 +1106,9 @@
 - `tests/test_nim_reasoning_control.py:45`
 - `tests/test_nim_reasoning_control.py:46`
 
-## `_nim_clamp_level` — function, line 1949
+## `_nim_clamp_level` — function, line 1956
 - **called from:**
-- `src/llm_core.py:1994`
+- `src/llm_core.py:2001`
 - `tests/test_nim_reasoning_control.py:50`
 - `tests/test_nim_reasoning_control.py:51`
 - `tests/test_nim_reasoning_control.py:52`
@@ -1113,40 +1116,40 @@
 - `tests/test_nim_reasoning_control.py:54`
 - `tests/test_nim_reasoning_control.py:55`
 
-## `_apply_request_reasoning_effort` — function, line 1964
+## `_apply_request_reasoning_effort` — function, line 1971
 - **called from:**
-- `src/llm_core.py:2778`
-- `src/llm_core.py:3241`
-- `src/llm_core.py:3528`
+- `src/llm_core.py:2804`
+- `src/llm_core.py:3267`
+- `src/llm_core.py:3554`
 - `tests/test_nim_reasoning_control.py:70`
 
-## `_apply_thinking_off_openai_compat` — function, line 2001
+## `_apply_thinking_off_openai_compat` — function, line 2008
 - **called from:**
-- `src/llm_core.py:2777`
-- `src/llm_core.py:3240`
-- `src/llm_core.py:3519`
+- `src/llm_core.py:2803`
+- `src/llm_core.py:3266`
+- `src/llm_core.py:3545`
 - `tests/test_nim_reasoning_control.py:69`
 - `tests/test_thinking_toggle.py:77`
 
-## `_supports_thinking` — function, line 2048
+## `_supports_thinking` — function, line 2055
 - **called from:**
 - `scripts/dump_agent_prompt.py:327`
 - `scripts/dump_agent_prompt.py:329`
-- `src/llm_core.py:1287`
-- `src/llm_core.py:2773`
-- `src/llm_core.py:3232`
-- `src/llm_core.py:3236`
-- `src/llm_core.py:3504`
-- `src/llm_core.py:3511`
-- `src/llm_core.py:3947`
+- `src/llm_core.py:1294`
+- `src/llm_core.py:2799`
+- `src/llm_core.py:3258`
+- `src/llm_core.py:3262`
+- `src/llm_core.py:3530`
+- `src/llm_core.py:3537`
+- `src/llm_core.py:3973`
 - `tests/test_llm_core_thinking_models.py:22`
 - `tests/test_llm_core_thinking_models.py:27`
 
-## `_normalize_mistral_content` — function, line 2055
+## `_normalize_mistral_content` — function, line 2062
 - **called from:**
-- `src/llm_core.py:2798`
-- `src/llm_core.py:3306`
-- `src/llm_core.py:4206`
+- `src/llm_core.py:2824`
+- `src/llm_core.py:3332`
+- `src/llm_core.py:4232`
 - `tests/test_llm_core_mistral_content.py:26`
 - `tests/test_llm_core_mistral_content.py:32`
 - `tests/test_llm_core_mistral_content.py:47`
@@ -1161,21 +1164,25 @@
 - `tests/test_llm_core_mistral_content.py:143`
 - `tests/test_llm_core_mistral_content.py:154`
 
-## `_convert_openai_content_to_anthropic` — function, line 2087
+## `_convert_openai_content_to_anthropic` — function, line 2094
 - **called from:**
-- `src/llm_core.py:2201`
+- `src/llm_core.py:2172`
+- `src/llm_core.py:2227`
 
-## `_merge_adjacent_anthropic_messages` — function, line 2130
+## `_merge_adjacent_anthropic_messages` — function, line 2137
 - **called from:**
-- `src/llm_core.py:2205`
+- `src/llm_core.py:2231`
 
-## `_build_anthropic_payload` — function, line 2150
+## `_build_anthropic_payload` — function, line 2157
 - **called from:**
 - `routes/model_routes.py:773`
 - `scripts/dump_agent_prompt.py:297`
-- `src/llm_core.py:2743`
-- `src/llm_core.py:3201`
-- `src/llm_core.py:3462`
+- `src/llm_core.py:2769`
+- `src/llm_core.py:3227`
+- `src/llm_core.py:3488`
+- `tests/test_anthropic_payload_edges.py:7`
+- `tests/test_anthropic_payload_edges.py:21`
+- `tests/test_anthropic_payload_edges.py:38`
 - `tests/test_approved_replay_message_shape.py:60`
 - `tests/test_approved_replay_message_shape.py:94`
 - `tests/test_llm_core_anthropic_cache.py:7`
@@ -1191,39 +1198,39 @@
 - `tests/test_llm_core_system_msg_missing_content.py:102`
 - `tests/test_llm_core_temperature_anthropic.py:11`
 
-## `_build_anthropic_headers` — function, line 2263
+## `_build_anthropic_headers` — function, line 2289
 - **called from:**
 - `routes/model_routes.py:772`
-- `src/llm_core.py:2742`
-- `src/llm_core.py:3200`
-- `src/llm_core.py:3461`
+- `src/llm_core.py:2768`
+- `src/llm_core.py:3226`
+- `src/llm_core.py:3487`
 
-## `_parse_anthropic_response` — function, line 2274
+## `_parse_anthropic_response` — function, line 2300
 - **called from:**
-- `src/llm_core.py:2790`
-- `src/llm_core.py:3294`
+- `src/llm_core.py:2816`
+- `src/llm_core.py:3320`
 - `tests/test_anthropic_response_parse.py:13`
 - `tests/test_anthropic_response_parse.py:21`
 - `tests/test_anthropic_response_parse.py:25`
 - `tests/test_anthropic_response_parse.py:26`
 - `tests/test_anthropic_response_parse.py:27`
 
-## `_as_content_blocks` — function, line 2289
+## `_as_content_blocks` — function, line 2315
 - **called from:**
-- `src/llm_core.py:2480`
-- `src/llm_core.py:2480`
+- `src/llm_core.py:2506`
+- `src/llm_core.py:2506`
 
-## `_is_untrusted_context_content` — function, line 2303
+## `_is_untrusted_context_content` — function, line 2329
 - **called from:**
-- `src/llm_core.py:2313`
-- `src/llm_core.py:2469`
+- `src/llm_core.py:2339`
+- `src/llm_core.py:2495`
 
-## `_sanitize_llm_messages` — function, line 2329
+## `_sanitize_llm_messages` — function, line 2355
 - **called from:**
 - `scripts/dump_agent_prompt.py:280`
-- `src/llm_core.py:2719`
-- `src/llm_core.py:3095`
-- `src/llm_core.py:3450`
+- `src/llm_core.py:2745`
+- `src/llm_core.py:3121`
+- `src/llm_core.py:3476`
 - `tests/test_approved_replay_message_shape.py:59`
 - `tests/test_approved_replay_message_shape.py:72`
 - `tests/test_approved_replay_message_shape.py:95`
@@ -1249,54 +1256,54 @@
 - `tests/test_temporal_grounding_stamps.py:58`
 - `tests/test_temporal_grounding_stamps.py:65`
 - `tests/test_temporal_grounding_stamps.py:66`
-- `tests/test_temporal_grounding_stamps.py:85`
 - `tests/test_temporal_grounding_stamps.py:106`
-- `tests/test_temporal_grounding_stamps.py:156`
+- `tests/test_temporal_grounding_stamps.py:127`
+- `tests/test_temporal_grounding_stamps.py:177`
 
-## `_is_dynamic_time_system_message` — function, line 2503
+## `_is_dynamic_time_system_message` — function, line 2529
 - **called from:**
-- `src/llm_core.py:2157`
-- `src/llm_core.py:2518`
+- `src/llm_core.py:2164`
+- `src/llm_core.py:2544`
 
-## `_consolidate_system_messages_for_payload` — function, line 2512
+## `_consolidate_system_messages_for_payload` — function, line 2538
 - **called from:**
-- `src/llm_core.py:2726`
-- `src/llm_core.py:3098`
-- `src/llm_core.py:3457`
+- `src/llm_core.py:2752`
+- `src/llm_core.py:3124`
+- `src/llm_core.py:3483`
 - `tests/test_llm_core_system_msg_missing_content.py:81`
 - `tests/test_user_time.py:211`
 
-## `_normalize_anthropic_url` — function, line 2533
+## `_normalize_anthropic_url` — function, line 2559
 - **called from:**
 - `routes/model_routes.py:770`
 - `scripts/dump_agent_prompt.py:296`
-- `src/llm_core.py:2741`
-- `src/llm_core.py:3199`
-- `src/llm_core.py:3400`
-- `src/llm_core.py:3460`
+- `src/llm_core.py:2767`
+- `src/llm_core.py:3225`
+- `src/llm_core.py:3426`
+- `src/llm_core.py:3486`
 
-## `_model_list_base` — function, line 2543
+## `_model_list_base` — function, line 2569
 - **called from:**
-- `src/llm_core.py:2582`
-- `src/llm_core.py:2599`
-
-## `_parse_model_cache` — function, line 2555
-- **called from:**
-- `src/llm_core.py:2601`
-- `src/llm_core.py:2604`
-
-## `_configured_cached_model_ids` — function, line 2575
-- **called from:**
+- `src/llm_core.py:2608`
 - `src/llm_core.py:2625`
 
-## `list_model_ids` — function, line 2616
+## `_parse_model_cache` — function, line 2581
+- **called from:**
+- `src/llm_core.py:2627`
+- `src/llm_core.py:2630`
+
+## `_configured_cached_model_ids` — function, line 2601
+- **called from:**
+- `src/llm_core.py:2651`
+
+## `list_model_ids` — function, line 2642
 - **called from:**
 - `routes/session_routes.py:627`
 - `routes/session_routes.py:647`
 - `routes/skills_routes.py:645`
 - `services/skills/model_selection.py:56`
 - `src/builtin_actions.py:2165`
-- `src/llm_core.py:2674`
+- `src/llm_core.py:2700`
 - `tests/test_llama_server_models_url.py:33`
 - `tests/test_llm_core_ollama.py:124`
 - `tests/test_lmstudio_models_url.py:133`
@@ -1304,20 +1311,20 @@
 - `tests/test_lmstudio_models_url.py:174`
 - `tests/test_model_routes.py:1997`
 
-## `normalize_model_id` — function, line 2665
+## `normalize_model_id` — function, line 2691
 - **called from:**
 - `routes/chat_helpers.py:1468`
 
-## `_apply_explicit_nonstream_reasoning_effort` — function, line 2687
+## `_apply_explicit_nonstream_reasoning_effort` — function, line 2713
 - **called from:**
-- `src/llm_core.py:2779`
-- `src/llm_core.py:3249`
+- `src/llm_core.py:2805`
+- `src/llm_core.py:3275`
 
-## `llm_call` — function, line 2700
+## `llm_call` — function, line 2726
 - **called from:**
 - `src/chat_processor.py:445`
 - `src/document_processor.py:524`
-- `src/llm_core.py:2892`
+- `src/llm_core.py:2918`
 - `tests/test_llm_core_fallback.py:540`
 - `tests/test_llm_core_fallback.py:546`
 - `tests/test_llm_core_fallback.py:552`
@@ -1336,38 +1343,38 @@
 - `tests/test_utility_reasoning_effort.py:491`
 - `tests/test_utility_reasoning_effort.py:495`
 
-## `_candidate_is_configured` — function, line 2811
+## `_candidate_is_configured` — function, line 2837
 - **called from:**
-- `src/llm_core.py:2850`
-- `src/llm_core.py:2986`
-- `src/llm_core.py:4978`
+- `src/llm_core.py:2876`
+- `src/llm_core.py:3012`
+- `src/llm_core.py:5004`
 
-## `_safe_route_descriptor` — function, line 2822
+## `_safe_route_descriptor` — function, line 2848
 - **called from:**
-- `src/llm_core.py:2858`
+- `src/llm_core.py:2884`
 
-## `_dedupe_model_candidates_with_descriptors` — function, line 2842
+## `_dedupe_model_candidates_with_descriptors` — function, line 2868
 - **called from:**
-- `src/llm_core.py:2874`
-- `src/llm_core.py:4981`
+- `src/llm_core.py:2900`
+- `src/llm_core.py:5007`
 
-## `dedupe_model_candidates` — function, line 2862
+## `dedupe_model_candidates` — function, line 2888
 - **called from:**
-- `src/agent_loop.py:26873`
-- `src/llm_core.py:2886`
-- `src/llm_core.py:2931`
-- `src/llm_core.py:2989`
+- `src/agent_loop.py:26880`
+- `src/llm_core.py:2912`
+- `src/llm_core.py:2957`
+- `src/llm_core.py:3015`
 - `tests/test_llm_core_fallback.py:1528`
 - `tests/test_llm_core_fallback.py:1533`
 - `tests/test_llm_core_fallback.py:1534`
 
-## `llm_call_with_fallback` — function, line 2878
+## `llm_call_with_fallback` — function, line 2904
 - **called from:**
 - `routes/session_routes.py:1574`
 
-## `_extract_finish_reason` — function, line 2901
+## `_extract_finish_reason` — function, line 2927
 - **called from:**
-- `src/llm_core.py:3319`
+- `src/llm_core.py:3345`
 - `tests/test_llm_core_reasoning_content_fallback.py:131`
 - `tests/test_llm_core_reasoning_content_fallback.py:137`
 - `tests/test_llm_core_reasoning_content_fallback.py:143`
@@ -1375,7 +1382,7 @@
 - `tests/test_llm_core_reasoning_content_fallback.py:150`
 - `tests/test_llm_core_reasoning_content_fallback.py:151`
 
-## `llm_call_async_with_fallback` — function (async), line 2923
+## `llm_call_async_with_fallback` — function (async), line 2949
 - **called from:**
 - `mcp_servers/email_server.py:3096`
 - `routes/email/email_routes.py:6775`
@@ -1387,12 +1394,12 @@
 - `src/task_endpoint.py:114`
 - `tests/test_utility_reasoning_effort.py:122`
 
-## `_nonstream_error_status` — function, line 2956
+## `_nonstream_error_status` — function, line 2982
 - **called from:**
-- `src/llm_core.py:3029`
-- `src/llm_core.py:5005`
+- `src/llm_core.py:3055`
+- `src/llm_core.py:5031`
 
-## `llm_call_async_with_route_fallback` — function (async), line 2969
+## `llm_call_async_with_route_fallback` — function (async), line 2995
 - **called from:**
 - `routes/chat_routes.py:2584`
 - `tests/test_llm_core_fallback.py:757`
@@ -1405,7 +1412,7 @@
 - `tests/test_llm_core_fallback.py:1660`
 - `tests/test_llm_core_fallback.py:1686`
 
-## `llm_call_async` — function (async), line 3043
+## `llm_call_async` — function (async), line 3069
 - **called from:**
 - `routes/auth_routes.py:885`
 - `routes/calendar_routes.py:1865`
@@ -1427,13 +1434,13 @@
 - `services/memory/memory_extractor.py:937`
 - `services/memory/memory_extractor.py:1028`
 - `services/memory/skill_extractor.py:199`
-- `src/agent_loop.py:17210`
-- `src/agent_loop.py:28514`
-- `src/agent_loop.py:30632`
-- `src/agent_loop.py:32391`
-- `src/agent_loop.py:37855`
-- `src/agent_loop.py:38142`
-- `src/agent_loop.py:38206`
+- `src/agent_loop.py:17216`
+- `src/agent_loop.py:28521`
+- `src/agent_loop.py:30639`
+- `src/agent_loop.py:32398`
+- `src/agent_loop.py:37862`
+- `src/agent_loop.py:38149`
+- `src/agent_loop.py:38213`
 - `src/agent_tools/model_interaction_tools.py:55`
 - `src/agent_tools/model_interaction_tools.py:102`
 - `src/agent_tools/session_tools.py:243`
@@ -1441,8 +1448,8 @@
 - `src/background_tool_jobs.py:115`
 - `src/context_compactor.py:683`
 - `src/deep_research.py:631`
-- `src/llm_core.py:2945`
-- `src/llm_core.py:3008`
+- `src/llm_core.py:2971`
+- `src/llm_core.py:3034`
 - `src/research_handler.py:166`
 - `src/research_handler.py:198`
 - `src/research_handler.py:946`
@@ -1460,17 +1467,17 @@
 - `tests/test_utility_reasoning_effort.py:530`
 - `tests/test_utility_reasoning_effort.py:534`
 
-## `_stream_target_url` — function, line 3397
+## `_stream_target_url` — function, line 3423
 - **called from:**
-- `src/llm_core.py:3414`
+- `src/llm_core.py:3440`
 
-## `stream_llm` — function (async), line 3408
+## `stream_llm` — function (async), line 3434
 - **called from:**
 - `routes/chat_routes.py:5792`
 - `scripts/eval_qwen_tool_groups_stream.py:167`
 - `src/email_reply_stream.py:28`
-- `src/llm_core.py:3140`
-- `src/llm_core.py:4603`
+- `src/llm_core.py:3166`
+- `src/llm_core.py:4629`
 - `tests/test_chat_metrics.py:66`
 - `tests/test_chat_metrics.py:94`
 - `tests/test_kimi_code_user_agent.py:200`
@@ -1489,98 +1496,98 @@
 - `tests/test_llm_core_streaming.py:234`
 - `tests/test_llm_core_usage_finish_delta.py:58`
 
-## `_stream_llm_inner` — function (async), line 3434
+## `_stream_llm_inner` — function (async), line 3460
 - **called from:**
-- `src/llm_core.py:3416`
-- `src/llm_core.py:4391`
+- `src/llm_core.py:3442`
+- `src/llm_core.py:4417`
 - `tests/test_chatgpt_zero_native_tools.py:138`
 - `tests/test_llm_core_fallback.py:80`
 - `tests/test_llm_core_fallback.py:1307`
 
-## `_emit_tool_calls` — function, line 3958
+## `_emit_tool_calls` — function, line 3984
 - **called from:**
-- `src/llm_core.py:4027`
-- `src/llm_core.py:4364`
+- `src/llm_core.py:4053`
+- `src/llm_core.py:4390`
 
-## `_format_routed_content` — function, line 3965
+## `_format_routed_content` — function, line 3991
 - **called from:**
-- `src/llm_core.py:4025`
-- `src/llm_core.py:4240`
-- `src/llm_core.py:4345`
-- `src/llm_core.py:4350`
-- `src/llm_core.py:4362`
+- `src/llm_core.py:4051`
+- `src/llm_core.py:4266`
+- `src/llm_core.py:4371`
+- `src/llm_core.py:4376`
+- `src/llm_core.py:4388`
 
-## `_choice_has_meaningful_output` — function, line 4042
+## `_choice_has_meaningful_output` — function, line 4068
 - **called from:**
-- `src/llm_core.py:4082`
+- `src/llm_core.py:4108`
 
-## `_meaningful` — function, line 4048
+## `_meaningful` — function, line 4074
 - **called from:**
-- `src/llm_core.py:4066`
+- `src/llm_core.py:4092`
 
-## `_stream_failure_message` — function, line 4423
+## `_stream_failure_message` — function, line 4449
 - **called from:**
-- `src/llm_core.py:3761`
-- `src/llm_core.py:3938`
-- `src/llm_core.py:4420`
+- `src/llm_core.py:3787`
+- `src/llm_core.py:3964`
+- `src/llm_core.py:4446`
 - `tests/test_codeql_python_residual_security.py:121`
 
-## `_summarize_stream_error` — function, line 4433
+## `_summarize_stream_error` — function, line 4459
 - **called from:**
-- `src/llm_core.py:5023`
-- `src/llm_core.py:5105`
-- `src/llm_core.py:5151`
-- `src/llm_core.py:5207`
+- `src/llm_core.py:5049`
+- `src/llm_core.py:5131`
+- `src/llm_core.py:5177`
+- `src/llm_core.py:5233`
 - `tests/test_llm_core_fallback.py:1747`
 - `tests/test_llm_core_fallback.py:1748`
 - `tests/test_llm_core_fallback.py:1749`
 
-## `_stream_error_status` — function, line 4451
+## `_stream_error_status` — function, line 4477
 - **called from:**
-- `src/llm_core.py:4657`
-- `src/llm_core.py:4706`
-- `src/llm_core.py:4713`
+- `src/llm_core.py:4683`
+- `src/llm_core.py:4732`
+- `src/llm_core.py:4739`
+- `src/llm_core.py:5112`
+
+## `_stream_error_fallback_override` — function, line 4493
+- **called from:**
+- `src/llm_core.py:4733`
+- `src/llm_core.py:5113`
+
+## `_stream_error_text` — function, line 4509
+- **called from:**
+- `src/llm_core.py:4534`
+- `src/llm_core.py:4580`
+- `src/llm_core.py:4752`
+
+## `_is_degenerate_stream_error` — function, line 4533
+- **called from:**
+- `src/llm_core.py:4641`
+
+## `_debug_llm_request_shape` — function, line 4538
+- **called from:**
+- `src/llm_core.py:3565`
+
+## `_native_tool_transport_rejected` — function, line 4577
+- **called from:**
+- `src/llm_core.py:4818`
+
+## `_stream_candidate_with_context_recovery` — function (async), line 4596
+- **called from:**
 - `src/llm_core.py:5086`
-
-## `_stream_error_fallback_override` — function, line 4467
-- **called from:**
-- `src/llm_core.py:4707`
-- `src/llm_core.py:5087`
-
-## `_stream_error_text` — function, line 4483
-- **called from:**
-- `src/llm_core.py:4508`
-- `src/llm_core.py:4554`
-- `src/llm_core.py:4726`
-
-## `_is_degenerate_stream_error` — function, line 4507
-- **called from:**
-- `src/llm_core.py:4615`
-
-## `_debug_llm_request_shape` — function, line 4512
-- **called from:**
-- `src/llm_core.py:3539`
-
-## `_native_tool_transport_rejected` — function, line 4551
-- **called from:**
-- `src/llm_core.py:4792`
-
-## `_stream_candidate_with_context_recovery` — function (async), line 4570
-- **called from:**
-- `src/llm_core.py:5060`
 - `tests/test_llm_core_fallback.py:1232`
 
-## `_request_factory_error_chunk` — function, line 4852
+## `_request_factory_error_chunk` — function, line 4878
 - **called from:**
-- `src/llm_core.py:5016`
+- `src/llm_core.py:5042`
 
-## `_provider_stream_error_status` — function, line 4880
+## `_provider_stream_error_status` — function, line 4906
 - **called from:**
-- `src/llm_core.py:3280`
-- `src/llm_core.py:3646`
-- `src/llm_core.py:3694`
-- `src/llm_core.py:3915`
-- `src/llm_core.py:4102`
+- `src/llm_core.py:3306`
+- `src/llm_core.py:3672`
+- `src/llm_core.py:3720`
+- `src/llm_core.py:3941`
+- `src/llm_core.py:4128`
 - `tests/test_llm_core_fallback.py:618`
 - `tests/test_llm_core_fallback.py:629`
 - `tests/test_llm_core_fallback.py:636`
@@ -1588,11 +1595,11 @@
 - `tests/test_llm_core_fallback.py:654`
 - `tests/test_llm_core_fallback.py:800`
 
-## `stream_llm_with_fallback` — function (async), line 4948
+## `stream_llm_with_fallback` — function (async), line 4974
 - **called from:**
 - `routes/chat_routes.py:4533`
-- `src/agent_loop.py:22788`
-- `src/agent_loop.py:27688`
+- `src/agent_loop.py:22795`
+- `src/agent_loop.py:27695`
 - `tests/test_generation_budget.py:182`
 - `tests/test_generation_budget.py:211`
 - `tests/test_generation_budget.py:262`

@@ -216,7 +216,7 @@
 - `src/chat_handler.py:239`
 - `src/clean_agent_preview.py:4070`
 - `src/document_processor.py:825`
-- `src/tools/image.py:122`
+- `src/tools/image.py:152`
 
 ## `UploadHandler.is_document_file` — method, line 375
 - **called from:**
@@ -403,7 +403,7 @@
 - `src/chat_handler.py:190`
 - `src/clean_agent_preview.py:4062`
 - `src/document_processor.py:805`
-- `src/tools/image.py:121`
+- `src/tools/image.py:151`
 - `tests/test_rename_user_owner_sync.py:486`
 - `tests/test_rename_user_owner_sync.py:487`
 - `tests/test_replace_messages_upload_reservations.py:256`

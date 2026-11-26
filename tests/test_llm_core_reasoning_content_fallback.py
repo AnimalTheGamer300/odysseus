@@ -176,20 +176,9 @@ def test_llm_call_content_wins_over_reasoning_content(monkeypatch):
 # changed, these tests will fail.
 # ---------------------------------------------------------------------------
 
-import sys
-from unittest.mock import MagicMock
-
-# Mock heavy DB/tool deps before importing agent_loop
-for _mod in [
-    "sqlalchemy", "sqlalchemy.orm", "sqlalchemy.ext",
-    "sqlalchemy.ext.declarative", "sqlalchemy.ext.hybrid",
-    "sqlalchemy.sql", "sqlalchemy.sql.expression",
-    "src.database", "src.agent_tools",
-    "core.models", "core.database",
-]:
-    if _mod not in sys.modules:
-        sys.modules[_mod] = MagicMock()
-
+# Keep real text helpers: mocking src.agent_tools turns strip_tool_blocks into
+# a MagicMock, whose .find() never returns -1 and sends _strip_think_blocks
+# into an infinite loop. This test exercises a pure helper and needs no DB.
 from src.agent_loop import _empty_response_fallback  # noqa: E402
 
 

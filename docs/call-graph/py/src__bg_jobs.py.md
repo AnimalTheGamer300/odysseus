@@ -178,7 +178,7 @@
 - `src/bg_jobs.py:395`
 - `src/chatgpt_subscription.py:425`
 - `src/chatgpt_subscription.py:435`
-- `src/tools/image.py:85`
+- `src/tools/image.py:115`
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
@@ -341,7 +341,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +17023 more (grep the name in repo)
+- … +17024 more (grep the name in repo)
 
 ## `kill` — function, line 408
 - decorator: `store_transaction(lambda: _STORE)`

@@ -112,7 +112,7 @@
 - `src/agent_loop.py:1834`
 - `src/agent_loop.py:5588`
 - `src/agent_loop.py:5589`
-- `src/agent_loop.py:35472`
+- `src/agent_loop.py:35479`
 - `src/user_time.py:107`
 
 ## `now_user_local` — function, line 101
@@ -171,21 +171,21 @@
 - `routes/chat_helpers.py:1497`
 - `scripts/eval_odysseus_everyday_live_hard.py:251`
 - `scripts/eval_odysseus_live_hard_examples.py:258`
-- `src/agent_loop.py:14896`
+- `src/agent_loop.py:14902`
 - `tests/test_kv_cache_invalidation_2927.py:240`
 - `tests/test_user_time.py:173`
 
 ## `now_iso` — function, line 249
 - **called from:**
-- `src/agent_loop.py:16400`
-- `src/agent_loop.py:16491`
-- `src/llm_core.py:2363`
-- `tests/test_temporal_grounding_stamps.py:120`
+- `src/agent_loop.py:16406`
+- `src/agent_loop.py:16497`
+- `src/llm_core.py:2389`
+- `tests/test_temporal_grounding_stamps.py:141`
 
 ## `parse_message_timestamp` — function, line 254
 - **called from:**
-- `tests/test_temporal_grounding_stamps.py:113`
-- `tests/test_temporal_grounding_stamps.py:114`
-- `tests/test_temporal_grounding_stamps.py:115`
-- `tests/test_temporal_grounding_stamps.py:116`
-- `tests/test_temporal_grounding_stamps.py:118`
+- `tests/test_temporal_grounding_stamps.py:134`
+- `tests/test_temporal_grounding_stamps.py:135`
+- `tests/test_temporal_grounding_stamps.py:136`
+- `tests/test_temporal_grounding_stamps.py:137`
+- `tests/test_temporal_grounding_stamps.py:139`

@@ -25,8 +25,8 @@
 ## `is_copilot_base` — function, line 89
 - **called from:**
 - `src/agent_runtime/context_resolution.py:355`
-- `src/llm_core.py:1165`
-- `src/llm_core.py:1399`
+- `src/llm_core.py:1172`
+- `src/llm_core.py:1406`
 - `src/model_context.py:525`
 - `tests/test_copilot.py:21`
 
@@ -34,7 +34,7 @@
 - **called from:**
 - `src/copilot.py:191`
 - `src/endpoint_resolver.py:426`
-- `src/llm_core.py:1379`
+- `src/llm_core.py:1386`
 - `tests/test_copilot.py:41`
 - `tests/test_copilot.py:51`
 - `tests/test_copilot.py:57`
@@ -92,7 +92,7 @@
 
 ## `apply_request_headers` — function, line 248
 - **called from:**
-- `src/llm_core.py:2756`
-- `src/llm_core.py:3218`
-- `src/llm_core.py:3532`
+- `src/llm_core.py:2782`
+- `src/llm_core.py:3244`
+- `src/llm_core.py:3558`
 - `tests/test_copilot.py:106`

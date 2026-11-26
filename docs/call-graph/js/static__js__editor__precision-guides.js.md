@@ -92,8 +92,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26013`
-- `src/agent_loop.py:34021`
+- `src/agent_loop.py:26020`
+- `src/agent_loop.py:34028`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -137,7 +137,7 @@
 - `tests/test_email_summary_llm.py:192`
 - `tests/test_email_urgency_checkpoint.py:457`
 - `tests/test_email_urgency_checkpoint.py:592`
-- `tests/test_host_shell_polling.py:198`
+- `tests/test_host_shell_polling.py:211`
 - `tests/test_nested_invocation_ownership.py:93`
 - `tests/test_nested_invocation_ownership.py:96`
 - `tests/test_nested_invocation_ownership.py:448`
@@ -145,10 +145,10 @@
 
 ## `finish` — arrow, line 211
 - **called from:**
-- `src/agent_loop.py:32676`
-- `src/agent_loop.py:32689`
-- `src/agent_loop.py:32697`
-- `src/agent_loop.py:34557`
+- `src/agent_loop.py:32683`
+- `src/agent_loop.py:32696`
+- `src/agent_loop.py:32704`
+- `src/agent_loop.py:34564`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -243,19 +243,19 @@
 - `src/agent_loop.py:4891`
 - `src/agent_loop.py:9121`
 - `src/agent_loop.py:9121`
-- `src/agent_loop.py:13310`
-- `src/agent_loop.py:13311`
-- `src/agent_loop.py:13324`
-- `src/agent_loop.py:13327`
-- `src/agent_loop.py:13339`
-- `src/agent_loop.py:13849`
-- `src/agent_loop.py:13852`
-- `src/agent_loop.py:13852`
-- `src/agent_loop.py:14153`
-- `src/agent_loop.py:18298`
-- `src/agent_loop.py:18300`
-- `src/agent_loop.py:18406`
-- `src/agent_loop.py:25732`
+- `src/agent_loop.py:13316`
+- `src/agent_loop.py:13317`
+- `src/agent_loop.py:13330`
+- `src/agent_loop.py:13333`
+- `src/agent_loop.py:13345`
+- `src/agent_loop.py:13855`
+- `src/agent_loop.py:13858`
+- `src/agent_loop.py:13858`
+- `src/agent_loop.py:14159`
+- `src/agent_loop.py:18304`
+- `src/agent_loop.py:18306`
+- `src/agent_loop.py:18412`
+- `src/agent_loop.py:25739`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

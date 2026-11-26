@@ -23,17 +23,17 @@
 
 ## `contains_detailed_sequence_request` — function, line 103
 - **called from:**
-- `src/agent_loop.py:31141`
+- `src/agent_loop.py:31148`
 - `src/clean_agent_preview.py:7276`
 - `tests/test_redos_core_parsers.py:311`
 - `tests/test_redos_core_parsers.py:312`
 
 ## `iter_angle_contents` — function, line 130
 - **called from:**
-- `src/agent_loop.py:12097`
-- `src/agent_loop.py:12419`
-- `src/agent_loop.py:12475`
-- `src/agent_loop.py:12576`
+- `src/agent_loop.py:12103`
+- `src/agent_loop.py:12425`
+- `src/agent_loop.py:12481`
+- `src/agent_loop.py:12582`
 - `tests/test_redos_core_parsers.py:400`
 
 ## `iter_markdown_links` — function, line 144
@@ -42,18 +42,18 @@
 - `src/agent_loop.py:3212`
 - `src/agent_loop.py:4732`
 - `src/agent_loop.py:6528`
-- `src/agent_loop.py:12822`
+- `src/agent_loop.py:12828`
 - `src/text_scanning.py:177`
 - `tests/test_redos_core_parsers.py:389`
 
 ## `replace_markdown_links_with_labels` — function, line 175
 - **called from:**
-- `src/agent_loop.py:13361`
+- `src/agent_loop.py:13367`
 - `tests/test_redos_core_parsers.py:396`
 
 ## `first_tag_content` — function, line 189
 - **called from:**
-- `src/agent_loop.py:30723`
+- `src/agent_loop.py:30730`
 - `tests/test_redos_core_parsers.py:467`
 
 ## `space_delimited_fields` — function, line 213

@@ -198,7 +198,7 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +503 more (grep the name in repo)
+- … +504 more (grep the name in repo)
 
 ## `close` — function, line 60
 - **called from:**
