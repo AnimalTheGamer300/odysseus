@@ -32,14 +32,14 @@
 
 ## `workspace_mount_pairs` — function, line 40
 - **called from:**
-- `routes/session_routes.py:1716`
+- `routes/session_routes.py:1729`
 
 ## `backend_workspace_path` — function, line 45
 - **called from:**
 - `routes/chat_routes.py:1137`
 - `routes/chat_routes.py:1861`
-- `routes/session_routes.py:1696`
-- `routes/session_routes.py:1717`
+- `routes/session_routes.py:1709`
+- `routes/session_routes.py:1730`
 - `routes/workspace_routes.py:104`
 - `tests/test_client_tool_routing.py:1187`
 - `tests/test_client_tool_routing.py:1197`

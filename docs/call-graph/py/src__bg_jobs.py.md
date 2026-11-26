@@ -204,6 +204,9 @@
 - `static/js/settings.js:933`
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
+- `static/js/subagents.js:77`
+- `static/js/subagents.js:111`
+- `static/js/subagents.js:121`
 
 ## `_kill` — function, line 317
 - **called from:**
@@ -246,7 +249,7 @@
 - `src/agent_tools/bg_job_tools.py:96`
 - `tests/process_resource_helpers.py:31`
 - `tests/test_background_resource_identity.py:122`
-- `tests/test_external_context_tool_gate.py:1340`
+- `tests/test_external_context_tool_gate.py:1358`
 - `tests/test_foreground_model_routing.py:357`
 - `tests/test_foreground_model_routing.py:433`
 - `tests/test_foreground_model_routing.py:461`
@@ -338,7 +341,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16992 more (grep the name in repo)
+- … +17023 more (grep the name in repo)
 
 ## `kill` — function, line 408
 - decorator: `store_transaction(lambda: _STORE)`

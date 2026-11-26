@@ -83,18 +83,16 @@ def test_a_round_with_prose_still_appends_its_assistant_turn():
     assert [m["content"] for m in assistants] == ["running that now"]
 
 
-def test_reasoning_only_round_keeps_its_carrier_and_its_known_empty_content():
-    """Characterises the one empty-content turn this change deliberately leaves.
-
-    A round with reasoning and no prose still appends its carrier, and that
-    carrier's content is still "", which Anthropic would still reject. Dropping
-    it would lose the reasoning DeepSeek thinking mode requires on the next
-    request, and the approval replay never takes this path because it passes no
-    reasoning. Left alone on purpose; this test makes the gap visible instead of
-    silent, and should be updated by whoever closes it.
-    """
+def test_reasoning_only_carrier_is_preserved_but_not_sent_empty_to_anthropic():
+    """Provider conversion must not turn a reasoning carrier into an empty turn."""
     messages = _replay_messages(round_reasoning="thinking about it")
     assistants = [m for m in messages if m.get("role") == "assistant"]
     assert len(assistants) == 1
     assert assistants[0].get("reasoning_content") == "thinking about it"
     assert assistants[0]["content"] == ""
+
+    payload = llm_core._build_anthropic_payload(
+        "claude-sonnet-5", llm_core._sanitize_llm_messages(messages), 0.2, 512
+    )
+    assert [m["role"] for m in payload["messages"]] == ["user"]
+    assert all(str(m.get("content") or "").strip() for m in payload["messages"])

@@ -47,10 +47,10 @@
 
 ## `begin` — arrow, line 53
 - **called from:**
-- `core/database.py:1399`
-- `core/database.py:1517`
-- `core/database.py:2249`
-- `core/database.py:2375`
+- `core/database.py:1435`
+- `core/database.py:1553`
+- `core/database.py:2285`
+- `core/database.py:2411`
 - `tests/test_chatgpt_session_binding.py:151`
 - `tests/test_chatgpt_session_binding.py:157`
 - `tests/test_cookbook_endpoint_registration.py:303`
@@ -96,14 +96,14 @@
 ## `add` — arrow, line 60
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -155,7 +155,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `end` — arrow, line 73
 - **called from:**
@@ -202,10 +202,10 @@
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:14153`
-- `src/agent_loop.py:18294`
-- `src/agent_loop.py:18296`
-- `src/agent_loop.py:18402`
-- `src/agent_loop.py:25704`
+- `src/agent_loop.py:18298`
+- `src/agent_loop.py:18300`
+- `src/agent_loop.py:18406`
+- `src/agent_loop.py:25732`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

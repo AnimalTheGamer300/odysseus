@@ -78,8 +78,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -135,7 +135,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `PipeTqdm.set_description` — method, line 93
 - **called from:**
@@ -272,6 +272,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/settings.js:933`
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
+- `static/js/subagents.js:77`
+- `static/js/subagents.js:111`
+- `static/js/subagents.js:121`
 
 ## `PipeTqdm.close` — method, line 111
 - **called from:**
@@ -284,58 +287,58 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
-- `core/database.py:982`
-- `core/database.py:1004`
-- `core/database.py:1026`
-- `core/database.py:1048`
-- `core/database.py:1074`
-- `core/database.py:1095`
-- `core/database.py:1120`
-- `core/database.py:1143`
-- `core/database.py:1166`
-- `core/database.py:1197`
-- `core/database.py:1222`
-- `core/database.py:1246`
-- `core/database.py:1274`
-- `core/database.py:1297`
-- `core/database.py:1320`
-- `core/database.py:1344`
-- `core/database.py:1367`
-- `core/database.py:1390`
-- `core/database.py:1442`
-- `core/database.py:1465`
-- `core/database.py:1488`
-- `core/database.py:1511`
-- `core/database.py:1548`
-- `core/database.py:1571`
-- `core/database.py:1595`
-- `core/database.py:1629`
-- `core/database.py:1658`
-- `core/database.py:1731`
-- `core/database.py:2365`
-- `core/database.py:2635`
-- `core/database.py:2697`
-- `core/database.py:2813`
-- `core/database.py:2840`
-- `core/database.py:2866`
-- `core/database.py:2891`
-- `core/database.py:2918`
-- `core/database.py:2940`
-- `core/database.py:2962`
-- `core/database.py:2974`
-- `core/database.py:2990`
+- `core/database.py:990`
+- `core/database.py:1012`
+- `core/database.py:1034`
+- `core/database.py:1056`
+- `core/database.py:1082`
+- `core/database.py:1109`
+- `core/database.py:1131`
+- `core/database.py:1156`
+- `core/database.py:1179`
+- `core/database.py:1202`
+- `core/database.py:1233`
+- `core/database.py:1258`
+- `core/database.py:1282`
+- `core/database.py:1310`
+- `core/database.py:1333`
+- `core/database.py:1356`
+- `core/database.py:1380`
+- `core/database.py:1403`
+- `core/database.py:1426`
+- `core/database.py:1478`
+- `core/database.py:1501`
+- `core/database.py:1524`
+- `core/database.py:1547`
+- `core/database.py:1584`
+- `core/database.py:1607`
+- `core/database.py:1631`
+- `core/database.py:1665`
+- `core/database.py:1694`
+- `core/database.py:1767`
+- `core/database.py:2401`
+- `core/database.py:2672`
+- `core/database.py:2734`
+- `core/database.py:2850`
+- `core/database.py:2877`
+- `core/database.py:2903`
+- `core/database.py:2928`
+- `core/database.py:2955`
+- `core/database.py:2977`
+- `core/database.py:2999`
+- `core/database.py:3011`
+- `core/database.py:3027`
 - `core/session_manager.py:68`
-- `core/session_manager.py:177`
-- `core/session_manager.py:444`
-- `core/session_manager.py:584`
-- `core/session_manager.py:619`
-- `core/session_manager.py:667`
-- `core/session_manager.py:787`
-- `core/session_manager.py:876`
-- `core/session_manager.py:903`
-- `core/session_manager.py:917`
-- `core/session_manager.py:973`
-- … +1048 more (grep the name in repo)
+- `core/session_manager.py:178`
+- `core/session_manager.py:449`
+- `core/session_manager.py:589`
+- `core/session_manager.py:624`
+- `core/session_manager.py:672`
+- `core/session_manager.py:792`
+- `core/session_manager.py:883`
+- `core/session_manager.py:910`
+- `core/session_manager.py:924`
+- … +1053 more (grep the name in repo)
 
 ## `PipeTqdm.clear` — method, line 114
 - **called from:**
@@ -347,7 +350,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/gallery/gallery_routes.py:109`
 - `routes/gallery/gallery_routes.py:110`
 - `routes/model_routes.py:1506`
-- `routes/session_routes.py:1045`
+- `routes/session_routes.py:1058`
 - `routes/shell_routes.py:2077`
 - `routes/shell_routes.py:2204`
 - `scripts/diffusion_server.py:101`
@@ -362,10 +365,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4586`
-- `src/llm_core.py:4587`
-- `src/llm_core.py:4785`
-- `src/llm_core.py:5145`
+- `src/llm_core.py:4619`
+- `src/llm_core.py:4620`
+- `src/llm_core.py:4818`
+- `src/llm_core.py:5178`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`

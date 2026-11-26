@@ -82,12 +82,12 @@
 
 ## `reserve_message_upload_references` — function, line 225
 - **called from:**
-- `core/session_manager.py:379`
-- `core/session_manager.py:390`
-- `core/session_manager.py:545`
-- `core/session_manager.py:685`
+- `core/session_manager.py:384`
+- `core/session_manager.py:395`
+- `core/session_manager.py:550`
+- `core/session_manager.py:690`
 - `routes/history/history_routes.py:284`
-- `routes/session_routes.py:893`
+- `routes/session_routes.py:906`
 - `tests/test_upload_handler_cleanup.py:622`
 
 ## `_build_upload_id` — function, line 249

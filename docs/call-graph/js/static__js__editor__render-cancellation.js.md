@@ -9,10 +9,10 @@
 
 ## `begin` — method?, line 5
 - **called from:**
-- `core/database.py:1399`
-- `core/database.py:1517`
-- `core/database.py:2249`
-- `core/database.py:2375`
+- `core/database.py:1435`
+- `core/database.py:1553`
+- `core/database.py:2285`
+- `core/database.py:2411`
 - `tests/test_chatgpt_session_binding.py:151`
 - `tests/test_chatgpt_session_binding.py:157`
 - `tests/test_cookbook_endpoint_registration.py:303`

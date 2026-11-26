@@ -129,6 +129,10 @@ class Session:
     # URL-matched). Lets two endpoints that share a provider URL but not
     # credentials stay distinguishable.
     endpoint_id: Optional[str] = None
+    # spawn_agent lineage: set on sub-agent child sessions (hidden from the
+    # sidebar, reachable via the parent chat's sub-agent dropdown).
+    parent_session_id: Optional[str] = None
+    subagent_meta: Optional[Dict[str, Any]] = None
 
     def __post_init__(self):
         if self.headers is None:

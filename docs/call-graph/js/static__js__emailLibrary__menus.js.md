@@ -98,7 +98,7 @@
 - `static/js/backgroundToolJobs.js:77`
 - `static/js/calendar.js:502`
 - `static/js/calendar.js:593`
-- … +802 more (grep the name in repo)
+- … +804 more (grep the name in repo)
 
 ## `_showCardMenu` — function, line 357
 - **called from:**

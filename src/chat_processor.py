@@ -342,50 +342,59 @@ class ChatProcessor:
         # Memory: core pinned facts + relevant pinned/extended recall.
         self._last_used_memories = []  # track what was injected
         if use_memory and not self._is_memory_management_request(message):
-            mem_entries = self.memory_manager.load(owner=owner)
+            memory_preface_start = len(preface)
+            try:
+                mem_entries = self.memory_manager.load(owner=owner)
 
-            pinned = [m for m in mem_entries if m.get("pinned")]
-            extended = [m for m in mem_entries if not m.get("pinned")]
+                pinned = [m for m in mem_entries if m.get("pinned")]
+                extended = [m for m in mem_entries if not m.get("pinned")]
 
-            _used_ids: list = []
-            selected_pinned = self._select_pinned_memories(message, pinned)
-            if selected_pinned:
-                pinned_text = "\n- ".join([m["text"] for m in selected_pinned])
-                preface.append(untrusted_context_message(
-                    "saved memory: pinned context",
-                    (
-                        "Pinned memory context. Some pinned memories are only "
-                        f"included when relevant:\n- {pinned_text}"
-                    ),
-                ))
-                for m in selected_pinned:
-                    self._last_used_memories.append({"text": m["text"], "category": m.get("category", "fact"), "type": "pinned"})
-                    if m.get("id"):
-                        _used_ids.append(m["id"])
-
-            remaining_memory_slots = max(self.MEMORY_CONTEXT_LIMIT - len(self._last_used_memories), 0)
-            if extended and remaining_memory_slots:
-                relevant = self._hybrid_retrieve(message, extended, k=remaining_memory_slots)
-                if relevant:
-                    ext_text = "\n".join([f"- {m['text']}" for m in relevant])
+                _used_ids: list = []
+                selected_pinned = self._select_pinned_memories(message, pinned)
+                if selected_pinned:
+                    pinned_text = "\n- ".join([m["text"] for m in selected_pinned])
                     preface.append(untrusted_context_message(
-                        "saved memory: retrieved context",
+                        "saved memory: pinned context",
                         (
-                            "Memory context. Do not reference unless the user asks "
-                            f"about these topics.\n{ext_text}"
+                            "Pinned memory context. Some pinned memories are only "
+                            f"included when relevant:\n- {pinned_text}"
                         ),
                     ))
-                    for m in relevant:
-                        self._last_used_memories.append({"text": m["text"], "category": m.get("category", "fact"), "type": "recalled"})
+                    for m in selected_pinned:
+                        self._last_used_memories.append({"text": m["text"], "category": m.get("category", "fact"), "type": "pinned"})
                         if m.get("id"):
                             _used_ids.append(m["id"])
 
-            # Bump usage counters for the memories that were actually injected.
-            if _used_ids and hasattr(self.memory_manager, "increment_uses"):
-                try:
-                    self.memory_manager.increment_uses(_used_ids)
-                except Exception as _e:
-                    logger.warning("Failed to increment memory uses: %s", _e)
+                remaining_memory_slots = max(self.MEMORY_CONTEXT_LIMIT - len(self._last_used_memories), 0)
+                if extended and remaining_memory_slots:
+                    relevant = self._hybrid_retrieve(message, extended, k=remaining_memory_slots)
+                    if relevant:
+                        ext_text = "\n".join([f"- {m['text']}" for m in relevant])
+                        preface.append(untrusted_context_message(
+                            "saved memory: retrieved context",
+                            (
+                                "Memory context. Do not reference unless the user asks "
+                                f"about these topics.\n{ext_text}"
+                            ),
+                        ))
+                        for m in relevant:
+                            self._last_used_memories.append({"text": m["text"], "category": m.get("category", "fact"), "type": "recalled"})
+                            if m.get("id"):
+                                _used_ids.append(m["id"])
+
+                # Bump usage counters for the memories that were actually injected.
+                if _used_ids and hasattr(self.memory_manager, "increment_uses"):
+                    try:
+                        self.memory_manager.increment_uses(_used_ids)
+                    except Exception as _e:
+                        logger.warning("Failed to increment memory uses: %s", _e)
+            except Exception:
+                # Memory is optional enrichment. A store/retrieval failure must
+                # not abort the whole model request or leave a partial memory
+                # block that was not recorded in _last_used_memories.
+                del preface[memory_preface_start:]
+                self._last_used_memories = []
+                logger.warning("Memory retrieval failed; continuing without memory context", exc_info=True)
 
             # (skills index injection moved out — see below; only fires in
             # agent mode so chat mode and incognito stay clean.)

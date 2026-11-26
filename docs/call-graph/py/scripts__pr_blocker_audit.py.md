@@ -72,8 +72,8 @@
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -129,7 +129,7 @@
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `ProgressReporter.finish_line` — method, line 141
 - **called from:**
@@ -321,8 +321,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/pr_blocker_audit.py:362`
 - `scripts/pr_blocker_audit.py:381`
 - `scripts/pr_blocker_audit.py:584`
-- `src/agent_loop.py:18984`
-- `src/agent_loop.py:18985`
+- `src/agent_loop.py:18988`
+- `src/agent_loop.py:18989`
 - `static/js/editor/look-recipes.js:30`
 
 ## `title_keywords` — function, line 583

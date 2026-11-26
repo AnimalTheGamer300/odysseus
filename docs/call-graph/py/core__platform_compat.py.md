@@ -20,8 +20,8 @@
 
 ## `safe_chmod` — function, line 53
 - **called from:**
-- `core/database.py:2429`
-- `core/database.py:2444`
+- `core/database.py:2465`
+- `core/database.py:2480`
 - `routes/cookbook_routes.py:713`
 - `routes/cookbook_routes.py:753`
 - `routes/cookbook_routes.py:816`

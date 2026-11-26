@@ -33,9 +33,9 @@
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
-- `core/database.py:1682`
-- `core/database.py:1740`
-- `core/database.py:1758`
+- `core/database.py:1718`
+- `core/database.py:1776`
+- `core/database.py:1794`
 - `routes/backup_routes.py:26`
 - `routes/backup_routes.py:32`
 - `routes/email/email_routes.py:4999`
@@ -104,9 +104,9 @@
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
-- `core/database.py:1682`
-- `core/database.py:1740`
-- `core/database.py:1758`
+- `core/database.py:1718`
+- `core/database.py:1776`
+- `core/database.py:1794`
 - `routes/backup_routes.py:26`
 - `routes/backup_routes.py:32`
 - `routes/email/email_routes.py:4999`
@@ -173,9 +173,9 @@
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
-- `core/database.py:1682`
-- `core/database.py:1740`
-- `core/database.py:1758`
+- `core/database.py:1718`
+- `core/database.py:1776`
+- `core/database.py:1794`
 - `routes/backup_routes.py:26`
 - `routes/backup_routes.py:32`
 - `routes/email/email_routes.py:4999`
@@ -292,7 +292,7 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1418 more (grep the name in repo)
+- … +1419 more (grep the name in repo)
 
 ## `restoreInvoke` — arrow, line 171
 - **called from:**

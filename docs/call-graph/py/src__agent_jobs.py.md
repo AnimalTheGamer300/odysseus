@@ -5,8 +5,8 @@
 ## `_ensure_loaded` — function, line 63
 - **called from:**
 - `src/agent_jobs.py:145`
-- `src/agent_jobs.py:268`
-- `src/agent_jobs.py:399`
+- `src/agent_jobs.py:269`
+- `src/agent_jobs.py:400`
 - `tests/test_agent_jobs.py:64`
 - `tests/test_agent_jobs.py:75`
 - `tests/test_agent_jobs.py:215`
@@ -26,11 +26,11 @@
 ## `_save_registry` — function, line 95
 - **called from:**
 - `src/agent_jobs.py:179`
-- `src/agent_jobs.py:248`
-- `src/agent_jobs.py:259`
-- `src/agent_jobs.py:348`
-- `src/agent_jobs.py:411`
-- `src/agent_jobs.py:427`
+- `src/agent_jobs.py:249`
+- `src/agent_jobs.py:260`
+- `src/agent_jobs.py:349`
+- `src/agent_jobs.py:412`
+- `src/agent_jobs.py:428`
 - `tests/test_agent_jobs.py:66`
 - `tests/test_agent_jobs.py:80`
 
@@ -42,7 +42,7 @@
 
 ## `launch_background_agent` — function (async), line 129
 - **called from:**
-- `src/agent_tools/spawn_agent_tools.py:274`
+- `src/agent_tools/spawn_agent_tools.py:319`
 - `tests/test_agent_jobs.py:107`
 - `tests/test_agent_jobs.py:136`
 - `tests/test_agent_jobs.py:143`
@@ -53,13 +53,13 @@
 - **called from:**
 - `src/agent_jobs.py:181`
 
-## `pending_deliveries` — function, line 266
+## `pending_deliveries` — function, line 267
 - **called from:**
-- `src/agent_jobs.py:344`
+- `src/agent_jobs.py:345`
 
-## `_run_followup` — function (async), line 275
+## `_run_followup` — function (async), line 276
 - **called from:**
-- `src/agent_jobs.py:346`
+- `src/agent_jobs.py:347`
 - `src/bg_monitor.py:215`
 - `tests/test_agent_jobs.py:228`
 - `tests/test_agent_jobs.py:250`
@@ -67,29 +67,29 @@
 - `tests/test_agent_jobs.py:274`
 - `tests/test_agent_jobs.py:284`
 
-## `_loop` — function (async), line 341
+## `_loop` — function (async), line 342
 - **called from:**
-- `src/agent_jobs.py:363`
+- `src/agent_jobs.py:364`
 - `src/bg_monitor.py:245`
 - `src/task_scheduler.py:691`
 
-## `start_agent_job_monitor` — function, line 358
+## `start_agent_job_monitor` — function, line 359
 - **called from:**
 - `app.py:1263`
 
-## `_fmt_age` — function, line 372
+## `_fmt_age` — function, line 373
 - **called from:**
-- `src/agent_jobs.py:383`
-- `src/agent_jobs.py:388`
+- `src/agent_jobs.py:384`
+- `src/agent_jobs.py:389`
 
-## `_fmt_rec` — function, line 381
+## `_fmt_rec` — function, line 382
 - **called from:**
-- `src/agent_jobs.py:407`
-- `src/agent_jobs.py:421`
+- `src/agent_jobs.py:408`
+- `src/agent_jobs.py:422`
 
-## `collect_status` — function, line 396
+## `collect_status` — function, line 397
 - **called from:**
-- `src/agent_tools/spawn_agent_tools.py:321`
+- `src/agent_tools/spawn_agent_tools.py:366`
 - `tests/test_agent_jobs.py:55`
 - `tests/test_agent_jobs.py:68`
 - `tests/test_agent_jobs.py:120`

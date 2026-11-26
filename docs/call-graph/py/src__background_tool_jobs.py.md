@@ -4,7 +4,7 @@
 
 ## `background_result_context` — function, line 14
 - **called from:**
-- `core/models.py:182`
+- `core/models.py:186`
 - `src/background_tool_jobs.py:117`
 - `src/clean_agent_preview.py:4163`
 - `tests/test_background_tool_jobs.py:98`
@@ -225,4 +225,4 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1418 more (grep the name in repo)
+- … +1419 more (grep the name in repo)

@@ -950,6 +950,7 @@ def test_host_shell_schema_visible_with_tui_bridge_for_lan_request(monkeypatch):
     }
 
     assert "host_shell" in tool_names
+    assert "bash" not in tool_names  # Local network work must use the client host.
 
 
 def test_host_shell_schema_hidden_for_unsafe_bridge_url(monkeypatch):
@@ -989,7 +990,7 @@ def test_host_shell_schema_hidden_for_unsafe_bridge_url(monkeypatch):
         if isinstance(tool, dict)
     }
 
-    assert "bash" in tool_names
+    assert "bash" not in tool_names  # Do not substitute the backend's network namespace.
     assert "host_shell" not in tool_names
 
 
@@ -1038,7 +1039,7 @@ def test_host_shell_schema_seeded_with_tui_bridge_when_retrieval_returns_none(mo
         if isinstance(tool, dict)
     }
 
-    assert "bash" in tool_names
+    assert "bash" not in tool_names
     assert "host_shell" in tool_names
 
 
@@ -1188,8 +1189,10 @@ def test_native_host_shell_call_runs_through_bridge_and_threads_result(monkeypat
 
     monkeypatch.setattr(al, "stream_llm_with_fallback", _fake_stream, raising=False)
 
+    from src.agent_runtime.completion import with_completion_gate
+
     chunks = _collect(
-        al.stream_agent_loop(
+        with_completion_gate(al.stream_agent_loop)(
             "https://api.openai.com/v1",
             "gpt-4o",
             [{"role": "user", "content": "find ajax local ip on the LAN"}],

@@ -10,6 +10,7 @@ import os
 os.environ.setdefault("DATABASE_URL", "sqlite:///:memory:")
 
 from src.llm_core import _build_anthropic_payload
+from src.llm_core import _consolidate_system_messages_for_payload
 
 
 def _sys_msg_no_content():
@@ -68,3 +69,45 @@ def test_anthropic_payload_mixed_system_messages():
     system_text = payload["system"][0]["text"]
     assert "You are helpful." in system_text
     assert "Be concise." in system_text
+
+
+def test_system_consolidation_flattens_structured_text_blocks():
+    messages = [
+        {"role": "system", "content": [{"type": "text", "text": "First instruction."}]},
+        {"role": "system", "content": [{"type": "text", "text": "Second instruction."}]},
+        {"role": "user", "content": "hello"},
+    ]
+
+    out = _consolidate_system_messages_for_payload(messages)
+
+    assert out[0]["content"] == "First instruction.\n\nSecond instruction."
+    assert out[1]["content"] == "hello"
+
+
+def test_anthropic_payload_accepts_structured_system_text():
+    payload = _build_anthropic_payload(
+        "claude-x",
+        [
+            {"role": "system", "content": [{"type": "text", "text": "Be precise."}]},
+            {"role": "user", "content": "hello"},
+        ],
+        0.7,
+        100,
+    )
+
+    assert payload["system"][0]["text"] == "Be precise."
+
+
+def test_anthropic_payload_drops_unsupported_role_and_empty_assistant_carrier():
+    payload = _build_anthropic_payload(
+        "claude-x",
+        [
+            {"role": "developer", "content": "not an Anthropic conversation role"},
+            {"role": "assistant", "content": "", "reasoning_content": "private scratch"},
+            {"role": "user", "content": "hello"},
+        ],
+        0.7,
+        100,
+    )
+
+    assert payload["messages"] == [{"role": "user", "content": "hello"}]

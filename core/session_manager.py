@@ -136,6 +136,7 @@ class SessionManager:
         try:
             db_sessions = db.query(DbSession).filter(
                 DbSession.archived == False,
+                DbSession.parent_session_id == None,
                 DbSession.messages.any(),
             ).order_by(DbSession.last_accessed.desc()).limit(100).all()
 
@@ -196,6 +197,8 @@ class SessionManager:
             history=[],
             owner=getattr(db_session, "owner", None),
             is_important=getattr(db_session, "is_important", False) or False,
+            parent_session_id=getattr(db_session, "parent_session_id", None) or None,
+            subagent_meta=getattr(db_session, "subagent_meta", None) or None,
             memory_extraction_enabled=getattr(db_session, "memory_extraction_enabled", True) is not False,
             memory_injection_enabled=getattr(db_session, "memory_injection_enabled", True) is not False,
             skill_injection_enabled=getattr(db_session, "skill_injection_enabled", True) is not False,
@@ -297,6 +300,8 @@ class SessionManager:
             history=history,
             owner=getattr(db_session, 'owner', None),
             is_important=getattr(db_session, 'is_important', False) or False,
+            parent_session_id=getattr(db_session, 'parent_session_id', None) or None,
+            subagent_meta=getattr(db_session, 'subagent_meta', None) or None,
             memory_extraction_enabled=getattr(db_session, 'memory_extraction_enabled', True) is not False,
             memory_injection_enabled=getattr(db_session, 'memory_injection_enabled', True) is not False,
             skill_injection_enabled=getattr(db_session, 'skill_injection_enabled', True) is not False,
@@ -859,6 +864,8 @@ class SessionManager:
             session.owner = getattr(db_session, "owner", None)
             session.is_important = getattr(db_session, "is_important", False) or False
             session.cwd = getattr(db_session, "cwd", None) or None
+            session.parent_session_id = getattr(db_session, "parent_session_id", None) or None
+            session.subagent_meta = getattr(db_session, "subagent_meta", None) or None
             session.message_count = (
                 db.query(DbChatMessage)
                 .filter(DbChatMessage.session_id == session_id)
@@ -927,6 +934,8 @@ class SessionManager:
         cwd: str = None,
         headers: Optional[Dict[str, str]] = None,
         endpoint_id: Optional[str] = None,
+        parent_session_id: Optional[str] = None,
+        subagent_meta: Optional[dict] = None,
     ) -> Session:
         """Create a new session and save to database."""
         from src.chatgpt_subscription import is_chatgpt_subscription_base
@@ -944,6 +953,8 @@ class SessionManager:
                 owner=owner,
                 cwd=cwd or None,
                 endpoint_id=endpoint_id,
+                parent_session_id=parent_session_id or None,
+                subagent_meta=subagent_meta or None,
                 created_at=datetime.now(timezone.utc),
                 updated_at=datetime.now(timezone.utc)
             )
@@ -960,6 +971,8 @@ class SessionManager:
                 owner=owner,
                 cwd=cwd or None,
                 endpoint_id=endpoint_id,
+                parent_session_id=parent_session_id or None,
+                subagent_meta=subagent_meta or None,
             )
 
             self.sessions[session_id] = session
@@ -1089,12 +1102,19 @@ class SessionManager:
     # ------------------------------------------------------------------
 
     def get_sessions_for_user(self, username: Optional[str] = None) -> Dict[str, Session]:
-        """Return sessions for a specific user (or all if username is None)."""
+        """Return sessions for a specific user (or all if username is None).
+
+        Sub-agent child sessions are excluded from session lists — they are
+        reached through the parent chat's sub-agent dropdown, not the sidebar.
+        """
         if username is None:
-            return self.sessions
+            return {
+                sid: s for sid, s in self.sessions.items()
+                if not getattr(s, "parent_session_id", None)
+            }
         return {
             sid: s for sid, s in self.sessions.items()
-            if s.owner == username
+            if s.owner == username and not getattr(s, "parent_session_id", None)
         }
 
     def save_sessions(self):

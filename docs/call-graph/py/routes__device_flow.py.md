@@ -144,14 +144,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `PendingDeviceFlowStore.add` — method, line 76
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -203,7 +203,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `PendingDeviceFlowStore.get_payload` — method, line 88
 - **called from:**
@@ -254,14 +254,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:691`
 - `core/auth.py:701`
 - `core/auth.py:714`
-- `core/session_manager.py:231`
-- `core/session_manager.py:349`
-- `core/session_manager.py:357`
-- `core/session_manager.py:375`
-- `core/session_manager.py:466`
-- `core/session_manager.py:529`
-- `core/session_manager.py:609`
-- `core/session_manager.py:1005`
+- `core/session_manager.py:234`
+- `core/session_manager.py:354`
+- `core/session_manager.py:362`
+- `core/session_manager.py:380`
+- `core/session_manager.py:471`
+- `core/session_manager.py:534`
+- `core/session_manager.py:614`
+- `core/session_manager.py:1018`
 - `mcp_servers/email_server.py:1580`
 - `mcp_servers/email_server.py:4041`
 - `mcp_servers/email_server.py:4042`
@@ -301,7 +301,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:2059`
 - `routes/email/email_pollers.py:529`
 - `routes/email/email_routes.py:206`
-- … +659 more (grep the name in repo)
+- … +660 more (grep the name in repo)
 
 ## `_maybe_await` — function (async), line 122
 - **called from:**

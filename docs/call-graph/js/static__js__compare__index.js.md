@@ -238,7 +238,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/search/search_routes.py:50`
 - `routes/search/search_routes.py:52`
 - `routes/search/search_routes.py:87`
-- `routes/session_routes.py:1213`
+- `routes/session_routes.py:1226`
 - `scripts/audit_typo_tool_routing.py:71`
 - `scripts/audit_typo_tool_routing.py:78`
 - `scripts/build_odysseus_sft_repair_manifest.py:93`
@@ -258,14 +258,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:11494`
 - `src/agent_loop.py:13053`
 - `src/agent_loop.py:13323`
-- `src/agent_loop.py:16871`
-- `src/agent_loop.py:19126`
-- `src/agent_loop.py:19694`
-- `src/agent_loop.py:26108`
-- `src/agent_loop.py:26127`
-- `src/agent_loop.py:34912`
-- `src/agent_loop.py:35420`
-- `src/agent_loop.py:36165`
+- `src/agent_loop.py:16875`
+- `src/agent_loop.py:19130`
+- `src/agent_loop.py:19698`
+- `src/agent_loop.py:26136`
+- `src/agent_loop.py:26155`
+- `src/agent_loop.py:34940`
+- `src/agent_loop.py:35448`
+- `src/agent_loop.py:36193`
 - `src/agent_runtime/authority.py:454`
 - `src/agent_tools/document_tools.py:726`
 - … +128 more (grep the name in repo)

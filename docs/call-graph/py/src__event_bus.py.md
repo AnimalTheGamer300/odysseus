@@ -28,8 +28,8 @@
 - `routes/history/history_routes.py:1166`
 - `routes/memory/memory_routes.py:143`
 - `routes/research/research_routes.py:862`
-- `routes/session_routes.py:684`
-- `routes/session_routes.py:1290`
+- `routes/session_routes.py:697`
+- `routes/session_routes.py:1303`
 - `routes/skills_routes.py:311`
 - `services/memory/memory_extractor.py:860`
 - `services/memory/skill_extractor.py:286`

@@ -38,15 +38,15 @@
 ## `mcp_tool_is_readonly` — function, line 120
 - **called from:**
 - `src/mcp_manager.py:768`
-- `src/tool_capabilities.py:438`
-- `src/tool_capabilities.py:1063`
+- `src/tool_capabilities.py:465`
+- `src/tool_capabilities.py:1111`
 
 ## `McpManager` — class, line 148
 - **called from:**
 - `app.py:938`
 - `scripts/dump_agent_prompt.py:397`
 - `tests/test_browser_lifecycle.py:321`
-- `tests/test_external_context_tool_gate.py:290`
+- `tests/test_external_context_tool_gate.py:310`
 - `tests/test_local_mcp_capabilities.py:112`
 - `tests/test_local_mcp_capabilities.py:864`
 - `tests/test_mcp_cache_invalidation.py:14`
@@ -190,8 +190,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/remote_resources.py:111`
 - `src/agent_runtime/remote_resources.py:135`
 - `src/mcp_manager.py:589`
-- `src/tool_capabilities.py:1002`
-- `src/tool_capabilities.py:1053`
+- `src/tool_capabilities.py:1050`
+- `src/tool_capabilities.py:1101`
 - `tests/test_agent_external_tool_schemas.py:439`
 - `tests/test_agent_external_tool_schemas.py:440`
 
@@ -243,7 +243,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_manager.py:600`
 - `src/mcp_manager.py:612`
 - `src/mcp_manager.py:622`
-- `tests/test_external_context_tool_gate.py:290`
+- `tests/test_external_context_tool_gate.py:310`
 
 ## `McpManager._reconnect_builtin` — method (async), line 667
 - **called from:**
@@ -252,9 +252,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `McpManager.get_all_openai_schemas` — method, line 698
 - **called from:**
 - `routes/chat_routes.py:3857`
-- `src/agent_loop.py:14862`
-- `src/agent_loop.py:21409`
-- `src/agent_loop.py:24826`
+- `src/agent_loop.py:14866`
+- `src/agent_loop.py:21413`
+- `src/agent_loop.py:24854`
 
 ## `McpManager.get_all_tools` — method, line 737
 - **called from:**
@@ -272,7 +272,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.plan_mode_blocked_mcp` — method, line 755
 - **called from:**
-- `src/agent_loop.py:22985`
+- `src/agent_loop.py:23013`
 
 ## `McpManager.is_builtin` — method, line 774
 - decorator: `staticmethod`
@@ -282,9 +282,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/mcp_manager.py:712`
 - `src/mcp_manager.py:827`
 - `src/task_scheduler.py:1606`
-- `src/tool_capabilities.py:413`
-- `src/tool_capabilities.py:976`
-- `src/tool_capabilities.py:993`
+- `src/tool_capabilities.py:440`
+- `src/tool_capabilities.py:1024`
+- `src/tool_capabilities.py:1041`
 - `src/tools_doc.py:100`
 
 ## `McpManager.get_server_status` — method, line 785
@@ -298,7 +298,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/admin_tools.py:251`
 - `src/agent_tools/admin_tools.py:298`
 - `src/agent_tools/admin_tools.py:348`
-- `src/tool_capabilities.py:996`
+- `src/tool_capabilities.py:1044`
 
 ## `McpManager.get_all_statuses` — method, line 789
 - **called from:**
@@ -306,7 +306,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.get_tool_descriptions_for_prompt` — method, line 796
 - **called from:**
-- `src/agent_loop.py:15415`
+- `src/agent_loop.py:15419`
 - `src/tool_index.py:318`
 - `tests/test_mcp_cache_invalidation.py:54`
 - `tests/test_mcp_cache_invalidation.py:65`

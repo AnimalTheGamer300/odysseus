@@ -131,6 +131,7 @@ async def run_subagent(
     parent_headers: Optional[Dict] = None,
     preresolved: Optional[Tuple[str, str, Dict]] = None,
     subagent_depth: int = 0,
+    job_id: Optional[str] = None,
 ) -> Dict:
     """Run a full agent loop for `task` and return the sub-agent's report."""
     task = (task or "").strip()
@@ -181,6 +182,21 @@ async def run_subagent(
     # no DB rows and cannot collide with the parent's active run.
     sub_session_id = f"{session_id or 'sub'}-subagent-{uuid.uuid4().hex[:8]}"
 
+    # Persist the run as a linked, interactive child session of the parent
+    # chat (sub-agent dropdown). Best-effort: never breaks the spawn.
+    from src import subagent_sessions as _sa_sessions  # lazy: avoids import cycle
+
+    _sa_started = _sa_sessions.begin_child_session(
+        parent_session_id=session_id,
+        child_session_id=sub_session_id,
+        task=task,
+        model=model,
+        endpoint_url=url,
+        owner=owner,
+        job_id=job_id,
+        system_prompt=system_prompt,
+    )
+
     from src.agent_loop import stream_agent_loop  # lazy: avoids import cycle
 
     full_text = ""
@@ -188,6 +204,10 @@ async def run_subagent(
     tool_samples = []
     rounds = 0
     truncated = False
+    transcript_rounds: list = []
+    current_round_no = 1
+    _sa_status = "done"
+    _sa_error: Optional[str] = None
 
     async with _SUBAGENT_SEM:
         try:
@@ -218,6 +238,9 @@ async def run_subagent(
                         if data.get("thinking"):
                             continue
                         full_text += data["delta"]
+                        while len(transcript_rounds) < current_round_no:
+                            transcript_rounds.append({"text": "", "tool_events": []})
+                        transcript_rounds[current_round_no - 1]["text"] += data["delta"]
                     elif data.get("type") == "tool_output":
                         t = data.get("tool", "?")
                         tool_counts[t] = tool_counts.get(t, 0) + 1
@@ -227,19 +250,41 @@ async def run_subagent(
                         )
                         if isinstance(sample, str) and sample.strip():
                             tool_samples.append(f"[{t}] {sample.strip()[:300]}")
+                        while len(transcript_rounds) < current_round_no:
+                            transcript_rounds.append({"text": "", "tool_events": []})
+                        transcript_rounds[current_round_no - 1]["tool_events"].append(
+                            _sa_sessions.normalize_tool_event(data, current_round_no)
+                        )
                     elif data.get("type") == "agent_step":
                         try:
                             rounds = max(rounds, int(data.get("round", 0)))
+                            # agent_step announces the NEXT round — following
+                            # deltas/tool events belong to it.
+                            current_round_no = max(1, int(data.get("round", 1)))
                         except (TypeError, ValueError):
                             pass
         except TimeoutError:
             truncated = True
+            _sa_status = "timeout"
         except asyncio.CancelledError:
             # Parent turn cancelled (user hit stop) — propagate, don't swallow.
+            _sa_status = "interrupted"
             raise
         except Exception as e:
             logger.error("[spawn_agent] sub-agent loop failed: %s", e)
+            _sa_status = "failed"
+            _sa_error = str(e)
             return {"error": f"Sub-agent failed: {e}"}
+        finally:
+            if _sa_started:
+                _sa_sessions.finalize_child_session(
+                    sub_session_id,
+                    rounds=transcript_rounds,
+                    status=_sa_status,
+                    model=model,
+                    round_count=rounds,
+                    error=_sa_error,
+                )
 
     # --- Grace fallbacks (task_scheduler pattern) ---------------------------
     if not full_text.strip():

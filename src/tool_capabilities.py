@@ -205,6 +205,33 @@ _register(
     result_integrity=ResultIntegrity.EXTERNAL_UNTRUSTED,
 )
 _register(
+    {"check_agents"},
+    ToolEffect.READ_PRIVATE,
+    result_integrity=ResultIntegrity.EXTERNAL_UNTRUSTED,
+)
+# A sub-agent can request any tool exposed to its own loop. Its individual
+# calls still pass through dispatch, but the spawn itself must retain the same
+# fail-high classification as an unknown delegator rather than pretending the
+# parent's authority ends at network inference.
+_register(
+    {"spawn_agent"},
+    ToolEffect.READ_PRIVATE,
+    ToolEffect.WRITE_WORKSPACE,
+    ToolEffect.WRITE_PRIVATE,
+    ToolEffect.EXECUTE_CODE,
+    ToolEffect.NETWORK_EGRESS,
+    ToolEffect.EXTERNAL_SIDE_EFFECT,
+    ToolEffect.ADMIN_CHANGE,
+    ToolEffect.DESTRUCTIVE,
+    result_integrity=ResultIntegrity.EXTERNAL_UNTRUSTED,
+)
+_register(
+    {"fetch_image"},
+    ToolEffect.BROKERED_NETWORK_READ,
+    ToolEffect.NETWORK_EGRESS,
+    result_integrity=ResultIntegrity.EXTERNAL_UNTRUSTED,
+)
+_register(
     {"download_attachment"},
     ToolEffect.READ_PRIVATE,
     ToolEffect.WRITE_WORKSPACE,
@@ -699,6 +726,27 @@ def capabilities_for_action(tool_name: Any, content: Any) -> ToolCapabilities:
                 ResultIntegrity.WORKSPACE_UNTRUSTED if all(local) else base.result_integrity,
                 known=base.known,
             )
+
+    if tool_name == "fetch_image":
+        payload = content
+        raw = content.strip() if isinstance(content, str) else ""
+        if isinstance(payload, str):
+            try:
+                payload = json.loads(raw) if raw.startswith("{") else {}
+            except (TypeError, ValueError):
+                payload = {}
+        if not isinstance(payload, Mapping):
+            payload = {}
+        local_path = payload.get("path") or ("" if raw.startswith("{") else raw)
+        if local_path and not payload.get("url"):
+            effects = {ToolEffect.READ_WORKSPACE}
+            integrity = ResultIntegrity.WORKSPACE_UNTRUSTED
+        else:
+            effects = set(base.effects)
+            integrity = base.result_integrity
+        if payload.get("save_to_gallery") is True:
+            effects.add(ToolEffect.WRITE_PRIVATE)
+        return ToolCapabilities(frozenset(effects), integrity, known=base.known)
 
     if tool_name == "extract_text":
         payload = content

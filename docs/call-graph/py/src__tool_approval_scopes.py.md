@@ -14,7 +14,7 @@
 ## `sanitize_client_message_metadata` — function, line 74
 - **called from:**
 - `routes/history/history_routes.py:672`
-- `routes/session_routes.py:910`
+- `routes/session_routes.py:923`
 - `tests/test_api_token_tool_authority.py:646`
 - `tests/test_api_token_tool_authority.py:660`
 - `tests/test_api_token_tool_authority.py:661`

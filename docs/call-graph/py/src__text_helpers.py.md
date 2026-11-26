@@ -30,7 +30,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/calendar_routes.py:1879`
 - `routes/chat_helpers.py:689`
 - `routes/chat_helpers.py:784`
-- `routes/session_routes.py:863`
+- `routes/session_routes.py:876`
 - `services/memory/memory_extractor.py:958`
 - `src/builtin_actions.py:736`
 - `src/research_utils.py:23`

@@ -89,7 +89,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `classmethod`
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34528`
+- `src/agent_loop.py:34556`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -117,7 +117,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/builtin_actions.py:892`
 - `src/tool_approvals.py:410`
 - `src/tool_approvals.py:467`
-- `src/tool_capabilities.py:1028`
+- `src/tool_capabilities.py:1076`
 - `src/tool_execution.py:1744`
 - `src/upload_handler.py:23`
 - `tests/process_resource_helpers.py:17`
@@ -193,6 +193,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_runtime_resource_integration.py:36`
 - `tests/test_runtime_resource_integration.py:84`
 - `tests/test_scheduled_remote_ssh_refusal.py:17`
+- `tests/test_temporal_grounding_stamps.py:185`
 - `tests/test_tool_approvals.py:43`
 - `tests/test_wave3_diagnostics.py:17`
 - `tests/test_wave3_diagnostics.py:33`
@@ -212,12 +213,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:502`
 - `src/agent_loop.py:526`
 - `src/agent_loop.py:605`
-- `src/agent_loop.py:21965`
-- `src/agent_loop.py:21966`
-- `src/agent_loop.py:21999`
-- `src/agent_loop.py:23517`
-- `src/agent_loop.py:32735`
-- `src/agent_loop.py:33572`
+- `src/agent_loop.py:21993`
+- `src/agent_loop.py:21994`
+- `src/agent_loop.py:22027`
+- `src/agent_loop.py:23545`
+- `src/agent_loop.py:32763`
+- `src/agent_loop.py:33600`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -234,7 +235,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:2195`
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
-- `src/tool_capabilities.py:1029`
+- `src/tool_capabilities.py:1077`
 - `src/tool_execution.py:1754`
 - `src/tool_execution.py:1775`
 - `src/tool_execution.py:2099`
@@ -348,6 +349,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_review_regressions.py:993`
 - `tests/test_runtime_resource_integration.py:36`
 - `tests/test_scheduled_remote_ssh_refusal.py:17`
+- `tests/test_temporal_grounding_stamps.py:183`
 - `tests/test_tool_approvals.py:42`
 - `tests/test_wave3_diagnostics.py:17`
 - `tests/test_wave3_diagnostics.py:33`
@@ -409,12 +411,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:502`
 - `src/agent_loop.py:526`
 - `src/agent_loop.py:605`
-- `src/agent_loop.py:21965`
-- `src/agent_loop.py:21966`
-- `src/agent_loop.py:21999`
-- `src/agent_loop.py:23517`
-- `src/agent_loop.py:32735`
-- `src/agent_loop.py:33572`
+- `src/agent_loop.py:21993`
+- `src/agent_loop.py:21994`
+- `src/agent_loop.py:22027`
+- `src/agent_loop.py:23545`
+- `src/agent_loop.py:32763`
+- `src/agent_loop.py:33600`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -431,7 +433,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:2195`
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
-- `src/tool_capabilities.py:1029`
+- `src/tool_capabilities.py:1077`
 - `src/tool_execution.py:1754`
 - `src/tool_execution.py:1775`
 - `src/tool_execution.py:2099`
@@ -518,7 +520,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `RequestAuthority.to_dict` — method, line 274
 - **called from:**
-- `core/models.py:175`
+- `core/models.py:179`
 - `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
@@ -526,26 +528,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28764`
-- `src/agent_loop.py:31332`
-- `src/agent_loop.py:31593`
-- `src/agent_loop.py:31858`
-- `src/agent_loop.py:31898`
-- `src/agent_loop.py:31929`
-- `src/agent_loop.py:31982`
-- `src/agent_loop.py:32315`
-- `src/agent_loop.py:34530`
-- `src/agent_loop.py:36565`
-- `src/agent_loop.py:36888`
-- `src/agent_loop.py:37101`
-- `src/agent_loop.py:37156`
-- `src/agent_loop.py:37213`
-- `src/agent_loop.py:37547`
-- `src/agent_loop.py:37559`
-- `src/agent_loop.py:37665`
-- `src/agent_loop.py:38643`
-- `src/agent_loop.py:38644`
-- `src/agent_loop.py:38649`
+- `src/agent_loop.py:28792`
+- `src/agent_loop.py:31360`
+- `src/agent_loop.py:31621`
+- `src/agent_loop.py:31886`
+- `src/agent_loop.py:31926`
+- `src/agent_loop.py:31957`
+- `src/agent_loop.py:32010`
+- `src/agent_loop.py:32343`
+- `src/agent_loop.py:34558`
+- `src/agent_loop.py:36593`
+- `src/agent_loop.py:36916`
+- `src/agent_loop.py:37129`
+- `src/agent_loop.py:37184`
+- `src/agent_loop.py:37241`
+- `src/agent_loop.py:37575`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37693`
+- `src/agent_loop.py:38671`
+- `src/agent_loop.py:38672`
+- `src/agent_loop.py:38677`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -693,8 +695,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `active_request_authority` — function, line 547
 - **called from:**
 - `services/skills/agent_runner.py:213`
-- `src/agent_loop.py:33880`
-- `src/agent_loop.py:38673`
+- `src/agent_loop.py:33908`
+- `src/agent_loop.py:38701`
 - `src/agent_runtime/authority.py:608`
 - `src/agent_runtime/authority.py:667`
 - `src/agent_runtime/local_model_control.py:49`
@@ -703,7 +705,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_jobs.py:100`
 - `src/browser_identity.py:620`
 - `src/builtin_actions.py:886`
-- `src/tool_capabilities.py:1022`
+- `src/tool_capabilities.py:1070`
 - `src/tool_execution.py:1629`
 - `src/tool_execution.py:1739`
 - `src/tool_execution.py:1740`

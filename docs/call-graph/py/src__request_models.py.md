@@ -90,7 +90,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `SessionResponse` — class, line 156
 - **called from:**
-- `routes/session_routes.py:685`
+- `routes/session_routes.py:698`
 
 ## `MemoryResponse` — class, line 165
 - **called from:**

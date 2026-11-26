@@ -58,8 +58,8 @@
 - `app.py:102`
 - `app.py:489`
 - `app.py:1373`
-- `core/database.py:1885`
-- `core/session_manager.py:774`
+- `core/database.py:1921`
+- `core/session_manager.py:779`
 - `mcp_servers/email_server.py:451`
 - `mcp_servers/email_server.py:484`
 - `mcp_servers/email_server.py:711`

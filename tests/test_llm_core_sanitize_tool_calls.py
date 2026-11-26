@@ -94,6 +94,32 @@ def test_sanitize_merges_consecutive_user_messages():
     assert _no_ts(out[4]) == {"role": "assistant", "content": "Assistant message 2"}
 
 
+def test_sanitize_unanswered_multimodal_tool_call_preserves_content():
+    content = [
+        {"type": "text", "text": "Inspect this image."},
+        {"type": "image_url", "image_url": {"url": "data:image/png;base64,AA=="}},
+    ]
+    messages = [
+        {
+            "role": "assistant",
+            "content": content,
+            "tool_calls": [{
+                "id": "call_1",
+                "type": "function",
+                "function": {"name": "web_fetch", "arguments": "{}"},
+            }],
+        },
+        {"role": "user", "content": "Continue without that interrupted call."},
+    ]
+
+    out = _sanitize_llm_messages(messages)
+
+    assert out[0]["role"] == "assistant"
+    assert out[0]["content"] == content
+    assert "tool_calls" not in out[0]
+    assert out[1]["content"] == "Continue without that interrupted call."
+
+
 def test_sanitize_merges_search_results_and_user_query():
     # Simulate the exact message sequence built by build_chat_context when web search is enabled:
     # preface (system policy + search results) + session messages (latest user query)
@@ -115,7 +141,7 @@ def test_sanitize_merges_search_results_and_user_query():
     )
     assert out[2] == {"role": "assistant", "content": _REFERENCE_CONTEXT_BOUNDARY}
     assert "Reference context received" not in out[2]["content"]
-    assert out[3] == {"role": "user", "content": "What is the latest version of python?"}
+    assert _no_ts(out[3]) == {"role": "user", "content": "What is the latest version of python?"}
 
 
 def test_sanitize_labels_current_request_after_untrusted_context():

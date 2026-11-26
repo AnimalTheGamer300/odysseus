@@ -90,13 +90,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `EmbeddingLane.count` — method, line 42
 - **called from:**
-- `core/database.py:3027`
-- `core/database.py:3028`
-- `core/database.py:3029`
-- `core/database.py:3030`
-- `core/database.py:3031`
-- `core/session_manager.py:149`
-- `core/session_manager.py:863`
+- `core/database.py:3064`
+- `core/database.py:3065`
+- `core/database.py:3066`
+- `core/database.py:3067`
+- `core/database.py:3068`
+- `core/session_manager.py:150`
+- `core/session_manager.py:870`
 - `routes/admin_wipe/admin_wipe_routes.py:79`
 - `routes/admin_wipe/admin_wipe_routes.py:90`
 - `routes/admin_wipe/admin_wipe_routes.py:127`
@@ -120,10 +120,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/gallery/gallery_routes.py:1396`
 - `routes/gallery/gallery_routes.py:1423`
 - `routes/history/history_routes.py:432`
-- `routes/session_routes.py:957`
-- `routes/session_routes.py:1009`
-- `routes/session_routes.py:1143`
-- `routes/session_routes.py:1444`
+- `routes/session_routes.py:970`
+- `routes/session_routes.py:1022`
+- `routes/session_routes.py:1156`
+- `routes/session_routes.py:1457`
 - `routes/task/task_routes.py:1049`
 - `scripts/build_odysseus_everyday_deepseek_heldout_v3_cases.py:258`
 - `scripts/eval_odysseus_tool_use.py:1238`
@@ -131,11 +131,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/run_sft_overnight_fixture_flows.py:622`
 - `src/agent_loop.py:10695`
 - `src/agent_loop.py:14501`
-- `src/agent_loop.py:19485`
-- `src/agent_loop.py:19485`
-- `src/agent_loop.py:19485`
-- `src/agent_loop.py:26461`
-- `src/agent_loop.py:30720`
+- `src/agent_loop.py:19489`
+- `src/agent_loop.py:19489`
+- `src/agent_loop.py:19489`
+- `src/agent_loop.py:26489`
+- `src/agent_loop.py:30748`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
@@ -150,7 +150,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:518`
 - `src/agent_tools/web_tools_prewave3.py:522`
 - `src/app_initializer.py:109`
-- … +317 more (grep the name in repo)
+- … +318 more (grep the name in repo)
 
 ## `EmbeddingLane.stats` — method, line 48
 - **called from:**

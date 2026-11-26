@@ -39,7 +39,7 @@
 - `routes/email/email_routes.py:6566`
 - `routes/memory/memory_routes.py:274`
 - `routes/memory/memory_routes.py:473`
-- `routes/session_routes.py:1566`
+- `routes/session_routes.py:1579`
 - `services/memory/memory_extractor.py:693`
 - `services/memory/memory_extractor.py:953`
 - `services/memory/memory_extractor.py:1041`

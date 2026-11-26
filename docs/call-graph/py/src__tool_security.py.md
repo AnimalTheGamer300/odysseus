@@ -5,8 +5,8 @@
 ## `plan_mode_disabled_tools` — function, line 192
 - **called from:**
 - `routes/chat_routes.py:3762`
-- `src/agent_loop.py:21635`
-- `src/agent_loop.py:21888`
+- `src/agent_loop.py:21639`
+- `src/agent_loop.py:21916`
 - `tests/test_email_registry_sync.py:53`
 - `tests/test_plan_mode.py:31`
 - `tests/test_plan_mode.py:42`
@@ -17,9 +17,9 @@
 
 ## `email_tool_policy_names` — function, line 223
 - **called from:**
-- `src/agent_loop.py:24125`
-- `src/agent_loop.py:28150`
-- `src/agent_loop.py:33559`
+- `src/agent_loop.py:24153`
+- `src/agent_loop.py:28178`
+- `src/agent_loop.py:33587`
 - `src/tool_execution.py:1764`
 - `src/tool_execution.py:2068`
 - `tests/test_email_registry_sync.py:76`
@@ -30,7 +30,7 @@
 
 ## `is_public_blocked_tool` — function, line 245
 - **called from:**
-- `src/tool_capabilities.py:922`
+- `src/tool_capabilities.py:970`
 - `src/tool_execution.py:2156`
 - `tests/test_ask_user_tool.py:118`
 - `tests/test_edit_file.py:30`
@@ -48,7 +48,7 @@
 - `routes/chat_routes.py:1898`
 - `routes/email/email_helpers.py:200`
 - `routes/email/email_helpers.py:1979`
-- `routes/session_routes.py:1689`
+- `routes/session_routes.py:1702`
 - `routes/workspace_routes.py:28`
 - `routes/workspace_routes.py:79`
 - `routes/workspace_routes.py:94`
@@ -63,8 +63,8 @@
 ## `blocked_tools_for_owner` — function, line 290
 - **called from:**
 - `routes/chat_routes.py:3844`
-- `routes/session_routes.py:1702`
-- `src/agent_loop.py:21867`
+- `routes/session_routes.py:1715`
+- `src/agent_loop.py:21895`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:75`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:83`
 - `tests/test_edit_file.py:35`
@@ -78,9 +78,9 @@
 - **called from:**
 - `routes/chat_routes.py:3600`
 - `routes/chat_routes.py:3846`
-- `routes/session_routes.py:1704`
-- `src/agent_loop.py:21629`
-- `src/agent_loop.py:21876`
+- `routes/session_routes.py:1717`
+- `src/agent_loop.py:21633`
+- `src/agent_loop.py:21904`
 - `src/clean_agent_preview.py:5672`
 - `tests/test_api_token_tool_authority.py:631`
 - `tests/test_cookbook_readonly_tools_admin_gate.py:78`

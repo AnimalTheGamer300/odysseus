@@ -221,6 +221,14 @@ class Session(TimestampMixin, Base):
     # exact endpoint id is remembered here. NULL = legacy session; the first
     # deterministic, owner-scoped resolution persists a binding.
     endpoint_id = Column(String, nullable=True, index=True)
+
+    # Sub-agent lineage (spawn_agent): a sub-agent run persists its full
+    # transcript as a real child session, hidden from the sidebar and
+    # reachable from the parent chat's sub-agent dropdown. Interactive like
+    # any other session. subagent_meta JSON: {task, status, job_id, rounds,
+    # started_at, finished_at, error, system_prompt}.
+    parent_session_id = Column(String, nullable=True, index=True)
+    subagent_meta = Column(JSON, nullable=True)
     
     # Headers stored as JSON
     headers = Column(JSON, default=dict)
@@ -1072,6 +1080,34 @@ def _migrate_add_session_generation_settings_columns():
     finally:
         if conn is not None:
             conn.close()
+
+def _migrate_add_session_subagent_columns():
+    """Add spawn_agent lineage columns to sessions. Guarded + idempotent."""
+    db_path = DATABASE_URL.replace("sqlite:///", "")
+    if not os.path.exists(db_path):
+        return
+    conn = None
+    try:
+        conn = sqlite3.connect(db_path)
+        columns = {row[1] for row in conn.execute("PRAGMA table_info(sessions)").fetchall()}
+        additions = {
+            "parent_session_id": "VARCHAR",
+            "subagent_meta": "JSON",
+        }
+        for name, sql_type in additions.items():
+            if name not in columns:
+                conn.execute(f"ALTER TABLE sessions ADD COLUMN {name} {sql_type}")
+        conn.execute(
+            "CREATE INDEX IF NOT EXISTS ix_sessions_parent_session_id "
+            "ON sessions (parent_session_id)"
+        )
+        conn.commit()
+    except Exception as e:
+        logging.getLogger(__name__).warning(f"session subagent columns migration failed: {e}")
+    finally:
+        if conn is not None:
+            conn.close()
+
 
 def _migrate_add_document_archived_column():
     """Add `archived` to documents (soft-archive flag). Guarded + idempotent."""
@@ -2467,6 +2503,7 @@ def init_db():
     _migrate_add_memory_injection_enabled_column()
     _migrate_add_skill_injection_enabled_column()
     _migrate_add_session_generation_settings_columns()
+    _migrate_add_session_subagent_columns()
     _migrate_add_folder_column()
     _migrate_add_session_cwd_column()
     _migrate_add_session_endpoint_id_column()

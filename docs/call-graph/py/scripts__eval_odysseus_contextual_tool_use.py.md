@@ -101,12 +101,12 @@
 
 ## `create_session` — function, line 652
 - **called from:**
-- `core/session_manager.py:1113`
+- `core/session_manager.py:1133`
 - `routes/compare/compare_routes.py:187`
 - `routes/history/history_routes.py:1101`
 - `routes/research/research_routes.py:849`
-- `routes/session_routes.py:656`
-- `routes/session_routes.py:1279`
+- `routes/session_routes.py:669`
+- `routes/session_routes.py:1292`
 - `routes/webhook/webhook_routes.py:306`
 - `routes/webhook/webhook_routes.py:367`
 - `scripts/eval_odysseus_contextual_tool_use.py:880`
@@ -117,6 +117,7 @@
 - `src/agent_tools/session_tools.py:61`
 - `src/agent_tools/session_tools.py:460`
 - `src/agent_tools/session_tools.py:501`
+- `src/subagent_sessions.py:90`
 - `tests/test_admin_listing_authorization.py:45`
 - `tests/test_auth_session_revocation.py:52`
 - `tests/test_auth_session_revocation.py:53`
@@ -138,6 +139,7 @@
 - `tests/test_session_cwd_persistence.py:24`
 - `tests/test_session_discovery_message_count.py:33`
 - `tests/test_session_header_persistence.py:23`
+- `tests/test_subagent_sessions.py:41`
 - `tests/test_truncate_message_count_regression.py:28`
 - `tests/test_truncate_message_count_regression.py:58`
 

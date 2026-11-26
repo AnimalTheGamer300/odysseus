@@ -35,7 +35,7 @@
 - `core/atomic_io.py:43`
 - `core/atomic_io.py:76`
 - `core/atomic_io.py:97`
-- `core/database.py:555`
+- `core/database.py:563`
 - `routes/calendar_routes.py:331`
 - `routes/calendar_routes.py:339`
 - `routes/email/email_routes.py:7545`
@@ -59,10 +59,10 @@
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3690`
-- `src/llm_core.py:3708`
-- `src/llm_core.py:3992`
-- `src/llm_core.py:4329`
+- `src/llm_core.py:3723`
+- `src/llm_core.py:3741`
+- `src/llm_core.py:4025`
+- `src/llm_core.py:4362`
 - `src/task_scheduler.py:2848`
 - `src/upload_handler.py:799`
 - `tests/smoke/stub_provider.py:136`

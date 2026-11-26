@@ -153,6 +153,7 @@
 - `static/js/skills.js` → `static/js/actionMenuOrder.js`, `static/js/spinner.js`, `static/js/toolWindowZOrder.js`
 - `static/js/slashCommands.js` → `static/js/appConfig.js`, `static/js/cookbook.js`, `static/js/models.js`, `static/js/providerDeviceFlow.js`, `static/js/sessions.js`, `static/js/spinner.js`, `static/js/storage.js`, `static/js/workspace.js`
 - `static/js/streamingRenderer.js` → `static/js/streamingSegmenter.js`
+- `static/js/subagents.js` → `static/js/sessions.js`
 - `static/js/tasks.js` → `static/js/actionMenuOrder.js`, `static/js/appConfig.js`, `static/js/markdown.js`, `static/js/modelSort.js`, `static/js/spinner.js`, `static/js/toolWindowZOrder.js`, `static/js/util/ordinal.js`, `static/js/windowDrag.js`
 - `static/js/theme.js` → `static/js/color/hex.js`, `static/js/modalManager.js`, `static/js/modalVisibility.js`, `static/js/storage.js`, `static/js/windowDrag.js`
 - `static/js/tourHintDismiss.js` → `static/js/escMenuStack.js`
@@ -381,7 +382,7 @@
 - `static/js/search.js` ← `static/app.js`, `static/js/chat.js`, `static/js/settings.js`
 - `static/js/searchProviderIcons.js` ← `static/js/research/panel.js`, `static/js/settings.js`
 - `static/js/section-management.js` ← `static/app.js`
-- `static/js/sessions.js` ← `static/app.js`, `static/js/assistant.js`, `static/js/chat.js`, `static/js/chatStream.js`, `static/js/compare/index.js`, `static/js/document.js`, `static/js/documentLibrary.js`, `static/js/emailInbox.js`, `static/js/gallery.js`, `static/js/memory.js`, `static/js/models.js`, `static/js/search-chat.js`, `static/js/slashCommands.js`
+- `static/js/sessions.js` ← `static/app.js`, `static/js/assistant.js`, `static/js/chat.js`, `static/js/chatStream.js`, `static/js/compare/index.js`, `static/js/document.js`, `static/js/documentLibrary.js`, `static/js/emailInbox.js`, `static/js/gallery.js`, `static/js/memory.js`, `static/js/models.js`, `static/js/search-chat.js`, `static/js/slashCommands.js`, `static/js/subagents.js`
 - `static/js/settings/agent.js` ← `static/js/settings.js`
 - `static/js/settings/api.js` ← `static/js/settings.js`, `static/js/settings/agent.js`, `static/js/settings/speech.js`, `static/js/settings/writingStyle.js`
 - `static/js/settings/dom.js` ← `static/js/settings.js`, `static/js/settings/agent.js`, `static/js/settings/imageModels.js`, `static/js/settings/peek.js`, `static/js/settings/speech.js`, `static/js/settings/writingStyle.js`

@@ -77,11 +77,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:1229`
 - `core/auth.py:327`
 - `core/auth.py:472`
-- `core/database.py:3015`
-- `core/session_manager.py:636`
-- `core/session_manager.py:994`
-- `core/session_manager.py:999`
-- `core/session_manager.py:1151`
+- `core/database.py:3052`
+- `core/session_manager.py:641`
+- `core/session_manager.py:1007`
+- `core/session_manager.py:1012`
+- `core/session_manager.py:1171`
 - `routes/admin_wipe/admin_wipe_routes.py:80`
 - `routes/admin_wipe/admin_wipe_routes.py:81`
 - `routes/admin_wipe/admin_wipe_routes.py:91`
@@ -235,11 +235,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:1229`
 - `core/auth.py:327`
 - `core/auth.py:472`
-- `core/database.py:3015`
-- `core/session_manager.py:636`
-- `core/session_manager.py:994`
-- `core/session_manager.py:999`
-- `core/session_manager.py:1151`
+- `core/database.py:3052`
+- `core/session_manager.py:641`
+- `core/session_manager.py:1007`
+- `core/session_manager.py:1012`
+- `core/session_manager.py:1171`
 - `routes/admin_wipe/admin_wipe_routes.py:80`
 - `routes/admin_wipe/admin_wipe_routes.py:81`
 - `routes/admin_wipe/admin_wipe_routes.py:91`
@@ -442,7 +442,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16992 more (grep the name in repo)
+- … +17023 more (grep the name in repo)
 
 ## `MemoryProviderRegistry.all` — method, line 274
 - **called from:**
@@ -450,14 +450,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:1226`
 - `app.py:1372`
 - `companion/routes.py:141`
-- `core/database.py:3118`
+- `core/database.py:3155`
 - `core/session_manager.py:99`
 - `core/session_manager.py:137`
-- `core/session_manager.py:149`
-- `core/session_manager.py:258`
-- `core/session_manager.py:630`
-- `core/session_manager.py:706`
-- `core/session_manager.py:1134`
+- `core/session_manager.py:150`
+- `core/session_manager.py:261`
+- `core/session_manager.py:635`
+- `core/session_manager.py:711`
+- `core/session_manager.py:1154`
 - `mcp_servers/email_server.py:1391`
 - `mcp_servers/email_server.py:2090`
 - `routes/api_token_routes.py:83`
@@ -506,7 +506,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:2217`
 - `routes/email/email_routes.py:7401`
 - `routes/gallery/gallery_routes.py:339`
-- … +564 more (grep the name in repo)
+- … +567 more (grep the name in repo)
 
 ## `MemoryProviderRegistry.active` — method, line 277
 - **called from:**

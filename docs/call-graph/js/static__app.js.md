@@ -144,65 +144,65 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `app.py:510`
 - `app.py:1231`
-- `core/database.py:976`
-- `core/database.py:998`
-- `core/database.py:1020`
-- `core/database.py:1042`
-- `core/database.py:1069`
-- `core/database.py:1089`
-- `core/database.py:1114`
-- `core/database.py:1137`
-- `core/database.py:1160`
-- `core/database.py:1191`
-- `core/database.py:1216`
-- `core/database.py:1240`
-- `core/database.py:1269`
-- `core/database.py:1291`
-- `core/database.py:1314`
-- `core/database.py:1338`
-- `core/database.py:1362`
-- `core/database.py:1384`
-- `core/database.py:1437`
-- `core/database.py:1459`
-- `core/database.py:1482`
-- `core/database.py:1505`
-- `core/database.py:1542`
-- `core/database.py:1565`
-- `core/database.py:1589`
-- `core/database.py:1623`
-- `core/database.py:1652`
-- `core/database.py:1726`
-- `core/database.py:1805`
-- `core/database.py:1820`
-- `core/database.py:1846`
-- `core/database.py:1869`
-- `core/database.py:1941`
-- `core/database.py:1960`
-- `core/database.py:1972`
-- `core/database.py:1984`
-- `core/database.py:2001`
-- `core/database.py:2021`
-- `core/database.py:2042`
-- `core/database.py:2054`
-- `core/database.py:2067`
-- `core/database.py:2072`
-- `core/database.py:2084`
-- `core/database.py:2088`
-- `core/database.py:2357`
-- `core/database.py:2530`
-- `core/database.py:2630`
-- `core/database.py:2691`
-- `core/database.py:2720`
-- `core/database.py:2752`
-- `core/database.py:2786`
-- `core/database.py:2807`
-- `core/database.py:2834`
-- `core/database.py:2860`
-- `core/database.py:2890`
-- `core/database.py:2913`
-- `core/database.py:2935`
-- `core/database.py:2957`
-- … +618 more (grep the name in repo)
+- `core/database.py:984`
+- `core/database.py:1006`
+- `core/database.py:1028`
+- `core/database.py:1050`
+- `core/database.py:1077`
+- `core/database.py:1104`
+- `core/database.py:1125`
+- `core/database.py:1150`
+- `core/database.py:1173`
+- `core/database.py:1196`
+- `core/database.py:1227`
+- `core/database.py:1252`
+- `core/database.py:1276`
+- `core/database.py:1305`
+- `core/database.py:1327`
+- `core/database.py:1350`
+- `core/database.py:1374`
+- `core/database.py:1398`
+- `core/database.py:1420`
+- `core/database.py:1473`
+- `core/database.py:1495`
+- `core/database.py:1518`
+- `core/database.py:1541`
+- `core/database.py:1578`
+- `core/database.py:1601`
+- `core/database.py:1625`
+- `core/database.py:1659`
+- `core/database.py:1688`
+- `core/database.py:1762`
+- `core/database.py:1841`
+- `core/database.py:1856`
+- `core/database.py:1882`
+- `core/database.py:1905`
+- `core/database.py:1977`
+- `core/database.py:1996`
+- `core/database.py:2008`
+- `core/database.py:2020`
+- `core/database.py:2037`
+- `core/database.py:2057`
+- `core/database.py:2078`
+- `core/database.py:2090`
+- `core/database.py:2103`
+- `core/database.py:2108`
+- `core/database.py:2120`
+- `core/database.py:2124`
+- `core/database.py:2393`
+- `core/database.py:2567`
+- `core/database.py:2667`
+- `core/database.py:2728`
+- `core/database.py:2757`
+- `core/database.py:2789`
+- `core/database.py:2823`
+- `core/database.py:2844`
+- `core/database.py:2871`
+- `core/database.py:2897`
+- `core/database.py:2927`
+- `core/database.py:2950`
+- `core/database.py:2972`
+- … +621 more (grep the name in repo)
 
 ## `dismissModal` — function, line 817
 - **called from:**
@@ -733,8 +733,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -790,7 +790,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `isActive` — method?, line 3748
 - **called from:**
@@ -1002,7 +1002,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1418 more (grep the name in repo)
+- … +1419 more (grep the name in repo)
 
 ## `initMobileChatPullRefresh` — function, line 4490
 - **called from:**

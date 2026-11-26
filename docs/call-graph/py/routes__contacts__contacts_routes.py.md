@@ -34,8 +34,8 @@
 - `services/tts/tts_service.py:66`
 - `services/tts/tts_service.py:200`
 - `services/tts/tts_service.py:254`
-- `src/agent_loop.py:14916`
-- `src/agent_loop.py:15154`
+- `src/agent_loop.py:14920`
+- `src/agent_loop.py:15158`
 - `src/builtin_actions.py:3583`
 - `tests/test_carddav_password_encryption.py:39`
 - `tests/test_carddav_password_encryption.py:145`

@@ -23,7 +23,7 @@
 ## `ActionReceipt.normalize` — method, line 37
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34528`
+- `src/agent_loop.py:34556`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -51,7 +51,7 @@
 - `src/builtin_actions.py:892`
 - `src/tool_approvals.py:410`
 - `src/tool_approvals.py:467`
-- `src/tool_capabilities.py:1028`
+- `src/tool_capabilities.py:1076`
 - `src/tool_execution.py:1744`
 - `src/upload_handler.py:23`
 - `tests/process_resource_helpers.py:17`
@@ -86,10 +86,10 @@
 
 ## `ActionReceipt.finish` — method, line 44
 - **called from:**
-- `src/agent_loop.py:32648`
-- `src/agent_loop.py:32661`
-- `src/agent_loop.py:32669`
-- `src/agent_loop.py:34529`
+- `src/agent_loop.py:32676`
+- `src/agent_loop.py:32689`
+- `src/agent_loop.py:32697`
+- `src/agent_loop.py:34557`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -150,7 +150,7 @@
 
 ## `ActionReceipt.to_dict` — method, line 60
 - **called from:**
-- `core/models.py:175`
+- `core/models.py:179`
 - `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
@@ -158,26 +158,26 @@
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28764`
-- `src/agent_loop.py:31332`
-- `src/agent_loop.py:31593`
-- `src/agent_loop.py:31858`
-- `src/agent_loop.py:31898`
-- `src/agent_loop.py:31929`
-- `src/agent_loop.py:31982`
-- `src/agent_loop.py:32315`
-- `src/agent_loop.py:34530`
-- `src/agent_loop.py:36565`
-- `src/agent_loop.py:36888`
-- `src/agent_loop.py:37101`
-- `src/agent_loop.py:37156`
-- `src/agent_loop.py:37213`
-- `src/agent_loop.py:37547`
-- `src/agent_loop.py:37559`
-- `src/agent_loop.py:37665`
-- `src/agent_loop.py:38643`
-- `src/agent_loop.py:38644`
-- `src/agent_loop.py:38649`
+- `src/agent_loop.py:28792`
+- `src/agent_loop.py:31360`
+- `src/agent_loop.py:31621`
+- `src/agent_loop.py:31886`
+- `src/agent_loop.py:31926`
+- `src/agent_loop.py:31957`
+- `src/agent_loop.py:32010`
+- `src/agent_loop.py:32343`
+- `src/agent_loop.py:34558`
+- `src/agent_loop.py:36593`
+- `src/agent_loop.py:36916`
+- `src/agent_loop.py:37129`
+- `src/agent_loop.py:37184`
+- `src/agent_loop.py:37241`
+- `src/agent_loop.py:37575`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37693`
+- `src/agent_loop.py:38671`
+- `src/agent_loop.py:38672`
+- `src/agent_loop.py:38677`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -254,7 +254,7 @@
 
 ## `ActionJournal.to_list` — method, line 132
 - **called from:**
-- `src/agent_loop.py:38637`
+- `src/agent_loop.py:38665`
 - `src/agent_runtime/completion.py:388`
 - `src/agent_runtime/completion.py:389`
 - `tests/test_agent_evidence.py:850`
@@ -338,7 +338,7 @@
 
 ## `propose_action` — function, line 165
 - **called from:**
-- `src/agent_loop.py:32630`
+- `src/agent_loop.py:32658`
 - `src/agent_runtime/journal.py:247`
 - `tests/test_runtime_evidence_contract.py:274`
 
@@ -421,7 +421,7 @@
 
 ## `execute_action` — function (async), line 229
 - **called from:**
-- `src/agent_loop.py:33943`
+- `src/agent_loop.py:33971`
 - `tests/test_nested_invocation_ownership.py:184`
 - `tests/test_runtime_evidence_contract.py:275`
 

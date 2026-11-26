@@ -92,7 +92,7 @@
 
 ## `apply_request_headers` — function, line 248
 - **called from:**
-- `src/llm_core.py:2723`
-- `src/llm_core.py:3185`
-- `src/llm_core.py:3499`
+- `src/llm_core.py:2756`
+- `src/llm_core.py:3218`
+- `src/llm_core.py:3532`
 - `tests/test_copilot.py:106`

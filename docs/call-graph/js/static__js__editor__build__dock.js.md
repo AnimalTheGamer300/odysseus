@@ -152,10 +152,10 @@
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:14153`
-- `src/agent_loop.py:18294`
-- `src/agent_loop.py:18296`
-- `src/agent_loop.py:18402`
-- `src/agent_loop.py:25704`
+- `src/agent_loop.py:18298`
+- `src/agent_loop.py:18300`
+- `src/agent_loop.py:18406`
+- `src/agent_loop.py:25732`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

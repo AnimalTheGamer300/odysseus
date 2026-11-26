@@ -64,10 +64,10 @@
 - `app.py:1404`
 - `app.py:1423`
 - `app.py:1446`
-- `core/database.py:2044`
-- `core/session_manager.py:436`
-- `core/session_manager.py:482`
-- `core/session_manager.py:577`
+- `core/database.py:2080`
+- `core/session_manager.py:441`
+- `core/session_manager.py:487`
+- `core/session_manager.py:582`
 - `routes/chat_helpers.py:718`
 - `routes/chat_helpers.py:738`
 - `routes/chat_helpers.py:900`
@@ -110,4 +110,4 @@
 - `routes/email/email_routes.py:1264`
 - `routes/email/email_routes.py:1285`
 - `routes/email/email_routes.py:1310`
-- … +186 more (grep the name in repo)
+- … +187 more (grep the name in repo)

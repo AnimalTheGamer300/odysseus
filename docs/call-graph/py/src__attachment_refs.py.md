@@ -37,15 +37,15 @@
 
 ## `persistable_message_content` — function, line 124
 - **called from:**
-- `core/session_manager.py:409`
-- `core/session_manager.py:476`
-- `core/session_manager.py:504`
-- `core/session_manager.py:559`
-- `core/session_manager.py:759`
+- `core/session_manager.py:414`
+- `core/session_manager.py:481`
+- `core/session_manager.py:509`
+- `core/session_manager.py:564`
+- `core/session_manager.py:764`
 - `src/attachment_refs.py:164`
 - `tests/test_attachment_refs.py:32`
 
 ## `search_index_text` — function, line 150
 - **called from:**
-- `core/database.py:2665`
+- `core/database.py:2702`
 - `tests/test_attachment_refs.py:52`

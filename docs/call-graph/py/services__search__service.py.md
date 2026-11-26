@@ -122,7 +122,7 @@
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- … +2635 more (grep the name in repo)
+- … +2636 more (grep the name in repo)
 
 ## `SearchService.fetch_content` — method (async), line 96
 - **called from:**

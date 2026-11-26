@@ -90,17 +90,18 @@
 - `src/agent_loop.py:8463`
 - `src/agent_loop.py:10616`
 - `src/agent_loop.py:10626`
-- `src/agent_loop.py:15282`
-- `src/agent_loop.py:15288`
-- `src/agent_loop.py:15584`
-- `src/agent_loop.py:17351`
-- `src/agent_loop.py:21833`
-- `src/agent_loop.py:22767`
-- `src/agent_loop.py:24573`
-- `src/agent_loop.py:24580`
-- `src/agent_loop.py:25808`
-- `src/agent_loop.py:26749`
-- `src/agent_loop.py:31346`
+- `src/agent_loop.py:14826`
+- `src/agent_loop.py:15286`
+- `src/agent_loop.py:15292`
+- `src/agent_loop.py:15588`
+- `src/agent_loop.py:17355`
+- `src/agent_loop.py:21837`
+- `src/agent_loop.py:22795`
+- `src/agent_loop.py:24601`
+- `src/agent_loop.py:24608`
+- `src/agent_loop.py:25836`
+- `src/agent_loop.py:26777`
+- `src/agent_loop.py:31374`
 - `src/agent_tools/admin_tools.py:777`
 - `src/agent_tools/model_interaction_tools.py:92`
 - `src/agent_tools/spawn_agent_tools.py:112`
@@ -132,8 +133,7 @@
 - `src/teacher_escalation.py:624`
 - `src/teacher_escalation.py:649`
 - `src/tool_execution.py:1023`
-- `src/tool_replay.py:349`
-- … +4 more (grep the name in repo)
+- … +5 more (grep the name in repo)
 
 ## `is_setting_overridden` — function, line 300
 - **called from:**

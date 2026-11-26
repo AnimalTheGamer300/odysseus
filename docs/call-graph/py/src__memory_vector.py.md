@@ -73,13 +73,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `MemoryVectorStore.count` — method, line 68
 - **called from:**
-- `core/database.py:3027`
-- `core/database.py:3028`
-- `core/database.py:3029`
-- `core/database.py:3030`
-- `core/database.py:3031`
-- `core/session_manager.py:149`
-- `core/session_manager.py:863`
+- `core/database.py:3064`
+- `core/database.py:3065`
+- `core/database.py:3066`
+- `core/database.py:3067`
+- `core/database.py:3068`
+- `core/session_manager.py:150`
+- `core/session_manager.py:870`
 - `routes/admin_wipe/admin_wipe_routes.py:79`
 - `routes/admin_wipe/admin_wipe_routes.py:90`
 - `routes/admin_wipe/admin_wipe_routes.py:127`
@@ -103,10 +103,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/gallery/gallery_routes.py:1396`
 - `routes/gallery/gallery_routes.py:1423`
 - `routes/history/history_routes.py:432`
-- `routes/session_routes.py:957`
-- `routes/session_routes.py:1009`
-- `routes/session_routes.py:1143`
-- `routes/session_routes.py:1444`
+- `routes/session_routes.py:970`
+- `routes/session_routes.py:1022`
+- `routes/session_routes.py:1156`
+- `routes/session_routes.py:1457`
 - `routes/task/task_routes.py:1049`
 - `scripts/build_odysseus_everyday_deepseek_heldout_v3_cases.py:258`
 - `scripts/eval_odysseus_tool_use.py:1238`
@@ -114,11 +114,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/run_sft_overnight_fixture_flows.py:622`
 - `src/agent_loop.py:10695`
 - `src/agent_loop.py:14501`
-- `src/agent_loop.py:19485`
-- `src/agent_loop.py:19485`
-- `src/agent_loop.py:19485`
-- `src/agent_loop.py:26461`
-- `src/agent_loop.py:30720`
+- `src/agent_loop.py:19489`
+- `src/agent_loop.py:19489`
+- `src/agent_loop.py:19489`
+- `src/agent_loop.py:26489`
+- `src/agent_loop.py:30748`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
@@ -133,7 +133,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:518`
 - `src/agent_tools/web_tools_prewave3.py:522`
 - `src/app_initializer.py:109`
-- … +317 more (grep the name in repo)
+- … +318 more (grep the name in repo)
 
 ## `MemoryVectorStore._collections_for_delete` — method, line 74
 - **called from:**
@@ -145,14 +145,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `MemoryVectorStore.add` — method, line 78
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -204,19 +204,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `MemoryVectorStore.add` — method, line 104
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -268,7 +268,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `MemoryVectorStore.remove` — method, line 122
 - **called from:**
@@ -332,7 +332,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- … +1521 more (grep the name in repo)
+- … +1522 more (grep the name in repo)
 
 ## `MemoryVectorStore.search` — method, line 132
 - **called from:**
@@ -396,7 +396,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- … +2635 more (grep the name in repo)
+- … +2636 more (grep the name in repo)
 
 ## `MemoryVectorStore.find_similar` — method, line 165
 - **called from:**

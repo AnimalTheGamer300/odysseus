@@ -78,7 +78,7 @@
 - `static/js/calendar.js:25`
 - `static/js/calendar.js:537`
 - `static/js/calendar.js:626`
-- … +2001 more (grep the name in repo)
+- … +2006 more (grep the name in repo)
 
 ## `_createSineWaveElement` — method?, line 54
 - **called from:**
@@ -347,12 +347,12 @@
 
 ## `create` — function, line 419
 - **called from:**
-- `core/database.py:1525`
+- `core/database.py:1561`
 - `routes/chat_routes.py:1595`
 - `routes/email/email_routes.py:5310`
 - `routes/email/email_routes.py:5373`
 - `scripts/demo_email/seed_demo_emails.py:318`
-- `src/agent_loop.py:33855`
+- `src/agent_loop.py:33883`
 - `src/teacher_escalation.py:837`
 - `tests/test_agent_rounds_exhausted.py:3577`
 - `tests/test_daily_brief_local_calendar.py:39`

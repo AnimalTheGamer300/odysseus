@@ -191,7 +191,7 @@
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- … +2635 more (grep the name in repo)
+- … +2636 more (grep the name in repo)
 
 ## `ResearchNavigator.fetch` — method (async), line 193
 - **called from:**
@@ -255,7 +255,7 @@
 - `static/js/admin.js:2969`
 - `static/js/admin.js:2980`
 - `static/js/admin.js:2987`
-- … +805 more (grep the name in repo)
+- … +806 more (grep the name in repo)
 
 ## `ResearchNavigator.browser_read` — method (async), line 206
 - **called from:**

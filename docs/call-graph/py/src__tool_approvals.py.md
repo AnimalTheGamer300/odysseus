@@ -32,10 +32,10 @@
 
 ## `document_content_digest` — function, line 107
 - **called from:**
-- `src/agent_loop.py:33865`
+- `src/agent_loop.py:33893`
 - `src/agent_runtime/owned_resources.py:315`
 - `src/agent_tools/document_tools.py:143`
-- `tests/test_external_context_tool_gate.py:1344`
+- `tests/test_external_context_tool_gate.py:1362`
 - `tests/test_foreground_model_routing.py:337`
 - `tests/test_tool_approvals.py:152`
 - `tests/test_tool_approvals.py:235`
@@ -55,7 +55,7 @@
 
 ## `PendingToolApproval.public_payload` — method, line 196
 - **called from:**
-- `src/agent_loop.py:33888`
+- `src/agent_loop.py:33916`
 - `src/teacher_escalation.py:848`
 - `tests/test_remote_resource_identity.py:139`
 - `tests/test_request_authority.py:281`
@@ -89,7 +89,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ExactToolApproval.matches` — method, line 312
 - **called from:**
-- `src/agent_loop.py:25919`
+- `src/agent_loop.py:25947`
 - `src/model_capabilities.py:903`
 - `src/tool_execution.py:1751`
 - `tests/test_calendar_cli_overlap.py:85`
@@ -295,12 +295,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `ToolApprovalStore.create` — method, line 375
 - **called from:**
-- `core/database.py:1525`
+- `core/database.py:1561`
 - `routes/chat_routes.py:1595`
 - `routes/email/email_routes.py:5310`
 - `routes/email/email_routes.py:5373`
 - `scripts/demo_email/seed_demo_emails.py:318`
-- `src/agent_loop.py:33855`
+- `src/agent_loop.py:33883`
 - `src/teacher_escalation.py:837`
 - `tests/test_agent_rounds_exhausted.py:3577`
 - `tests/test_daily_brief_local_calendar.py:39`
@@ -384,7 +384,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_agent_render_ownership.py:81`
 - `tests/test_agent_rounds_exhausted.py:3588`
 - `tests/test_exact_approval_ungranted_process.py:33`
-- `tests/test_external_context_tool_gate.py:1345`
+- `tests/test_external_context_tool_gate.py:1363`
 - `tests/test_foreground_model_routing.py:50`
 - `tests/test_local_mcp_capabilities.py:531`
 - `tests/test_owned_resource_identity.py:49`
@@ -423,7 +423,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/bg_job_tools.py:96`
 - `tests/process_resource_helpers.py:31`
 - `tests/test_background_resource_identity.py:122`
-- `tests/test_external_context_tool_gate.py:1340`
+- `tests/test_external_context_tool_gate.py:1358`
 - `tests/test_foreground_model_routing.py:357`
 - `tests/test_foreground_model_routing.py:433`
 - `tests/test_foreground_model_routing.py:461`

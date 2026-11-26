@@ -470,7 +470,7 @@ def setup_session_routes(
             q = owner_filter(q, DbSession, user)
             rows = [
                 row for row in q.all()
-                if not _is_hidden_session_name(row.name)
+                if not _is_hidden_session_name(row.name) and not row.parent_session_id
             ]
             # Sessions with active documents that have content
             from sqlalchemy import func
@@ -549,6 +549,19 @@ def setup_session_routes(
 
         return sessions
     
+    @router.get("/session/{sid}/subagents")
+    def session_subagents(request: Request, sid: str):
+        """Sub-agent dropdown/banner payload for a chat session.
+
+        Parent chat → its spawned sub-agent sessions (task, status, model,
+        rounds, timestamps). Sub-agent child chat → parent info (back-link
+        banner) + siblings. Children are real, fully interactive sessions;
+        open them with the normal session route.
+        """
+        from src.subagent_sessions import get_subagent_panel
+
+        return get_subagent_panel(sid, effective_user(request))
+
     @router.post("/session", response_model=SessionResponse)
     def create_session(
         request: Request,

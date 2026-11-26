@@ -207,8 +207,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `strip_angle_tags` — function, line 1652
 - **called from:**
 - `src/agent_loop.py:6859`
-- `src/agent_loop.py:30698`
-- `src/agent_loop.py:33128`
+- `src/agent_loop.py:30726`
+- `src/agent_loop.py:33156`
 - `src/clean_agent_preview.py:4482`
 - `src/clean_agent_preview.py:4507`
 - `src/clean_agent_preview.py:4508`
@@ -269,8 +269,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `parse_tool_blocks` — function, line 1850
 - **called from:**
 - `scripts/eval_qwen_tool_groups_stream.py:186`
-- `src/agent_loop.py:15789`
-- `src/agent_loop.py:37948`
+- `src/agent_loop.py:15793`
+- `src/agent_loop.py:37976`
 - `src/clean_agent_preview.py:6815`
 - `tests/test_agent_external_tool_schemas.py:187`
 - `tests/test_agent_external_tool_schemas.py:188`
@@ -336,30 +336,30 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:565`
 - `src/agent_loop.py:6391`
 - `src/agent_loop.py:14493`
-- `src/agent_loop.py:17875`
-- `src/agent_loop.py:17922`
-- `src/agent_loop.py:18142`
-- `src/agent_loop.py:19425`
-- `src/agent_loop.py:19446`
-- `src/agent_loop.py:19464`
-- `src/agent_loop.py:19480`
-- `src/agent_loop.py:19491`
-- `src/agent_loop.py:19883`
-- `src/agent_loop.py:20278`
-- `src/agent_loop.py:20690`
-- `src/agent_loop.py:27954`
-- `src/agent_loop.py:28276`
-- `src/agent_loop.py:30464`
-- `src/agent_loop.py:30567`
-- `src/agent_loop.py:30576`
-- `src/agent_loop.py:30730`
-- `src/agent_loop.py:35040`
-- `src/agent_loop.py:35097`
-- `src/agent_loop.py:35183`
-- `src/agent_loop.py:37758`
-- `src/agent_loop.py:37839`
-- `src/agent_loop.py:38124`
-- `src/agent_loop.py:38207`
+- `src/agent_loop.py:17879`
+- `src/agent_loop.py:17926`
+- `src/agent_loop.py:18146`
+- `src/agent_loop.py:19429`
+- `src/agent_loop.py:19450`
+- `src/agent_loop.py:19468`
+- `src/agent_loop.py:19484`
+- `src/agent_loop.py:19495`
+- `src/agent_loop.py:19887`
+- `src/agent_loop.py:20282`
+- `src/agent_loop.py:20694`
+- `src/agent_loop.py:27982`
+- `src/agent_loop.py:28304`
+- `src/agent_loop.py:30492`
+- `src/agent_loop.py:30595`
+- `src/agent_loop.py:30604`
+- `src/agent_loop.py:30758`
+- `src/agent_loop.py:35068`
+- `src/agent_loop.py:35125`
+- `src/agent_loop.py:35211`
+- `src/agent_loop.py:37786`
+- `src/agent_loop.py:37867`
+- `src/agent_loop.py:38152`
+- `src/agent_loop.py:38235`
 - `src/clean_agent_preview.py:2508`
 - `src/clean_agent_preview.py:6843`
 - `src/clean_agent_preview.py:6904`

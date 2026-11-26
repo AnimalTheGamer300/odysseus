@@ -450,7 +450,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `TaskScheduler._loop` — method (async), line 815
 - **called from:**
-- `src/agent_jobs.py:363`
+- `src/agent_jobs.py:364`
 - `src/bg_monitor.py:245`
 - `src/task_scheduler.py:691`
 

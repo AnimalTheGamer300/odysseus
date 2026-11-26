@@ -31,8 +31,8 @@
 - `src/agent_loop.py:10969`
 - `src/agent_loop.py:11145`
 - `src/agent_loop.py:12755`
-- `src/agent_loop.py:17822`
-- `src/agent_loop.py:22386`
+- `src/agent_loop.py:17826`
+- `src/agent_loop.py:22414`
 
 ## `_truthy_request_flag` — function, line 158
 - **called from:**
@@ -61,8 +61,8 @@
 
 ## `remove_session_sft_trace_rows` — function, line 251
 - **called from:**
-- `routes/session_routes.py:945`
-- `routes/session_routes.py:983`
+- `routes/session_routes.py:958`
+- `routes/session_routes.py:996`
 - `src/agent_tools/session_tools.py:408`
 - `tests/test_session_sft_trace_delete.py:19`
 

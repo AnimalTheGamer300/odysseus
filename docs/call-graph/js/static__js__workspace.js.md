@@ -185,7 +185,7 @@
 - `static/js/calendar.js:4504`
 - `static/js/calendar.js:4547`
 - `static/js/calendar.js:4570`
-- … +12 more (grep the name in repo)
+- … +15 more (grep the name in repo)
 
 ## `_navigate` — function, line 150
 - **called from:**

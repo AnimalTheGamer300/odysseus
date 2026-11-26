@@ -145,14 +145,14 @@
 ## `add` — arrow, line 201
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -204,7 +204,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `_unsubscribeHandledStorageKey` — function, line 212
 - **called from:**
@@ -357,58 +357,58 @@
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
-- `core/database.py:982`
-- `core/database.py:1004`
-- `core/database.py:1026`
-- `core/database.py:1048`
-- `core/database.py:1074`
-- `core/database.py:1095`
-- `core/database.py:1120`
-- `core/database.py:1143`
-- `core/database.py:1166`
-- `core/database.py:1197`
-- `core/database.py:1222`
-- `core/database.py:1246`
-- `core/database.py:1274`
-- `core/database.py:1297`
-- `core/database.py:1320`
-- `core/database.py:1344`
-- `core/database.py:1367`
-- `core/database.py:1390`
-- `core/database.py:1442`
-- `core/database.py:1465`
-- `core/database.py:1488`
-- `core/database.py:1511`
-- `core/database.py:1548`
-- `core/database.py:1571`
-- `core/database.py:1595`
-- `core/database.py:1629`
-- `core/database.py:1658`
-- `core/database.py:1731`
-- `core/database.py:2365`
-- `core/database.py:2635`
-- `core/database.py:2697`
-- `core/database.py:2813`
-- `core/database.py:2840`
-- `core/database.py:2866`
-- `core/database.py:2891`
-- `core/database.py:2918`
-- `core/database.py:2940`
-- `core/database.py:2962`
-- `core/database.py:2974`
-- `core/database.py:2990`
+- `core/database.py:990`
+- `core/database.py:1012`
+- `core/database.py:1034`
+- `core/database.py:1056`
+- `core/database.py:1082`
+- `core/database.py:1109`
+- `core/database.py:1131`
+- `core/database.py:1156`
+- `core/database.py:1179`
+- `core/database.py:1202`
+- `core/database.py:1233`
+- `core/database.py:1258`
+- `core/database.py:1282`
+- `core/database.py:1310`
+- `core/database.py:1333`
+- `core/database.py:1356`
+- `core/database.py:1380`
+- `core/database.py:1403`
+- `core/database.py:1426`
+- `core/database.py:1478`
+- `core/database.py:1501`
+- `core/database.py:1524`
+- `core/database.py:1547`
+- `core/database.py:1584`
+- `core/database.py:1607`
+- `core/database.py:1631`
+- `core/database.py:1665`
+- `core/database.py:1694`
+- `core/database.py:1767`
+- `core/database.py:2401`
+- `core/database.py:2672`
+- `core/database.py:2734`
+- `core/database.py:2850`
+- `core/database.py:2877`
+- `core/database.py:2903`
+- `core/database.py:2928`
+- `core/database.py:2955`
+- `core/database.py:2977`
+- `core/database.py:2999`
+- `core/database.py:3011`
+- `core/database.py:3027`
 - `core/session_manager.py:68`
-- `core/session_manager.py:177`
-- `core/session_manager.py:444`
-- `core/session_manager.py:584`
-- `core/session_manager.py:619`
-- `core/session_manager.py:667`
-- `core/session_manager.py:787`
-- `core/session_manager.py:876`
-- `core/session_manager.py:903`
-- `core/session_manager.py:917`
-- `core/session_manager.py:973`
-- … +1048 more (grep the name in repo)
+- `core/session_manager.py:178`
+- `core/session_manager.py:449`
+- `core/session_manager.py:589`
+- `core/session_manager.py:624`
+- `core/session_manager.py:672`
+- `core/session_manager.py:792`
+- `core/session_manager.py:883`
+- `core/session_manager.py:910`
+- `core/session_manager.py:924`
+- … +1053 more (grep the name in repo)
 
 ## `showFinalStatus` — arrow, line 835
 - **called from:**

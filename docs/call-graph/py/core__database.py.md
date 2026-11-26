@@ -1,29 +1,29 @@
 # `core/database.py` — definitions & call sites
 
-120 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
+121 definitions. Callers = static call sites (`name(` / `.name(`) across the whole app scope (incl. tests).
 
 ## `utcnow_naive` — function, line 23
 - **called from:**
-- `core/database.py:930`
-- `core/database.py:2326`
-- `core/database.py:3002`
-- `core/database.py:3013`
-- `core/database.py:3058`
-- `core/database.py:3103`
-- `core/session_manager.py:1135`
-- `core/session_manager.py:1136`
+- `core/database.py:938`
+- `core/database.py:2362`
+- `core/database.py:3039`
+- `core/database.py:3050`
+- `core/database.py:3095`
+- `core/database.py:3140`
+- `core/session_manager.py:1155`
+- `core/session_manager.py:1156`
 - `routes/chatgpt_subscription_routes.py:159`
 - `routes/session_routes.py:341`
 - `routes/session_routes.py:434`
-- `routes/session_routes.py:717`
-- `routes/session_routes.py:729`
-- `routes/session_routes.py:791`
-- `routes/session_routes.py:1069`
-- `routes/session_routes.py:1103`
-- `routes/session_routes.py:1307`
-- `routes/session_routes.py:1388`
-- `routes/session_routes.py:1445`
-- `routes/session_routes.py:1647`
+- `routes/session_routes.py:730`
+- `routes/session_routes.py:742`
+- `routes/session_routes.py:804`
+- `routes/session_routes.py:1082`
+- `routes/session_routes.py:1116`
+- `routes/session_routes.py:1320`
+- `routes/session_routes.py:1401`
+- `routes/session_routes.py:1458`
+- `routes/session_routes.py:1660`
 - `src/background_tool_jobs.py:176`
 - `src/chatgpt_subscription.py:433`
 - `tests/test_database_utcnow.py:13`
@@ -61,8 +61,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_sqlite_db_path` — function, line 88
 - **called from:**
-- `core/database.py:2394`
-- `core/database.py:2423`
+- `core/database.py:2430`
+- `core/database.py:2459`
 - `tests/test_app_db_permissions.py:73`
 - `tests/test_app_db_permissions.py:74`
 - `tests/test_app_db_permissions.py:76`
@@ -97,9 +97,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `Session` — class, line 189
 - **called from:**
-- `core/session_manager.py:188`
-- `core/session_manager.py:289`
-- `core/session_manager.py:953`
+- `core/session_manager.py:189`
+- `core/session_manager.py:292`
+- `core/session_manager.py:964`
 - `tests/test_api_token_tool_authority.py:387`
 - `tests/test_api_token_tool_authority.py:460`
 - `tests/test_background_tool_jobs.py:18`
@@ -123,7 +123,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_cleanup_transcript_preservation.py:320`
 - `tests/test_cleanup_transcript_preservation.py:325`
 - `tests/test_cleanup_transcript_preservation.py:331`
-- `tests/test_external_context_tool_gate.py:290`
+- `tests/test_external_context_tool_gate.py:310`
 - `tests/test_history_display_model_hydration.py:249`
 - `tests/test_history_display_model_hydration.py:330`
 - `tests/test_interrupted_thinking_context.py:5`
@@ -159,18 +159,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_session_manager.py:173`
 - … +5 more (grep the name in repo)
 
-## `Session.is_active` — method, line 257
+## `Session.is_active` — method, line 265
 - decorator: `property`
 - **called from:**
 - `app.py:1245`
 - `routes/chat_routes.py:5653`
 - `routes/session_routes.py:242`
-- `src/agent_jobs.py:295`
+- `src/agent_jobs.py:296`
 - `src/bg_monitor.py:161`
 
-## `Session.to_dict` — method, line 261
+## `Session.to_dict` — method, line 269
 - **called from:**
-- `core/models.py:175`
+- `core/models.py:179`
 - `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
@@ -178,26 +178,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28764`
-- `src/agent_loop.py:31332`
-- `src/agent_loop.py:31593`
-- `src/agent_loop.py:31858`
-- `src/agent_loop.py:31898`
-- `src/agent_loop.py:31929`
-- `src/agent_loop.py:31982`
-- `src/agent_loop.py:32315`
-- `src/agent_loop.py:34530`
-- `src/agent_loop.py:36565`
-- `src/agent_loop.py:36888`
-- `src/agent_loop.py:37101`
-- `src/agent_loop.py:37156`
-- `src/agent_loop.py:37213`
-- `src/agent_loop.py:37547`
-- `src/agent_loop.py:37559`
-- `src/agent_loop.py:37665`
-- `src/agent_loop.py:38643`
-- `src/agent_loop.py:38644`
-- `src/agent_loop.py:38649`
+- `src/agent_loop.py:28792`
+- `src/agent_loop.py:31360`
+- `src/agent_loop.py:31621`
+- `src/agent_loop.py:31886`
+- `src/agent_loop.py:31926`
+- `src/agent_loop.py:31957`
+- `src/agent_loop.py:32010`
+- `src/agent_loop.py:32343`
+- `src/agent_loop.py:34558`
+- `src/agent_loop.py:36593`
+- `src/agent_loop.py:36916`
+- `src/agent_loop.py:37129`
+- `src/agent_loop.py:37184`
+- `src/agent_loop.py:37241`
+- `src/agent_loop.py:37575`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37693`
+- `src/agent_loop.py:38671`
+- `src/agent_loop.py:38672`
+- `src/agent_loop.py:38677`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -232,10 +232,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/effects.py:271`
 - … +146 more (grep the name in repo)
 
-## `ChatMessage` — class, line 289
+## `ChatMessage` — class, line 297
 - **called from:**
-- `core/session_manager.py:252`
-- `core/session_manager.py:272`
+- `core/session_manager.py:255`
+- `core/session_manager.py:275`
 - `routes/chat_helpers.py:952`
 - `routes/chat_helpers.py:1959`
 - `routes/chat_helpers.py:1962`
@@ -251,11 +251,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/history/history_routes.py:1536`
 - `routes/history/history_routes.py:1546`
 - `routes/research/research_routes.py:882`
-- `routes/session_routes.py:907`
-- `routes/session_routes.py:1380`
+- `routes/session_routes.py:920`
+- `routes/session_routes.py:1393`
 - `routes/webhook/webhook_routes.py:377`
 - `routes/webhook/webhook_routes.py:385`
-- `src/agent_jobs.py:326`
+- `src/agent_jobs.py:327`
 - `src/agent_tools/session_tools.py:250`
 - `src/agent_tools/session_tools.py:251`
 - `src/background_tool_jobs.py:179`
@@ -263,6 +263,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:372`
 - `src/context_compactor.py:1331`
+- `src/subagent_sessions.py:134`
+- `src/subagent_sessions.py:142`
 - `src/task_scheduler.py:1934`
 - `src/task_scheduler.py:1942`
 - `tests/test_api_token_tool_authority.py:408`
@@ -292,15 +294,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_cleanup_transcript_preservation.py:342`
 - `tests/test_database_test_isolation.py:45`
 - `tests/test_database_test_isolation.py:46`
-- `tests/test_fork_session_metadata.py:65`
-- `tests/test_fork_session_metadata.py:66`
-- … +95 more (grep the name in repo)
+- … +97 more (grep the name in repo)
 
-## `BackgroundToolJob` — class, line 318
+## `BackgroundToolJob` — class, line 326
 - **called from:**
 - `src/background_tool_jobs.py:50`
 
-## `Document` — class, line 334
+## `Document` — class, line 342
 - **called from:**
 - `mcp_servers/email_server.py:2883`
 - `routes/document/document_routes.py:185`
@@ -345,7 +345,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/tools/editor_writing_smoke.py:87`
 - `static/js/document.js:15977`
 
-## `DocumentVersion` — class, line 367
+## `DocumentVersion` — class, line 375
 - **called from:**
 - `mcp_servers/email_server.py:2851`
 - `mcp_servers/email_server.py:2897`
@@ -368,7 +368,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/pdf_form_doc.py:426`
 - `tests/test_upload_handler_cleanup.py:502`
 
-## `GalleryAlbum` — class, line 382
+## `GalleryAlbum` — class, line 390
 - **called from:**
 - `routes/gallery/gallery_routes.py:1370`
 - `tests/cli/test_gallery_cli_tag_filters.py:18`
@@ -376,7 +376,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_gallery_null_user_routes.py:28`
 - `tests/test_gallery_null_user_routes.py:29`
 
-## `GalleryImage` — class, line 395
+## `GalleryImage` — class, line 403
 - **called from:**
 - `mcp_servers/image_gen_server.py:144`
 - `routes/gallery/gallery_routes.py:914`
@@ -405,7 +405,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:134`
 - `tests/test_upload_handler_cleanup.py:508`
 
-## `EmailAccount` — class, line 437
+## `EmailAccount` — class, line 445
 - **called from:**
 - `routes/email/email_routes.py:7326`
 - `routes/email/email_routes.py:7450`
@@ -419,19 +419,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_email_ownerless_account_owner_scope.py:32`
 - `tests/test_email_test_connection_oauth.py:34`
 
-## `EmailAccountOwnerLock` — class, line 484
+## `EmailAccountOwnerLock` — class, line 492
 - **called from:**
-- `core/database.py:554`
+- `core/database.py:562`
 
-## `lock_email_account_owner_mutations` — function, line 525
+## `lock_email_account_owner_mutations` — function, line 533
 - **called from:**
-- `core/database.py:2321`
+- `core/database.py:2357`
 - `routes/auth_routes.py:438`
 - `routes/email/email_routes.py:245`
 - `scripts/demo_email/demo_account.py:65`
 - `tests/test_email_account_default_serialization.py:358`
 
-## `ModelEndpoint` — class, line 571
+## `ModelEndpoint` — class, line 579
 - **called from:**
 - `routes/chatgpt_subscription_routes.py:177`
 - `routes/cookbook_routes.py:1466`
@@ -495,7 +495,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_utility_reasoning_effort.py:328`
 - … +5 more (grep the name in repo)
 
-## `ProviderAuthSession` — class, line 611
+## `ProviderAuthSession` — class, line 619
 - **called from:**
 - `routes/chatgpt_subscription_routes.py:147`
 - `tests/test_chatgpt_subscription_device_flow_multi_account.py:37`
@@ -504,7 +504,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_chatgpt_subscription_usage.py:28`
 - `tests/test_chatgpt_subscription_usage.py:325`
 
-## `McpServer` — class, line 625
+## `McpServer` — class, line 633
 - **called from:**
 - `routes/mcp/mcp_routes.py:260`
 - `src/agent_tools/admin_tools.py:280`
@@ -512,42 +512,42 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_mcp_oauth.py:363`
 - `tests/test_mcp_oauth.py:414`
 
-## `Comparison` — class, line 642
+## `Comparison` — class, line 650
 - **called from:**
 - `routes/compare/compare_routes.py:203`
 - `routes/compare/compare_routes.py:300`
 
-## `Signature` — class, line 668
+## `Signature` — class, line 676
 - **called from:**
 - `routes/signature_routes.py:108`
 
-## `ApiToken` — class, line 689
+## `ApiToken` — class, line 697
 - **called from:**
 - `companion/pairing.py:196`
 - `routes/api_token_routes.py:135`
 - `src/agent_tools/admin_tools.py:483`
 
-## `Webhook` — class, line 703
+## `Webhook` — class, line 711
 - **called from:**
 - `routes/webhook/webhook_routes.py:127`
 - `src/agent_tools/admin_tools.py:420`
 - `static/js/settings.js:2086`
 - `static/js/settings.js:2128`
 
-## `UserTool` — class, line 718
+## `UserTool` — class, line 726
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `UserToolData` — class, line 743
+## `UserToolData` — class, line 751
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `CrewMember` — class, line 761
+## `CrewMember` — class, line 769
 - **called from:**
 - `src/task_scheduler.py:2852`
 - `tests/test_endpoint_registered_authority.py:100`
 
-## `ScheduledTask` — class, line 785
+## `ScheduledTask` — class, line 793
 - **called from:**
 - `routes/task/task_routes.py:540`
 - `scripts/eval_odysseus_tool_use.py:318`
@@ -569,223 +569,228 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_task_scheduler_cancel.py:193`
 - `static/js/cookbookServe.js:1859`
 
-## `EditorDraft` — class, line 834
+## `EditorDraft` — class, line 842
 - **called from:**
 - `routes/editor_draft_routes.py:169`
 
-## `TaskRun` — class, line 866
+## `TaskRun` — class, line 874
 - **called from:**
 - `src/task_scheduler.py:893`
 - `src/task_scheduler.py:1028`
 - `tests/test_task_cookbook_admin_gate.py:270`
 - `tests/test_task_scheduler_cancel.py:132`
 
-## `NotificationLog` — class, line 889
+## `NotificationLog` — class, line 897
 - **called from:**
 - `routes/task/task_routes.py:624`
 - `src/task_scheduler.py:550`
 
-## `Memory` — class, line 906
+## `Memory` — class, line 914
 - **called from:**
 - `scripts/run_sft_environment_expansion.py:123`
 - `services/memory/service.py:54`
 - `services/memory/service.py:67`
+- `tests/test_chat_memory_failure_context.py:40`
 - `static/js/tasks.js:451`
 
-## `_migrate_add_last_message_at_column` — function, line 941
+## `_migrate_add_last_message_at_column` — function, line 949
 - **called from:**
-- `core/database.py:2465`
+- `core/database.py:2501`
 
-## `_migrate_add_memory_extraction_enabled_column` — function, line 986
+## `_migrate_add_memory_extraction_enabled_column` — function, line 994
 - **called from:**
-- `core/database.py:2466`
+- `core/database.py:2502`
 
-## `_migrate_add_skill_injection_enabled_column` — function, line 1008
+## `_migrate_add_skill_injection_enabled_column` — function, line 1016
 - **called from:**
-- `core/database.py:2468`
+- `core/database.py:2504`
 
-## `_migrate_add_memory_injection_enabled_column` — function, line 1030
+## `_migrate_add_memory_injection_enabled_column` — function, line 1038
 - **called from:**
-- `core/database.py:2467`
+- `core/database.py:2503`
 
-## `_migrate_add_session_generation_settings_columns` — function, line 1052
+## `_migrate_add_session_generation_settings_columns` — function, line 1060
 - **called from:**
-- `core/database.py:2469`
+- `core/database.py:2505`
 
-## `_migrate_add_document_archived_column` — function, line 1076
+## `_migrate_add_session_subagent_columns` — function, line 1084
 - **called from:**
-- `core/database.py:2464`
+- `core/database.py:2506`
 
-## `_migrate_add_owner_column` — function, line 1100
+## `_migrate_add_document_archived_column` — function, line 1112
 - **called from:**
-- `core/database.py:2463`
+- `core/database.py:2500`
 
-## `_migrate_model_endpoints` — function, line 1124
+## `_migrate_add_owner_column` — function, line 1136
 - **called from:**
-- `core/database.py:2414`
+- `core/database.py:2499`
 
-## `_migrate_add_hidden_models_column` — function, line 1147
+## `_migrate_model_endpoints` — function, line 1160
 - **called from:**
-- `core/database.py:2451`
+- `core/database.py:2450`
 
-## `_migrate_add_model_endpoint_owner_column` — function, line 1170
+## `_migrate_add_hidden_models_column` — function, line 1183
 - **called from:**
-- `core/database.py:2458`
+- `core/database.py:2487`
 
-## `_migrate_add_provider_auth_id_column` — function, line 1202
+## `_migrate_add_model_endpoint_owner_column` — function, line 1206
 - **called from:**
-- `core/database.py:2459`
+- `core/database.py:2494`
 
-## `_migrate_add_model_type_column` — function, line 1227
+## `_migrate_add_provider_auth_id_column` — function, line 1238
 - **called from:**
-- `core/database.py:2456`
+- `core/database.py:2495`
 
-## `_migrate_add_model_endpoint_refresh_columns` — function, line 1250
+## `_migrate_add_model_type_column` — function, line 1263
 - **called from:**
-- `core/database.py:2457`
+- `core/database.py:2492`
 
-## `_migrate_add_task_run_model_column` — function, line 1278
+## `_migrate_add_model_endpoint_refresh_columns` — function, line 1286
 - **called from:**
-- `core/database.py:2462`
+- `core/database.py:2493`
 
-## `_migrate_add_supports_tools_column` — function, line 1301
+## `_migrate_add_task_run_model_column` — function, line 1314
 - **called from:**
-- `core/database.py:2460`
+- `core/database.py:2498`
 
-## `_migrate_add_model_tool_modes_column` — function, line 1325
+## `_migrate_add_supports_tools_column` — function, line 1337
 - **called from:**
-- `core/database.py:2461`
+- `core/database.py:2496`
 
-## `_migrate_add_cached_models_column` — function, line 1349
+## `_migrate_add_model_tool_modes_column` — function, line 1361
 - **called from:**
-- `core/database.py:2452`
+- `core/database.py:2497`
 
-## `_migrate_add_pinned_models_column` — function, line 1371
+## `_migrate_add_cached_models_column` — function, line 1385
 - **called from:**
-- `core/database.py:2453`
+- `core/database.py:2488`
 
-## `_migrate_add_cookbook_serve_session_id_column` — function, line 1395
+## `_migrate_add_pinned_models_column` — function, line 1407
 - **called from:**
-- `core/database.py:2454`
+- `core/database.py:2489`
+
+## `_migrate_add_cookbook_serve_session_id_column` — function, line 1431
+- **called from:**
+- `core/database.py:2490`
 - `tests/test_cookbook_endpoint_registration.py:313`
 - `tests/test_cookbook_endpoint_registration.py:314`
 
-## `_migrate_add_notes_sort_order` — function, line 1414
+## `_migrate_add_notes_sort_order` — function, line 1450
 - **called from:**
-- `core/database.py:2455`
+- `core/database.py:2491`
 
-## `_migrate_add_mode_column` — function, line 1446
+## `_migrate_add_mode_column` — function, line 1482
 - **called from:**
-- `core/database.py:2475`
+- `core/database.py:2512`
 
-## `_migrate_add_folder_column` — function, line 1469
+## `_migrate_add_folder_column` — function, line 1505
 - **called from:**
-- `core/database.py:2470`
+- `core/database.py:2507`
 
-## `_migrate_add_session_cwd_column` — function, line 1492
+## `_migrate_add_session_cwd_column` — function, line 1528
 - **called from:**
-- `core/database.py:2471`
+- `core/database.py:2508`
 
-## `_migrate_add_session_endpoint_id_column` — function, line 1515
+## `_migrate_add_session_endpoint_id_column` — function, line 1551
 - **called from:**
-- `core/database.py:2472`
+- `core/database.py:2509`
 - `tests/test_chatgpt_session_binding.py:155`
 - `tests/test_chatgpt_session_binding.py:156`
 - `tests/test_chatgpt_session_binding.py:160`
 
-## `_migrate_add_token_columns` — function, line 1528
+## `_migrate_add_token_columns` — function, line 1564
 - **called from:**
-- `core/database.py:2473`
+- `core/database.py:2510`
 
-## `_migrate_add_total_cost_usd` — function, line 1552
+## `_migrate_add_total_cost_usd` — function, line 1588
 - **called from:**
-- `core/database.py:2474`
+- `core/database.py:2511`
 - `tests/test_cost_tracking.py:207`
 - `tests/test_cost_tracking.py:208`
 
-## `_migrate_add_owner_to_table` — function, line 1575
+## `_migrate_add_owner_to_table` — function, line 1611
 - **called from:**
-- `core/database.py:1601`
-- `core/database.py:1602`
-- `core/database.py:1603`
-- `core/database.py:1604`
-- `core/database.py:1605`
-- `core/database.py:1608`
+- `core/database.py:1637`
+- `core/database.py:1638`
+- `core/database.py:1639`
+- `core/database.py:1640`
+- `core/database.py:1641`
+- `core/database.py:1644`
 
-## `_migrate_add_multiuser_owner_columns` — function, line 1599
+## `_migrate_add_multiuser_owner_columns` — function, line 1635
 - **called from:**
-- `core/database.py:2476`
+- `core/database.py:2513`
 
-## `_migrate_add_gallery_caption_column` — function, line 1611
+## `_migrate_add_gallery_caption_column` — function, line 1647
 - **called from:**
-- `core/database.py:2477`
+- `core/database.py:2514`
 
-## `_migrate_add_api_token_scopes_column` — function, line 1634
+## `_migrate_add_api_token_scopes_column` — function, line 1670
 - **called from:**
-- `core/database.py:2478`
+- `core/database.py:2515`
 
-## `_migrate_assign_legacy_owner` — function, line 1662
+## `_migrate_assign_legacy_owner` — function, line 1698
 - **called from:**
-- `core/database.py:2480`
+- `core/database.py:2517`
 - `tests/test_foreground_model_routing.py:2148`
 
-## `_migrate_backfill_document_owner_from_session` — function, line 1786
+## `_migrate_backfill_document_owner_from_session` — function, line 1822
 - **called from:**
-- `core/database.py:2479`
+- `core/database.py:2516`
 
-## `_migrate_add_tidy_verdict` — function, line 1813
+## `_migrate_add_tidy_verdict` — function, line 1849
 - **called from:**
-- `core/database.py:2481`
+- `core/database.py:2518`
 
-## `_migrate_add_doc_source_email_cols` — function, line 1826
+## `_migrate_add_doc_source_email_cols` — function, line 1862
 - **called from:**
-- `core/database.py:2482`
+- `core/database.py:2519`
 
-## `_migrate_add_calendar_source_email_cols` — function, line 1851
+## `_migrate_add_calendar_source_email_cols` — function, line 1887
 - **called from:**
-- `core/database.py:2483`
+- `core/database.py:2520`
 
-## `_migrate_add_task_automation_columns` — function, line 1873
+## `_migrate_add_task_automation_columns` — function, line 1909
 - **called from:**
-- `core/database.py:2486`
+- `core/database.py:2523`
 
-## `_migrate_add_email_oauth_columns` — function, line 1946
+## `_migrate_add_email_oauth_columns` — function, line 1982
 - **called from:**
-- `core/database.py:2485`
+- `core/database.py:2522`
 
-## `_migrate_add_oauth_config` — function, line 1965
+## `_migrate_add_oauth_config` — function, line 2001
 - **called from:**
-- `core/database.py:2484`
+- `core/database.py:2521`
 
-## `_migrate_add_disabled_tools` — function, line 1977
+## `_migrate_add_disabled_tools` — function, line 2013
 - **called from:**
-- `core/database.py:2488`
+- `core/database.py:2525`
 
-## `_migrate_add_mcp_oauth_tokens_column` — function, line 1989
+## `_migrate_add_mcp_oauth_tokens_column` — function, line 2025
 - **called from:**
-- `core/database.py:2489`
+- `core/database.py:2526`
 
-## `_migrate_add_task_v2_columns` — function, line 2006
+## `_migrate_add_task_v2_columns` — function, line 2042
 - **called from:**
-- `core/database.py:2490`
+- `core/database.py:2527`
 
-## `_migrate_drop_ping_notes_tasks` — function, line 2026
+## `_migrate_drop_ping_notes_tasks` — function, line 2062
 - **called from:**
-- `core/database.py:2492`
+- `core/database.py:2529`
 
-## `_migrate_add_notifications_enabled` — function, line 2047
+## `_migrate_add_notifications_enabled` — function, line 2083
 - **called from:**
-- `core/database.py:2491`
+- `core/database.py:2528`
 
-## `_migrate_add_crew_member_id` — function, line 2060
+## `_migrate_add_crew_member_id` — function, line 2096
 - **called from:**
-- `core/database.py:2493`
+- `core/database.py:2530`
 
-## `_migrate_add_assistant_columns` — function, line 2077
+## `_migrate_add_assistant_columns` — function, line 2113
 - **called from:**
-- `core/database.py:2494`
+- `core/database.py:2531`
 
-## `Note` — class, line 2097
+## `Note` — class, line 2133
 - **called from:**
 - `routes/calendar_routes.py:750`
 - `routes/note/note_routes.py:666`
@@ -809,7 +814,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:517`
 - `static/js/slashCommands.js:1719`
 
-## `CalendarCal` — class, line 2128
+## `CalendarCal` — class, line 2164
 - **called from:**
 - `routes/calendar_routes.py:321`
 - `routes/calendar_routes.py:1538`
@@ -842,7 +847,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_daily_brief_local_calendar.py:55`
 - `tests/test_upload_handler_cleanup.py:524`
 
-## `CalendarEvent` — class, line 2146
+## `CalendarEvent` — class, line 2182
 - **called from:**
 - `routes/calendar_routes.py:1376`
 - `routes/calendar_routes.py:1701`
@@ -870,170 +875,170 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_daily_brief_local_calendar.py:58`
 - `tests/test_upload_handler_cleanup.py:530`
 
-## `EmailCalendarInvitation` — class, line 2186
+## `EmailCalendarInvitation` — class, line 2222
 - **called from:**
 - `src/email_calendar_import.py:114`
 
-## `CalendarDeletedEvent` — class, line 2201
+## `CalendarDeletedEvent` — class, line 2237
 - **called from:**
 - `routes/calendar_routes.py:201`
 - `tests/test_caldav_bidirectional_sync.py:120`
 
-## `Integration` — class, line 2215
+## `Integration` — class, line 2251
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_migrate_email_account_default_invariant` — function, line 2230
+## `_migrate_email_account_default_invariant` — function, line 2266
 - **called from:**
-- `core/database.py:2496`
+- `core/database.py:2533`
 - `tests/test_email_account_default_serialization.py:262`
 - `tests/test_email_account_default_serialization.py:263`
 
-## `_migrate_seed_email_account` — function, line 2293
+## `_migrate_seed_email_account` — function, line 2329
 - **called from:**
-- `core/database.py:2497`
+- `core/database.py:2534`
 
-## `_migrate_add_task_authority_column` — function, line 2372
+## `_migrate_add_task_authority_column` — function, line 2408
 - **called from:**
-- `core/database.py:2487`
+- `core/database.py:2524`
 - `tests/test_request_authority.py:379`
 - `tests/test_request_authority.py:380`
 
-## `_enable_sqlite_wal` — function, line 2381
+## `_enable_sqlite_wal` — function, line 2417
 - **called from:**
-- `core/database.py:2413`
+- `core/database.py:2449`
 
-## `init_db` — function, line 2408
+## `init_db` — function, line 2444
 - **called from:**
-- `core/database.py:3134`
+- `core/database.py:3171`
 
-## `_migrate_backfill_task_folders` — function, line 2512
+## `_migrate_backfill_task_folders` — function, line 2549
 - **called from:**
-- `core/database.py:2509`
+- `core/database.py:2546`
 
-## `_migrate_chat_messages_fts` — function, line 2538
+## `_migrate_chat_messages_fts` — function, line 2575
 - **called from:**
-- `core/database.py:2505`
+- `core/database.py:2542`
 - `tests/test_session_search.py:292`
 - `tests/test_session_search.py:334`
 - `tests/test_session_search.py:335`
 
-## `_scrub_legacy_chat_message_fts_media` — function, line 2640
+## `_scrub_legacy_chat_message_fts_media` — function, line 2677
 - **called from:**
-- `core/database.py:2629`
+- `core/database.py:2666`
 
-## `_migrate_add_email_smtp_security` — function, line 2671
+## `_migrate_add_email_smtp_security` — function, line 2708
 - **called from:**
-- `core/database.py:2495`
+- `core/database.py:2532`
 
-## `_migrate_encrypt_endpoint_keys` — function, line 2702
+## `_migrate_encrypt_endpoint_keys` — function, line 2739
 - **called from:**
-- `core/database.py:2508`
+- `core/database.py:2545`
 
-## `_migrate_encrypt_signatures` — function, line 2726
+## `_migrate_encrypt_signatures` — function, line 2763
 - **called from:**
-- `core/database.py:2507`
+- `core/database.py:2544`
 
-## `_migrate_encrypt_email_passwords` — function, line 2758
+## `_migrate_encrypt_email_passwords` — function, line 2795
 - **called from:**
-- `core/database.py:2506`
+- `core/database.py:2543`
 
-## `_migrate_add_calendar_is_utc` — function, line 2792
+## `_migrate_add_calendar_is_utc` — function, line 2829
 - **called from:**
-- `core/database.py:2499`
+- `core/database.py:2536`
 
-## `_migrate_add_calendar_origin` — function, line 2818
+## `_migrate_add_calendar_origin` — function, line 2855
 - **called from:**
-- `core/database.py:2500`
+- `core/database.py:2537`
 
-## `_migrate_add_calendar_account_id` — function, line 2845
+## `_migrate_add_calendar_account_id` — function, line 2882
 - **called from:**
-- `core/database.py:2501`
+- `core/database.py:2538`
 
-## `_migrate_add_caldav_sync_columns` — function, line 2871
+## `_migrate_add_caldav_sync_columns` — function, line 2908
 - **called from:**
-- `core/database.py:2502`
+- `core/database.py:2539`
 
-## `_migrate_add_calendar_metadata` — function, line 2896
+## `_migrate_add_calendar_metadata` — function, line 2933
 - **called from:**
-- `core/database.py:2498`
+- `core/database.py:2535`
 
-## `_migrate_add_calendar_recurrence_exdates` — function, line 2923
+## `_migrate_add_calendar_recurrence_exdates` — function, line 2960
 - **called from:**
-- `core/database.py:2503`
+- `core/database.py:2540`
 
-## `_migrate_add_note_gallery_id` — function, line 2944
+## `_migrate_add_note_gallery_id` — function, line 2981
 - **called from:**
-- `core/database.py:2504`
+- `core/database.py:2541`
 
-## `get_db` — function, line 2965
+## `get_db` — function, line 3002
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `get_db_session` — function, line 2980
+## `get_db_session` — function, line 3017
 - decorator: `contextmanager`
 - **called from:**
 - `companion/pairing.py:195`
 - `core/auth.py:326`
 - `core/auth.py:471`
-- `core/database.py:2994`
-- `core/database.py:3012`
-- `core/database.py:3025`
-- `core/database.py:3055`
-- `core/database.py:3070`
-- `core/database.py:3083`
+- `core/database.py:3031`
+- `core/database.py:3049`
+- `core/database.py:3062`
 - `core/database.py:3092`
-- `core/database.py:3104`
-- `core/database.py:3123`
+- `core/database.py:3107`
+- `core/database.py:3120`
+- `core/database.py:3129`
+- `core/database.py:3141`
+- `core/database.py:3160`
 - `routes/api_token_routes.py:82`
 - `routes/api_token_routes.py:134`
 - `routes/api_token_routes.py:165`
 - `routes/api_token_routes.py:199`
 
-## `bulk_insert_messages` — function, line 2992
+## `bulk_insert_messages` — function, line 3029
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `cleanup_old_sessions` — function, line 3008
+## `cleanup_old_sessions` — function, line 3045
 - **called from:**
 - `src/cleanup_service.py:350`
 
-## `get_session_stats` — function, line 3023
+## `get_session_stats` — function, line 3060
 - **called from:**
-- `core/database.py:3037`
+- `core/database.py:3074`
 
-## `get_detailed_stats` — function, line 3035
+## `get_detailed_stats` — function, line 3072
 - **called from:**
 - `routes/diagnostics_routes.py:61`
 
-## `update_session_last_accessed` — function, line 3053
+## `update_session_last_accessed` — function, line 3090
 - **called from:**
 - `routes/chat_helpers.py:1948`
 - `routes/chat_helpers.py:1965`
 - `routes/chat_routes.py:2629`
 - `src/chat_handler.py:377`
 
-## `get_session_mode` — function, line 3063
+## `get_session_mode` — function, line 3100
 - **called from:**
 - `routes/chat_routes.py:3248`
 - `tests/test_session_mode_helpers.py:74`
 - `tests/test_session_mode_helpers.py:81`
 
-## `set_session_mode` — function, line 3076
+## `set_session_mode` — function, line 3113
 - **called from:**
 - `routes/chat_routes.py:4089`
 - `routes/chat_routes.py:4168`
 - `tests/test_session_mode_helpers.py:55`
 - `tests/test_session_mode_helpers.py:65`
 
-## `get_session_by_id` — function, line 3090
+## `get_session_by_id` — function, line 3127
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `get_upcoming_events` — function, line 3095
+## `get_upcoming_events` — function, line 3132
 - **called from:**
 - `routes/email/email_pollers.py:1068`
 
-## `archive_session` — function, line 3121
+## `archive_session` — function, line 3158
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_

@@ -19,7 +19,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_drain_agent` — function (async), line 62
 - **called from:**
-- `src/agent_jobs.py:317`
+- `src/agent_jobs.py:318`
 - `src/bg_monitor.py:186`
 - `tests/test_bg_monitor_stream.py:31`
 - `tests/test_bg_monitor_stream.py:85`
@@ -28,7 +28,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_run_followup` — function (async), line 130
 - **called from:**
-- `src/agent_jobs.py:346`
+- `src/agent_jobs.py:347`
 - `src/bg_monitor.py:215`
 - `tests/test_agent_jobs.py:228`
 - `tests/test_agent_jobs.py:250`
@@ -49,7 +49,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_loop` — function (async), line 226
 - **called from:**
-- `src/agent_jobs.py:363`
+- `src/agent_jobs.py:364`
 - `src/bg_monitor.py:245`
 - `src/task_scheduler.py:691`
 

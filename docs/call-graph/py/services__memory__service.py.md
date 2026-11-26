@@ -8,6 +8,7 @@
 - `scripts/run_sft_environment_expansion.py:123`
 - `services/memory/service.py:54`
 - `services/memory/service.py:67`
+- `tests/test_chat_memory_failure_context.py:40`
 - `static/js/tasks.js:451`
 
 ## `MemorySearchResult` — class, line 25
@@ -116,11 +117,11 @@
 - `app.py:1229`
 - `core/auth.py:327`
 - `core/auth.py:472`
-- `core/database.py:3015`
-- `core/session_manager.py:636`
-- `core/session_manager.py:994`
-- `core/session_manager.py:999`
-- `core/session_manager.py:1151`
+- `core/database.py:3052`
+- `core/session_manager.py:641`
+- `core/session_manager.py:1007`
+- `core/session_manager.py:1012`
+- `core/session_manager.py:1171`
 - `routes/admin_wipe/admin_wipe_routes.py:80`
 - `routes/admin_wipe/admin_wipe_routes.py:81`
 - `routes/admin_wipe/admin_wipe_routes.py:91`

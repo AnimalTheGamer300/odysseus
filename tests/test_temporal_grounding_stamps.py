@@ -176,11 +176,20 @@ def test_fenced_round_does_not_inject_datetime_tool_output():
 
 def test_datetime_tool_is_not_executable():
     import asyncio
+    from src.agent_runtime.authority import OperationGrant, RequestAuthority
     from src.tool_execution import execute_tool_block, NO_TOOL_SECURITY_CONTEXT
     from src.agent_tools import ToolBlock
     block = ToolBlock(tool_type="get_current_datetime", content="")
+    authority = RequestAuthority(
+        "datetime-removal-test", "", "", "",
+        (OperationGrant("get_current_datetime"),),
+    )
     desc, result = asyncio.run(
-        execute_tool_block(block, security_context=NO_TOOL_SECURITY_CONTEXT)
+        execute_tool_block(
+            block,
+            security_context=NO_TOOL_SECURITY_CONTEXT,
+            request_authority=authority,
+        )
     )
     assert desc == "unknown: get_current_datetime"
     assert result.get("exit_code") == 1

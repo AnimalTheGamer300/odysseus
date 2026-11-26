@@ -42,8 +42,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_runtime/remote_resources.py:111`
 - `src/agent_runtime/remote_resources.py:135`
 - `src/mcp_manager.py:589`
-- `src/tool_capabilities.py:1002`
-- `src/tool_capabilities.py:1053`
+- `src/tool_capabilities.py:1050`
+- `src/tool_capabilities.py:1101`
 - `tests/test_agent_external_tool_schemas.py:439`
 - `tests/test_agent_external_tool_schemas.py:440`
 
@@ -71,7 +71,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_active_execution_bridge` — function, line 134
 - **called from:**
-- `src/agent_loop.py:21900`
+- `src/agent_loop.py:21928`
 - `src/agent_runtime/remote_resources.py:109`
 - `src/tool_execution.py:2134`
 - `tests/test_execution_bridge.py:120`
@@ -316,7 +316,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_resolve_tool_path_in_workspace` — function, line 1100
 - **called from:**
-- `src/agent_loop.py:17115`
+- `src/agent_loop.py:17119`
 - `src/tool_execution.py:1067`
 - `src/tool_execution.py:1286`
 - `tests/test_workspace_artifact_tool_floor.py:1810`
@@ -411,8 +411,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/task/task_routes.py:1075`
 - `scripts/dump_agent_prompt.py:391`
 - `scripts/ody_eval_email_fixture.py:36`
-- `src/agent_loop.py:21408`
-- `src/agent_loop.py:21813`
+- `src/agent_loop.py:21412`
+- `src/agent_loop.py:21817`
 - `src/agent_runtime/authority.py:390`
 - `src/agent_runtime/authority.py:506`
 - `src/agent_runtime/remote_resources.py:134`
@@ -423,8 +423,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/admin_tools.py:371`
 - `src/task_scheduler.py:1602`
 - `src/task_scheduler.py:2387`
-- `src/tool_capabilities.py:382`
-- `src/tool_capabilities.py:389`
+- `src/tool_capabilities.py:409`
+- `src/tool_capabilities.py:416`
 - `src/tool_execution.py:1261`
 - `src/tool_execution.py:1473`
 - `src/tool_execution.py:2475`
@@ -561,18 +561,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `record_action`
 - **called from:**
 - `src/agent_loop.py:599`
-- `src/agent_loop.py:22104`
-- `src/agent_loop.py:22213`
-- `src/agent_loop.py:22530`
-- `src/agent_loop.py:25948`
-- `src/agent_loop.py:27192`
-- `src/agent_loop.py:27392`
-- `src/agent_loop.py:27514`
-- `src/agent_loop.py:27826`
-- `src/agent_loop.py:27897`
-- `src/agent_loop.py:34262`
-- `src/agent_loop.py:35599`
-- `src/agent_loop.py:37995`
+- `src/agent_loop.py:22132`
+- `src/agent_loop.py:22241`
+- `src/agent_loop.py:22558`
+- `src/agent_loop.py:25976`
+- `src/agent_loop.py:27220`
+- `src/agent_loop.py:27420`
+- `src/agent_loop.py:27542`
+- `src/agent_loop.py:27854`
+- `src/agent_loop.py:27925`
+- `src/agent_loop.py:34290`
+- `src/agent_loop.py:35627`
+- `src/agent_loop.py:38023`
 - `src/clean_agent_preview.py:7170`
 - `src/clean_agent_preview.py:7875`
 - `tests/test_api_token_tool_authority.py:33`
@@ -617,9 +617,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_execution_bridge.py:177`
 - `tests/test_execution_bridge.py:201`
 - `tests/test_execution_bridge.py:266`
-- `tests/test_external_context_tool_gate.py:848`
-- `tests/test_external_context_tool_gate.py:863`
-- `tests/test_external_context_tool_gate.py:880`
+- `tests/test_external_context_tool_gate.py:866`
+- `tests/test_external_context_tool_gate.py:881`
+- `tests/test_external_context_tool_gate.py:898`
 - … +83 more (grep the name in repo)
 
 ## `_execute_tool_block_impl` — function (async), line 2010
@@ -637,16 +637,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `format_tool_result` — function, line 2617
 - **called from:**
-- `src/agent_loop.py:26363`
-- `src/agent_loop.py:36109`
-- `src/agent_loop.py:38041`
+- `src/agent_loop.py:26391`
+- `src/agent_loop.py:36137`
+- `src/agent_loop.py:38069`
 - `tests/test_agent_loop_tool_output_truncation.py:50`
 - `tests/test_agent_loop_tool_output_truncation.py:60`
 - `tests/test_document_read_pagination.py:48`
 - `tests/test_document_read_pagination.py:65`
 - `tests/test_document_read_pagination.py:85`
-- `tests/test_external_context_tool_gate.py:220`
-- `tests/test_external_context_tool_gate.py:245`
+- `tests/test_external_context_tool_gate.py:240`
+- `tests/test_external_context_tool_gate.py:265`
 - `tests/test_host_shell_polling.py:63`
 - `tests/test_tool_result_binary_compaction.py:7`
 - `tests/test_tool_result_binary_compaction.py:20`

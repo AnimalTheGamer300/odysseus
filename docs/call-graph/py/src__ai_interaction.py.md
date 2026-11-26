@@ -9,7 +9,7 @@
 ## `get_session_manager` — function, line 54
 - **called from:**
 - `routes/model_routes.py:3025`
-- `src/agent_jobs.py:282`
+- `src/agent_jobs.py:283`
 - `src/agent_tools/session_tools.py:29`
 - `src/agent_tools/session_tools.py:96`
 - `src/agent_tools/session_tools.py:184`

@@ -112,7 +112,7 @@
 - `src/agent_loop.py:1834`
 - `src/agent_loop.py:5588`
 - `src/agent_loop.py:5589`
-- `src/agent_loop.py:35444`
+- `src/agent_loop.py:35472`
 - `src/user_time.py:107`
 
 ## `now_user_local` — function, line 101
@@ -171,15 +171,15 @@
 - `routes/chat_helpers.py:1497`
 - `scripts/eval_odysseus_everyday_live_hard.py:251`
 - `scripts/eval_odysseus_live_hard_examples.py:258`
-- `src/agent_loop.py:14892`
+- `src/agent_loop.py:14896`
 - `tests/test_kv_cache_invalidation_2927.py:240`
 - `tests/test_user_time.py:173`
 
 ## `now_iso` — function, line 249
 - **called from:**
-- `src/agent_loop.py:16396`
-- `src/agent_loop.py:16487`
-- `src/llm_core.py:2330`
+- `src/agent_loop.py:16400`
+- `src/agent_loop.py:16491`
+- `src/llm_core.py:2363`
 - `tests/test_temporal_grounding_stamps.py:120`
 
 ## `parse_message_timestamp` — function, line 254

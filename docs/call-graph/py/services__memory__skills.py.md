@@ -31,9 +31,9 @@
 - `scripts/odysseus_domain_audit.py:374`
 - `src/agent_loop.py:10632`
 - `src/agent_loop.py:14806`
-- `src/agent_loop.py:15261`
-- `src/agent_loop.py:15631`
-- `src/agent_loop.py:23346`
+- `src/agent_loop.py:15265`
+- `src/agent_loop.py:15635`
+- `src/agent_loop.py:23374`
 - `src/app_initializer.py:91`
 - `src/builtin_actions.py:2138`
 - `src/builtin_actions.py:2271`
@@ -292,9 +292,9 @@
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
-- `core/database.py:1682`
-- `core/database.py:1740`
-- `core/database.py:1758`
+- `core/database.py:1718`
+- `core/database.py:1776`
+- `core/database.py:1794`
 - `routes/backup_routes.py:26`
 - `routes/backup_routes.py:32`
 - `routes/email/email_routes.py:4999`
@@ -418,7 +418,7 @@
 - **called from:**
 - `routes/skills_routes.py:549`
 - `services/memory/skills.py:418`
-- `src/agent_loop.py:15334`
+- `src/agent_loop.py:15338`
 - `tests/test_skills_manager_owner_isolation.py:264`
 
 ## `SkillsManager.read_skill_md` — method, line 631
@@ -450,8 +450,8 @@
 - `routes/skills_routes.py:327`
 - `routes/skills_routes.py:340`
 - `routes/skills_routes.py:537`
-- `src/agent_loop.py:15633`
-- `src/chat_processor.py:549`
+- `src/agent_loop.py:15637`
+- `src/chat_processor.py:558`
 - `tests/test_skill_index_local_model_gating.py:66`
 - `tests/test_skill_index_local_model_gating.py:75`
 - `tests/test_skill_index_local_model_gating.py:77`
@@ -475,8 +475,8 @@
 - **called from:**
 - `routes/skills_routes.py:872`
 - `src/agent_loop.py:10634`
-- `src/agent_loop.py:15293`
-- `src/agent_loop.py:23355`
+- `src/agent_loop.py:15297`
+- `src/agent_loop.py:23383`
 - `src/tools/system.py:236`
 - `tests/test_skill_index_toolset_gating.py:133`
 - `tests/test_skill_index_toolset_gating.py:150`

@@ -327,6 +327,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/settings.js:933`
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
+- `static/js/subagents.js:77`
+- `static/js/subagents.js:111`
+- `static/js/subagents.js:121`
 
 ## `enabledEps` — function, line 221
 - **called from:**
@@ -2184,6 +2187,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/settings.js:4254`
 - `static/js/settings.js:5311`
 - `static/js/settings.js:5335`
+- `static/js/subagents.js:20`
+- `static/js/subagents.js:33`
+- `static/js/subagents.js:63`
+- `static/js/subagents.js:107`
+- `static/js/subagents.js:118`
 
 ## `_openMenu` — arrow, line 4231
 - **called from:**
@@ -2376,65 +2384,65 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `app.py:510`
 - `app.py:1231`
-- `core/database.py:976`
-- `core/database.py:998`
-- `core/database.py:1020`
-- `core/database.py:1042`
-- `core/database.py:1069`
-- `core/database.py:1089`
-- `core/database.py:1114`
-- `core/database.py:1137`
-- `core/database.py:1160`
-- `core/database.py:1191`
-- `core/database.py:1216`
-- `core/database.py:1240`
-- `core/database.py:1269`
-- `core/database.py:1291`
-- `core/database.py:1314`
-- `core/database.py:1338`
-- `core/database.py:1362`
-- `core/database.py:1384`
-- `core/database.py:1437`
-- `core/database.py:1459`
-- `core/database.py:1482`
-- `core/database.py:1505`
-- `core/database.py:1542`
-- `core/database.py:1565`
-- `core/database.py:1589`
-- `core/database.py:1623`
-- `core/database.py:1652`
-- `core/database.py:1726`
-- `core/database.py:1805`
-- `core/database.py:1820`
-- `core/database.py:1846`
-- `core/database.py:1869`
-- `core/database.py:1941`
-- `core/database.py:1960`
-- `core/database.py:1972`
-- `core/database.py:1984`
-- `core/database.py:2001`
-- `core/database.py:2021`
-- `core/database.py:2042`
-- `core/database.py:2054`
-- `core/database.py:2067`
-- `core/database.py:2072`
-- `core/database.py:2084`
-- `core/database.py:2088`
-- `core/database.py:2357`
-- `core/database.py:2530`
-- `core/database.py:2630`
-- `core/database.py:2691`
-- `core/database.py:2720`
-- `core/database.py:2752`
-- `core/database.py:2786`
-- `core/database.py:2807`
-- `core/database.py:2834`
-- `core/database.py:2860`
-- `core/database.py:2890`
-- `core/database.py:2913`
-- `core/database.py:2935`
-- `core/database.py:2957`
-- … +618 more (grep the name in repo)
+- `core/database.py:984`
+- `core/database.py:1006`
+- `core/database.py:1028`
+- `core/database.py:1050`
+- `core/database.py:1077`
+- `core/database.py:1104`
+- `core/database.py:1125`
+- `core/database.py:1150`
+- `core/database.py:1173`
+- `core/database.py:1196`
+- `core/database.py:1227`
+- `core/database.py:1252`
+- `core/database.py:1276`
+- `core/database.py:1305`
+- `core/database.py:1327`
+- `core/database.py:1350`
+- `core/database.py:1374`
+- `core/database.py:1398`
+- `core/database.py:1420`
+- `core/database.py:1473`
+- `core/database.py:1495`
+- `core/database.py:1518`
+- `core/database.py:1541`
+- `core/database.py:1578`
+- `core/database.py:1601`
+- `core/database.py:1625`
+- `core/database.py:1659`
+- `core/database.py:1688`
+- `core/database.py:1762`
+- `core/database.py:1841`
+- `core/database.py:1856`
+- `core/database.py:1882`
+- `core/database.py:1905`
+- `core/database.py:1977`
+- `core/database.py:1996`
+- `core/database.py:2008`
+- `core/database.py:2020`
+- `core/database.py:2037`
+- `core/database.py:2057`
+- `core/database.py:2078`
+- `core/database.py:2090`
+- `core/database.py:2103`
+- `core/database.py:2108`
+- `core/database.py:2120`
+- `core/database.py:2124`
+- `core/database.py:2393`
+- `core/database.py:2567`
+- `core/database.py:2667`
+- `core/database.py:2728`
+- `core/database.py:2757`
+- `core/database.py:2789`
+- `core/database.py:2823`
+- `core/database.py:2844`
+- `core/database.py:2871`
+- `core/database.py:2897`
+- `core/database.py:2927`
+- `core/database.py:2950`
+- `core/database.py:2972`
+- … +621 more (grep the name in repo)
 
 ## `_autoCreateCodex` — arrow, line 5094
 - **called from:**
@@ -2465,6 +2473,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/settings.js:4254`
 - `static/js/settings.js:5311`
 - `static/js/settings.js:5335`
+- `static/js/subagents.js:20`
+- `static/js/subagents.js:33`
+- `static/js/subagents.js:63`
+- `static/js/subagents.js:107`
+- `static/js/subagents.js:118`
 
 ## `open` — function, line 5350
 - **called from:**
@@ -2478,11 +2491,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/atomic_io.py:95`
 - `core/auth.py:135`
 - `core/auth.py:158`
-- `core/database.py:1681`
-- `core/database.py:1739`
-- `core/database.py:1747`
-- `core/database.py:1757`
-- `core/database.py:1779`
+- `core/database.py:1717`
+- `core/database.py:1775`
+- `core/database.py:1783`
+- `core/database.py:1793`
+- `core/database.py:1815`
 - `core/platform_compat.py:325`
 - `launcher.py:92`
 - `launcher.py:131`
@@ -2528,7 +2541,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +502 more (grep the name in repo)
+- … +503 more (grep the name in repo)
 
 ## `close` — function, line 5351
 - **called from:**
@@ -2541,58 +2554,58 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `companion/pairing.py:151`
 - `companion/routes.py:165`
 - `core/database.py:161`
-- `core/database.py:982`
-- `core/database.py:1004`
-- `core/database.py:1026`
-- `core/database.py:1048`
-- `core/database.py:1074`
-- `core/database.py:1095`
-- `core/database.py:1120`
-- `core/database.py:1143`
-- `core/database.py:1166`
-- `core/database.py:1197`
-- `core/database.py:1222`
-- `core/database.py:1246`
-- `core/database.py:1274`
-- `core/database.py:1297`
-- `core/database.py:1320`
-- `core/database.py:1344`
-- `core/database.py:1367`
-- `core/database.py:1390`
-- `core/database.py:1442`
-- `core/database.py:1465`
-- `core/database.py:1488`
-- `core/database.py:1511`
-- `core/database.py:1548`
-- `core/database.py:1571`
-- `core/database.py:1595`
-- `core/database.py:1629`
-- `core/database.py:1658`
-- `core/database.py:1731`
-- `core/database.py:2365`
-- `core/database.py:2635`
-- `core/database.py:2697`
-- `core/database.py:2813`
-- `core/database.py:2840`
-- `core/database.py:2866`
-- `core/database.py:2891`
-- `core/database.py:2918`
-- `core/database.py:2940`
-- `core/database.py:2962`
-- `core/database.py:2974`
-- `core/database.py:2990`
+- `core/database.py:990`
+- `core/database.py:1012`
+- `core/database.py:1034`
+- `core/database.py:1056`
+- `core/database.py:1082`
+- `core/database.py:1109`
+- `core/database.py:1131`
+- `core/database.py:1156`
+- `core/database.py:1179`
+- `core/database.py:1202`
+- `core/database.py:1233`
+- `core/database.py:1258`
+- `core/database.py:1282`
+- `core/database.py:1310`
+- `core/database.py:1333`
+- `core/database.py:1356`
+- `core/database.py:1380`
+- `core/database.py:1403`
+- `core/database.py:1426`
+- `core/database.py:1478`
+- `core/database.py:1501`
+- `core/database.py:1524`
+- `core/database.py:1547`
+- `core/database.py:1584`
+- `core/database.py:1607`
+- `core/database.py:1631`
+- `core/database.py:1665`
+- `core/database.py:1694`
+- `core/database.py:1767`
+- `core/database.py:2401`
+- `core/database.py:2672`
+- `core/database.py:2734`
+- `core/database.py:2850`
+- `core/database.py:2877`
+- `core/database.py:2903`
+- `core/database.py:2928`
+- `core/database.py:2955`
+- `core/database.py:2977`
+- `core/database.py:2999`
+- `core/database.py:3011`
+- `core/database.py:3027`
 - `core/session_manager.py:68`
-- `core/session_manager.py:177`
-- `core/session_manager.py:444`
-- `core/session_manager.py:584`
-- `core/session_manager.py:619`
-- `core/session_manager.py:667`
-- `core/session_manager.py:787`
-- `core/session_manager.py:876`
-- `core/session_manager.py:903`
-- `core/session_manager.py:917`
-- `core/session_manager.py:973`
-- … +1048 more (grep the name in repo)
+- `core/session_manager.py:178`
+- `core/session_manager.py:449`
+- `core/session_manager.py:589`
+- `core/session_manager.py:624`
+- `core/session_manager.py:672`
+- `core/session_manager.py:792`
+- `core/session_manager.py:883`
+- `core/session_manager.py:910`
+- `core/session_manager.py:924`
+- … +1053 more (grep the name in repo)
 
 ## `syncAdminVisibility` — function, line 5352
 - **called from:**

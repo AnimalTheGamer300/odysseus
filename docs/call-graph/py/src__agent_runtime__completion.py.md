@@ -142,7 +142,7 @@
 
 ## `with_completion_gate` — function, line 206
 - **called from:**
-_no local callers found (framework-called, dynamic, or dead — check before deleting)_
+- `tests/test_agent_runtime_context.py:1195`
 
 ## `wrapped` — function (async), line 210
 - decorator: `wraps(func)`

@@ -101,14 +101,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `VectorRAG.add` — method, line 147
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -160,7 +160,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `VectorRAG.add_document` — method, line 182
 - **called from:**
@@ -249,7 +249,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
 - `routes/cookbook_routes.py:1716`
-- … +2635 more (grep the name in repo)
+- … +2636 more (grep the name in repo)
 
 ## `VectorRAG._keyword_search_fallback` — method, line 405
 - **called from:**

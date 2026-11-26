@@ -2127,17 +2127,38 @@ def _convert_openai_content_to_anthropic(content):
     return converted
 
 
+def _merge_adjacent_anthropic_messages(messages):
+    """Preserve block content while restoring Anthropic's alternating roles."""
+    merged = []
+    for message in messages:
+        if merged and merged[-1].get("role") == message.get("role"):
+            previous = merged[-1]
+            blocks = []
+            for content in (previous.get("content"), message.get("content")):
+                if isinstance(content, list):
+                    blocks.extend(content)
+                elif content:
+                    blocks.append({"type": "text", "text": str(content)})
+            previous = dict(previous)
+            previous["content"] = blocks
+            merged[-1] = previous
+        else:
+            merged.append(message)
+    return merged
+
+
 def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=False, tools=None):
     """Convert OpenAI-style messages to Anthropic format."""
     system_parts = []
     dynamic_system_parts = []
     chat_messages = []
     for m in messages:
+        role = m.get("role")
         if _is_dynamic_time_system_message(m):
-            dynamic_system_parts.append(m.get("content") or "")
-        elif m.get("role") == "system":
-            system_parts.append(m.get("content") or "")
-        elif m.get("role") == "tool":
+            dynamic_system_parts.append(_message_content_as_text(m.get("content")))
+        elif role == "system":
+            system_parts.append(_message_content_as_text(m.get("content")))
+        elif role == "tool":
             # Convert OpenAI tool result to Anthropic format
             chat_messages.append({
                 "role": "user",
@@ -2147,11 +2168,14 @@ def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=Fa
                     "content": m.get("content", ""),
                 }],
             })
-        elif m.get("role") == "assistant" and isinstance(m.get("tool_calls"), list):
+        elif role == "assistant" and isinstance(m.get("tool_calls"), list):
             # Convert OpenAI assistant tool_calls to Anthropic format
             content = []
             if m.get("content"):
-                content.append({"type": "text", "text": m["content"]})
+                content.append({
+                    "type": "text",
+                    "text": _message_content_as_text(m["content"]),
+                })
             for tc in m["tool_calls"]:
                 fn = tc.get("function") or {}
                 args_str = fn.get("arguments") or "{}"
@@ -2166,10 +2190,19 @@ def _build_anthropic_payload(model, messages, temperature, max_tokens, stream=Fa
                     "input": args,
                 })
             chat_messages.append({"role": "assistant", "content": content})
-        else:
+        elif role in {"user", "assistant"}:
+            # Anthropic accepts only user/assistant conversation roles. Do not
+            # forward an unknown or provider-specific role into a guaranteed
+            # HTTP 400. Empty assistant carriers (for example reasoning-only
+            # replay turns) are likewise invalid unless they contain tool_use.
+            if role == "assistant" and not _message_content_as_text(m.get("content")).strip():
+                continue
             # Convert multimodal content (image_url → image) for Anthropic
-            content = _convert_openai_content_to_anthropic(m["content"])
-            chat_messages.append({"role": m["role"], "content": content})
+            content = _convert_openai_content_to_anthropic(m.get("content"))
+            chat_messages.append({"role": role, "content": content})
+        else:
+            logger.debug("Dropping unsupported Anthropic message role: %r", role)
+    chat_messages = _merge_adjacent_anthropic_messages(chat_messages)
     # Anthropic only accepts temperature in [0.0, 1.0] and 400s on anything above
     # 1.0. Clamp here (in the Anthropic builder only) so presets/sliders that use
     # the wider OpenAI 0.0-2.0 range — e.g. the shipped "Nietzsche" preset at 1.2
@@ -2401,7 +2434,7 @@ def _sanitize_llm_messages(messages: List[Dict], provider: str = None) -> List[D
 
         if not tool_batch:
             plain = {k: v for k, v in msg.items() if k != "tool_calls"}
-            if (plain.get("content") or "").strip():
+            if _message_content_as_text(plain.get("content")).strip():
                 repaired.append(plain)
             else:
                 logger.debug("Dropping unanswered assistant tool_calls before provider request")
@@ -2483,9 +2516,9 @@ def _consolidate_system_messages_for_payload(messages: List[Dict]) -> List[Dict]
     non_system: List[Dict] = []
     for message in messages or []:
         if _is_dynamic_time_system_message(message):
-            dynamic_parts.append(message.get("content") or "")
+            dynamic_parts.append(_message_content_as_text(message.get("content")))
         elif message.get("role") == "system":
-            stable_parts.append(message.get("content") or "")
+            stable_parts.append(_message_content_as_text(message.get("content")))
         else:
             non_system.append(message)
     result: List[Dict] = []

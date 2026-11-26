@@ -107,8 +107,8 @@
 - `companion/pairing.py:142`
 - `companion/routes.py:157`
 - `core/auth.py:215`
-- `core/database.py:2267`
-- `core/models.py:157`
+- `core/database.py:2303`
+- `core/models.py:161`
 - `core/platform_compat.py:215`
 - `core/platform_compat.py:217`
 - `core/platform_compat.py:228`
@@ -116,11 +116,11 @@
 - `core/platform_compat.py:413`
 - `core/platform_compat.py:450`
 - `core/platform_compat.py:452`
-- `core/session_manager.py:252`
-- `core/session_manager.py:272`
-- `core/session_manager.py:342`
-- `core/session_manager.py:538`
-- `core/session_manager.py:574`
+- `core/session_manager.py:255`
+- `core/session_manager.py:275`
+- `core/session_manager.py:347`
+- `core/session_manager.py:543`
+- `core/session_manager.py:579`
 - `integrations/claude/skills/odysseus/scripts/odysseus_api.py:43`
 - `integrations/claude/skills/odysseus/scripts/odysseus_api.py:45`
 - `integrations/codex/scripts/odysseus_api.py:43`
@@ -152,7 +152,7 @@
 - `mcp_servers/email_server.py:1272`
 - `mcp_servers/email_server.py:1292`
 - `mcp_servers/email_server.py:1304`
-- … +5866 more (grep the name in repo)
+- … +5871 more (grep the name in repo)
 
 ## `current` — method?, line 155
 - **called from:**
@@ -249,8 +249,8 @@
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -306,14 +306,14 @@
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `flush` — method?, line 191
 - **called from:**
 - `core/atomic_io.py:43`
 - `core/atomic_io.py:76`
 - `core/atomic_io.py:97`
-- `core/database.py:555`
+- `core/database.py:563`
 - `routes/calendar_routes.py:331`
 - `routes/calendar_routes.py:339`
 - `routes/email/email_routes.py:7545`
@@ -337,10 +337,10 @@
 - `src/email_thread_parser.py:334`
 - `src/email_thread_parser.py:371`
 - `src/email_thread_parser.py:385`
-- `src/llm_core.py:3690`
-- `src/llm_core.py:3708`
-- `src/llm_core.py:3992`
-- `src/llm_core.py:4329`
+- `src/llm_core.py:3723`
+- `src/llm_core.py:3741`
+- `src/llm_core.py:4025`
+- `src/llm_core.py:4362`
 - `src/task_scheduler.py:2848`
 - `src/upload_handler.py:799`
 - `tests/smoke/stub_provider.py:136`
@@ -371,8 +371,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:25985`
-- `src/agent_loop.py:33993`
+- `src/agent_loop.py:26013`
+- `src/agent_loop.py:34021`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`

@@ -4,21 +4,21 @@
 
 ## `_commit_draft_with_retry` — function, line 44
 - **called from:**
-- `core/session_manager.py:485`
-- `core/session_manager.py:509`
+- `core/session_manager.py:490`
+- `core/session_manager.py:514`
 
 ## `_message_timestamp_iso` — function, line 72
 - **called from:**
-- `core/session_manager.py:251`
-- `core/session_manager.py:271`
-- `core/session_manager.py:405`
-- `core/session_manager.py:469`
-- `core/session_manager.py:558`
+- `core/session_manager.py:254`
+- `core/session_manager.py:274`
+- `core/session_manager.py:410`
+- `core/session_manager.py:474`
+- `core/session_manager.py:563`
 
 ## `_parse_msg_content` — function, line 81
 - **called from:**
-- `core/session_manager.py:254`
-- `core/session_manager.py:274`
+- `core/session_manager.py:257`
+- `core/session_manager.py:277`
 
 ## `SessionManager` — class, line 107
 - **called from:**
@@ -30,6 +30,7 @@
 - `tests/test_session_discovery_message_count.py:23`
 - `tests/test_session_discovery_message_count.py:55`
 - `tests/test_session_manager.py:34`
+- `tests/test_subagent_sessions.py:32`
 - `tests/test_topic_analyzer.py:85`
 - `tests/test_upload_handler_cleanup.py:681`
 
@@ -83,26 +84,26 @@
 - `tests/test_history_display_model_hydration.py:364`
 - `tests/test_history_display_model_hydration.py:448`
 
-## `SessionManager._db_to_session_meta` — method, line 179
+## `SessionManager._db_to_session_meta` — method, line 180
 - **called from:**
-- `core/session_manager.py:162`
-- `core/session_manager.py:892`
+- `core/session_manager.py:163`
+- `core/session_manager.py:899`
 - `tests/test_chatgpt_session_binding.py:53`
 - `tests/test_session_cwd_persistence.py:39`
 - `tests/test_session_header_persistence.py:35`
 
-## `SessionManager._db_to_session` — method, line 211
+## `SessionManager._db_to_session` — method, line 214
 - **called from:**
-- `core/session_manager.py:886`
+- `core/session_manager.py:893`
 - `src/task_scheduler.py:2297`
 - `tests/test_chatgpt_session_binding.py:54`
 
-## `SessionManager._draft_ok` — method, line 215
+## `SessionManager._draft_ok` — method, line 218
 - **called from:**
-- `core/session_manager.py:248`
-- `core/session_manager.py:268`
+- `core/session_manager.py:251`
+- `core/session_manager.py:271`
 
-## `SessionManager.add_message` — method, line 322
+## `SessionManager.add_message` — method, line 327
 - **called from:**
 - `routes/chat_helpers.py:952`
 - `routes/chat_helpers.py:1962`
@@ -114,16 +115,18 @@
 - `routes/history/history_routes.py:675`
 - `routes/history/history_routes.py:1127`
 - `routes/research/research_routes.py:882`
-- `routes/session_routes.py:907`
+- `routes/session_routes.py:920`
 - `routes/webhook/webhook_routes.py:377`
 - `routes/webhook/webhook_routes.py:385`
-- `src/agent_jobs.py:326`
+- `src/agent_jobs.py:327`
 - `src/agent_tools/session_tools.py:250`
 - `src/agent_tools/session_tools.py:251`
 - `src/agent_tools/session_tools.py:475`
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:371`
+- `src/subagent_sessions.py:134`
+- `src/subagent_sessions.py:140`
 - `src/task_scheduler.py:1913`
 - `src/task_scheduler.py:1921`
 - `tests/test_database_test_isolation.py:45`
@@ -160,45 +163,45 @@
 - `tests/test_truncate_message_count_regression.py:31`
 - `tests/test_truncate_message_count_regression.py:61`
 
-## `SessionManager._persist_message` — method, line 361
+## `SessionManager._persist_message` — method, line 366
 - **called from:**
-- `core/models.py:162`
-- `core/session_manager.py:347`
-- `core/session_manager.py:541`
+- `core/models.py:166`
+- `core/session_manager.py:352`
+- `core/session_manager.py:546`
 - `tests/test_session_manager_persist_guard.py:28`
 - `tests/test_session_manager_persist_guard.py:44`
 - `tests/test_upload_handler_cleanup.py:683`
 
-## `SessionManager.create_draft` — method, line 455
+## `SessionManager.create_draft` — method, line 460
 - **called from:**
 - `routes/chat_routes.py:1598`
 
-## `SessionManager._create` — method, line 463
+## `SessionManager._create` — method, line 468
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `SessionManager.update_draft` — method, line 490
+## `SessionManager.update_draft` — method, line 495
 - **called from:**
 - `routes/chat_routes.py:1596`
 
-## `SessionManager._update` — method, line 497
+## `SessionManager._update` — method, line 502
 - **called from:**
 - `src/mcp_oauth.py:144`
 - `src/mcp_oauth.py:152`
 - `tests/test_mcp_oauth.py:131`
 
-## `SessionManager.promote_draft` — method, line 514
+## `SessionManager.promote_draft` — method, line 519
 - **called from:**
 - `routes/chat_helpers.py:1958`
 - `routes/chat_routes.py:1512`
 
-## `SessionManager.finalize_orphan_draft` — method, line 586
+## `SessionManager.finalize_orphan_draft` — method, line 591
 - **called from:**
-- `core/session_manager.py:234`
+- `core/session_manager.py:237`
 - `routes/history/history_routes.py:363`
 - `routes/history/history_routes.py:380`
 
-## `SessionManager.truncate_messages` — method, line 621
+## `SessionManager.truncate_messages` — method, line 626
 - **called from:**
 - `routes/history/history_routes.py:641`
 - `src/agent_tools/session_tools.py:438`
@@ -206,9 +209,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_truncate_message_count_regression.py:34`
 - `tests/test_truncate_message_count_regression.py:63`
 
-## `SessionManager.replace_messages` — method, line 669
+## `SessionManager.replace_messages` — method, line 674
 - **called from:**
-- `routes/session_routes.py:1392`
+- `routes/session_routes.py:1405`
 - `src/context_compactor.py:1350`
 - `tests/test_parse_msg_content_jsonlike_string.py:55`
 - `tests/test_parse_msg_content_jsonlike_string.py:84`
@@ -218,12 +221,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_replace_messages_upload_reservations.py:128`
 - `tests/test_replace_messages_upload_reservations.py:170`
 
-## `SessionManager.get_session` — method, line 793
+## `SessionManager.get_session` — method, line 798
 - **called from:**
-- `core/session_manager.py:341`
-- `core/session_manager.py:524`
-- `core/session_manager.py:623`
-- `core/session_manager.py:671`
+- `core/session_manager.py:346`
+- `core/session_manager.py:529`
+- `core/session_manager.py:628`
+- `core/session_manager.py:676`
 - `routes/chat_helpers.py:827`
 - `routes/chat_routes.py:2437`
 - `routes/chat_routes.py:2995`
@@ -253,16 +256,16 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/memory/memory_routes.py:304`
 - `routes/memory/memory_routes.py:361`
 - `routes/research/research_routes.py:803`
-- `routes/session_routes.py:703`
-- `routes/session_routes.py:811`
-- `routes/session_routes.py:884`
-- `routes/session_routes.py:1061`
-- `routes/session_routes.py:1176`
-- `routes/session_routes.py:1299`
-- `routes/session_routes.py:1335`
-- `routes/session_routes.py:1679`
+- `routes/session_routes.py:716`
+- `routes/session_routes.py:824`
+- `routes/session_routes.py:897`
+- `routes/session_routes.py:1074`
+- `routes/session_routes.py:1189`
+- `routes/session_routes.py:1312`
+- `routes/session_routes.py:1348`
+- `routes/session_routes.py:1692`
 - `routes/webhook/webhook_routes.py:260`
-- `src/agent_jobs.py:285`
+- `src/agent_jobs.py:286`
 - `src/agent_tools/session_tools.py:43`
 - `src/agent_tools/session_tools.py:73`
 - `src/agent_tools/session_tools.py:199`
@@ -273,39 +276,39 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:138`
 - `src/chat_helpers.py:758`
 - `src/context_compactor.py:1408`
+- `src/subagent_sessions.py:124`
 - `src/topic_analyzer.py:54`
 - `tests/test_database_test_isolation.py:69`
 - `tests/test_history_add_message_validation.py:47`
 - `tests/test_history_add_message_validation.py:61`
 - `tests/test_history_display_model_hydration.py:264`
 - `tests/test_history_display_model_hydration.py:266`
-- `tests/test_history_display_model_hydration.py:304`
-- … +11 more (grep the name in repo)
+- … +18 more (grep the name in repo)
 
-## `SessionManager.sync_session_metadata` — method, line 826
+## `SessionManager.sync_session_metadata` — method, line 831
 - **called from:**
-- `core/session_manager.py:813`
+- `core/session_manager.py:818`
 - `tests/test_chatgpt_session_binding.py:57`
 
-## `SessionManager._load_session_from_db` — method, line 878
+## `SessionManager._load_session_from_db` — method, line 885
 - **called from:**
-- `core/session_manager.py:807`
-- `core/session_manager.py:819`
+- `core/session_manager.py:812`
+- `core/session_manager.py:824`
 - `routes/history/history_routes.py:1478`
-- `routes/session_routes.py:1110`
+- `routes/session_routes.py:1123`
 
-## `SessionManager._touch_session` — method, line 905
+## `SessionManager._touch_session` — method, line 912
 - **called from:**
-- `core/session_manager.py:822`
+- `core/session_manager.py:827`
 
-## `SessionManager.create_session` — method, line 919
+## `SessionManager.create_session` — method, line 926
 - **called from:**
-- `core/session_manager.py:1113`
+- `core/session_manager.py:1133`
 - `routes/compare/compare_routes.py:187`
 - `routes/history/history_routes.py:1101`
 - `routes/research/research_routes.py:849`
-- `routes/session_routes.py:656`
-- `routes/session_routes.py:1279`
+- `routes/session_routes.py:669`
+- `routes/session_routes.py:1292`
 - `routes/webhook/webhook_routes.py:306`
 - `routes/webhook/webhook_routes.py:367`
 - `scripts/eval_odysseus_contextual_tool_use.py:880`
@@ -316,6 +319,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/session_tools.py:61`
 - `src/agent_tools/session_tools.py:460`
 - `src/agent_tools/session_tools.py:501`
+- `src/subagent_sessions.py:90`
 - `tests/test_admin_listing_authorization.py:45`
 - `tests/test_auth_session_revocation.py:52`
 - `tests/test_auth_session_revocation.py:53`
@@ -337,18 +341,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_session_cwd_persistence.py:24`
 - `tests/test_session_discovery_message_count.py:33`
 - `tests/test_session_header_persistence.py:23`
+- `tests/test_subagent_sessions.py:41`
 - `tests/test_truncate_message_count_regression.py:28`
 - `tests/test_truncate_message_count_regression.py:58`
 
-## `SessionManager.delete_session` — method, line 975
+## `SessionManager.delete_session` — method, line 988
 - **called from:**
 - `routes/session_routes.py:449`
-- `routes/session_routes.py:918`
-- `routes/session_routes.py:943`
-- `routes/session_routes.py:980`
-- `routes/session_routes.py:981`
-- `routes/session_routes.py:1455`
+- `routes/session_routes.py:931`
+- `routes/session_routes.py:956`
+- `routes/session_routes.py:993`
+- `routes/session_routes.py:994`
 - `routes/session_routes.py:1468`
+- `routes/session_routes.py:1481`
 - `scripts/run_sft_environment_expansion.py:740`
 - `scripts/run_sft_overnight_fixture_flows.py:580`
 - `src/agent_tools/session_tools.py:404`
@@ -358,7 +363,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_session_ghost_delete.py:133`
 - `tests/test_session_manager.py:106`
 
-## `SessionManager.update_session_name` — method, line 1026
+## `SessionManager.update_session_name` — method, line 1039
 - **called from:**
 - `routes/chat_helpers.py:637`
 - `routes/chat_helpers.py:692`
@@ -367,26 +372,28 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:753`
 - `routes/chat_helpers.py:800`
 - `routes/chat_helpers.py:808`
-- `routes/session_routes.py:708`
-- `routes/session_routes.py:876`
+- `routes/session_routes.py:721`
+- `routes/session_routes.py:889`
 - `src/agent_tools/session_tools.py:373`
 
-## `SessionManager.archive_session` — method, line 1046
+## `SessionManager.archive_session` — method, line 1059
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `SessionManager.mark_important` — method, line 1066
+## `SessionManager.mark_important` — method, line 1079
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `SessionManager.get_sessions_for_user` — method, line 1091
+## `SessionManager.get_sessions_for_user` — method, line 1104
 - **called from:**
 - `routes/session_routes.py:458`
-- `routes/session_routes.py:1425`
-- `routes/session_routes.py:1479`
+- `routes/session_routes.py:1438`
+- `routes/session_routes.py:1492`
 - `src/agent_tools/session_tools.py:118`
+- `tests/test_subagent_sessions.py:65`
+- `tests/test_subagent_sessions.py:66`
 
-## `SessionManager.save_sessions` — method, line 1100
+## `SessionManager.save_sessions` — method, line 1120
 - **called from:**
 - `routes/chat_helpers.py:1949`
 - `routes/chat_helpers.py:1966`
@@ -406,21 +413,21 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/history/history_routes.py:1624`
 - `routes/research/research_routes.py:859`
 - `routes/research/research_routes.py:887`
-- `routes/session_routes.py:912`
-- `routes/session_routes.py:1263`
-- `routes/session_routes.py:1288`
+- `routes/session_routes.py:925`
+- `routes/session_routes.py:1276`
+- `routes/session_routes.py:1301`
 - `routes/webhook/webhook_routes.py:311`
 - `routes/webhook/webhook_routes.py:373`
 - `routes/webhook/webhook_routes.py:386`
-- `src/agent_jobs.py:335`
+- `src/agent_jobs.py:336`
 - `src/bg_monitor.py:208`
 - `src/chat_handler.py:378`
 
-## `SessionManager.ensure_task_session` — method, line 1103
+## `SessionManager.ensure_task_session` — method, line 1123
 - **called from:**
 - `src/task_scheduler.py:1718`
 - `src/task_scheduler.py:1897`
 
-## `SessionManager.cleanup_empty_sessions` — method, line 1122
+## `SessionManager.cleanup_empty_sessions` — method, line 1142
 - **called from:**
 - `tests/test_session_manager_cleanup.py:29`

@@ -133,6 +133,26 @@ def test_web_reader_capabilities_follow_concrete_sources(tool, content, effects,
         assert capabilities_for_action(tool, json.dumps(content)) == capability
 
 
+@pytest.mark.parametrize("content,effects,integrity", [
+    ({"path": "/workspace/a.png"}, {ToolEffect.READ_WORKSPACE}, ResultIntegrity.WORKSPACE_UNTRUSTED),
+    ({"url": "https://example.com/a.png"}, {ToolEffect.BROKERED_NETWORK_READ, ToolEffect.NETWORK_EGRESS}, ResultIntegrity.EXTERNAL_UNTRUSTED),
+    ({"path": "/workspace/a.png", "save_to_gallery": True},
+     {ToolEffect.READ_WORKSPACE, ToolEffect.WRITE_PRIVATE}, ResultIntegrity.WORKSPACE_UNTRUSTED),
+])
+def test_fetch_image_capabilities_follow_source_and_gallery_write(content, effects, integrity):
+    capability = capabilities_for_action("fetch_image", content)
+    assert capability.effects == frozenset(effects)
+    assert capability.result_integrity == integrity
+    assert capabilities_for_action("fetch_image", json.dumps(content)) == capability
+
+
+def test_agent_delegation_capabilities_remain_fail_high():
+    spawn = capabilities_for_tool("spawn_agent")
+    assert ToolEffect.EXECUTE_CODE in spawn.effects
+    assert ToolEffect.DESTRUCTIVE in spawn.effects
+    assert capabilities_for_tool("check_agents").effects == frozenset({ToolEffect.READ_PRIVATE})
+
+
 def test_external_web_result_blocks_later_code_execution():
     context = ToolRunSecurityContext()
 
@@ -539,10 +559,9 @@ def test_native_untrusted_tool_result_keeps_cross_turn_provenance():
         ],
     )
 
-    # (2026-11-01) skip the synthetic per-round datetime tool result appended last
     tool_message = next(
         m for m in reversed(messages)
-        if m.get("role") == "tool" and not str(m.get("tool_call_id", "")).startswith("call_dt_")
+        if m.get("role") == "tool"
     )
     assert tool_message["role"] == "tool"
     assert tool_message["metadata"]["tool_gate_untrusted"] is True
@@ -831,10 +850,9 @@ def test_result_folding_is_transport_and_status_consistent(
     )
 
     assert messages_contain_external_untrusted_context(messages) is expected_taint
-    # (2026-11-01) skip the synthetic per-round datetime tool result appended last
     result_message = next(
         (m for m in reversed(messages)
-         if m.get("role") == "tool" and not str(m.get("tool_call_id", "")).startswith("call_dt_")),
+         if m.get("role") == "tool"),
         messages[-1],  # fenced path: no tool message, the untrusted block is last
     )
     assert result_message["metadata"]["tool_gate_untrusted"] is expected_taint

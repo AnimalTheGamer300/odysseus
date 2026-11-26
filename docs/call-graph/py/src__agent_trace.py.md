@@ -15,7 +15,7 @@
 
 ## `CanonicalTraceEvent.to_dict` — method, line 54
 - **called from:**
-- `core/models.py:175`
+- `core/models.py:179`
 - `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
@@ -23,26 +23,26 @@
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28764`
-- `src/agent_loop.py:31332`
-- `src/agent_loop.py:31593`
-- `src/agent_loop.py:31858`
-- `src/agent_loop.py:31898`
-- `src/agent_loop.py:31929`
-- `src/agent_loop.py:31982`
-- `src/agent_loop.py:32315`
-- `src/agent_loop.py:34530`
-- `src/agent_loop.py:36565`
-- `src/agent_loop.py:36888`
-- `src/agent_loop.py:37101`
-- `src/agent_loop.py:37156`
-- `src/agent_loop.py:37213`
-- `src/agent_loop.py:37547`
-- `src/agent_loop.py:37559`
-- `src/agent_loop.py:37665`
-- `src/agent_loop.py:38643`
-- `src/agent_loop.py:38644`
-- `src/agent_loop.py:38649`
+- `src/agent_loop.py:28792`
+- `src/agent_loop.py:31360`
+- `src/agent_loop.py:31621`
+- `src/agent_loop.py:31886`
+- `src/agent_loop.py:31926`
+- `src/agent_loop.py:31957`
+- `src/agent_loop.py:32010`
+- `src/agent_loop.py:32343`
+- `src/agent_loop.py:34558`
+- `src/agent_loop.py:36593`
+- `src/agent_loop.py:36916`
+- `src/agent_loop.py:37129`
+- `src/agent_loop.py:37184`
+- `src/agent_loop.py:37241`
+- `src/agent_loop.py:37575`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37693`
+- `src/agent_loop.py:38671`
+- `src/agent_loop.py:38672`
+- `src/agent_loop.py:38677`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -195,7 +195,7 @@
 
 ## `CanonicalTrace.to_list` — method, line 103
 - **called from:**
-- `src/agent_loop.py:38637`
+- `src/agent_loop.py:38665`
 - `src/agent_runtime/completion.py:388`
 - `src/agent_runtime/completion.py:389`
 - `tests/test_agent_evidence.py:850`
@@ -304,14 +304,14 @@
 ## `_TraceBuilder.add` — method, line 197
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -363,7 +363,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `_TraceBuilder.gap` — method, line 226
 - **called from:**

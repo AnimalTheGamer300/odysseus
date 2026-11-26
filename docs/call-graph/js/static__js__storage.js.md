@@ -136,7 +136,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16992 more (grep the name in repo)
+- … +17023 more (grep the name in repo)
 
 ## `set` — function, line 72
 - **called from:**
@@ -147,9 +147,9 @@
 - `companion/routes.py:151`
 - `core/auth.py:225`
 - `core/database.py:67`
-- `core/database.py:2262`
+- `core/database.py:2298`
 - `core/platform_compat.py:221`
-- `core/session_manager.py:710`
+- `core/session_manager.py:715`
 - `mcp_servers/email_server.py:61`
 - `mcp_servers/email_server.py:572`
 - `mcp_servers/email_server.py:1020`
@@ -200,7 +200,7 @@
 - `routes/cookbook_routes.py:2877`
 - `routes/cookbook_routes.py:3326`
 - `routes/cookbook_routes.py:3872`
-- … +2024 more (grep the name in repo)
+- … +2026 more (grep the name in repo)
 
 ## `remove` — function, line 83
 - **called from:**
@@ -264,7 +264,7 @@
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- … +1521 more (grep the name in repo)
+- … +1522 more (grep the name in repo)
 
 ## `loadToggleState` — function, line 93
 - **called from:**

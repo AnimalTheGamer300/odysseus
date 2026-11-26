@@ -223,7 +223,7 @@
 - `static/js/chat.js:9079`
 - `static/js/chat.js:9080`
 - `static/js/chat.js:9087`
-- … +954 more (grep the name in repo)
+- … +956 more (grep the name in repo)
 
 ## `sep` — arrow, line 67
 - **called from:**

@@ -45,8 +45,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:25985`
-- `src/agent_loop.py:33993`
+- `src/agent_loop.py:26013`
+- `src/agent_loop.py:34021`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`

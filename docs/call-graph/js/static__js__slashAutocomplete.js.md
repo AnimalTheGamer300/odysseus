@@ -108,7 +108,7 @@
 - `static/js/calendar.js:4504`
 - `static/js/calendar.js:4547`
 - `static/js/calendar.js:4570`
-- … +12 more (grep the name in repo)
+- … +15 more (grep the name in repo)
 
 ## `_esc` — function, line 187
 - **called from:**
@@ -275,6 +275,9 @@
 - `static/js/settings.js:933`
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
+- `static/js/subagents.js:77`
+- `static/js/subagents.js:111`
+- `static/js/subagents.js:121`
 
 ## `insert` — arrow, line 256
 - **called from:**
@@ -338,4 +341,4 @@
 - `scripts/run_sft_environment_expansion.py:25`
 - `scripts/run_sft_overnight_fixture_flows.py:20`
 - `scripts/test_clean_tool_loop.py:20`
-- … +81 more (grep the name in repo)
+- … +82 more (grep the name in repo)

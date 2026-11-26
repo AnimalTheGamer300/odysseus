@@ -16,8 +16,8 @@
 - **called from:**
 - `services/skills/publication.py:55`
 - `services/skills/publication.py:55`
-- `src/agent_loop.py:20503`
-- `src/agent_loop.py:20521`
+- `src/agent_loop.py:20507`
+- `src/agent_loop.py:20525`
 - `tests/test_process_lifecycle.py:319`
 - `tests/test_process_lifecycle.py:325`
 - `tests/test_process_lifecycle.py:330`
@@ -83,7 +83,7 @@
 - `routes/editor_agent_routes.py:1206`
 - `routes/email/email_routes.py:1581`
 - `routes/email/email_routes.py:1584`
-- `routes/session_routes.py:1594`
+- `routes/session_routes.py:1607`
 - `routes/shell_routes.py:549`
 - `routes/shell_routes.py:550`
 - `scripts/agent_migration_manifest.py:353`

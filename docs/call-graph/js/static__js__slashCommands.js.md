@@ -664,8 +664,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -721,7 +721,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `destroy` — method?, line 2312
 - **called from:**
@@ -972,8 +972,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -1029,7 +1029,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `destroy` — method?, line 2630
 - **called from:**
@@ -1296,8 +1296,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -1353,7 +1353,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `_clearHalos` — function, line 2916
 - **called from:**
@@ -1525,8 +1525,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -1582,7 +1582,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `_clearHalos` — function, line 3145
 - **called from:**
@@ -1818,8 +1818,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -1875,7 +1875,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `tick` — arrow, line 3383
 - **called from:**
@@ -2060,8 +2060,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -2117,7 +2117,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `tick` — arrow, line 3615
 - **called from:**
@@ -2312,8 +2312,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -2369,7 +2369,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `tick` — arrow, line 3828
 - **called from:**
@@ -2539,8 +2539,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -2596,7 +2596,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `tick` — arrow, line 4028
 - **called from:**
@@ -2770,8 +2770,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -2827,7 +2827,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `tick` — arrow, line 4247
 - **called from:**
@@ -2862,7 +2862,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/gallery/gallery_routes.py:109`
 - `routes/gallery/gallery_routes.py:110`
 - `routes/model_routes.py:1506`
-- `routes/session_routes.py:1045`
+- `routes/session_routes.py:1058`
 - `routes/shell_routes.py:2077`
 - `routes/shell_routes.py:2204`
 - `scripts/diffusion_server.py:101`
@@ -2877,10 +2877,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4586`
-- `src/llm_core.py:4587`
-- `src/llm_core.py:4785`
-- `src/llm_core.py:5145`
+- `src/llm_core.py:4619`
+- `src/llm_core.py:4620`
+- `src/llm_core.py:4818`
+- `src/llm_core.py:5178`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`
@@ -2987,8 +2987,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -3044,7 +3044,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `_clearHalos` — function, line 4480
 - **called from:**
@@ -3195,8 +3195,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -3252,7 +3252,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `_clearHalos` — function, line 4694
 - **called from:**
@@ -3454,8 +3454,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `app.py:507`
 - `app.py:1356`
 - `app.py:1376`
-- `core/database.py:3084`
-- `core/session_manager.py:989`
+- `core/database.py:3121`
+- `core/session_manager.py:1002`
 - `routes/auth_routes.py:474`
 - `routes/auth_routes.py:487`
 - `routes/backup_routes.py:200`
@@ -3511,7 +3511,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:5506`
 - `routes/email/email_routes.py:5511`
 - `routes/email/email_routes.py:6640`
-- … +550 more (grep the name in repo)
+- … +554 more (grep the name in repo)
 
 ## `cleanup` — arrow, line 4980
 - **called from:**

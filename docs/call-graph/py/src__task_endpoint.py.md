@@ -14,14 +14,14 @@
 - `routes/memory/memory_routes.py:374`
 - `routes/memory/memory_routes.py:378`
 - `routes/session_routes.py:394`
-- `routes/session_routes.py:1536`
+- `routes/session_routes.py:1549`
 - `src/session_actions.py:123`
 - `src/task_endpoint.py:67`
 
 ## `resolve_task_candidates` — function, line 22
 - **called from:**
 - `routes/email/email_pollers.py:774`
-- `routes/session_routes.py:1562`
+- `routes/session_routes.py:1575`
 - `src/builtin_actions.py:693`
 - `src/builtin_actions.py:1541`
 - `src/builtin_actions.py:1848`

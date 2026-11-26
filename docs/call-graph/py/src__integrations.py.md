@@ -223,7 +223,7 @@
 - `scripts/verify_notes_browser_runtime.py:87`
 - `services/memory/skill_importer.py:162`
 - `services/youtube/youtube_handler.py:156`
-- `src/agent_jobs.py:355`
+- `src/agent_jobs.py:356`
 - `src/agent_runs.py:90`
 - `src/agent_tools/subprocess_tools.py:756`
 - `src/ai_interaction.py:1767`
@@ -351,7 +351,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_integrations_prompt` — function, line 752
 - **called from:**
-- `src/agent_loop.py:15399`
+- `src/agent_loop.py:15403`
 
 ## `migrate_from_settings` — function, line 778
 - **called from:**

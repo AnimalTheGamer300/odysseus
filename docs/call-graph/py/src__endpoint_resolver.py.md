@@ -29,7 +29,7 @@
 
 ## `_rewrite_docker_host_for_native_runtime` — function, line 82
 - **called from:**
-- `src/agent_loop.py:26832`
+- `src/agent_loop.py:26860`
 - `src/endpoint_resolver.py:178`
 - `src/endpoint_resolver.py:187`
 - `tests/test_provider_endpoints_normalization.py:32`
@@ -151,8 +151,8 @@
 - `routes/compare/compare_routes.py:151`
 - `routes/compare/compare_routes.py:173`
 - `routes/session_routes.py:500`
-- `routes/session_routes.py:591`
-- `routes/session_routes.py:758`
+- `routes/session_routes.py:604`
+- `routes/session_routes.py:771`
 - `routes/webhook/webhook_routes.py:299`
 - `routes/webhook/webhook_routes.py:327`
 - `services/skills/model_selection.py:32`
@@ -280,8 +280,8 @@
 - `routes/model_routes.py:2998`
 - `routes/research/research_routes.py:208`
 - `routes/session_routes.py:500`
-- `routes/session_routes.py:591`
-- `routes/session_routes.py:758`
+- `routes/session_routes.py:604`
+- `routes/session_routes.py:771`
 - `routes/skills_routes.py:632`
 - `routes/webhook/webhook_routes.py:300`
 - `routes/webhook/webhook_routes.py:328`
@@ -336,7 +336,7 @@
 - `src/agent_runtime/context_resolution.py:265`
 - `src/agent_tools/model_interaction_tools.py:217`
 - `src/ai_interaction.py:157`
-- `src/llm_core.py:2607`
+- `src/llm_core.py:2640`
 - `src/model_context.py:438`
 - `src/model_context.py:533`
 - `tests/test_endpoint_resolver_urls.py:80`
@@ -367,9 +367,9 @@
 - `routes/compare/compare_routes.py:178`
 - `routes/model_routes.py:735`
 - `routes/research/research_routes.py:208`
-- `routes/session_routes.py:604`
-- `routes/session_routes.py:675`
-- `routes/session_routes.py:772`
+- `routes/session_routes.py:617`
+- `routes/session_routes.py:688`
+- `routes/session_routes.py:785`
 - `routes/skills_routes.py:633`
 - `routes/webhook/webhook_routes.py:310`
 - `routes/webhook/webhook_routes.py:343`
@@ -436,7 +436,7 @@
 - `routes/research/research_routes.py:824`
 - `routes/session_routes.py:388`
 - `routes/session_routes.py:400`
-- `routes/session_routes.py:836`
+- `routes/session_routes.py:849`
 - `routes/skills_routes.py:625`
 - `routes/task/task_routes.py:1204`
 - `routes/task/task_routes.py:1206`

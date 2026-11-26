@@ -129,6 +129,9 @@
 - `static/js/settings.js:933`
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
+- `static/js/subagents.js:77`
+- `static/js/subagents.js:111`
+- `static/js/subagents.js:121`
 
 ## `wireTransformDrag` — function, line 458
 - **called from:**

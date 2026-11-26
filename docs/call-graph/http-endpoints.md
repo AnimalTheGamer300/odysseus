@@ -1,6 +1,6 @@
 # HTTP endpoints (FastAPI) ↔ JS fetch() callers
 
-551 route decorators found. JS side: 1086 literal `fetch('/...')` call sites.
+552 route decorators found. JS side: 1088 literal `fetch('/...')` call sites.
 
 Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 
@@ -2493,7 +2493,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/settings.js:1124` → `/api/search/query`
 
 ## `POST /api/session`
-- handler: `create_session` — `routes/session_routes.py:553`
+- handler: `create_session` — `routes/session_routes.py:566`
 - **JS callers:**
   - `static/js/chat.js:9444` → `/api/session`
   - `static/js/compare/index.js:311` → `/api/session`
@@ -2512,7 +2512,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/tasks.js:2705` → `/api/session`
 
 ## `POST /api/session/openai`
-- handler: `create_session_openai` — `routes/session_routes.py:1267`
+- handler: `create_session_openai` — `routes/session_routes.py:1280`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{session_id}/compact`
@@ -2522,7 +2522,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
 
 ## `POST /api/session/{session_id}/compact`
-- handler: `compact_session` — `routes/session_routes.py:1331`
+- handler: `compact_session` — `routes/session_routes.py:1344`
 - **JS callers:**
   - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
   - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
@@ -2533,7 +2533,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/chat.js:1184` → `/api/session/${encodeURIComponent(sid)}/context`
 
 ## `GET /api/session/{session_id}/context_info`
-- handler: `get_context_info` — `routes/session_routes.py:1671`
+- handler: `get_context_info` — `routes/session_routes.py:1684`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{session_id}/delete-messages`
@@ -2554,7 +2554,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/chat.js:1133` → `/api/session/${encodeURIComponent(sid)}/generation-settings`
 
 ## `POST /api/session/{session_id}/important`
-- handler: `mark_session_important` — `routes/session_routes.py:1294`
+- handler: `mark_session_important` — `routes/session_routes.py:1307`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{session_id}/mark-stopped`
@@ -2597,39 +2597,44 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `DELETE /api/session/{sid}`
-- handler: `delete_session` — `routes/session_routes.py:963`
+- handler: `delete_session` — `routes/session_routes.py:976`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `PATCH /api/session/{sid}`
-- handler: `rename_session` — `routes/session_routes.py:694`
+- handler: `rename_session` — `routes/session_routes.py:707`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{sid}/archive`
-- handler: `archive_session` — `routes/session_routes.py:1056`
+- handler: `archive_session` — `routes/session_routes.py:1069`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{sid}/delete`
-- handler: `delete_session_beacon` — `routes/session_routes.py:916`
+- handler: `delete_session_beacon` — `routes/session_routes.py:929`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/session/{sid}/deletion-info`
-- handler: `session_deletion_info` — `routes/session_routes.py:952`
+- handler: `session_deletion_info` — `routes/session_routes.py:965`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/session/{sid}/export`
-- handler: `export_session` — `routes/session_routes.py:1169`
+- handler: `export_session` — `routes/session_routes.py:1182`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{sid}/inject_messages`
-- handler: `inject_messages` — `routes/session_routes.py:880`
+- handler: `inject_messages` — `routes/session_routes.py:893`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/session/{sid}/retitle`
-- handler: `retitle_session` — `routes/session_routes.py:800`
+- handler: `retitle_session` — `routes/session_routes.py:813`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
+## `GET /api/session/{sid}/subagents`
+- handler: `session_subagents` — `routes/session_routes.py:553`
+- **JS callers:**
+  - `static/js/subagents.js:86` → `/api/session/${encodeURIComponent(sid)}/subagents`
+
 ## `POST /api/session/{sid}/unarchive`
-- handler: `unarchive_session` — `routes/session_routes.py:1094`
+- handler: `unarchive_session` — `routes/session_routes.py:1107`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/sessions`
@@ -2640,30 +2645,30 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/slashCommands.js:2023` → `/api/sessions`
 
 ## `DELETE /api/sessions/all`
-- handler: `delete_all_sessions` — `routes/session_routes.py:1000`
+- handler: `delete_all_sessions` — `routes/session_routes.py:1013`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `GET /api/sessions/archived`
-- handler: `list_archived_sessions` — `routes/session_routes.py:1124`
+- handler: `list_archived_sessions` — `routes/session_routes.py:1137`
 - **JS callers:**
   - `static/js/documentLibrary.js:2590` → `/api/sessions/archived?limit=100&sort=recent`
   - `static/js/sessions.js:3571` → `/api/sessions/archived?`
   - `static/js/sessions.js:3924` → `/api/sessions/archived?`
 
 ## `POST /api/sessions/auto-sort`
-- handler: `auto_sort_sessions` — `routes/session_routes.py:1413`
+- handler: `auto_sort_sessions` — `routes/session_routes.py:1426`
 - **JS callers:**
   - `static/app.js:1477` → `/api/sessions/auto-sort`
   - `static/js/documentLibrary.js:2552` → `/api/sessions/auto-sort`
   - `static/js/slashCommands.js:1163` → `/api/sessions/auto-sort`
 
 ## `POST /api/sessions/bulk-delete`
-- handler: `bulk_delete_sessions` — `routes/session_routes.py:921`
+- handler: `bulk_delete_sessions` — `routes/session_routes.py:934`
 - **JS callers:**
   - `static/js/compare/index.js:64` → `/api/sessions/bulk-delete`
 
 ## `POST /api/sessions/save`
-- handler: `sessions_save_now` — `routes/session_routes.py:1259`
+- handler: `sessions_save_now` — `routes/session_routes.py:1272`
 - _no literal JS fetch found (dynamic URL, server-side call, or unused)_
 
 ## `POST /api/shell/exec`
@@ -3740,6 +3745,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - `static/js/slashCommands.js:1932` → `/api/personal`
 - `static/js/slashCommands.js:2071` → `/api/session/`
 - `static/js/slashCommands.js:5187` → `/api/memory`
+- `static/js/subagents.js:86` → `/api/session/`
 - `static/js/tasks.js:52` → `/api/tasks?include_last_run=true`
 - `static/js/tasks.js:81` → `/api/tasks`
 - `static/js/tasks.js:92` → `/api/tasks/`

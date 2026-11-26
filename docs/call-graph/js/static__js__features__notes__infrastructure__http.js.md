@@ -70,7 +70,7 @@
 - `routes/gallery/gallery_routes.py:2705`
 - `routes/gallery/gallery_routes.py:2843`
 - `routes/gallery/gallery_routes.py:2933`
-- … +1088 more (grep the name in repo)
+- … +1089 more (grep the name in repo)
 
 ## `saveNote` — function, line 4
 - **called from:**

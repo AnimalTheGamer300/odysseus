@@ -48,7 +48,7 @@
 - `scripts/probe_empty_search_recovery.py:54`
 - `scripts/probe_fixed_search_evidence.py:51`
 - `scripts/probe_fixed_search_evidence.py:66`
-- `src/agent_loop.py:21381`
+- `src/agent_loop.py:21385`
 - `src/agent_runtime/authority.py:226`
 - `src/tool_policy.py:255`
 - `src/tool_policy.py:264`
@@ -105,9 +105,9 @@
 ## `ToolPolicy.all_disabled_names` — method, line 176
 - **called from:**
 - `routes/chat_routes.py:3779`
-- `src/agent_loop.py:21639`
-- `src/agent_loop.py:21826`
-- `src/agent_loop.py:21863`
+- `src/agent_loop.py:21643`
+- `src/agent_loop.py:21830`
+- `src/agent_loop.py:21891`
 - `src/agent_runtime/authority.py:228`
 - `src/clean_agent_preview.py:5673`
 - `src/turn_contract.py:6445`
@@ -123,12 +123,12 @@
 - `routes/chat_routes.py:4065`
 - `routes/chat_routes.py:4409`
 - `src/agent_loop.py:621`
-- `src/agent_loop.py:17679`
-- `src/agent_loop.py:21435`
-- `src/agent_loop.py:22000`
-- `src/agent_loop.py:22084`
-- `src/agent_loop.py:22188`
-- `src/agent_loop.py:33562`
+- `src/agent_loop.py:17683`
+- `src/agent_loop.py:21439`
+- `src/agent_loop.py:22028`
+- `src/agent_loop.py:22112`
+- `src/agent_loop.py:22216`
+- `src/agent_loop.py:33590`
 - `src/agent_tools/web_tools.py:420`
 - `src/agent_tools/web_tools_prewave3.py:424`
 - `src/tool_execution.py:1764`
@@ -172,11 +172,11 @@
 ## `known_tool_names` — function, line 204
 - **called from:**
 - `scripts/dump_agent_prompt.py:184`
-- `src/agent_loop.py:21850`
-- `src/agent_loop.py:21902`
-- `src/agent_loop.py:23354`
-- `src/agent_loop.py:24000`
-- `src/agent_loop.py:24140`
+- `src/agent_loop.py:21878`
+- `src/agent_loop.py:21930`
+- `src/agent_loop.py:23382`
+- `src/agent_loop.py:24028`
+- `src/agent_loop.py:24168`
 - `src/tool_policy.py:251`
 - `tests/runtime_evidence_helpers.py:29`
 - `tests/test_client_tool_contract.py:23`

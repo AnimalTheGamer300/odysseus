@@ -470,8 +470,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:25985`
-- `src/agent_loop.py:33993`
+- `src/agent_loop.py:26013`
+- `src/agent_loop.py:34021`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -842,16 +842,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:415`
 - `core/auth.py:710`
 - `core/database.py:109`
-- `core/database.py:517`
-- `core/database.py:1066`
-- `core/database.py:1685`
-- `core/database.py:1770`
-- `core/database.py:1837`
-- `core/database.py:1862`
-- `core/database.py:1887`
-- `core/database.py:2016`
-- `core/session_manager.py:718`
-- `core/session_manager.py:1096`
+- `core/database.py:525`
+- `core/database.py:1074`
+- `core/database.py:1097`
+- `core/database.py:1721`
+- `core/database.py:1806`
+- `core/database.py:1873`
+- `core/database.py:1898`
+- `core/database.py:1923`
+- `core/database.py:2052`
+- `core/session_manager.py:723`
+- `core/session_manager.py:1112`
+- `core/session_manager.py:1116`
 - `mcp_servers/email_server.py:219`
 - `mcp_servers/email_server.py:1578`
 - `routes/auth_routes.py:625`
@@ -888,9 +890,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:4651`
 - `routes/email/email_routes.py:6146`
 - `routes/email/email_routes.py:7333`
-- `routes/email/email_routes.py:7771`
-- `routes/email/email_routes.py:7782`
-- … +491 more (grep the name in repo)
+- … +493 more (grep the name in repo)
 
 ## `_isChatModel` — arrow, line 2686
 - **called from:**

@@ -243,7 +243,7 @@
 - **called from:**
 - `routes/chat_routes.py:3867`
 - `routes/chat_routes.py:5056`
-- `src/agent_loop.py:23506`
+- `src/agent_loop.py:23534`
 - `src/agent_runtime/authority.py:362`
 - `src/turn_contract.py:3156`
 - `src/turn_contract.py:3191`
@@ -381,8 +381,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21660`
-- `src/agent_loop.py:21704`
+- `src/agent_loop.py:21664`
+- `src/agent_loop.py:21708`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`
@@ -888,12 +888,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:502`
 - `src/agent_loop.py:526`
 - `src/agent_loop.py:605`
-- `src/agent_loop.py:21965`
-- `src/agent_loop.py:21966`
-- `src/agent_loop.py:21999`
-- `src/agent_loop.py:23517`
-- `src/agent_loop.py:32735`
-- `src/agent_loop.py:33572`
+- `src/agent_loop.py:21993`
+- `src/agent_loop.py:21994`
+- `src/agent_loop.py:22027`
+- `src/agent_loop.py:23545`
+- `src/agent_loop.py:32763`
+- `src/agent_loop.py:33600`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -910,7 +910,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/task_scheduler.py:2195`
 - `src/tool_approvals.py:413`
 - `src/tool_approvals.py:450`
-- `src/tool_capabilities.py:1029`
+- `src/tool_capabilities.py:1077`
 - `src/tool_execution.py:1754`
 - `src/tool_execution.py:1775`
 - `src/tool_execution.py:2099`
@@ -949,8 +949,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `TurnContract.schemas` — method, line 6411
 - **called from:**
 - `scripts/eval_followup_domain_continuity.py:129`
-- `src/agent_loop.py:21474`
-- `src/agent_loop.py:25790`
+- `src/agent_loop.py:21478`
+- `src/agent_loop.py:25818`
 - `src/clean_agent_preview.py:5680`
 - `tests/test_clean_agent_preview.py:1654`
 - `tests/test_clean_agent_preview.py:4480`
@@ -982,8 +982,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/audit_c5_benchmark_evidence.py:1560`
 - `scripts/ref_parity_audit.py:562`
-- `src/agent_loop.py:21660`
-- `src/agent_loop.py:21704`
+- `src/agent_loop.py:21664`
+- `src/agent_loop.py:21708`
 - `src/clean_agent_preview.py:6013`
 - `src/clean_agent_preview.py:7158`
 - `src/clean_agent_preview.py:7450`

@@ -4,7 +4,7 @@
 
 ## `latest_decision` — function, line 46
 - **called from:**
-- `src/agent_loop.py:21403`
+- `src/agent_loop.py:21407`
 - `src/clean_agent_preview.py:1534`
 - `src/clean_agent_preview.py:1596`
 - `tests/test_spec_router_request_scope.py:97`
@@ -13,8 +13,8 @@
 
 ## `clear_decision` — function, line 51
 - **called from:**
-- `src/agent_loop.py:21507`
-- `src/agent_loop.py:21534`
+- `src/agent_loop.py:21511`
+- `src/agent_loop.py:21538`
 - `src/spec_router.py:121`
 - `src/spec_router.py:234`
 

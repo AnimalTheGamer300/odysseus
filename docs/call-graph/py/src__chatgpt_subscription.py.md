@@ -42,7 +42,7 @@
 
 ## `is_chatgpt_subscription_base` — function, line 77
 - **called from:**
-- `core/session_manager.py:933`
+- `core/session_manager.py:942`
 - `routes/chat_helpers.py:1042`
 - `routes/chat_routes.py:2076`
 - `routes/chat_routes.py:2111`
@@ -51,7 +51,7 @@
 - `routes/model_routes.py:1697`
 - `routes/model_routes.py:2332`
 - `routes/model_routes.py:2943`
-- `routes/session_routes.py:673`
+- `routes/session_routes.py:686`
 - `src/llm_core.py:1162`
 - `src/llm_core.py:1397`
 
@@ -90,7 +90,7 @@
 - **called from:**
 - `routes/chat_routes.py:2469`
 - `routes/model_routes.py:1719`
-- `routes/session_routes.py:778`
+- `routes/session_routes.py:791`
 - `src/chatgpt_subscription.py:234`
 - `tests/test_chatgpt_reasoning_and_grouping.py:146`
 - `tests/test_chatgpt_reasoning_and_grouping.py:153`
@@ -421,7 +421,7 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16992 more (grep the name in repo)
+- … +17023 more (grep the name in repo)
 
 ## `UsageCache.put` — method, line 717
 - **called from:**
@@ -458,10 +458,10 @@
 - `routes/upload_routes.py:614`
 - `services/shell/service.py:119`
 - `services/shell/service.py:121`
-- `src/agent_loop.py:25944`
-- `src/agent_loop.py:25961`
-- `src/agent_loop.py:33914`
-- `src/agent_loop.py:33968`
+- `src/agent_loop.py:25972`
+- `src/agent_loop.py:25989`
+- `src/agent_loop.py:33942`
+- `src/agent_loop.py:33996`
 - `src/agent_tools/filesystem_tools.py:128`
 - `src/agent_tools/filesystem_tools.py:151`
 - `src/agent_tools/filesystem_tools.py:158`
@@ -513,7 +513,7 @@
 - `routes/gallery/gallery_routes.py:109`
 - `routes/gallery/gallery_routes.py:110`
 - `routes/model_routes.py:1506`
-- `routes/session_routes.py:1045`
+- `routes/session_routes.py:1058`
 - `routes/shell_routes.py:2077`
 - `routes/shell_routes.py:2204`
 - `scripts/diffusion_server.py:101`
@@ -528,10 +528,10 @@
 - `src/agent_tools/web_tools.py:2711`
 - `src/chatgpt_subscription.py:734`
 - `src/email_thread_parser.py:318`
-- `src/llm_core.py:4586`
-- `src/llm_core.py:4587`
-- `src/llm_core.py:4785`
-- `src/llm_core.py:5145`
+- `src/llm_core.py:4619`
+- `src/llm_core.py:4620`
+- `src/llm_core.py:4818`
+- `src/llm_core.py:5178`
 - `src/preset_manager.py:219`
 - `src/shutdown.py:34`
 - `src/skill_index.py:116`

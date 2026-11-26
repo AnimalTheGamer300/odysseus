@@ -6,7 +6,7 @@
 ## `normalize` — arrow, line 7
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34528`
+- `src/agent_loop.py:34556`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -34,7 +34,7 @@
 - `src/builtin_actions.py:892`
 - `src/tool_approvals.py:410`
 - `src/tool_approvals.py:467`
-- `src/tool_capabilities.py:1028`
+- `src/tool_capabilities.py:1076`
 - `src/tool_execution.py:1744`
 - `src/upload_handler.py:23`
 - `tests/process_resource_helpers.py:17`

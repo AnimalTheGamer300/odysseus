@@ -14820,7 +14820,11 @@ def _build_system_prompt(
         _ov_sig = _hl.sha256(_json.dumps(get_builtin_overrides() or {}, sort_keys=True).encode()).hexdigest()
     except Exception:
         _ov_sig = ""
-    cache_key = (frozenset(disabled_tools or []), bool(mcp_mgr), needs_admin, _rt_key, compact, _ov_sig, owner, suppress_local_context, suppress_skills)
+    # _build_base_prompt also reads this setting directly. Keep every input to
+    # the cached prompt in its key so toggling image generation cannot leave
+    # stale tool instructions behind until an unrelated cache invalidation.
+    image_gen_enabled = bool(get_setting("image_gen_enabled", False))
+    cache_key = (frozenset(disabled_tools or []), bool(mcp_mgr), needs_admin, _rt_key, compact, _ov_sig, owner, suppress_local_context, suppress_skills, image_gen_enabled)
     if _cached_base_prompt and _cached_base_prompt_key == cache_key and not active_document:
         agent_prompt = _cached_base_prompt
         # Skill index is user-editable (name + description), so it must never
@@ -21835,6 +21839,30 @@ async def stream_agent_loop(
             disabled_tools.update(_global_disabled)
     except Exception as _gd_err:  # settings hiccup must never break the loop
         logger.debug("[agent_loop] failed to read global disabled_tools: %s", _gd_err)
+    # Tool availability is not semantic routing. Full model surfaces bypass
+    # the routed subset, so enforce host execution availability through the
+    # same disabled set used by prompt construction, every schema branch, and
+    # dispatch. Without a valid bridge, host_shell has no execution backend.
+    _tui_availability_text = _extract_last_user_message(messages)
+    _tui_surface = str(
+        (client_runtime_context or {}).get("surface") or ""
+    ).strip().lower() in {"tui", "odysseus-tui"}
+    _tui_local_availability_turn = _tui_local_tool_constrained_turn(
+        _tui_availability_text,
+        workspace=workspace,
+        client_runtime_context=client_runtime_context,
+    ) or (
+        _tui_surface
+        and _is_explicit_local_network_request(_tui_availability_text)
+        and not _BACKEND_INFRA_REFERENCE_RE.search(_tui_availability_text)
+    )
+    if _tui_local_availability_turn:
+        # Backend-local tools would inspect Odysseus's agent workspace, not
+        # the TUI machine the user asked about. Do not advertise a plausible-
+        # looking executor pointed at the wrong host on full model surfaces.
+        disabled_tools.update(_BACKEND_LOCAL_COMPUTER_TOOLS)
+    if not _has_tui_host_bridge:
+        disabled_tools.add("host_shell")
     if _unattended_native_runtime:
         # No client is available to answer a clarification card in a native
         # unattended run. Make this a hard request-scoped denial so prompt

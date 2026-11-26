@@ -228,10 +228,10 @@
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:14153`
-- `src/agent_loop.py:18294`
-- `src/agent_loop.py:18296`
-- `src/agent_loop.py:18402`
-- `src/agent_loop.py:25704`
+- `src/agent_loop.py:18298`
+- `src/agent_loop.py:18300`
+- `src/agent_loop.py:18406`
+- `src/agent_loop.py:25732`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`
@@ -295,10 +295,10 @@
 
 ## `finish` — arrow, line 833
 - **called from:**
-- `src/agent_loop.py:32648`
-- `src/agent_loop.py:32661`
-- `src/agent_loop.py:32669`
-- `src/agent_loop.py:34529`
+- `src/agent_loop.py:32676`
+- `src/agent_loop.py:32689`
+- `src/agent_loop.py:32697`
+- `src/agent_loop.py:34557`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -423,10 +423,10 @@
 
 ## `finish` — arrow, line 1410
 - **called from:**
-- `src/agent_loop.py:32648`
-- `src/agent_loop.py:32661`
-- `src/agent_loop.py:32669`
-- `src/agent_loop.py:34529`
+- `src/agent_loop.py:32676`
+- `src/agent_loop.py:32689`
+- `src/agent_loop.py:32697`
+- `src/agent_loop.py:34557`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`

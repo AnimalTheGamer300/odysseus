@@ -20,7 +20,7 @@
 
 ## `is_session_recently_active` — function, line 32
 - **called from:**
-- `routes/session_routes.py:1459`
+- `routes/session_routes.py:1472`
 - `src/session_actions.py:84`
 
 ## `run_auto_sort` — function (async), line 46

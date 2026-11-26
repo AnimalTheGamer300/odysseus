@@ -17,8 +17,8 @@
 ## `prune_multimodal_images` — function, line 48
 - **called from:**
 - `src/clean_agent_preview.py:6302`
-- `src/llm_core.py:4640`
-- `src/llm_core.py:4714`
+- `src/llm_core.py:4673`
+- `src/llm_core.py:4747`
 - `tests/test_context_compactor.py:308`
 
 ## `_image_turn_label` — function, line 101
@@ -42,7 +42,7 @@
 
 ## `mid_message_compact_trigger_tokens` — function, line 202
 - **called from:**
-- `src/agent_loop.py:26596`
+- `src/agent_loop.py:26624`
 
 ## `_strip_think_blocks` — function, line 245
 - **called from:**
@@ -51,30 +51,30 @@
 - `src/agent_loop.py:9140`
 - `src/agent_loop.py:14479`
 - `src/agent_loop.py:14493`
-- `src/agent_loop.py:17214`
-- `src/agent_loop.py:17875`
-- `src/agent_loop.py:17922`
-- `src/agent_loop.py:18142`
-- `src/agent_loop.py:19425`
-- `src/agent_loop.py:19446`
-- `src/agent_loop.py:19464`
-- `src/agent_loop.py:19480`
-- `src/agent_loop.py:19491`
-- `src/agent_loop.py:19883`
-- `src/agent_loop.py:20278`
-- `src/agent_loop.py:20681`
-- `src/agent_loop.py:20690`
-- `src/agent_loop.py:25687`
-- `src/agent_loop.py:28656`
-- `src/agent_loop.py:30464`
-- `src/agent_loop.py:30567`
-- `src/agent_loop.py:30576`
-- `src/agent_loop.py:31253`
-- `src/agent_loop.py:31385`
-- `src/agent_loop.py:37387`
-- `src/agent_loop.py:37758`
-- `src/agent_loop.py:37839`
-- `src/agent_loop.py:38206`
+- `src/agent_loop.py:17218`
+- `src/agent_loop.py:17879`
+- `src/agent_loop.py:17926`
+- `src/agent_loop.py:18146`
+- `src/agent_loop.py:19429`
+- `src/agent_loop.py:19450`
+- `src/agent_loop.py:19468`
+- `src/agent_loop.py:19484`
+- `src/agent_loop.py:19495`
+- `src/agent_loop.py:19887`
+- `src/agent_loop.py:20282`
+- `src/agent_loop.py:20685`
+- `src/agent_loop.py:20694`
+- `src/agent_loop.py:25715`
+- `src/agent_loop.py:28684`
+- `src/agent_loop.py:30492`
+- `src/agent_loop.py:30595`
+- `src/agent_loop.py:30604`
+- `src/agent_loop.py:31281`
+- `src/agent_loop.py:31413`
+- `src/agent_loop.py:37415`
+- `src/agent_loop.py:37786`
+- `src/agent_loop.py:37867`
+- `src/agent_loop.py:38234`
 - `src/context_compactor.py:736`
 - `tests/test_context_compactor.py:321`
 - `tests/test_context_compactor.py:328`
@@ -164,7 +164,7 @@
 ## `generate_compaction_summary` — function (async), line 636
 - **called from:**
 - `routes/history/history_routes.py:1521`
-- `routes/session_routes.py:1363`
+- `routes/session_routes.py:1376`
 - `src/context_compactor.py:1160`
 - `tests/test_compaction_fidelity.py:139`
 - `tests/test_compaction_fidelity.py:166`
@@ -218,11 +218,11 @@
 - **called from:**
 - `routes/chat_helpers.py:1573`
 - `routes/chat_routes.py:1410`
-- `src/agent_loop.py:24612`
+- `src/agent_loop.py:24640`
 - `src/clean_agent_preview.py:5546`
 - `src/context_compactor.py:1123`
-- `src/llm_core.py:4651`
-- `src/llm_core.py:4732`
+- `src/llm_core.py:4684`
+- `src/llm_core.py:4765`
 - `tests/test_context_compactor.py:98`
 - `tests/test_context_compactor.py:123`
 - `tests/test_context_compactor.py:141`
@@ -255,8 +255,8 @@
 - **called from:**
 - `routes/chat_helpers.py:1566`
 - `routes/chat_routes.py:1398`
-- `src/agent_loop.py:24730`
-- `src/agent_loop.py:26590`
+- `src/agent_loop.py:24758`
+- `src/agent_loop.py:26618`
 - `tests/test_compaction_fidelity.py:197`
 - `tests/test_compaction_fidelity.py:206`
 - `tests/test_compaction_fidelity.py:235`
@@ -287,11 +287,11 @@
 - **called from:**
 - `routes/chat_routes.py:2597`
 - `routes/chat_routes.py:4526`
-- `src/agent_loop.py:27032`
+- `src/agent_loop.py:27060`
 - `src/context_compactor.py:1411`
 - `tests/test_context_compactor.py:765`
 - `tests/test_context_compactor.py:767`
 
 ## `apply_compaction_state_for_session` — function, line 1397
 - **called from:**
-- `src/agent_loop.py:27036`
+- `src/agent_loop.py:27064`

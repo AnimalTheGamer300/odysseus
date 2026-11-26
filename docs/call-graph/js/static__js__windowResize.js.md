@@ -43,10 +43,10 @@
 
 ## `begin` — function, line 124
 - **called from:**
-- `core/database.py:1399`
-- `core/database.py:1517`
-- `core/database.py:2249`
-- `core/database.py:2375`
+- `core/database.py:1435`
+- `core/database.py:1553`
+- `core/database.py:2285`
+- `core/database.py:2411`
 - `tests/test_chatgpt_session_binding.py:151`
 - `tests/test_chatgpt_session_binding.py:157`
 - `tests/test_cookbook_endpoint_registration.py:303`
@@ -157,10 +157,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:13852`
 - `src/agent_loop.py:14153`
-- `src/agent_loop.py:18294`
-- `src/agent_loop.py:18296`
-- `src/agent_loop.py:18402`
-- `src/agent_loop.py:25704`
+- `src/agent_loop.py:18298`
+- `src/agent_loop.py:18300`
+- `src/agent_loop.py:18406`
+- `src/agent_loop.py:25732`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

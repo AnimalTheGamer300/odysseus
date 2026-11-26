@@ -128,7 +128,7 @@
 - `tests/test_agent_render_ownership.py:81`
 - `tests/test_agent_rounds_exhausted.py:3588`
 - `tests/test_exact_approval_ungranted_process.py:33`
-- `tests/test_external_context_tool_gate.py:1345`
+- `tests/test_external_context_tool_gate.py:1363`
 - `tests/test_foreground_model_routing.py:50`
 - `tests/test_local_mcp_capabilities.py:531`
 - `tests/test_owned_resource_identity.py:49`

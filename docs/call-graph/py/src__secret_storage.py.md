@@ -17,11 +17,11 @@
 ## `encrypt` — function, line 57
 - **called from:**
 - `core/database.py:180`
-- `core/database.py:2717`
-- `core/database.py:2744`
-- `core/database.py:2746`
-- `core/database.py:2777`
-- `core/database.py:2779`
+- `core/database.py:2754`
+- `core/database.py:2781`
+- `core/database.py:2783`
+- `core/database.py:2814`
+- `core/database.py:2816`
 - `routes/calendar_routes.py:1028`
 - `routes/calendar_routes.py:1078`
 - `routes/calendar_routes.py:1107`
@@ -78,11 +78,11 @@
 
 ## `is_encrypted` — function, line 86
 - **called from:**
-- `core/database.py:2715`
-- `core/database.py:2743`
-- `core/database.py:2745`
-- `core/database.py:2776`
-- `core/database.py:2778`
+- `core/database.py:2752`
+- `core/database.py:2780`
+- `core/database.py:2782`
+- `core/database.py:2813`
+- `core/database.py:2815`
 - `src/integrations.py:195`
 - `tests/test_security_regressions.py:90`
 - `tests/test_security_regressions.py:91`

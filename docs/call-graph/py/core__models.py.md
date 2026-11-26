@@ -6,21 +6,25 @@
 - **called from:**
 - `app.py:690`
 - `src/ai_interaction.py:51`
+- `tests/test_subagent_sessions.py:33`
+- `tests/test_subagent_sessions.py:37`
 
 ## `get_session_manager_instance` — function, line 31
 - **called from:**
 - `src/context_compactor.py:1346`
 - `src/context_compactor.py:1407`
+- `src/subagent_sessions.py:49`
+- `tests/test_subagent_sessions.py:31`
 
 ## `_history_grants_chat_session_approval` — function, line 41
 - **called from:**
-- `core/models.py:198`
+- `core/models.py:202`
 
 ## `ChatMessage` — class, line 79
 - decorator: `dataclass`
 - **called from:**
-- `core/session_manager.py:252`
-- `core/session_manager.py:272`
+- `core/session_manager.py:255`
+- `core/session_manager.py:275`
 - `routes/chat_helpers.py:952`
 - `routes/chat_helpers.py:1959`
 - `routes/chat_helpers.py:1962`
@@ -36,11 +40,11 @@
 - `routes/history/history_routes.py:1536`
 - `routes/history/history_routes.py:1546`
 - `routes/research/research_routes.py:882`
-- `routes/session_routes.py:907`
-- `routes/session_routes.py:1380`
+- `routes/session_routes.py:920`
+- `routes/session_routes.py:1393`
 - `routes/webhook/webhook_routes.py:377`
 - `routes/webhook/webhook_routes.py:385`
-- `src/agent_jobs.py:326`
+- `src/agent_jobs.py:327`
 - `src/agent_tools/session_tools.py:250`
 - `src/agent_tools/session_tools.py:251`
 - `src/background_tool_jobs.py:179`
@@ -48,6 +52,8 @@
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:372`
 - `src/context_compactor.py:1331`
+- `src/subagent_sessions.py:134`
+- `src/subagent_sessions.py:142`
 - `src/task_scheduler.py:1934`
 - `src/task_scheduler.py:1942`
 - `tests/test_api_token_tool_authority.py:408`
@@ -77,13 +83,11 @@
 - `tests/test_cleanup_transcript_preservation.py:342`
 - `tests/test_database_test_isolation.py:45`
 - `tests/test_database_test_isolation.py:46`
-- `tests/test_fork_session_metadata.py:65`
-- `tests/test_fork_session_metadata.py:66`
-- … +95 more (grep the name in repo)
+- … +97 more (grep the name in repo)
 
 ## `ChatMessage.to_dict` — method, line 85
 - **called from:**
-- `core/models.py:175`
+- `core/models.py:179`
 - `routes/chat_routes.py:5692`
 - `services/memory/builtin_skills.py:66`
 - `services/memory/builtin_skills.py:73`
@@ -91,26 +95,26 @@
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28764`
-- `src/agent_loop.py:31332`
-- `src/agent_loop.py:31593`
-- `src/agent_loop.py:31858`
-- `src/agent_loop.py:31898`
-- `src/agent_loop.py:31929`
-- `src/agent_loop.py:31982`
-- `src/agent_loop.py:32315`
-- `src/agent_loop.py:34530`
-- `src/agent_loop.py:36565`
-- `src/agent_loop.py:36888`
-- `src/agent_loop.py:37101`
-- `src/agent_loop.py:37156`
-- `src/agent_loop.py:37213`
-- `src/agent_loop.py:37547`
-- `src/agent_loop.py:37559`
-- `src/agent_loop.py:37665`
-- `src/agent_loop.py:38643`
-- `src/agent_loop.py:38644`
-- `src/agent_loop.py:38649`
+- `src/agent_loop.py:28792`
+- `src/agent_loop.py:31360`
+- `src/agent_loop.py:31621`
+- `src/agent_loop.py:31886`
+- `src/agent_loop.py:31926`
+- `src/agent_loop.py:31957`
+- `src/agent_loop.py:32010`
+- `src/agent_loop.py:32343`
+- `src/agent_loop.py:34558`
+- `src/agent_loop.py:36593`
+- `src/agent_loop.py:36916`
+- `src/agent_loop.py:37129`
+- `src/agent_loop.py:37184`
+- `src/agent_loop.py:37241`
+- `src/agent_loop.py:37575`
+- `src/agent_loop.py:37587`
+- `src/agent_loop.py:37693`
+- `src/agent_loop.py:38671`
+- `src/agent_loop.py:38672`
+- `src/agent_loop.py:38677`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -207,14 +211,14 @@
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16992 more (grep the name in repo)
+- … +17023 more (grep the name in repo)
 
 ## `Session` — class, line 98
 - decorator: `dataclass`
 - **called from:**
-- `core/session_manager.py:188`
-- `core/session_manager.py:289`
-- `core/session_manager.py:953`
+- `core/session_manager.py:189`
+- `core/session_manager.py:292`
+- `core/session_manager.py:964`
 - `tests/test_api_token_tool_authority.py:387`
 - `tests/test_api_token_tool_authority.py:460`
 - `tests/test_background_tool_jobs.py:18`
@@ -238,7 +242,7 @@
 - `tests/test_cleanup_transcript_preservation.py:320`
 - `tests/test_cleanup_transcript_preservation.py:325`
 - `tests/test_cleanup_transcript_preservation.py:331`
-- `tests/test_external_context_tool_gate.py:290`
+- `tests/test_external_context_tool_gate.py:310`
 - `tests/test_history_display_model_hydration.py:249`
 - `tests/test_history_display_model_hydration.py:330`
 - `tests/test_interrupted_thinking_context.py:5`
@@ -274,23 +278,23 @@
 - `tests/test_session_manager.py:173`
 - … +5 more (grep the name in repo)
 
-## `Session.__post_init__` — method, line 133
+## `Session.__post_init__` — method, line 137
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `Session._history` — method, line 141
+## `Session._history` — method, line 145
 - decorator: `property`
 - **called from:**
 - `tests/test_compaction_summary_failure.py:82`
 - `tests/test_compaction_summary_failure.py:91`
 
-## `Session._history` — method, line 146
+## `Session._history` — method, line 150
 - decorator: `_history.setter`
 - **called from:**
 - `tests/test_compaction_summary_failure.py:82`
 - `tests/test_compaction_summary_failure.py:91`
 
-## `Session.add_message` — method, line 149
+## `Session.add_message` — method, line 153
 - **called from:**
 - `routes/chat_helpers.py:952`
 - `routes/chat_helpers.py:1962`
@@ -302,16 +306,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/history/history_routes.py:675`
 - `routes/history/history_routes.py:1127`
 - `routes/research/research_routes.py:882`
-- `routes/session_routes.py:907`
+- `routes/session_routes.py:920`
 - `routes/webhook/webhook_routes.py:377`
 - `routes/webhook/webhook_routes.py:385`
-- `src/agent_jobs.py:326`
+- `src/agent_jobs.py:327`
 - `src/agent_tools/session_tools.py:250`
 - `src/agent_tools/session_tools.py:251`
 - `src/agent_tools/session_tools.py:475`
 - `src/bg_monitor.py:199`
 - `src/chat_handler.py:370`
 - `src/chat_handler.py:371`
+- `src/subagent_sessions.py:134`
+- `src/subagent_sessions.py:140`
 - `src/task_scheduler.py:1913`
 - `src/task_scheduler.py:1921`
 - `tests/test_database_test_isolation.py:45`
@@ -348,7 +354,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_truncate_message_count_regression.py:31`
 - `tests/test_truncate_message_count_regression.py:61`
 
-## `Session.get_context_messages` — method, line 164
+## `Session.get_context_messages` — method, line 168
 - **called from:**
 - `routes/chat_helpers.py:1479`
 - `routes/history/history_routes.py:1210`
@@ -358,8 +364,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/memory_extractor.py:606`
 - `services/memory/memory_extractor.py:916`
 - `services/memory/skill_extractor.py:155`
-- `src/agent_jobs.py:315`
-- `src/agent_loop.py:25251`
+- `src/agent_jobs.py:316`
+- `src/agent_loop.py:25279`
 - `src/agent_tools/session_tools.py:221`
 - `src/agent_tools/session_tools.py:469`
 - `src/bg_monitor.py:183`
@@ -384,7 +390,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_tool_approval_task_scope.py:198`
 - `tests/test_truncate_message_count_regression.py:69`
 
-## `Session.get` — method, line 215
+## `Session.get` — method, line 219
 - **called from:**
 - `app.py:420`
 - `app.py:444`
@@ -446,8 +452,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/auth.py:205`
 - `core/auth.py:232`
 - `core/auth.py:244`
-- … +16992 more (grep the name in repo)
+- … +17023 more (grep the name in repo)
 
-## `Session.__getitem__` — method, line 219
+## `Session.__getitem__` — method, line 223
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_

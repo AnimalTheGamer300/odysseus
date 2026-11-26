@@ -586,7 +586,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:463`
 - `static/app.js:466`
 - `static/app.js:553`
-- … +1521 more (grep the name in repo)
+- … +1522 more (grep the name in repo)
 
 ## `_toggleDone` — function, line 1386
 - **called from:**

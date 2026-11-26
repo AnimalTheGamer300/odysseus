@@ -120,14 +120,14 @@
 ## `_Index.add` — method, line 118
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -179,7 +179,7 @@
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `_records` — function, line 128
 - **called from:**
@@ -607,6 +607,9 @@
 - `static/js/settings.js:933`
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
+- `static/js/subagents.js:77`
+- `static/js/subagents.js:111`
+- `static/js/subagents.js:121`
 
 ## `EffectLog.history` — method, line 377
 - **called from:**
@@ -701,9 +704,9 @@
 - `companion/pairing.py:168`
 - `core/auth.py:136`
 - `core/auth.py:159`
-- `core/database.py:1682`
-- `core/database.py:1740`
-- `core/database.py:1758`
+- `core/database.py:1718`
+- `core/database.py:1776`
+- `core/database.py:1794`
 - `routes/backup_routes.py:26`
 - `routes/backup_routes.py:32`
 - `routes/email/email_routes.py:4999`
@@ -771,11 +774,11 @@
 - `core/atomic_io.py:95`
 - `core/auth.py:135`
 - `core/auth.py:158`
-- `core/database.py:1681`
-- `core/database.py:1739`
-- `core/database.py:1747`
-- `core/database.py:1757`
-- `core/database.py:1779`
+- `core/database.py:1717`
+- `core/database.py:1775`
+- `core/database.py:1783`
+- `core/database.py:1793`
+- `core/database.py:1815`
 - `core/platform_compat.py:325`
 - `launcher.py:92`
 - `launcher.py:131`
@@ -821,7 +824,7 @@
 - `routes/mcp/mcp_routes.py:470`
 - `routes/mcp/mcp_routes.py:586`
 - `routes/mcp/mcp_routes.py:616`
-- … +502 more (grep the name in repo)
+- … +503 more (grep the name in repo)
 
 ## `EffectLog.index_launch` — method, line 454
 - **called from:**

@@ -223,6 +223,7 @@ async def _run_agent_job(
             parent_model=model,
             parent_headers=headers,
             preresolved=(url, model, headers),
+            job_id=job_id,
         )
         rec = _JOBS.get(job_id)
         if rec is None:

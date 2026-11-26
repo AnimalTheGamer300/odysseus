@@ -2959,17 +2959,13 @@ def test_qwen_explicit_session_create_uses_create_session_format():
         "audit helper abc\nmoonshotai/kimi-k3",
     )
 
-def test_qwen_explicit_session_find_uses_list_sessions_filter():
-    assert al._parse_qwen_explicit_session_find("List my chats") == (
-        "list_sessions",
-        "",
-    )
+def test_qwen_explicit_session_find_bypass_stays_retired():
+    # Retired after broad find/chat matching hijacked unrelated requests. The
+    # model routes genuine session lookups through its declared tools instead.
+    assert al._parse_qwen_explicit_session_find("List my chats") is None
     assert al._parse_qwen_explicit_session_find(
         "Find the audit helper abc chat in my chat list."
-    ) == (
-        "list_sessions",
-        "audit helper abc",
-    )
+    ) is None
     assert al._parse_qwen_explicit_session_find(
         "Find previous chats mentioning calendar tools"
     ) is None

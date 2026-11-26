@@ -607,10 +607,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finish` — arrow, line 2477
 - **called from:**
-- `src/agent_loop.py:32648`
-- `src/agent_loop.py:32661`
-- `src/agent_loop.py:32669`
-- `src/agent_loop.py:34529`
+- `src/agent_loop.py:32676`
+- `src/agent_loop.py:32689`
+- `src/agent_loop.py:32697`
+- `src/agent_loop.py:34557`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -767,8 +767,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:25985`
-- `src/agent_loop.py:33993`
+- `src/agent_loop.py:26013`
+- `src/agent_loop.py:34021`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`

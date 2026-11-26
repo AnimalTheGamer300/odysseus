@@ -58,7 +58,7 @@
 
 ## `listen` — arrow, line 168
 - **called from:**
-- `core/database.py:518`
+- `core/database.py:526`
 - `tests/cli/test_dev_cli_isolation.py:100`
 - `tests/test_chroma_client.py:33`
 - `tests/test_cleanup_transcript_preservation.py:148`

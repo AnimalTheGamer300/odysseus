@@ -379,7 +379,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/editor_agent_routes.py:1206`
 - `routes/email/email_routes.py:1581`
 - `routes/email/email_routes.py:1584`
-- `routes/session_routes.py:1594`
+- `routes/session_routes.py:1607`
 - `routes/shell_routes.py:549`
 - `routes/shell_routes.py:550`
 - `scripts/agent_migration_manifest.py:353`
@@ -670,14 +670,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `add` — arrow, line 1399
 - **called from:**
 - `companion/pairing.py:196`
-- `core/database.py:554`
-- `core/database.py:2269`
+- `core/database.py:562`
+- `core/database.py:2305`
 - `core/platform_compat.py:227`
-- `core/session_manager.py:418`
-- `core/session_manager.py:480`
-- `core/session_manager.py:714`
-- `core/session_manager.py:763`
-- `core/session_manager.py:950`
+- `core/session_manager.py:423`
+- `core/session_manager.py:485`
+- `core/session_manager.py:719`
+- `core/session_manager.py:768`
+- `core/session_manager.py:961`
 - `mcp_servers/email_server.py:65`
 - `mcp_servers/email_server.py:582`
 - `mcp_servers/email_server.py:1027`
@@ -729,7 +729,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:3877`
 - `routes/cookbook_routes.py:3964`
 - `routes/copilot_routes.py:77`
-- … +2025 more (grep the name in repo)
+- … +2029 more (grep the name in repo)
 
 ## `decide` — arrow, line 1434
 - **called from:**

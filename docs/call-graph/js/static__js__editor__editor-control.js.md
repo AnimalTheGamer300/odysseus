@@ -23,8 +23,8 @@
 - `app.py:102`
 - `app.py:489`
 - `app.py:1373`
-- `core/database.py:1885`
-- `core/session_manager.py:774`
+- `core/database.py:1921`
+- `core/session_manager.py:779`
 - `mcp_servers/email_server.py:451`
 - `mcp_servers/email_server.py:484`
 - `mcp_servers/email_server.py:711`
@@ -221,4 +221,4 @@
 - `scripts/run_odysseus_search_teacher_pipeline.py:305`
 - `scripts/run_odysseus_search_teacher_pipeline.py:412`
 - `scripts/test_clean_tool_loop.py:209`
-- … +1418 more (grep the name in repo)
+- … +1419 more (grep the name in repo)
