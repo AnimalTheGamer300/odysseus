@@ -8,8 +8,8 @@
 - `static/js/admin.js:1775`
 - `static/js/admin.js:1786`
 - `static/js/admin.js:2443`
-- `static/js/chatRenderer.js:1121`
-- `static/js/chatRenderer.js:1142`
+- `static/js/chatRenderer.js:1139`
+- `static/js/chatRenderer.js:1160`
 - `static/js/cookbook.js:1001`
 - `static/js/cookbookServe.js:4226`
 - `static/js/group.js:487`
@@ -25,7 +25,7 @@
 
 ## `providerLabel` — function, line 134
 - **called from:**
-- `static/js/chatRenderer.js:1153`
+- `static/js/chatRenderer.js:1171`
 - `static/js/modelPicker.js:970`
 - `static/js/providers.js:134`
 

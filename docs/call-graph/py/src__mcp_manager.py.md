@@ -254,7 +254,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_routes.py:3857`
 - `src/agent_loop.py:14872`
 - `src/agent_loop.py:21419`
-- `src/agent_loop.py:24861`
+- `src/agent_loop.py:24860`
 
 ## `McpManager.get_all_tools` — method, line 737
 - **called from:**
@@ -272,7 +272,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `McpManager.plan_mode_blocked_mcp` — method, line 755
 - **called from:**
-- `src/agent_loop.py:23020`
+- `src/agent_loop.py:23019`
 
 ## `McpManager.is_builtin` — method, line 774
 - decorator: `staticmethod`

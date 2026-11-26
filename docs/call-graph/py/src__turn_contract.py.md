@@ -243,7 +243,7 @@
 - **called from:**
 - `routes/chat_routes.py:3867`
 - `routes/chat_routes.py:5056`
-- `src/agent_loop.py:23541`
+- `src/agent_loop.py:23540`
 - `src/agent_runtime/authority.py:362`
 - `src/turn_contract.py:3156`
 - `src/turn_contract.py:3191`
@@ -888,12 +888,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:502`
 - `src/agent_loop.py:526`
 - `src/agent_loop.py:605`
+- `src/agent_loop.py:21999`
 - `src/agent_loop.py:22000`
-- `src/agent_loop.py:22001`
-- `src/agent_loop.py:22034`
-- `src/agent_loop.py:23552`
-- `src/agent_loop.py:32770`
-- `src/agent_loop.py:33607`
+- `src/agent_loop.py:22033`
+- `src/agent_loop.py:23551`
+- `src/agent_loop.py:32773`
+- `src/agent_loop.py:33610`
 - `src/agent_runtime/authority.py:223`
 - `src/agent_runtime/local_model_control.py:58`
 - `src/agent_runtime/owned_resources.py:419`
@@ -950,7 +950,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/eval_followup_domain_continuity.py:129`
 - `src/agent_loop.py:21484`
-- `src/agent_loop.py:25825`
+- `src/agent_loop.py:25824`
 - `src/clean_agent_preview.py:5680`
 - `tests/test_clean_agent_preview.py:1654`
 - `tests/test_clean_agent_preview.py:4480`

@@ -516,7 +516,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_rename_user_owner_sync.py:307`
 - `static/app.js:1021`
 - `static/app.js:1022`
-- `static/js/chat.js:6848`
+- `static/js/chat.js:6856`
 - `static/js/document.js:2292`
 - `static/js/editor/direct-manipulation-session.js:79`
 - `static/js/features/notes/ui/drawing.js:234`

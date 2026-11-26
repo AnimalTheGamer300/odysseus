@@ -361,7 +361,7 @@
 
 ## `PresetManager.update_persona_memory` — method, line 559
 - **called from:**
-- `routes/chat_helpers.py:2117`
+- `routes/chat_helpers.py:2132`
 - `services/memory/memory_extractor.py:966`
 - `tests/test_preset_atomic_save.py:73`
 - `tests/test_preset_prompt_file.py:306`

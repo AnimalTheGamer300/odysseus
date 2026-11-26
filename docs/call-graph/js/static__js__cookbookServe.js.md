@@ -365,13 +365,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -866,8 +866,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -886,8 +886,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -904,9 +904,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `mk` — arrow, line 2769
 - **called from:**
-- `static/js/chat.js:7814`
-- `static/js/chat.js:7815`
-- `static/js/chat.js:7816`
+- `static/js/chat.js:7826`
+- `static/js/chat.js:7827`
+- `static/js/chat.js:7828`
 - `static/js/cookbookServe.js:2781`
 - `static/js/cookbookServe.js:2789`
 - `static/js/cookbookServe.js:2794`
@@ -930,8 +930,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -948,9 +948,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `mk` — arrow, line 2829
 - **called from:**
-- `static/js/chat.js:7814`
-- `static/js/chat.js:7815`
-- `static/js/chat.js:7816`
+- `static/js/chat.js:7826`
+- `static/js/chat.js:7827`
+- `static/js/chat.js:7828`
 - `static/js/cookbookServe.js:2781`
 - `static/js/cookbookServe.js:2789`
 - `static/js/cookbookServe.js:2794`
@@ -1109,8 +1109,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`

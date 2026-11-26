@@ -204,25 +204,25 @@
 - `static/js/censor.js:155`
 - `static/js/censor.js:167`
 - `static/js/censor.js:321`
-- `static/js/chat.js:1234`
-- `static/js/chat.js:1787`
-- `static/js/chat.js:1794`
-- `static/js/chat.js:2222`
-- `static/js/chat.js:2453`
-- `static/js/chat.js:3049`
-- `static/js/chat.js:3687`
-- `static/js/chat.js:7391`
-- `static/js/chat.js:7414`
-- `static/js/chat.js:8104`
-- `static/js/chat.js:8110`
-- `static/js/chat.js:8502`
-- `static/js/chat.js:8571`
-- `static/js/chat.js:8652`
-- `static/js/chat.js:9061`
-- `static/js/chat.js:9062`
-- `static/js/chat.js:9079`
-- `static/js/chat.js:9080`
-- `static/js/chat.js:9087`
+- `static/js/chat.js:1235`
+- `static/js/chat.js:1788`
+- `static/js/chat.js:1795`
+- `static/js/chat.js:2223`
+- `static/js/chat.js:2454`
+- `static/js/chat.js:3050`
+- `static/js/chat.js:3688`
+- `static/js/chat.js:7399`
+- `static/js/chat.js:7422`
+- `static/js/chat.js:8116`
+- `static/js/chat.js:8122`
+- `static/js/chat.js:8514`
+- `static/js/chat.js:8583`
+- `static/js/chat.js:8664`
+- `static/js/chat.js:9073`
+- `static/js/chat.js:9074`
+- `static/js/chat.js:9091`
+- `static/js/chat.js:9092`
+- `static/js/chat.js:9099`
 - … +956 more (grep the name in repo)
 
 ## `sep` — arrow, line 67

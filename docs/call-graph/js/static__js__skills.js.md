@@ -224,17 +224,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3966`
 - `static/js/calendar.js:4010`
 - `static/js/calendar.js:4012`
-- `static/js/chat.js:6805`
-- `static/js/chat.js:6806`
-- `static/js/chat.js:7991`
-- `static/js/chat.js:7991`
-- `static/js/chat.js:8152`
-- `static/js/chat.js:9149`
-- `static/js/chatRenderer.js:786`
-- `static/js/chatRenderer.js:798`
-- `static/js/chatRenderer.js:2112`
-- `static/js/chatRenderer.js:2277`
-- `static/js/chatRenderer.js:3205`
+- `static/js/chat.js:6813`
+- `static/js/chat.js:6814`
+- `static/js/chat.js:8003`
+- `static/js/chat.js:8003`
+- `static/js/chat.js:8164`
+- `static/js/chat.js:9161`
+- `static/js/chatRenderer.js:804`
+- `static/js/chatRenderer.js:816`
+- `static/js/chatRenderer.js:2130`
+- `static/js/chatRenderer.js:2295`
+- `static/js/chatRenderer.js:3223`
 - `static/js/chatStream.js:290`
 - `static/js/chatStream.js:346`
 - `static/js/codeRunner.js:68`
@@ -507,9 +507,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `mk` — arrow, line 546
 - **called from:**
-- `static/js/chat.js:7814`
-- `static/js/chat.js:7815`
-- `static/js/chat.js:7816`
+- `static/js/chat.js:7826`
+- `static/js/chat.js:7827`
+- `static/js/chat.js:7828`
 - `static/js/cookbookServe.js:2781`
 - `static/js/cookbookServe.js:2789`
 - `static/js/cookbookServe.js:2794`
@@ -612,7 +612,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `on` — class, line 1190
 - **called from:**
 - `tests/test_editor_layer_scoped_actions_browser.py:851`
-- `static/js/chat.js:3092`
+- `static/js/chat.js:3093`
 - `static/js/compare/index.js:1050`
 - `static/js/cookbook-hwfit.js:2587`
 - `static/js/editor/tools/eyedropper.js:12`
@@ -778,13 +778,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`

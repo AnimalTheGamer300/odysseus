@@ -135,7 +135,7 @@
 - `tests/test_codeql_python_residual_closure.py:157`
 - `tests/test_daily_brief_local_calendar.py:56`
 - `tests/test_launcher.py:24`
-- `static/js/chat.js:4225`
+- `static/js/chat.js:4226`
 - `static/js/emailLibrary/bodyRender.js:746`
 - `static/js/emailLibrary/bodyRender.js:752`
 - `static/js/emailLibrary/bodyRender.js:757`
@@ -156,11 +156,11 @@
 - `tests/test_nested_invocation_ownership.py:77`
 - `tests/test_notes_native_cleanup.py:30`
 - `static/js/admin.js:1379`
-- `static/js/chat.js:6498`
-- `static/js/chat.js:6589`
-- `static/js/chatRenderer.js:543`
-- `static/js/compare/stream.js:306`
-- `static/js/compare/stream.js:343`
+- `static/js/chat.js:6506`
+- `static/js/chat.js:6597`
+- `static/js/chatRenderer.js:561`
+- `static/js/compare/stream.js:307`
+- `static/js/compare/stream.js:344`
 - `static/js/cookbookRunning.js:2951`
 - `static/js/documentLibrary.js:3346`
 - `static/js/documentLibrary.js:3499`

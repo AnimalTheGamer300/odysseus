@@ -128,7 +128,7 @@
 ## `on` — class, line 401
 - **called from:**
 - `tests/test_editor_layer_scoped_actions_browser.py:851`
-- `static/js/chat.js:3092`
+- `static/js/chat.js:3093`
 - `static/js/compare/index.js:1050`
 - `static/js/cookbook-hwfit.js:2587`
 - `static/js/editor/tools/eyedropper.js:12`

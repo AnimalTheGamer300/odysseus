@@ -10,7 +10,7 @@
 
 ## `_skill_run_is_complex` — function, line 57
 - **called from:**
-- `routes/chat_helpers.py:2147`
+- `routes/chat_helpers.py:2162`
 - `tests/test_skill_extraction_gate.py:5`
 - `tests/test_skill_extraction_gate.py:9`
 - `tests/test_skill_extraction_gate.py:10`
@@ -18,7 +18,7 @@
 
 ## `clean_repeated_assistant_content` — function, line 62
 - **called from:**
-- `routes/chat_helpers.py:1924`
+- `routes/chat_helpers.py:1950`
 - `routes/chat_routes.py:234`
 - `tests/test_chat_helpers.py:15`
 - `tests/test_chat_helpers.py:51`
@@ -32,7 +32,7 @@
 - `src/agent_loop.py:11151`
 - `src/agent_loop.py:12761`
 - `src/agent_loop.py:17832`
-- `src/agent_loop.py:22421`
+- `src/agent_loop.py:22420`
 
 ## `_truthy_request_flag` — function, line 158
 - **called from:**
@@ -55,8 +55,8 @@
 
 ## `_append_sft_trace_record` — function, line 200
 - **called from:**
-- `routes/chat_helpers.py:1975`
-- `routes/chat_helpers.py:1986`
+- `routes/chat_helpers.py:1990`
+- `routes/chat_helpers.py:2001`
 - `tests/test_session_sft_trace_delete.py:39`
 
 ## `remove_session_sft_trace_rows` — function, line 251
@@ -79,8 +79,8 @@
 
 ## `_spawn_bg` — function, line 368
 - **called from:**
-- `routes/chat_helpers.py:2169`
 - `routes/chat_helpers.py:2184`
+- `routes/chat_helpers.py:2199`
 - `src/builtin_mcp.py:198`
 - `src/builtin_mcp.py:256`
 - `tests/test_builtin_mcp_bg_tasks.py:57`
@@ -97,7 +97,7 @@
 ## `_append_incognito_message` — function, line 394
 - **called from:**
 - `routes/chat_helpers.py:1269`
-- `routes/chat_helpers.py:1937`
+- `routes/chat_helpers.py:1952`
 
 ## `PresetInfo` — class, line 413
 - decorator: `dataclass`
@@ -157,7 +157,7 @@
 
 ## `needs_auto_name` — function, line 553
 - **called from:**
-- `routes/chat_helpers.py:2183`
+- `routes/chat_helpers.py:2198`
 - `tests/test_chat_helpers.py:347`
 
 ## `fallback_session_title` — function, line 565
@@ -184,7 +184,7 @@
 
 ## `auto_name_session_after_stream` — function (async), line 816
 - **called from:**
-- `routes/chat_helpers.py:2184`
+- `routes/chat_helpers.py:2199`
 - `tests/test_chat_helpers.py:370`
 
 ## `extract_preset` — function, line 836
@@ -296,7 +296,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `accumulate_token_usage` — function, line 1623
 - **called from:**
-- `routes/chat_helpers.py:2173`
+- `routes/chat_helpers.py:2188`
 - `routes/chat_routes.py:4766`
 - `routes/chat_routes.py:5270`
 - `tests/test_cost_tracking.py:155`
@@ -314,7 +314,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_extract_thinking_meta` — function, line 1788
 - **called from:**
 - `routes/chat_helpers.py:1836`
-- `routes/chat_helpers.py:1927`
+- `routes/chat_helpers.py:1928`
 
 ## `clean_thinking_for_save` — function, line 1833
 - **called from:**
@@ -344,18 +344,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:1895`
 - `routes/chat_helpers.py:1896`
 
-## `_is_session_stream_active` — function, line 1996
+## `_is_session_stream_active` — function, line 2011
 - **called from:**
 - `routes/chat_helpers.py:820`
-- `routes/chat_helpers.py:2027`
-- `routes/chat_helpers.py:2035`
+- `routes/chat_helpers.py:2042`
+- `routes/chat_helpers.py:2050`
 
-## `_run_extraction_jobs_sequentially` — function (async), line 2009
+## `_run_extraction_jobs_sequentially` — function (async), line 2024
 - **called from:**
-- `routes/chat_helpers.py:2169`
+- `routes/chat_helpers.py:2184`
 - `tests/test_kv_cache_invalidation_2927.py:272`
 
-## `run_post_response_tasks` — function, line 2044
+## `run_post_response_tasks` — function, line 2059
 - **called from:**
 - `routes/chat_routes.py:2633`
 - `routes/chat_routes.py:4858`

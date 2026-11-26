@@ -43,12 +43,12 @@
 - `tests/test_env_reference.py:179`
 - `static/js/calendar.js:1664`
 - `static/js/calendar.js:2653`
-- `static/js/chat.js:3712`
-- `static/js/chat.js:4812`
-- `static/js/chat.js:5173`
-- `static/js/chat.js:6073`
-- `static/js/chat.js:6217`
-- `static/js/chat.js:7371`
+- `static/js/chat.js:3713`
+- `static/js/chat.js:4813`
+- `static/js/chat.js:5174`
+- `static/js/chat.js:6081`
+- `static/js/chat.js:6225`
+- `static/js/chat.js:7379`
 - `static/js/documentLibrary.js:108`
 - `static/js/documentLibrary.js:124`
 - `static/js/editor/adjustments-worker.js:5`
@@ -158,8 +158,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26020`
-- `src/agent_loop.py:34028`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -397,8 +397,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`
@@ -658,7 +658,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_contract_explicit_fallback.py:14`
 - `tests/test_contract_explicit_fallback.py:16`
 - `tests/test_contract_prompt_conversation.py:135`
-- … +32 more (grep the name in repo)
+- … +36 more (grep the name in repo)
 
 ## `walkChildren` — function, line 1655
 - **called from:**
@@ -772,9 +772,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `mk` — arrow, line 2421
 - **called from:**
-- `static/js/chat.js:7814`
-- `static/js/chat.js:7815`
-- `static/js/chat.js:7816`
+- `static/js/chat.js:7826`
+- `static/js/chat.js:7827`
+- `static/js/chat.js:7828`
 - `static/js/cookbookServe.js:2781`
 - `static/js/cookbookServe.js:2789`
 - `static/js/cookbookServe.js:2794`
@@ -855,9 +855,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `mk` — arrow, line 2856
 - **called from:**
-- `static/js/chat.js:7814`
-- `static/js/chat.js:7815`
-- `static/js/chat.js:7816`
+- `static/js/chat.js:7826`
+- `static/js/chat.js:7827`
+- `static/js/chat.js:7828`
 - `static/js/cookbookServe.js:2781`
 - `static/js/cookbookServe.js:2789`
 - `static/js/cookbookServe.js:2794`

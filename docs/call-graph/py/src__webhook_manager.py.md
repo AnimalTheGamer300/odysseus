@@ -180,8 +180,8 @@
 - `launcher.py:121`
 - `routes/chat_helpers.py:821`
 - `routes/chat_helpers.py:825`
-- `routes/chat_helpers.py:2028`
-- `routes/chat_helpers.py:2036`
+- `routes/chat_helpers.py:2043`
+- `routes/chat_helpers.py:2051`
 - `routes/chat_routes.py:4255`
 - `routes/cookbook_routes.py:1593`
 - `routes/email/email_pollers.py:1514`
@@ -411,7 +411,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `WebhookManager.fire_and_forget` — method, line 360
 - **called from:**
 - `routes/chat_helpers.py:959`
-- `routes/chat_helpers.py:2177`
+- `routes/chat_helpers.py:2192`
 - `routes/session_routes.py:692`
 - `routes/webhook/webhook_routes.py:388`
 

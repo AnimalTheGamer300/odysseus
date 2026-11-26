@@ -61,13 +61,13 @@
 
 ## `settle` — arrow, line 123
 - **called from:**
-- `static/js/chat.js:3700`
-- `static/js/chat.js:3716`
-- `static/js/chat.js:6415`
-- `static/js/chat.js:7341`
-- `static/js/chat.js:7467`
+- `static/js/chat.js:3701`
+- `static/js/chat.js:3717`
+- `static/js/chat.js:6423`
+- `static/js/chat.js:7349`
 - `static/js/chat.js:7479`
-- `static/js/chat.js:7660`
+- `static/js/chat.js:7491`
+- `static/js/chat.js:7672`
 - `static/js/emailLibrary/index.js:5974`
 - `static/js/startupShell.js:136`
 - `static/js/startupShell.js:145`

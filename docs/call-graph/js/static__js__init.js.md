@@ -96,9 +96,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3980`
 - `static/js/calendar.js:4401`
 - `static/js/calendar.js:4418`
-- `static/js/chat.js:1641`
-- `static/js/chat.js:2093`
-- `static/js/chat.js:9582`
+- `static/js/chat.js:1642`
+- `static/js/chat.js:2094`
+- `static/js/chat.js:9594`
 - `static/js/chipScroll.js:119`
 - `static/js/colorPicker.js:348`
 - `static/js/colorPicker.js:445`
@@ -106,8 +106,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/compare/index.js:639`
 - `static/js/compare/panes.js:364`
 - `static/js/compare/panes.js:792`
-- `static/js/compare/stream.js:394`
-- `static/js/compare/stream.js:396`
+- `static/js/compare/stream.js:395`
+- `static/js/compare/stream.js:397`
 - `static/js/cookbook.js:3022`
 - `static/js/cookbookServe.js:1891`
 - `static/js/cookbookServe.js:1898`

@@ -10,7 +10,7 @@
 - **called from:**
 - `routes/email/email_routes.py:6871`
 - `scripts/eval_odysseus_crud.py:226`
-- `static/js/chat.js:4706`
+- `static/js/chat.js:4707`
 - `static/js/dragSort.js:212`
 - `static/js/editor/layer-panel.js:138`
 - `static/js/galleryEditor.js:10526`
@@ -69,8 +69,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `turn` — function, line 190
 - **called from:**
 - `scripts/eval_odysseus_crud.py:888`
-- `static/js/chat.js:3033`
-- `static/js/chat.js:3422`
+- `static/js/chat.js:3034`
+- `static/js/chat.js:3423`
 - `static/js/emailLibrary/bodyRender.js:641`
 - `static/js/emailLibrary/bodyRender.js:709`
 

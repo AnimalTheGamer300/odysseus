@@ -107,7 +107,7 @@
 - `routes/chat_routes.py:3779`
 - `src/agent_loop.py:21649`
 - `src/agent_loop.py:21836`
-- `src/agent_loop.py:21898`
+- `src/agent_loop.py:21897`
 - `src/agent_runtime/authority.py:228`
 - `src/clean_agent_preview.py:5673`
 - `src/turn_contract.py:6445`
@@ -125,10 +125,10 @@
 - `src/agent_loop.py:621`
 - `src/agent_loop.py:17689`
 - `src/agent_loop.py:21445`
-- `src/agent_loop.py:22035`
-- `src/agent_loop.py:22119`
-- `src/agent_loop.py:22223`
-- `src/agent_loop.py:33597`
+- `src/agent_loop.py:22034`
+- `src/agent_loop.py:22118`
+- `src/agent_loop.py:22222`
+- `src/agent_loop.py:33600`
 - `src/agent_tools/web_tools.py:420`
 - `src/agent_tools/web_tools_prewave3.py:424`
 - `src/tool_execution.py:1764`
@@ -172,11 +172,11 @@
 ## `known_tool_names` — function, line 204
 - **called from:**
 - `scripts/dump_agent_prompt.py:184`
-- `src/agent_loop.py:21885`
-- `src/agent_loop.py:21937`
-- `src/agent_loop.py:23389`
-- `src/agent_loop.py:24035`
-- `src/agent_loop.py:24175`
+- `src/agent_loop.py:21884`
+- `src/agent_loop.py:21936`
+- `src/agent_loop.py:23388`
+- `src/agent_loop.py:24034`
+- `src/agent_loop.py:24174`
 - `src/tool_policy.py:251`
 - `tests/runtime_evidence_helpers.py:29`
 - `tests/test_client_tool_contract.py:23`

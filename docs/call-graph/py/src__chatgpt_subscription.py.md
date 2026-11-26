@@ -458,10 +458,10 @@
 - `routes/upload_routes.py:614`
 - `services/shell/service.py:119`
 - `services/shell/service.py:121`
-- `src/agent_loop.py:25979`
-- `src/agent_loop.py:25996`
-- `src/agent_loop.py:33949`
-- `src/agent_loop.py:34003`
+- `src/agent_loop.py:25978`
+- `src/agent_loop.py:25995`
+- `src/agent_loop.py:33952`
+- `src/agent_loop.py:34006`
 - `src/agent_tools/filesystem_tools.py:128`
 - `src/agent_tools/filesystem_tools.py:151`
 - `src/agent_tools/filesystem_tools.py:158`

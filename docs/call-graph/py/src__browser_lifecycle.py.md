@@ -195,8 +195,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_tools/web_tools_prewave3.py:3044`
 - `src/agent_tools/web_tools_prewave3.py:3064`
 - `tests/smoke/stub_provider.py:105`
-- `static/js/chat.js:6054`
-- `static/js/chat.js:6591`
+- `static/js/chat.js:6062`
+- `static/js/chat.js:6599`
 - `static/js/compare/scoreboard.js:21`
 
 ## `StageClock.total_ms` — method, line 332

@@ -56,12 +56,12 @@
 ## `bindMenuDismiss` — function, line 85
 - **called from:**
 - `static/js/calendar.js:656`
-- `static/js/chatRenderer.js:1205`
-- `static/js/chatRenderer.js:2432`
-- `static/js/chatRenderer.js:2507`
-- `static/js/chatRenderer.js:2610`
-- `static/js/chatRenderer.js:2761`
-- `static/js/chatRenderer.js:2902`
+- `static/js/chatRenderer.js:1223`
+- `static/js/chatRenderer.js:2450`
+- `static/js/chatRenderer.js:2525`
+- `static/js/chatRenderer.js:2628`
+- `static/js/chatRenderer.js:2779`
+- `static/js/chatRenderer.js:2920`
 - `static/js/compare/index.js:164`
 - `static/js/compare/index.js:1213`
 - `static/js/compare/panes.js:168`

@@ -17,7 +17,7 @@
 - **called from:**
 - `static/app.js:3638`
 - `static/app.js:3687`
-- `static/js/chat.js:3136`
+- `static/js/chat.js:3137`
 - `static/js/editor/build/dock.js:84`
 - `static/js/editor/wire-extra-menus.js:178`
 - `static/js/editor/workspaces.js:32`

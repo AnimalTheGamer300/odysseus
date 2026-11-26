@@ -13,8 +13,8 @@
 - `scripts/run_sft_overnight_fixture_flows.py:462`
 - `scripts/run_sft_overnight_fixture_flows.py:499`
 - `static/js/calendar.js:3526`
-- `static/js/chat.js:5689`
-- `static/js/chatRenderer.js:3446`
+- `static/js/chat.js:5690`
+- `static/js/chatRenderer.js:3464`
 - `static/js/cookbookRunning.js:3485`
 
 ## `_replace_marker_placeholders` — function, line 43
@@ -32,7 +32,7 @@
 - **called from:**
 - `scripts/eval_odysseus_everyday_live_hard.py:55`
 - `scripts/eval_odysseus_live_hard_direct.py:241`
-- `static/js/chat.js:3075`
+- `static/js/chat.js:3076`
 
 ## `_tool_name_matches` — function, line 174
 - **called from:**

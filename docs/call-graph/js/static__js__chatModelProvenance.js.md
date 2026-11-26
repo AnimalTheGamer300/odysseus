@@ -5,21 +5,21 @@
 
 ## `applyModelRouteEventState` — function, line 2
 - **called from:**
-- `static/js/chat.js:5227`
-- `static/js/chat.js:5289`
-- `static/js/chat.js:7516`
-- `static/js/chat.js:7538`
+- `static/js/chat.js:5228`
+- `static/js/chat.js:5290`
+- `static/js/chat.js:7528`
+- `static/js/chat.js:7550`
 - `static/js/chatModelProvenance.js:2`
 
 ## `inheritModelRouteState` — function, line 60
 - **called from:**
-- `static/js/chat.js:3780`
-- `static/js/chat.js:5928`
+- `static/js/chat.js:3781`
+- `static/js/chat.js:5936`
 - `static/js/chatModelProvenance.js:60`
 
 ## `applyModelMetricsState` — function, line 75
 - **called from:**
-- `static/js/chat.js:5421`
-- `static/js/chat.js:5432`
-- `static/js/chat.js:6089`
+- `static/js/chat.js:5422`
+- `static/js/chat.js:5433`
+- `static/js/chat.js:6097`
 - `static/js/chatModelProvenance.js:75`

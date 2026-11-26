@@ -3,7 +3,7 @@
 
 import uiModule from './ui.js?v=20261104modfix1';
 import markdownModule from './markdown.js';
-import { generatedImageResult } from './generatedImageResult.js';
+import { fetchedImageResult, generatedImageResult } from './generatedImageResult.js?v=20261126fetchfold1';
 import { svgifyEmoji } from './markdown.js';
 import { addAITTSButton } from './tts-ai.js';
 import { providerLogo, providerLabel } from './providers.js';
@@ -112,6 +112,24 @@ export function safeDisplayImageSrc(raw) {
     }
   } catch (_) {}
   return '';
+}
+
+export function buildFetchedImagePreview(event) {
+  const image = fetchedImageResult(event);
+  const safeImageUrl = safeDisplayImageSrc(image?.image_url);
+  if (!safeImageUrl) return null;
+
+  const details = document.createElement('details');
+  details.className = 'agent-tool-output agent-tool-image-preview';
+  const summary = document.createElement('summary');
+  summary.textContent = 'Image preview';
+  const img = document.createElement('img');
+  img.src = safeImageUrl;
+  img.alt = image.image_name ? `Fetched image: ${image.image_name}` : 'Fetched image';
+  img.loading = 'lazy';
+  details.appendChild(summary);
+  details.appendChild(img);
+  return details;
 }
 
 function _isPrivateBrowserTool(tool) {
@@ -3461,6 +3479,10 @@ export function addMessage(role, content, modelName, metadata) {
             const evToolIcon = renderToolIcon(ev.tool, ev.command, ev);
             const evCmdHtml = browserTool ? '' : (evToolInfo.commandHtml || ((ev.command && !(ev.diff && ev.diff.text)) ? `<pre class="agent-thread-cmd">${esc(ev.command)}</pre>` : ''));
             node.innerHTML = `<div class="agent-thread-dot"></div><div class="agent-thread-header"><span class="agent-thread-icon">${ok ? '\u2713' : '\u2717'}</span>${evToolIcon}<span class="agent-thread-tool">${esc(evToolInfo.label || ev.tool)}</span>${evHeaderAction}<span class="agent-thread-status">${ok ? 'done' : 'failed'}</span><span class="agent-thread-chevron" aria-hidden="true"></span></div><div class="agent-thread-content">${evCmdHtml}${outHtml}${evDiffHtml}</div>`;
+            const fetchedImagePreview = buildFetchedImagePreview(ev);
+            if (fetchedImagePreview) {
+              node.querySelector('.agent-thread-content').appendChild(fetchedImagePreview);
+            }
             // Click handling is delegated globally \u2014 see chat.js init.
             threadWrap.appendChild(node);
           }
@@ -3903,6 +3925,7 @@ const chatRenderer = {
   copyMessageText,
   safeToolScreenshotSrc,
   safeDisplayImageSrc,
+  buildFetchedImagePreview,
   removeAskUserCards,
   renderAskUserCard,
   buildSourcesBox,

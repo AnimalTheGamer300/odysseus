@@ -29,7 +29,7 @@
 
 ## `_rewrite_docker_host_for_native_runtime` — function, line 82
 - **called from:**
-- `src/agent_loop.py:26867`
+- `src/agent_loop.py:26870`
 - `src/endpoint_resolver.py:178`
 - `src/endpoint_resolver.py:187`
 - `tests/test_provider_endpoints_normalization.py:32`

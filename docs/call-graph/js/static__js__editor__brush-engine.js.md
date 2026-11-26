@@ -34,8 +34,8 @@
 
 ## `output` — arrow, line 22
 - **called from:**
-- `static/js/chatRenderer.js:1577`
-- `static/js/compare/stream.js:603`
+- `static/js/chatRenderer.js:1595`
+- `static/js/compare/stream.js:604`
 - `static/js/editor/brush-engine.js:43`
 - `static/js/editor/brush-engine.js:57`
 - `static/js/settings.js:4864`
@@ -205,7 +205,7 @@
 - `src/agent_loop.py:18304`
 - `src/agent_loop.py:18306`
 - `src/agent_loop.py:18412`
-- `src/agent_loop.py:25739`
+- `src/agent_loop.py:25738`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

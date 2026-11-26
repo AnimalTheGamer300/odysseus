@@ -759,14 +759,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:3519`
 - `static/app.js:4444`
 - `static/app.js:4540`
-- `static/js/chat.js:3582`
-- `static/js/chat.js:5160`
-- `static/js/chat.js:5750`
-- `static/js/chat.js:6686`
-- `static/js/chat.js:6875`
-- `static/js/chat.js:8278`
-- `static/js/chat.js:9445`
-- `static/js/chatRenderer.js:1733`
+- `static/js/chat.js:3583`
+- `static/js/chat.js:5161`
+- `static/js/chat.js:5758`
+- `static/js/chat.js:6694`
+- `static/js/chat.js:6883`
+- `static/js/chat.js:8290`
+- `static/js/chat.js:9457`
+- `static/js/chatRenderer.js:1751`
 - `static/js/document.js:12354`
 - `static/js/documentLibrary.js:2557`
 - `static/js/documentLibrary.js:3070`
@@ -818,19 +818,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:4538`
 - `static/js/assistant.js:5`
 - `static/js/assistant.js:30`
-- `static/js/chat.js:694`
-- `static/js/chat.js:698`
-- `static/js/chat.js:1158`
-- `static/js/chat.js:1307`
-- `static/js/chat.js:1667`
-- `static/js/chat.js:5158`
-- `static/js/chat.js:6684`
-- `static/js/chat.js:7082`
-- `static/js/chat.js:8080`
-- `static/js/chat.js:8279`
-- `static/js/chatRenderer.js:1734`
-- `static/js/chatRenderer.js:1869`
-- `static/js/chatRenderer.js:2860`
+- `static/js/chat.js:695`
+- `static/js/chat.js:699`
+- `static/js/chat.js:1159`
+- `static/js/chat.js:1308`
+- `static/js/chat.js:1668`
+- `static/js/chat.js:5159`
+- `static/js/chat.js:6692`
+- `static/js/chat.js:7090`
+- `static/js/chat.js:8092`
+- `static/js/chat.js:8291`
+- `static/js/chatRenderer.js:1752`
+- `static/js/chatRenderer.js:1887`
+- `static/js/chatRenderer.js:2878`
 - `static/js/chatStream.js:292`
 - `static/js/chatStream.js:326`
 - `static/js/chatStream.js:348`
@@ -882,7 +882,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:267`
 - `static/app.js:274`
 - `static/app.js:4170`
-- `static/js/chat.js:2819`
+- `static/js/chat.js:2820`
 - `static/js/cookbookRunning.js:572`
 - `static/js/cookbookRunning.js:3744`
 - `static/js/documentLibrary.js:1277`
@@ -898,11 +898,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:643`
 - `static/app.js:2072`
 - `static/app.js:3439`
-- `static/js/chat.js:684`
-- `static/js/chat.js:2774`
-- `static/js/chat.js:2785`
-- `static/js/chat.js:2821`
-- `static/js/chat.js:9520`
+- `static/js/chat.js:685`
+- `static/js/chat.js:2775`
+- `static/js/chat.js:2786`
+- `static/js/chat.js:2822`
+- `static/js/chat.js:9532`
 - `static/js/document.js:12323`
 - `static/js/documentLibrary.js:1261`
 - `static/js/documentLibrary.js:1278`
@@ -921,8 +921,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/app.js:619`
 - `static/app.js:2071`
-- `static/js/chat.js:1296`
-- `static/js/chat.js:2772`
+- `static/js/chat.js:1297`
+- `static/js/chat.js:2773`
 - `static/js/document.js:12322`
 - `static/js/documentLibrary.js:1260`
 - `static/js/sessions.js:2841`
@@ -931,9 +931,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/app.js:251`
 - `static/js/admin.js:484`
-- `static/js/chat.js:1368`
-- `static/js/chat.js:2751`
-- `static/js/chat.js:2783`
+- `static/js/chat.js:1369`
+- `static/js/chat.js:2752`
+- `static/js/chat.js:2784`
 - `static/js/modelPicker.js:130`
 - `static/js/modelPicker.js:147`
 - `static/js/modelPicker.js:173`
@@ -960,51 +960,51 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:3843`
 - `static/app.js:4167`
 - `static/app.js:4536`
-- `static/js/chat.js:672`
-- `static/js/chat.js:686`
-- `static/js/chat.js:701`
-- `static/js/chat.js:1189`
-- `static/js/chat.js:1248`
-- `static/js/chat.js:1281`
-- `static/js/chat.js:1311`
-- `static/js/chat.js:1572`
-- `static/js/chat.js:1880`
-- `static/js/chat.js:1983`
-- `static/js/chat.js:2503`
-- `static/js/chat.js:2527`
-- `static/js/chat.js:2632`
-- `static/js/chat.js:2776`
-- `static/js/chat.js:2779`
-- `static/js/chat.js:2786`
-- `static/js/chat.js:2791`
-- `static/js/chat.js:2823`
-- `static/js/chat.js:2875`
-- `static/js/chat.js:3011`
-- `static/js/chat.js:3108`
-- `static/js/chat.js:3722`
-- `static/js/chat.js:3769`
-- `static/js/chat.js:4050`
-- `static/js/chat.js:4080`
-- `static/js/chat.js:4436`
-- `static/js/chat.js:4586`
-- `static/js/chat.js:5050`
-- `static/js/chat.js:5127`
-- `static/js/chat.js:5157`
-- `static/js/chat.js:5850`
-- `static/js/chat.js:6074`
-- `static/js/chat.js:6088`
-- `static/js/chat.js:6391`
-- `static/js/chat.js:6441`
-- `static/js/chat.js:6625`
-- `static/js/chat.js:6683`
-- `static/js/chat.js:6747`
-- `static/js/chat.js:6789`
-- `static/js/chat.js:6851`
-- `static/js/chat.js:6891`
-- `static/js/chat.js:6893`
-- `static/js/chat.js:6943`
-- `static/js/chat.js:6995`
-- `static/js/chat.js:6997`
+- `static/js/chat.js:673`
+- `static/js/chat.js:687`
+- `static/js/chat.js:702`
+- `static/js/chat.js:1190`
+- `static/js/chat.js:1249`
+- `static/js/chat.js:1282`
+- `static/js/chat.js:1312`
+- `static/js/chat.js:1573`
+- `static/js/chat.js:1881`
+- `static/js/chat.js:1984`
+- `static/js/chat.js:2504`
+- `static/js/chat.js:2528`
+- `static/js/chat.js:2633`
+- `static/js/chat.js:2777`
+- `static/js/chat.js:2780`
+- `static/js/chat.js:2787`
+- `static/js/chat.js:2792`
+- `static/js/chat.js:2824`
+- `static/js/chat.js:2876`
+- `static/js/chat.js:3012`
+- `static/js/chat.js:3109`
+- `static/js/chat.js:3723`
+- `static/js/chat.js:3770`
+- `static/js/chat.js:4051`
+- `static/js/chat.js:4081`
+- `static/js/chat.js:4437`
+- `static/js/chat.js:4587`
+- `static/js/chat.js:5051`
+- `static/js/chat.js:5128`
+- `static/js/chat.js:5158`
+- `static/js/chat.js:5858`
+- `static/js/chat.js:6082`
+- `static/js/chat.js:6096`
+- `static/js/chat.js:6399`
+- `static/js/chat.js:6449`
+- `static/js/chat.js:6633`
+- `static/js/chat.js:6691`
+- `static/js/chat.js:6755`
+- `static/js/chat.js:6797`
+- `static/js/chat.js:6859`
+- `static/js/chat.js:6899`
+- `static/js/chat.js:6901`
+- `static/js/chat.js:6951`
+- `static/js/chat.js:7003`
+- `static/js/chat.js:7005`
 - … +79 more (grep the name in repo)
 
 ## `isCurrentSessionIncognito` — function, line 2848
@@ -1020,14 +1020,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:1703`
 - `static/app.js:3508`
 - `static/app.js:4166`
-- `static/js/chat.js:1581`
-- `static/js/chat.js:2504`
-- `static/js/chat.js:3779`
-- `static/js/chat.js:5927`
-- `static/js/chat.js:6088`
-- `static/js/chat.js:7275`
-- `static/js/chat.js:8826`
-- `static/js/chat.js:8862`
+- `static/js/chat.js:1582`
+- `static/js/chat.js:2505`
+- `static/js/chat.js:3780`
+- `static/js/chat.js:5935`
+- `static/js/chat.js:6096`
+- `static/js/chat.js:7283`
+- `static/js/chat.js:8838`
+- `static/js/chat.js:8874`
 - `static/js/chatStream.js:313`
 - `static/js/documentLibrary.js:1267`
 - `static/js/group.js:141`
@@ -1054,9 +1054,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `getCurrentModel` — function, line 2856
 - **called from:**
-- `static/js/chat.js:1364`
-- `static/js/chat.js:2761`
-- `static/js/chat.js:7792`
+- `static/js/chat.js:1365`
+- `static/js/chat.js:2762`
+- `static/js/chat.js:7804`
 - `static/js/cookbookRunning.js:560`
 - `static/js/document.js:6806`
 - `static/js/document.js:12328`
@@ -1068,10 +1068,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `getCurrentEndpointUrl` — function, line 2865
 - **called from:**
-- `static/js/chat.js:2762`
-- `static/js/chat.js:7793`
-- `static/js/chatRenderer.js:1152`
-- `static/js/chatRenderer.js:1263`
+- `static/js/chat.js:2763`
+- `static/js/chat.js:7805`
+- `static/js/chatRenderer.js:1170`
+- `static/js/chatRenderer.js:1281`
 - `static/js/sessions.js:2865`
 - `static/js/skills.js:1499`
 - `static/js/slashCommands.js:1543`
@@ -1081,8 +1081,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/app.js:876`
 - `static/app.js:2683`
-- `static/js/chat.js:696`
-- `static/js/chat.js:1309`
+- `static/js/chat.js:697`
+- `static/js/chat.js:1310`
 - `static/js/document.js:12352`
 - `static/js/group.js:163`
 - `static/js/group.js:691`
@@ -1155,36 +1155,36 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `markResearching` — function, line 3113
 - **called from:**
-- `static/js/chat.js:5051`
-- `static/js/chat.js:8896`
+- `static/js/chat.js:5052`
+- `static/js/chat.js:8908`
 - `static/js/sessions.js:3113`
 
 ## `clearResearching` — function, line 3120
 - **called from:**
-- `static/js/chat.js:5121`
-- `static/js/chat.js:5128`
-- `static/js/chat.js:5149`
-- `static/js/chat.js:8795`
-- `static/js/chat.js:8803`
-- `static/js/chat.js:8958`
-- `static/js/chat.js:8974`
+- `static/js/chat.js:5122`
+- `static/js/chat.js:5129`
+- `static/js/chat.js:5150`
+- `static/js/chat.js:8807`
+- `static/js/chat.js:8815`
+- `static/js/chat.js:8970`
+- `static/js/chat.js:8986`
 - `static/js/sessions.js:3120`
 
 ## `markStreaming` — function, line 3126
 - **called from:**
-- `static/js/chat.js:3490`
-- `static/js/chat.js:4604`
-- `static/js/chat.js:7182`
-- `static/js/chat.js:7271`
+- `static/js/chat.js:3491`
+- `static/js/chat.js:4605`
+- `static/js/chat.js:7190`
+- `static/js/chat.js:7279`
 - `static/js/sessions.js:3126`
 
 ## `clearStreaming` — function, line 3133
 - **called from:**
-- `static/js/chat.js:6455`
-- `static/js/chat.js:6480`
-- `static/js/chat.js:6486`
-- `static/js/chat.js:7184`
-- `static/js/chat.js:7346`
+- `static/js/chat.js:6463`
+- `static/js/chat.js:6488`
+- `static/js/chat.js:6494`
+- `static/js/chat.js:7192`
+- `static/js/chat.js:7354`
 - `static/js/sessions.js:3133`
 
 ## `_clearRunningState` — function, line 3139
@@ -1195,8 +1195,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `markStreamComplete` — function, line 3150
 - **called from:**
-- `static/js/chat.js:4638`
-- `static/js/chat.js:4649`
+- `static/js/chat.js:4639`
+- `static/js/chat.js:4650`
 - `static/js/sessions.js:3150`
 
 ## `setTimeout` — method?, line 3171
@@ -1256,11 +1256,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `_updateRailNotifs` — function, line 3180
@@ -1283,7 +1283,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `clearStreamComplete` — function, line 3310
 - **called from:**
-- `static/js/chat.js:3011`
+- `static/js/chat.js:3012`
 - `static/js/sessions.js:2554`
 - `static/js/sessions.js:3310`
 

@@ -36,10 +36,10 @@
 - `src/agent_runtime/effects.py:471`
 - `src/agent_runtime/effects.py:555`
 - `src/agent_runtime/effects.py:819`
-- `static/js/chat.js:7847`
-- `static/js/chat.js:7856`
-- `static/js/chat.js:7879`
-- `static/js/chat.js:7880`
+- `static/js/chat.js:7859`
+- `static/js/chat.js:7868`
+- `static/js/chat.js:7891`
+- `static/js/chat.js:7892`
 - `static/js/modalSnap.js:1077`
 - `static/js/modalSnap.js:1116`
 - `static/js/slashAutocomplete.js:141`
@@ -141,8 +141,8 @@
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`
@@ -176,7 +176,7 @@
 
 ## `initSlashAutocomplete` — function, line 191
 - **called from:**
-- `static/js/chat.js:2072`
+- `static/js/chat.js:2073`
 - `static/js/slashAutocomplete.js:191`
 
 ## `hide` — arrow, line 201
@@ -199,7 +199,7 @@
 - **called from:**
 - `static/app.js:3638`
 - `static/app.js:3687`
-- `static/js/chat.js:3136`
+- `static/js/chat.js:3137`
 - `static/js/editor/build/dock.js:84`
 - `static/js/editor/wire-extra-menus.js:178`
 - `static/js/editor/workspaces.js:32`
@@ -253,7 +253,7 @@
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
-- `static/js/chatRenderer.js:3863`
+- `static/js/chatRenderer.js:3885`
 - `static/js/chatStream.js:172`
 - `static/js/cookbookDownload.js:181`
 - `static/js/document.js:6424`

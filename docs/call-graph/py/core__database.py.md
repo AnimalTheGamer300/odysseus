@@ -178,26 +178,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28799`
-- `src/agent_loop.py:31367`
-- `src/agent_loop.py:31628`
-- `src/agent_loop.py:31893`
-- `src/agent_loop.py:31933`
-- `src/agent_loop.py:31964`
-- `src/agent_loop.py:32017`
-- `src/agent_loop.py:32350`
-- `src/agent_loop.py:34565`
-- `src/agent_loop.py:36600`
-- `src/agent_loop.py:36923`
-- `src/agent_loop.py:37136`
-- `src/agent_loop.py:37191`
-- `src/agent_loop.py:37248`
-- `src/agent_loop.py:37582`
-- `src/agent_loop.py:37594`
-- `src/agent_loop.py:37700`
-- `src/agent_loop.py:38678`
-- `src/agent_loop.py:38679`
-- `src/agent_loop.py:38684`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -237,8 +237,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/session_manager.py:255`
 - `core/session_manager.py:275`
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1959`
-- `routes/chat_helpers.py:1962`
+- `routes/chat_helpers.py:1974`
+- `routes/chat_helpers.py:1977`
 - `routes/chat_routes.py:1513`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
@@ -1013,8 +1013,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update_session_last_accessed` — function, line 3090
 - **called from:**
-- `routes/chat_helpers.py:1948`
-- `routes/chat_helpers.py:1965`
+- `routes/chat_helpers.py:1963`
+- `routes/chat_helpers.py:1980`
 - `routes/chat_routes.py:2629`
 - `src/chat_handler.py:377`
 

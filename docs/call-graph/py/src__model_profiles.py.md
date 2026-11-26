@@ -35,8 +35,8 @@
 - `src/agent_loop.py:241`
 - `src/agent_loop.py:885`
 - `src/agent_loop.py:14630`
-- `src/agent_loop.py:22704`
-- `src/agent_loop.py:22710`
+- `src/agent_loop.py:22703`
+- `src/agent_loop.py:22709`
 - `src/clean_agent_preview.py:5646`
 - `src/clean_agent_preview.py:6062`
 - `src/llm_core.py:1263`

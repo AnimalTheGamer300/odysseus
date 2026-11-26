@@ -5,9 +5,9 @@
 ## `resolve_task_endpoint` — function, line 12
 - **called from:**
 - `routes/chat_helpers.py:714`
-- `routes/chat_helpers.py:2094`
-- `routes/chat_helpers.py:2114`
-- `routes/chat_helpers.py:2157`
+- `routes/chat_helpers.py:2109`
+- `routes/chat_helpers.py:2129`
+- `routes/chat_helpers.py:2172`
 - `routes/document/document_routes.py:1200`
 - `routes/memory/memory_routes.py:260`
 - `routes/memory/memory_routes.py:312`

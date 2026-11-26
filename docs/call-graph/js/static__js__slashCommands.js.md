@@ -299,9 +299,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `typewriterInto` — function, line 593
 - **called from:**
-- `static/js/chat.js:3610`
-- `static/js/chat.js:6718`
-- `static/js/chat.js:6947`
+- `static/js/chat.js:3611`
+- `static/js/chat.js:6726`
+- `static/js/chat.js:6955`
 - `static/js/slashCommands.js:593`
 
 ## `maskKey` — function, line 608
@@ -334,13 +334,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `handleSetupInput` — function, line 732
 - **called from:**
-- `static/js/chat.js:2701`
+- `static/js/chat.js:2702`
 - `static/js/slashCommands.js:732`
 - `static/js/slashCommands.js:776`
 
 ## `handleSetupWizard` — function, line 772
 - **called from:**
-- `static/js/chat.js:2703`
+- `static/js/chat.js:2704`
 - `static/js/slashCommands.js:772`
 
 ## `_syncToggleUI` — function, line 909
@@ -460,7 +460,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `setWorkspace` — arrow, line 1270
 - **called from:**
-- `static/js/chat.js:5187`
+- `static/js/chat.js:5188`
 - `static/js/slashCommands.js:1282`
 - `static/js/slashCommands.js:1294`
 - `static/js/workspace.js:61`
@@ -645,7 +645,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `on` — class, line 2293
 - **called from:**
 - `tests/test_editor_layer_scoped_actions_browser.py:851`
-- `static/js/chat.js:3092`
+- `static/js/chat.js:3093`
 - `static/js/compare/index.js:1050`
 - `static/js/cookbook-hwfit.js:2587`
 - `static/js/editor/tools/eyedropper.js:12`
@@ -730,43 +730,43 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/admin.js:2618`
 - `static/js/backgroundToolJobs.js:6`
 - `static/js/calendar.js:2640`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1617`
-- `static/js/chat.js:1650`
-- `static/js/chat.js:2559`
-- `static/js/chat.js:2564`
-- `static/js/chat.js:3818`
-- `static/js/chat.js:4212`
-- `static/js/chat.js:4214`
-- `static/js/chat.js:4429`
-- `static/js/chat.js:4711`
-- `static/js/chat.js:4742`
-- `static/js/chat.js:4775`
-- `static/js/chat.js:4969`
-- `static/js/chat.js:5510`
-- `static/js/chat.js:5948`
-- `static/js/chat.js:5990`
-- `static/js/chat.js:6033`
-- `static/js/chat.js:6068`
-- `static/js/chat.js:6077`
-- `static/js/chat.js:6492`
-- `static/js/chat.js:7342`
-- `static/js/chat.js:7399`
-- `static/js/chat.js:7476`
-- `static/js/chat.js:7493`
-- `static/js/chat.js:8941`
-- `static/js/chat.js:8955`
-- `static/js/chat.js:8971`
-- `static/js/chat.js:9258`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1618`
+- `static/js/chat.js:1651`
+- `static/js/chat.js:2560`
+- `static/js/chat.js:2565`
+- `static/js/chat.js:3819`
+- `static/js/chat.js:4213`
+- `static/js/chat.js:4215`
+- `static/js/chat.js:4430`
+- `static/js/chat.js:4712`
+- `static/js/chat.js:4743`
+- `static/js/chat.js:4776`
+- `static/js/chat.js:4970`
+- `static/js/chat.js:5511`
+- `static/js/chat.js:5956`
+- `static/js/chat.js:5998`
+- `static/js/chat.js:6041`
+- `static/js/chat.js:6076`
+- `static/js/chat.js:6085`
+- `static/js/chat.js:6500`
+- `static/js/chat.js:7350`
+- `static/js/chat.js:7407`
+- `static/js/chat.js:7488`
+- `static/js/chat.js:7505`
+- `static/js/chat.js:8953`
+- `static/js/chat.js:8967`
+- `static/js/chat.js:8983`
+- `static/js/chat.js:9270`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
-- `static/js/compare/stream.js:217`
-- `static/js/compare/stream.js:541`
-- `static/js/compare/stream.js:566`
-- `static/js/compare/stream.js:607`
-- `static/js/compare/stream.js:665`
-- `static/js/compare/stream.js:693`
-- `static/js/compare/stream.js:893`
+- `static/js/compare/stream.js:218`
+- `static/js/compare/stream.js:542`
+- `static/js/compare/stream.js:567`
+- `static/js/compare/stream.js:609`
+- `static/js/compare/stream.js:671`
+- `static/js/compare/stream.js:699`
+- `static/js/compare/stream.js:899`
 - `static/js/cookbook-diagnosis.js:1020`
 - `static/js/cookbook-hwfit.js:743`
 - `static/js/cookbook-hwfit.js:792`
@@ -830,13 +830,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -888,7 +888,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `delay` — arrow, line 2481
 - **called from:**
 - `static/app.js:3977`
-- `static/js/chat.js:6872`
+- `static/js/chat.js:6880`
 - `static/js/emailLibrary/index.js:1568`
 - `static/js/slashCommands.js:2486`
 - `static/js/slashCommands.js:2540`
@@ -1038,43 +1038,43 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/admin.js:2618`
 - `static/js/backgroundToolJobs.js:6`
 - `static/js/calendar.js:2640`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1617`
-- `static/js/chat.js:1650`
-- `static/js/chat.js:2559`
-- `static/js/chat.js:2564`
-- `static/js/chat.js:3818`
-- `static/js/chat.js:4212`
-- `static/js/chat.js:4214`
-- `static/js/chat.js:4429`
-- `static/js/chat.js:4711`
-- `static/js/chat.js:4742`
-- `static/js/chat.js:4775`
-- `static/js/chat.js:4969`
-- `static/js/chat.js:5510`
-- `static/js/chat.js:5948`
-- `static/js/chat.js:5990`
-- `static/js/chat.js:6033`
-- `static/js/chat.js:6068`
-- `static/js/chat.js:6077`
-- `static/js/chat.js:6492`
-- `static/js/chat.js:7342`
-- `static/js/chat.js:7399`
-- `static/js/chat.js:7476`
-- `static/js/chat.js:7493`
-- `static/js/chat.js:8941`
-- `static/js/chat.js:8955`
-- `static/js/chat.js:8971`
-- `static/js/chat.js:9258`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1618`
+- `static/js/chat.js:1651`
+- `static/js/chat.js:2560`
+- `static/js/chat.js:2565`
+- `static/js/chat.js:3819`
+- `static/js/chat.js:4213`
+- `static/js/chat.js:4215`
+- `static/js/chat.js:4430`
+- `static/js/chat.js:4712`
+- `static/js/chat.js:4743`
+- `static/js/chat.js:4776`
+- `static/js/chat.js:4970`
+- `static/js/chat.js:5511`
+- `static/js/chat.js:5956`
+- `static/js/chat.js:5998`
+- `static/js/chat.js:6041`
+- `static/js/chat.js:6076`
+- `static/js/chat.js:6085`
+- `static/js/chat.js:6500`
+- `static/js/chat.js:7350`
+- `static/js/chat.js:7407`
+- `static/js/chat.js:7488`
+- `static/js/chat.js:7505`
+- `static/js/chat.js:8953`
+- `static/js/chat.js:8967`
+- `static/js/chat.js:8983`
+- `static/js/chat.js:9270`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
-- `static/js/compare/stream.js:217`
-- `static/js/compare/stream.js:541`
-- `static/js/compare/stream.js:566`
-- `static/js/compare/stream.js:607`
-- `static/js/compare/stream.js:665`
-- `static/js/compare/stream.js:693`
-- `static/js/compare/stream.js:893`
+- `static/js/compare/stream.js:218`
+- `static/js/compare/stream.js:542`
+- `static/js/compare/stream.js:567`
+- `static/js/compare/stream.js:609`
+- `static/js/compare/stream.js:671`
+- `static/js/compare/stream.js:699`
+- `static/js/compare/stream.js:899`
 - `static/js/cookbook-diagnosis.js:1020`
 - `static/js/cookbook-hwfit.js:743`
 - `static/js/cookbook-hwfit.js:792`
@@ -1698,13 +1698,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -3368,13 +3368,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -3522,13 +3522,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -3737,7 +3737,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `handleSlashCommand` — function, line 6313
 - **called from:**
-- `static/js/chat.js:2721`
+- `static/js/chat.js:2722`
 - `static/js/slashCommands.js:6313`
 - `static/js/tourAutoplay.js:61`
 
@@ -3753,23 +3753,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `initSlashCommands` — function, line 6454
 - **called from:**
-- `static/js/chat.js:2064`
+- `static/js/chat.js:2065`
 - `static/js/slashCommands.js:6454`
 
 ## `isCommand` — function, line 6519
 - **called from:**
-- `static/js/chat.js:2694`
-- `static/js/chat.js:2708`
-- `static/js/chat.js:2720`
+- `static/js/chat.js:2695`
+- `static/js/chat.js:2709`
+- `static/js/chat.js:2721`
 - `static/js/slashCommands.js:6519`
 
 ## `getSetupMode` — function, line 6526
 - **called from:**
-- `static/js/chat.js:2693`
+- `static/js/chat.js:2694`
 - `static/js/slashCommands.js:6526`
 
 ## `clearSetupMode` — function, line 6533
 - **called from:**
-- `static/js/chat.js:2696`
-- `static/js/chat.js:2709`
+- `static/js/chat.js:2697`
+- `static/js/chat.js:2710`
 - `static/js/slashCommands.js:6533`

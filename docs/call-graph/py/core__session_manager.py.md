@@ -106,7 +106,7 @@
 ## `SessionManager.add_message` — method, line 327
 - **called from:**
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1962`
+- `routes/chat_helpers.py:1977`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
 - `routes/chat_routes.py:4198`
@@ -192,7 +192,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `SessionManager.promote_draft` — method, line 519
 - **called from:**
-- `routes/chat_helpers.py:1958`
+- `routes/chat_helpers.py:1973`
 - `routes/chat_routes.py:1512`
 
 ## `SessionManager.finalize_orphan_draft` — method, line 591
@@ -395,8 +395,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `SessionManager.save_sessions` — method, line 1120
 - **called from:**
-- `routes/chat_helpers.py:1949`
-- `routes/chat_helpers.py:1966`
+- `routes/chat_helpers.py:1964`
+- `routes/chat_helpers.py:1981`
 - `routes/chat_routes.py:1508`
 - `routes/chat_routes.py:1517`
 - `routes/chat_routes.py:1549`

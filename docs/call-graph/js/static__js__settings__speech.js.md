@@ -125,11 +125,11 @@
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `setTimeout` — method?, line 158
@@ -189,11 +189,11 @@
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `initSttSettings` — function, line 166

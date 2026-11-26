@@ -291,7 +291,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/bg_monitor.py:80`
 - `tests/test_resource_identity.py:642`
 - `tests/test_skills_audit_services.py:198`
-- `static/js/chatRenderer.js:2250`
+- `static/js/chatRenderer.js:2268`
 - `static/js/cookbook-hwfit.js:2425`
 - `static/js/cookbookRunning.js:2329`
 - `static/js/document.js:3340`

@@ -154,9 +154,9 @@
 
 ## `neutralizeStrayThinkTags` — function, line 461
 - **called from:**
-- `static/js/chat.js:4836`
-- `static/js/chatRenderer.js:3330`
-- `static/js/chatRenderer.js:3656`
+- `static/js/chat.js:4837`
+- `static/js/chatRenderer.js:3348`
+- `static/js/chatRenderer.js:3678`
 - `static/js/markdown.js:461`
 - `static/js/markdown.js:585`
 
@@ -226,39 +226,39 @@
 
 ## `restoreThinkTags` — function, line 560
 - **called from:**
-- `static/js/chat.js:4405`
+- `static/js/chat.js:4406`
 - `static/js/markdown.js:560`
 - `static/js/markdown.js:748`
 - `static/js/markdown.js:749`
 
 ## `hasUnclosedThinkTag` — function, line 566
 - **called from:**
-- `static/js/chat.js:4511`
+- `static/js/chat.js:4512`
 - `static/js/markdown.js:566`
 - `static/js/markdown.js:707`
 
 ## `startsWithReasoningPrefix` — function, line 577
 - **called from:**
-- `static/js/chat.js:4912`
-- `static/js/chat.js:6186`
+- `static/js/chat.js:4913`
+- `static/js/chat.js:6194`
 - `static/js/liveThinkingThrottle.js:105`
 - `static/js/markdown.js:577`
 - `static/js/markdown.js:609`
 
 ## `normalizeThinkingMarkup` — function, line 581
 - **called from:**
-- `static/js/chat.js:1621`
-- `static/js/chat.js:3704`
-- `static/js/chat.js:4144`
-- `static/js/chat.js:4152`
-- `static/js/chat.js:4368`
-- `static/js/chat.js:4399`
-- `static/js/chat.js:4442`
-- `static/js/chat.js:4452`
-- `static/js/chat.js:4895`
-- `static/js/chat.js:7363`
-- `static/js/chat.js:9324`
-- `static/js/chatRenderer.js:3245`
+- `static/js/chat.js:1622`
+- `static/js/chat.js:3705`
+- `static/js/chat.js:4145`
+- `static/js/chat.js:4153`
+- `static/js/chat.js:4369`
+- `static/js/chat.js:4400`
+- `static/js/chat.js:4443`
+- `static/js/chat.js:4453`
+- `static/js/chat.js:4896`
+- `static/js/chat.js:7371`
+- `static/js/chat.js:9336`
+- `static/js/chatRenderer.js:3263`
 - `static/js/markdown.js:567`
 - `static/js/markdown.js:581`
 - `static/js/markdown.js:605`
@@ -270,14 +270,14 @@
 
 ## `extractThinkingBlocks` — function, line 663
 - **called from:**
-- `static/js/chat.js:4154`
-- `static/js/chat.js:4456`
-- `static/js/chat.js:6170`
-- `static/js/chat.js:6259`
-- `static/js/chatRenderer.js:1584`
-- `static/js/chatRenderer.js:3245`
-- `static/js/chatRenderer.js:3312`
-- `static/js/chatRenderer.js:3662`
+- `static/js/chat.js:4155`
+- `static/js/chat.js:4457`
+- `static/js/chat.js:6178`
+- `static/js/chat.js:6267`
+- `static/js/chatRenderer.js:1602`
+- `static/js/chatRenderer.js:3263`
+- `static/js/chatRenderer.js:3330`
+- `static/js/chatRenderer.js:3684`
 - `static/js/markdown.js:663`
 - `static/js/markdown.js:885`
 
@@ -316,43 +316,43 @@
 
 ## `svgifyEmoji` — function, line 836
 - **called from:**
-- `static/js/chatRenderer.js:2974`
-- `static/js/chatRenderer.js:3050`
+- `static/js/chatRenderer.js:2992`
+- `static/js/chatRenderer.js:3068`
 - `static/js/markdown.js:836`
 - `static/js/markdown.js:906`
 - `static/js/markdown.js:1558`
 
 ## `createCollapsible` — function, line 869
 - **called from:**
-- `static/js/chatRenderer.js:3535`
+- `static/js/chatRenderer.js:3557`
 - `static/js/markdown.js:869`
 
 ## `processWithThinking` — function, line 884
 - **called from:**
-- `static/js/chat.js:1600`
-- `static/js/chat.js:2588`
-- `static/js/chat.js:3704`
-- `static/js/chat.js:4378`
-- `static/js/chat.js:4543`
-- `static/js/chat.js:6227`
-- `static/js/chat.js:6263`
-- `static/js/chat.js:6378`
-- `static/js/chat.js:7369`
-- `static/js/chat.js:8832`
-- `static/js/chat.js:8987`
-- `static/js/chat.js:9195`
-- `static/js/chat.js:9306`
-- `static/js/chat.js:9342`
-- `static/js/chatRenderer.js:352`
-- `static/js/chatRenderer.js:3391`
-- `static/js/chatRenderer.js:3664`
-- `static/js/chatRenderer.js:3703`
-- `static/js/chatRenderer.js:3773`
-- `static/js/compare/stream.js:324`
-- `static/js/compare/stream.js:414`
-- `static/js/compare/stream.js:559`
-- `static/js/compare/stream.js:698`
-- `static/js/compare/stream.js:864`
+- `static/js/chat.js:1601`
+- `static/js/chat.js:2589`
+- `static/js/chat.js:3705`
+- `static/js/chat.js:4379`
+- `static/js/chat.js:4544`
+- `static/js/chat.js:6235`
+- `static/js/chat.js:6271`
+- `static/js/chat.js:6386`
+- `static/js/chat.js:7377`
+- `static/js/chat.js:8844`
+- `static/js/chat.js:8999`
+- `static/js/chat.js:9207`
+- `static/js/chat.js:9318`
+- `static/js/chat.js:9354`
+- `static/js/chatRenderer.js:370`
+- `static/js/chatRenderer.js:3409`
+- `static/js/chatRenderer.js:3686`
+- `static/js/chatRenderer.js:3725`
+- `static/js/chatRenderer.js:3795`
+- `static/js/compare/stream.js:325`
+- `static/js/compare/stream.js:415`
+- `static/js/compare/stream.js:560`
+- `static/js/compare/stream.js:704`
+- `static/js/compare/stream.js:870`
 - `static/js/group.js:886`
 - `static/js/group.js:902`
 - `static/js/group.js:951`
@@ -420,11 +420,11 @@
 
 ## `mdToHtml` — function, line 1167
 - **called from:**
-- `static/js/chat.js:1626`
-- `static/js/chat.js:4228`
-- `static/js/chat.js:4495`
-- `static/js/chat.js:6207`
-- `static/js/chat.js:7370`
+- `static/js/chat.js:1627`
+- `static/js/chat.js:4229`
+- `static/js/chat.js:4496`
+- `static/js/chat.js:6215`
+- `static/js/chat.js:7378`
 - `static/js/document.js:3605`
 - `static/js/document.js:3628`
 - `static/js/document.js:15395`
@@ -451,30 +451,30 @@
 
 ## `squashOutsideCode` — function, line 1564
 - **called from:**
-- `static/js/chat.js:1600`
-- `static/js/chat.js:1626`
-- `static/js/chat.js:2589`
-- `static/js/chat.js:3704`
-- `static/js/chat.js:4378`
-- `static/js/chat.js:4495`
-- `static/js/chat.js:4543`
-- `static/js/chat.js:6207`
-- `static/js/chat.js:6227`
-- `static/js/chat.js:6379`
-- `static/js/chat.js:7367`
-- `static/js/chat.js:8833`
-- `static/js/chat.js:8988`
-- `static/js/chat.js:9195`
-- `static/js/chat.js:9307`
-- `static/js/chat.js:9343`
-- `static/js/chatRenderer.js:3391`
-- `static/js/chatRenderer.js:3594`
-- `static/js/chatRenderer.js:3773`
-- `static/js/compare/stream.js:325`
-- `static/js/compare/stream.js:415`
-- `static/js/compare/stream.js:560`
-- `static/js/compare/stream.js:699`
-- `static/js/compare/stream.js:865`
+- `static/js/chat.js:1601`
+- `static/js/chat.js:1627`
+- `static/js/chat.js:2590`
+- `static/js/chat.js:3705`
+- `static/js/chat.js:4379`
+- `static/js/chat.js:4496`
+- `static/js/chat.js:4544`
+- `static/js/chat.js:6215`
+- `static/js/chat.js:6235`
+- `static/js/chat.js:6387`
+- `static/js/chat.js:7375`
+- `static/js/chat.js:8845`
+- `static/js/chat.js:9000`
+- `static/js/chat.js:9207`
+- `static/js/chat.js:9319`
+- `static/js/chat.js:9355`
+- `static/js/chatRenderer.js:3409`
+- `static/js/chatRenderer.js:3616`
+- `static/js/chatRenderer.js:3795`
+- `static/js/compare/stream.js:326`
+- `static/js/compare/stream.js:416`
+- `static/js/compare/stream.js:561`
+- `static/js/compare/stream.js:705`
+- `static/js/compare/stream.js:871`
 - `static/js/group.js:887`
 - `static/js/group.js:903`
 - `static/js/group.js:952`
@@ -484,16 +484,16 @@
 
 ## `renderContent` — function, line 1585
 - **called from:**
-- `static/js/chatRenderer.js:3223`
-- `static/js/chatRenderer.js:3226`
+- `static/js/chatRenderer.js:3241`
+- `static/js/chatRenderer.js:3244`
 - `static/js/markdown.js:1585`
 - `static/js/research/panel.js:1643`
 
 ## `renderMermaid` — function, line 1601
 - **called from:**
-- `static/js/chat.js:6280`
-- `static/js/chatRenderer.js:3492`
-- `static/js/chatRenderer.js:3877`
+- `static/js/chat.js:6288`
+- `static/js/chatRenderer.js:3514`
+- `static/js/chatRenderer.js:3899`
 - `static/js/document.js:16178`
 - `static/js/group.js:955`
 - `static/js/markdown.js:1601`

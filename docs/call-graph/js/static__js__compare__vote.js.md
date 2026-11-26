@@ -36,8 +36,8 @@
 
 ## `addFinishBadge` — function, line 26
 - **called from:**
-- `static/js/compare/stream.js:929`
-- `static/js/compare/stream.js:943`
+- `static/js/compare/stream.js:935`
+- `static/js/compare/stream.js:949`
 - `static/js/compare/vote.js:26`
 
 ## `buildVoteBar` — function, line 43

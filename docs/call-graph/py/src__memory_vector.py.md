@@ -117,8 +117,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:19495`
 - `src/agent_loop.py:19495`
 - `src/agent_loop.py:19495`
-- `src/agent_loop.py:26496`
-- `src/agent_loop.py:30755`
+- `src/agent_loop.py:26499`
+- `src/agent_loop.py:30758`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
@@ -353,6 +353,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/chat_helpers.py:1379`
 - `routes/chat_helpers.py:1771`
 - `routes/chat_helpers.py:1799`
+- `routes/chat_helpers.py:1939`
 - `routes/chat_routes.py:247`
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`
@@ -395,8 +396,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/cookbook_routes.py:792`
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
-- `routes/cookbook_routes.py:1716`
-- … +2636 more (grep the name in repo)
+- … +2637 more (grep the name in repo)
 
 ## `MemoryVectorStore.find_similar` — method, line 165
 - **called from:**

@@ -185,7 +185,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - **JS callers:**
   - `static/js/admin.js:411` → `/api/auth/settings`
   - `static/js/appConfig.js:33` → `/api/auth/settings`
-  - `static/js/chat.js:933` → `/api/auth/settings`
+  - `static/js/chat.js:934` → `/api/auth/settings`
   - `static/js/document.js:11362` → `/api/auth/settings`
   - `static/js/research/panel.js:789` → `/api/auth/settings`
   - `static/js/settings.js:394` → `/api/auth/settings`
@@ -210,7 +210,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - **JS callers:**
   - `static/js/admin.js:411` → `/api/auth/settings`
   - `static/js/appConfig.js:33` → `/api/auth/settings`
-  - `static/js/chat.js:933` → `/api/auth/settings`
+  - `static/js/chat.js:934` → `/api/auth/settings`
   - `static/js/document.js:11362` → `/api/auth/settings`
   - `static/js/research/panel.js:789` → `/api/auth/settings`
   - `static/js/settings.js:394` → `/api/auth/settings`
@@ -441,7 +441,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `GET /api/chat/reasoning-control`
 - handler: `reasoning_control` — `routes/chat_routes.py:5706`
 - **JS callers:**
-  - `static/js/chat.js:7796` → `/api/chat/reasoning-control?model=`
+  - `static/js/chat.js:7808` → `/api/chat/reasoning-control?model=`
 
 ## `GET /api/chat/resume/{session_id}`
 - handler: `chat_resume` — `routes/chat_routes.py:5606`
@@ -450,7 +450,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/chat/stop/{session_id}`
 - handler: `chat_stop` — `routes/chat_routes.py:5626`
 - **JS callers:**
-  - `static/js/chat.js:1919` → `/api/chat/stop/${encodeURIComponent(sessionId)}`
+  - `static/js/chat.js:1920` → `/api/chat/stop/${encodeURIComponent(sessionId)}`
 
 ## `GET /api/chat/stream_status/{session_id}`
 - handler: `chat_stream_status` — `routes/chat_routes.py:5644`
@@ -459,9 +459,9 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/chat_stream`
 - handler: `chat_stream` — `routes/chat_routes.py:2655`
 - **JS callers:**
-  - `static/js/chat.js:3568` → `/api/chat_stream`
-  - `static/js/compare/stream.js:299` → `/api/chat_stream`
-  - `static/js/compare/stream.js:468` → `/api/chat_stream`
+  - `static/js/chat.js:3569` → `/api/chat_stream`
+  - `static/js/compare/stream.js:300` → `/api/chat_stream`
+  - `static/js/compare/stream.js:469` → `/api/chat_stream`
   - `static/js/features/notes/infrastructure/http.js:27` → `/api/chat_stream`
   - `static/js/group.js:857` → `/api/chat_stream`
 
@@ -472,8 +472,8 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/client-perf`
 - handler: `client_perf` — `app.py:1079`
 - **JS callers:**
-  - `static/js/chat.js:1252` → `/api/client-perf`
-  - `static/js/chat.js:1257` → `/api/client-perf`
+  - `static/js/chat.js:1253` → `/api/client-perf`
+  - `static/js/chat.js:1258` → `/api/client-perf`
 
 ## `GET /api/codex/calendar/events`
 - handler: `codex_calendar_list` — `routes/codex_routes.py:467`
@@ -857,7 +857,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - handler: `get_default_chat` — `routes/model_routes.py:2780`
 - **JS callers:**
   - `static/app.js:232` → `/api/default-chat`
-  - `static/js/chat.js:2804` → `/api/default-chat`
+  - `static/js/chat.js:2805` → `/api/default-chat`
   - `static/js/editor/nl-edit.js:13` → `/api/default-chat`
   - `static/js/emailInbox.js:1437` → `/api/default-chat`
   - `static/js/features/notes/infrastructure/http.js:25` → `/api/default-chat`
@@ -885,10 +885,10 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/document`
 - handler: `create_document` — `routes/document/document_routes.py:111`
 - **JS callers:**
-  - `static/js/chat.js:3179` → `/api/document`
-  - `static/js/chat.js:3179` → `/api/document`
-  - `static/js/chat.js:9462` → `/api/document`
-  - `static/js/chat.js:9462` → `/api/document`
+  - `static/js/chat.js:3180` → `/api/document`
+  - `static/js/chat.js:3180` → `/api/document`
+  - `static/js/chat.js:9474` → `/api/document`
+  - `static/js/chat.js:9474` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:12003` → `/api/document`
@@ -910,10 +910,10 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/document`
 - handler: `create_document` — `tests/test_codex_ssh_host_validation.py:232`
 - **JS callers:**
-  - `static/js/chat.js:3179` → `/api/document`
-  - `static/js/chat.js:3179` → `/api/document`
-  - `static/js/chat.js:9462` → `/api/document`
-  - `static/js/chat.js:9462` → `/api/document`
+  - `static/js/chat.js:3180` → `/api/document`
+  - `static/js/chat.js:3180` → `/api/document`
+  - `static/js/chat.js:9474` → `/api/document`
+  - `static/js/chat.js:9474` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:7296` → `/api/document`
   - `static/js/document.js:12003` → `/api/document`
@@ -1031,7 +1031,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/documents/import-pdf`
 - handler: `import_pdf` — `routes/document/document_routes.py:227`
 - **JS callers:**
-  - `static/js/chat.js:9457` → `/api/documents/import-pdf`
+  - `static/js/chat.js:9469` → `/api/documents/import-pdf`
   - `static/js/document.js:15169` → `/api/documents/import-pdf`
   - `static/js/document.js:16047` → `/api/documents/import-pdf`
   - `static/js/documentLibrary.js:1745` → `/api/documents/import-pdf`
@@ -1072,7 +1072,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `GET /api/documents/{session_id}`
 - handler: `list_documents` — `routes/document/document_routes.py:636`
 - **JS callers:**
-  - `static/js/chat.js:9457` → `/api/documents/import-pdf`
+  - `static/js/chat.js:9469` → `/api/documents/import-pdf`
   - `static/js/document.js:5401` → `/api/documents/library?`
   - `static/js/document.js:15169` → `/api/documents/import-pdf`
   - `static/js/document.js:15178` → `/api/documents/import-docx`
@@ -1652,7 +1652,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `DELETE /api/gallery/{image_id}`
 - handler: `delete_gallery_image` — `routes/gallery/gallery_routes.py:1647`
 - **JS callers:**
-  - `static/js/chatRenderer.js:2195` → `/api/gallery/${encodeURIComponent(imageId)}`
+  - `static/js/chatRenderer.js:2213` → `/api/gallery/${encodeURIComponent(imageId)}`
   - `static/js/document.js:5400` → `/api/gallery/library?`
   - `static/js/document.js:5572` → `/api/gallery/library?sort=recent&limit=30`
   - `static/js/editor/ai-tools-misc.js:183` → `/api/gallery/style-transfer`
@@ -1672,7 +1672,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `GET /api/gallery/{image_id}`
 - handler: `get_gallery_image` — `routes/gallery/gallery_routes.py:1431`
 - **JS callers:**
-  - `static/js/chatRenderer.js:2195` → `/api/gallery/${encodeURIComponent(imageId)}`
+  - `static/js/chatRenderer.js:2213` → `/api/gallery/${encodeURIComponent(imageId)}`
   - `static/js/document.js:5400` → `/api/gallery/library?`
   - `static/js/document.js:5572` → `/api/gallery/library?sort=recent&limit=30`
   - `static/js/editor/ai-tools-misc.js:183` → `/api/gallery/style-transfer`
@@ -1692,7 +1692,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `PATCH /api/gallery/{image_id}`
 - handler: `patch_gallery_image` — `routes/gallery/gallery_routes.py:1452`
 - **JS callers:**
-  - `static/js/chatRenderer.js:2195` → `/api/gallery/${encodeURIComponent(imageId)}`
+  - `static/js/chatRenderer.js:2213` → `/api/gallery/${encodeURIComponent(imageId)}`
   - `static/js/document.js:5400` → `/api/gallery/library?`
   - `static/js/document.js:5572` → `/api/gallery/library?sort=recent&limit=30`
   - `static/js/editor/ai-tools-misc.js:183` → `/api/gallery/style-transfer`
@@ -2068,7 +2068,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - handler: `probe_local_endpoints` — `routes/model_routes.py:1825`
 - **JS callers:**
   - `static/js/admin.js:2341` → `/api/model-endpoints/probe-local`
-  - `static/js/chat.js:2049` → `/api/model-endpoints/probe-local`
+  - `static/js/chat.js:2050` → `/api/model-endpoints/probe-local`
   - `static/js/cookbookRunning.js:3909` → `/api/model-endpoints/probe-local`
   - `static/js/modelPicker.js:270` → `/api/model-endpoints/probe-local`
 
@@ -2087,7 +2087,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/admin.js:1956` → `/api/model-endpoints/test`
   - `static/js/admin.js:2341` → `/api/model-endpoints/probe-local`
   - `static/js/admin.js:2467` → `/api/model-endpoints/test`
-  - `static/js/chat.js:2049` → `/api/model-endpoints/probe-local`
+  - `static/js/chat.js:2050` → `/api/model-endpoints/probe-local`
   - `static/js/cookbookRunning.js:3909` → `/api/model-endpoints/probe-local`
   - `static/js/modelPicker.js:270` → `/api/model-endpoints/probe-local`
 
@@ -2100,7 +2100,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
   - `static/js/admin.js:1956` → `/api/model-endpoints/test`
   - `static/js/admin.js:2341` → `/api/model-endpoints/probe-local`
   - `static/js/admin.js:2467` → `/api/model-endpoints/test`
-  - `static/js/chat.js:2049` → `/api/model-endpoints/probe-local`
+  - `static/js/chat.js:2050` → `/api/model-endpoints/probe-local`
   - `static/js/cookbookRunning.js:3909` → `/api/model-endpoints/probe-local`
   - `static/js/modelPicker.js:270` → `/api/model-endpoints/probe-local`
 
@@ -2161,7 +2161,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - handler: `api_models` — `routes/model_routes.py:1758`
 - **JS callers:**
   - `static/app.js:3608` → `/api/models`
-  - `static/js/chat.js:2041` → `/api/models`
+  - `static/js/chat.js:2042` → `/api/models`
   - `static/js/compare/models.js:57` → `/api/models`
   - `static/js/group.js:45` → `/api/models`
   - `static/js/group.js:458` → `/api/models`
@@ -2440,7 +2440,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/rewrite`
 - handler: `rewrite_message` — `routes/chat_routes.py:5752`
 - **JS callers:**
-  - `static/js/chat.js:9261` → `/api/rewrite`
+  - `static/js/chat.js:9273` → `/api/rewrite`
 
 ## `GET /api/runtime`
 - handler: `runtime_info` — `app.py:1118`
@@ -2495,11 +2495,11 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/session`
 - handler: `create_session` — `routes/session_routes.py:566`
 - **JS callers:**
-  - `static/js/chat.js:9444` → `/api/session`
+  - `static/js/chat.js:9456` → `/api/session`
   - `static/js/compare/index.js:311` → `/api/session`
   - `static/js/compare/panes.js:740` → `/api/session`
   - `static/js/compare/panes.js:936` → `/api/session`
-  - `static/js/compare/stream.js:290` → `/api/session`
+  - `static/js/compare/stream.js:291` → `/api/session`
   - `static/js/document.js:12340` → `/api/session`
   - `static/js/emailInbox.js:1451` → `/api/session`
   - `static/js/features/notes/infrastructure/http.js:26` → `/api/session`
@@ -2518,19 +2518,19 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/session/{session_id}/compact`
 - handler: `compact_session` — `routes/history/history_routes.py:1485`
 - **JS callers:**
-  - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
-  - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
+  - `static/js/chat.js:1155` → `/api/session/${encodeURIComponent(sid)}/compact`
+  - `static/js/chat.js:1155` → `/api/session/${encodeURIComponent(sid)}/compact`
 
 ## `POST /api/session/{session_id}/compact`
 - handler: `compact_session` — `routes/session_routes.py:1344`
 - **JS callers:**
-  - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
-  - `static/js/chat.js:1154` → `/api/session/${encodeURIComponent(sid)}/compact`
+  - `static/js/chat.js:1155` → `/api/session/${encodeURIComponent(sid)}/compact`
+  - `static/js/chat.js:1155` → `/api/session/${encodeURIComponent(sid)}/compact`
 
 ## `GET /api/session/{session_id}/context`
 - handler: `get_session_context_usage` — `routes/history/history_routes.py:1192`
 - **JS callers:**
-  - `static/js/chat.js:1184` → `/api/session/${encodeURIComponent(sid)}/context`
+  - `static/js/chat.js:1185` → `/api/session/${encodeURIComponent(sid)}/context`
 
 ## `GET /api/session/{session_id}/context_info`
 - handler: `get_context_info` — `routes/session_routes.py:1684`
@@ -2551,7 +2551,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/session/{session_id}/generation-settings`
 - handler: `set_session_generation_settings` — `routes/history/history_routes.py:1366`
 - **JS callers:**
-  - `static/js/chat.js:1133` → `/api/session/${encodeURIComponent(sid)}/generation-settings`
+  - `static/js/chat.js:1134` → `/api/session/${encodeURIComponent(sid)}/generation-settings`
 
 ## `POST /api/session/{session_id}/important`
 - handler: `mark_session_important` — `routes/session_routes.py:1307`
@@ -2564,12 +2564,12 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/session/{session_id}/memory-extraction`
 - handler: `set_session_memory_extraction` — `routes/history/history_routes.py:1254`
 - **JS callers:**
-  - `static/js/chat.js:1028` → `/api/session/${encodeURIComponent(sid)}/memory-extraction`
+  - `static/js/chat.js:1029` → `/api/session/${encodeURIComponent(sid)}/memory-extraction`
 
 ## `POST /api/session/{session_id}/memory-injection`
 - handler: `set_session_memory_injection` — `routes/history/history_routes.py:1329`
 - **JS callers:**
-  - `static/js/chat.js:1102` → `/api/session/${encodeURIComponent(sid)}/memory-injection`
+  - `static/js/chat.js:1103` → `/api/session/${encodeURIComponent(sid)}/memory-injection`
 
 ## `POST /api/session/{session_id}/merge-last-assistant`
 - handler: `merge_last_assistant` — `routes/history/history_routes.py:930`
@@ -2582,7 +2582,7 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `POST /api/session/{session_id}/skill-injection`
 - handler: `set_session_skill_injection` — `routes/history/history_routes.py:1290`
 - **JS callers:**
-  - `static/js/chat.js:1066` → `/api/session/${encodeURIComponent(sid)}/skill-injection`
+  - `static/js/chat.js:1067` → `/api/session/${encodeURIComponent(sid)}/skill-injection`
 
 ## `POST /api/session/{session_id}/truncate`
 - handler: `truncate_session` — `routes/history/history_routes.py:566`
@@ -3067,14 +3067,14 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 ## `GET /api/upload/{file_id}/vision`
 - handler: `get_vision_text` — `routes/upload_routes.py:576`
 - **JS callers:**
-  - `static/js/chatRenderer.js:726` → `/api/upload/${att.id}/vision`
-  - `static/js/chatRenderer.js:790` → `/api/upload/${att.id}/vision`
+  - `static/js/chatRenderer.js:744` → `/api/upload/${att.id}/vision`
+  - `static/js/chatRenderer.js:808` → `/api/upload/${att.id}/vision`
 
 ## `PUT /api/upload/{file_id}/vision`
 - handler: `put_vision_text` — `routes/upload_routes.py:615`
 - **JS callers:**
-  - `static/js/chatRenderer.js:726` → `/api/upload/${att.id}/vision`
-  - `static/js/chatRenderer.js:790` → `/api/upload/${att.id}/vision`
+  - `static/js/chatRenderer.js:744` → `/api/upload/${att.id}/vision`
+  - `static/js/chatRenderer.js:808` → `/api/upload/${att.id}/vision`
 
 ## `POST /api/v1/chat`
 - handler: `sync_chat` — `routes/webhook/webhook_routes.py:238`
@@ -3347,66 +3347,66 @@ Match rule: fetch URL matched against route paths with `{param}` as `[^/]+`.
 - `static/js/calendar.js:3341` → `/api/calendar/export/`
 - `static/js/calendar/reminders.js:5` → `/api/notes?label=calendar`
 - `static/js/calendar/reminders.js:59` → `/api/notes?label=calendar`
-- `static/js/chat.js:215` → `/api/upload/`
-- `static/js/chat.js:229` → `/api/upload/`
-- `static/js/chat.js:291` → `/api/gallery/`
-- `static/js/chat.js:304` → `/api/upload/`
-- `static/js/chat.js:1028` → `/api/session/`
-- `static/js/chat.js:1066` → `/api/session/`
-- `static/js/chat.js:1102` → `/api/session/`
-- `static/js/chat.js:1133` → `/api/session/`
-- `static/js/chat.js:1154` → `/api/session/`
-- `static/js/chat.js:1184` → `/api/session/`
-- `static/js/chat.js:1701` → `/api/chat/stream_status/`
-- `static/js/chat.js:1744` → `/api/chat/stream_status/`
-- `static/js/chat.js:1919` → `/api/chat/stop/`
-- `static/js/chat.js:2529` → `/api/research/cancel/`
-- `static/js/chat.js:2633` → `/api/session/`
-- `static/js/chat.js:3657` → `/api/chat/finish/`
-- `static/js/chat.js:3728` → `/api/history/`
-- `static/js/chat.js:5331` → `/api/upload/`
-- `static/js/chat.js:5333` → `/api/upload/`
-- `static/js/chat.js:5355` → `/api/upload/`
-- `static/js/chat.js:6393` → `/api/session/`
-- `static/js/chat.js:6626` → `/api/session/`
-- `static/js/chat.js:6665` → `/api/chat/stream_status/`
-- `static/js/chat.js:7000` → `/api/chat/stream_status/`
-- `static/js/chat.js:7063` → `/api/chat/stream_status/`
-- `static/js/chat.js:7138` → `/api/session/`
-- `static/js/chat.js:7252` → `/api/chat/resume/`
-- `static/js/chat.js:7623` → `/api/history/`
-- `static/js/chat.js:8203` → `/api/session/`
-- `static/js/chat.js:8270` → `/api/session/`
-- `static/js/chat.js:8367` → `/api/session/`
-- `static/js/chat.js:8585` → `/api/session/`
-- `static/js/chat.js:8662` → `/api/session/`
-- `static/js/chat.js:8760` → `/api/session/`
-- `static/js/chat.js:8793` → `/api/research/status/`
-- `static/js/chat.js:8804` → `/api/research/result/`
-- `static/js/chat.js:8952` → `/api/research/status/`
-- `static/js/chat.js:8978` → `/api/research/result/`
-- `static/js/chat.js:9114` → `/api/session/`
-- `static/js/chat.js:9187` → `/api/session/`
-- `static/js/chat.js:9354` → `/api/session/`
-- `static/js/chat.js:9409` → `/api/upload/`
-- `static/js/chatRenderer.js:548` → `/api/upload/`
-- `static/js/chatRenderer.js:601` → `/api/upload/`
-- `static/js/chatRenderer.js:647` → `/api/upload/`
-- `static/js/chatRenderer.js:657` → `/api/upload/`
-- `static/js/chatRenderer.js:726` → `/api/upload/`
-- `static/js/chatRenderer.js:790` → `/api/upload/`
-- `static/js/chatRenderer.js:869` → `/api/tools fetch failed; live exec-fence stripping disabled until reload`
-- `static/js/chatRenderer.js:1168` → `/api/session/`
-- `static/js/chatRenderer.js:1709` → `/api/research/report/`
-- `static/js/chatRenderer.js:1725` → `/api/research/spinoff/`
-- `static/js/chatRenderer.js:2195` → `/api/gallery/`
-- `static/js/chatRenderer.js:2852` → `/api/session/`
+- `static/js/chat.js:216` → `/api/upload/`
+- `static/js/chat.js:230` → `/api/upload/`
+- `static/js/chat.js:292` → `/api/gallery/`
+- `static/js/chat.js:305` → `/api/upload/`
+- `static/js/chat.js:1029` → `/api/session/`
+- `static/js/chat.js:1067` → `/api/session/`
+- `static/js/chat.js:1103` → `/api/session/`
+- `static/js/chat.js:1134` → `/api/session/`
+- `static/js/chat.js:1155` → `/api/session/`
+- `static/js/chat.js:1185` → `/api/session/`
+- `static/js/chat.js:1702` → `/api/chat/stream_status/`
+- `static/js/chat.js:1745` → `/api/chat/stream_status/`
+- `static/js/chat.js:1920` → `/api/chat/stop/`
+- `static/js/chat.js:2530` → `/api/research/cancel/`
+- `static/js/chat.js:2634` → `/api/session/`
+- `static/js/chat.js:3658` → `/api/chat/finish/`
+- `static/js/chat.js:3729` → `/api/history/`
+- `static/js/chat.js:5332` → `/api/upload/`
+- `static/js/chat.js:5334` → `/api/upload/`
+- `static/js/chat.js:5356` → `/api/upload/`
+- `static/js/chat.js:6401` → `/api/session/`
+- `static/js/chat.js:6634` → `/api/session/`
+- `static/js/chat.js:6673` → `/api/chat/stream_status/`
+- `static/js/chat.js:7008` → `/api/chat/stream_status/`
+- `static/js/chat.js:7071` → `/api/chat/stream_status/`
+- `static/js/chat.js:7146` → `/api/session/`
+- `static/js/chat.js:7260` → `/api/chat/resume/`
+- `static/js/chat.js:7635` → `/api/history/`
+- `static/js/chat.js:8215` → `/api/session/`
+- `static/js/chat.js:8282` → `/api/session/`
+- `static/js/chat.js:8379` → `/api/session/`
+- `static/js/chat.js:8597` → `/api/session/`
+- `static/js/chat.js:8674` → `/api/session/`
+- `static/js/chat.js:8772` → `/api/session/`
+- `static/js/chat.js:8805` → `/api/research/status/`
+- `static/js/chat.js:8816` → `/api/research/result/`
+- `static/js/chat.js:8964` → `/api/research/status/`
+- `static/js/chat.js:8990` → `/api/research/result/`
+- `static/js/chat.js:9126` → `/api/session/`
+- `static/js/chat.js:9199` → `/api/session/`
+- `static/js/chat.js:9366` → `/api/session/`
+- `static/js/chat.js:9421` → `/api/upload/`
+- `static/js/chatRenderer.js:566` → `/api/upload/`
+- `static/js/chatRenderer.js:619` → `/api/upload/`
+- `static/js/chatRenderer.js:665` → `/api/upload/`
+- `static/js/chatRenderer.js:675` → `/api/upload/`
+- `static/js/chatRenderer.js:744` → `/api/upload/`
+- `static/js/chatRenderer.js:808` → `/api/upload/`
+- `static/js/chatRenderer.js:887` → `/api/tools fetch failed; live exec-fence stripping disabled until reload`
+- `static/js/chatRenderer.js:1186` → `/api/session/`
+- `static/js/chatRenderer.js:1727` → `/api/research/report/`
+- `static/js/chatRenderer.js:1743` → `/api/research/spinoff/`
+- `static/js/chatRenderer.js:2213` → `/api/gallery/`
+- `static/js/chatRenderer.js:2870` → `/api/session/`
 - `static/js/compare/index.js:222` → `/api/session/`
 - `static/js/compare/index.js:274` → `/api/session/`
 - `static/js/compare/panes.js:85` → `/api/session/`
 - `static/js/compare/panes.js:820` → `/api/session/`
 - `static/js/compare/panes.js:956` → `/api/session/`
-- `static/js/compare/stream.js:341` → `/api/session/`
+- `static/js/compare/stream.js:342` → `/api/session/`
 - `static/js/cookbookRunning.js:543` → `/api/model-endpoints/`
 - `static/js/cookbookRunning.js:1158` → `/api/generate`
 - `static/js/cookbookRunning.js:2062` → `/api/model/serve failed`

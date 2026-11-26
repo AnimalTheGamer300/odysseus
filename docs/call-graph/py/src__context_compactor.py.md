@@ -42,7 +42,7 @@
 
 ## `mid_message_compact_trigger_tokens` — function, line 202
 - **called from:**
-- `src/agent_loop.py:26631`
+- `src/agent_loop.py:26634`
 
 ## `_strip_think_blocks` — function, line 245
 - **called from:**
@@ -64,17 +64,17 @@
 - `src/agent_loop.py:20288`
 - `src/agent_loop.py:20691`
 - `src/agent_loop.py:20700`
-- `src/agent_loop.py:25722`
-- `src/agent_loop.py:28691`
-- `src/agent_loop.py:30499`
-- `src/agent_loop.py:30602`
-- `src/agent_loop.py:30611`
-- `src/agent_loop.py:31288`
-- `src/agent_loop.py:31420`
-- `src/agent_loop.py:37422`
-- `src/agent_loop.py:37793`
-- `src/agent_loop.py:37874`
-- `src/agent_loop.py:38241`
+- `src/agent_loop.py:25721`
+- `src/agent_loop.py:28694`
+- `src/agent_loop.py:30502`
+- `src/agent_loop.py:30605`
+- `src/agent_loop.py:30614`
+- `src/agent_loop.py:31291`
+- `src/agent_loop.py:31423`
+- `src/agent_loop.py:37425`
+- `src/agent_loop.py:37796`
+- `src/agent_loop.py:37877`
+- `src/agent_loop.py:38244`
 - `src/context_compactor.py:736`
 - `tests/test_context_compactor.py:321`
 - `tests/test_context_compactor.py:328`
@@ -218,7 +218,7 @@
 - **called from:**
 - `routes/chat_helpers.py:1573`
 - `routes/chat_routes.py:1410`
-- `src/agent_loop.py:24647`
+- `src/agent_loop.py:24646`
 - `src/clean_agent_preview.py:5546`
 - `src/context_compactor.py:1123`
 - `src/llm_core.py:4710`
@@ -255,8 +255,8 @@
 - **called from:**
 - `routes/chat_helpers.py:1566`
 - `routes/chat_routes.py:1398`
-- `src/agent_loop.py:24765`
-- `src/agent_loop.py:26625`
+- `src/agent_loop.py:24764`
+- `src/agent_loop.py:26628`
 - `tests/test_compaction_fidelity.py:197`
 - `tests/test_compaction_fidelity.py:206`
 - `tests/test_compaction_fidelity.py:235`
@@ -287,11 +287,11 @@
 - **called from:**
 - `routes/chat_routes.py:2597`
 - `routes/chat_routes.py:4526`
-- `src/agent_loop.py:27067`
+- `src/agent_loop.py:27070`
 - `src/context_compactor.py:1411`
 - `tests/test_context_compactor.py:765`
 - `tests/test_context_compactor.py:767`
 
 ## `apply_compaction_state_for_session` — function, line 1397
 - **called from:**
-- `src/agent_loop.py:27071`
+- `src/agent_loop.py:27074`

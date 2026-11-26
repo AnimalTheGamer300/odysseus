@@ -125,7 +125,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `router.post("/api/session/{session_id}/message")`
 - **called from:**
 - `routes/chat_helpers.py:952`
-- `routes/chat_helpers.py:1962`
+- `routes/chat_helpers.py:1977`
 - `routes/chat_routes.py:1516`
 - `routes/chat_routes.py:2626`
 - `routes/chat_routes.py:4198`

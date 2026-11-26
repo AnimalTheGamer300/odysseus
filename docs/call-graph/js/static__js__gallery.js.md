@@ -10,8 +10,8 @@
 
 ## `openEditor` — function, line 54
 - **called from:**
-- `static/js/chat.js:9415`
-- `static/js/chatRenderer.js:2152`
+- `static/js/chat.js:9427`
+- `static/js/chatRenderer.js:2170`
 - `static/js/gallery.js:54`
 - `static/js/gallery.js:68`
 - `static/js/gallery.js:111`
@@ -445,13 +445,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -522,13 +522,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -598,7 +598,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `openGallery` — function, line 2267
 - **called from:**
 - `static/app.js:1096`
-- `static/js/chatRenderer.js:2139`
+- `static/js/chatRenderer.js:2157`
 - `static/js/gallery.js:100`
 - `static/js/gallery.js:2267`
 - `static/js/gallery.js:3279`
@@ -607,10 +607,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finish` — arrow, line 2477
 - **called from:**
-- `src/agent_loop.py:32683`
-- `src/agent_loop.py:32696`
-- `src/agent_loop.py:32704`
-- `src/agent_loop.py:34564`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -627,7 +627,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:42`
 - `static/js/calendar.js:43`
 - `static/js/calendar.js:45`
-- `static/js/chat.js:2122`
+- `static/js/chat.js:2123`
 - `static/js/colorPicker.js:237`
 - `static/js/colorPicker.js:243`
 - `static/js/editor/adjustment-layer.js:205`
@@ -767,8 +767,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26020`
-- `src/agent_loop.py:34028`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -907,8 +907,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`

@@ -71,7 +71,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `get_active_execution_bridge` — function, line 134
 - **called from:**
-- `src/agent_loop.py:21935`
+- `src/agent_loop.py:21934`
 - `src/agent_runtime/remote_resources.py:109`
 - `src/tool_execution.py:2134`
 - `tests/test_execution_bridge.py:120`
@@ -561,18 +561,18 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - decorator: `record_action`
 - **called from:**
 - `src/agent_loop.py:599`
-- `src/agent_loop.py:22139`
-- `src/agent_loop.py:22248`
-- `src/agent_loop.py:22565`
-- `src/agent_loop.py:25983`
-- `src/agent_loop.py:27227`
-- `src/agent_loop.py:27427`
-- `src/agent_loop.py:27549`
-- `src/agent_loop.py:27861`
-- `src/agent_loop.py:27932`
-- `src/agent_loop.py:34297`
-- `src/agent_loop.py:35634`
-- `src/agent_loop.py:38030`
+- `src/agent_loop.py:22138`
+- `src/agent_loop.py:22247`
+- `src/agent_loop.py:22564`
+- `src/agent_loop.py:25982`
+- `src/agent_loop.py:27230`
+- `src/agent_loop.py:27430`
+- `src/agent_loop.py:27552`
+- `src/agent_loop.py:27864`
+- `src/agent_loop.py:27935`
+- `src/agent_loop.py:34300`
+- `src/agent_loop.py:35637`
+- `src/agent_loop.py:38033`
 - `src/clean_agent_preview.py:7170`
 - `src/clean_agent_preview.py:7875`
 - `tests/test_api_token_tool_authority.py:33`
@@ -637,9 +637,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `format_tool_result` — function, line 2617
 - **called from:**
-- `src/agent_loop.py:26398`
-- `src/agent_loop.py:36144`
-- `src/agent_loop.py:38076`
+- `src/agent_loop.py:26401`
+- `src/agent_loop.py:36147`
+- `src/agent_loop.py:38079`
 - `tests/test_agent_loop_tool_output_truncation.py:50`
 - `tests/test_agent_loop_tool_output_truncation.py:60`
 - `tests/test_document_read_pagination.py:48`

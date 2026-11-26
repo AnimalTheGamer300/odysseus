@@ -140,7 +140,7 @@
 - `static/app.js:1252`
 - `static/js/a11y.js:142`
 - `static/js/calendar.js:2844`
-- `static/js/chat.js:3267`
+- `static/js/chat.js:3268`
 - `static/js/cookbook.js:1092`
 - `static/js/cookbook.js:1214`
 - `static/js/cookbook.js:3359`
@@ -252,7 +252,7 @@
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
-- `static/js/chatRenderer.js:3863`
+- `static/js/chatRenderer.js:3885`
 - `static/js/chatStream.js:172`
 - `static/js/cookbookDownload.js:181`
 - `static/js/document.js:6424`

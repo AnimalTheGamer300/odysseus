@@ -1152,7 +1152,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `openEmailFromTool` — function, line 2326
 - **called from:**
-- `static/js/chat.js:5850`
+- `static/js/chat.js:5858`
 - `static/js/emailLibrary/index.js:2326`
 
 ## `openEmailLibrary` — function, line 2340
@@ -1388,12 +1388,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_env_reference.py:179`
 - `static/js/calendar.js:1664`
 - `static/js/calendar.js:2653`
-- `static/js/chat.js:3712`
-- `static/js/chat.js:4812`
-- `static/js/chat.js:5173`
-- `static/js/chat.js:6073`
-- `static/js/chat.js:6217`
-- `static/js/chat.js:7371`
+- `static/js/chat.js:3713`
+- `static/js/chat.js:4813`
+- `static/js/chat.js:5174`
+- `static/js/chat.js:6081`
+- `static/js/chat.js:6225`
+- `static/js/chat.js:7379`
 - `static/js/documentLibrary.js:108`
 - `static/js/documentLibrary.js:124`
 - `static/js/editor/adjustments-worker.js:5`

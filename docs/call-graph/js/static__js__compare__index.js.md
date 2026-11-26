@@ -47,8 +47,8 @@
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -146,17 +146,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/compare/index.js:993`
 - `static/js/compare/index.js:1127`
 - `static/js/compare/panes.js:378`
-- `static/js/compare/stream.js:47`
+- `static/js/compare/stream.js:48`
 
 ## `handleCompareSubmit` — function, line 690
 - **called from:**
 - `static/app.js:3982`
-- `static/js/chat.js:2510`
+- `static/js/chat.js:2511`
 - `static/js/compare/index.js:690`
 
 ## `_dropReadonly` — arrow, line 729
 - **called from:**
-- `static/js/chat.js:3098`
+- `static/js/chat.js:3099`
 - `static/js/compare/index.js:735`
 
 ## `_executeCompare` — function, line 751
@@ -261,11 +261,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:16881`
 - `src/agent_loop.py:19136`
 - `src/agent_loop.py:19704`
-- `src/agent_loop.py:26143`
-- `src/agent_loop.py:26162`
-- `src/agent_loop.py:34947`
-- `src/agent_loop.py:35455`
-- `src/agent_loop.py:36200`
+- `src/agent_loop.py:26142`
+- `src/agent_loop.py:26161`
+- `src/agent_loop.py:34950`
+- `src/agent_loop.py:35458`
+- `src/agent_loop.py:36203`
 - `src/agent_runtime/authority.py:454`
 - `src/agent_tools/document_tools.py:726`
 - … +128 more (grep the name in repo)

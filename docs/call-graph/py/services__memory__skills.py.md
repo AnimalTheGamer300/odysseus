@@ -33,7 +33,7 @@
 - `src/agent_loop.py:14812`
 - `src/agent_loop.py:15271`
 - `src/agent_loop.py:15641`
-- `src/agent_loop.py:23381`
+- `src/agent_loop.py:23380`
 - `src/app_initializer.py:91`
 - `src/builtin_actions.py:2138`
 - `src/builtin_actions.py:2271`
@@ -476,7 +476,7 @@
 - `routes/skills_routes.py:872`
 - `src/agent_loop.py:10640`
 - `src/agent_loop.py:15303`
-- `src/agent_loop.py:23390`
+- `src/agent_loop.py:23389`
 - `src/tools/system.py:236`
 - `tests/test_skill_index_toolset_gating.py:133`
 - `tests/test_skill_index_toolset_gating.py:150`

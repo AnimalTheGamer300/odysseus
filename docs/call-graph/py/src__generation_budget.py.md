@@ -46,11 +46,11 @@
 
 ## `fit_output_token_budget` — function, line 124
 - **called from:**
-- `src/agent_loop.py:26952`
-- `src/agent_loop.py:27048`
-- `src/agent_loop.py:28527`
-- `src/agent_loop.py:30643`
-- `src/agent_loop.py:32404`
+- `src/agent_loop.py:26955`
+- `src/agent_loop.py:27051`
+- `src/agent_loop.py:28530`
+- `src/agent_loop.py:30646`
+- `src/agent_loop.py:32407`
 - `src/generation_budget.py:248`
 - `src/llm_core.py:3134`
 - `src/llm_core.py:5072`

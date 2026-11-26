@@ -13,7 +13,7 @@
 - `static/app.js:2779`
 - `static/app.js:2821`
 - `static/app.js:3057`
-- `static/js/chat.js:3605`
+- `static/js/chat.js:3606`
 - `static/js/chatStream.js:72`
 - `static/js/chatStream.js:84`
 - `static/js/compare/models.js:97`
@@ -49,7 +49,7 @@
 - `static/app.js:2740`
 - `static/app.js:2774`
 - `static/app.js:2825`
-- `static/js/chat.js:3607`
+- `static/js/chat.js:3608`
 - `static/js/chatStream.js:74`
 - `static/js/chatStream.js:86`
 - `static/js/compare/models.js:41`
@@ -297,10 +297,10 @@
 - `static/app.js:2536`
 - `static/app.js:2585`
 - `static/app.js:2588`
-- `static/js/chat.js:3055`
-- `static/js/chat.js:3326`
-- `static/js/chat.js:3416`
-- `static/js/chat.js:6321`
+- `static/js/chat.js:3056`
+- `static/js/chat.js:3327`
+- `static/js/chat.js:3417`
+- `static/js/chat.js:6329`
 - `static/js/compare/index.js:97`
 - `static/js/compare/index.js:355`
 - `static/js/storage.js:93`
@@ -333,7 +333,7 @@
 
 ## `setToggle` — function, line 106
 - **called from:**
-- `static/js/chat.js:6829`
+- `static/js/chat.js:6837`
 - `static/js/slashCommands.js:927`
 - `static/js/slashCommands.js:939`
 - `static/js/storage.js:106`

@@ -86,11 +86,11 @@
 - `static/app.js:166`
 - `static/app.js:168`
 - `static/app.js:4199`
-- `static/js/chat.js:2615`
-- `static/js/chat.js:8643`
-- `static/js/chatRenderer.js:3147`
-- `static/js/chatRenderer.js:3172`
-- `static/js/chatRenderer.js:3174`
+- `static/js/chat.js:2616`
+- `static/js/chat.js:8655`
+- `static/js/chatRenderer.js:3165`
+- `static/js/chatRenderer.js:3190`
+- `static/js/chatRenderer.js:3192`
 - `static/js/document.js:3663`
 
 ## `initRailHoverLabels` — function, line 172
@@ -324,10 +324,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:2536`
 - `static/app.js:2585`
 - `static/app.js:2588`
-- `static/js/chat.js:3055`
-- `static/js/chat.js:3326`
-- `static/js/chat.js:3416`
-- `static/js/chat.js:6321`
+- `static/js/chat.js:3056`
+- `static/js/chat.js:3327`
+- `static/js/chat.js:3417`
+- `static/js/chat.js:6329`
 - `static/js/compare/index.js:97`
 - `static/js/compare/index.js:355`
 - `static/js/storage.js:93`
@@ -705,7 +705,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/app.js:3638`
 - `static/app.js:3687`
-- `static/js/chat.js:3136`
+- `static/js/chat.js:3137`
 - `static/js/editor/build/dock.js:84`
 - `static/js/editor/wire-extra-menus.js:178`
 - `static/js/editor/workspaces.js:32`
@@ -802,7 +802,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:3981`
 - `static/app.js:3986`
 - `static/app.js:4070`
-- `static/js/chat.js:2509`
+- `static/js/chat.js:2510`
 - `static/js/escMenuStack.js:37`
 - `static/js/group.js:377`
 - `static/js/modelPicker.js:881`
@@ -883,7 +883,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:4210`
 - `static/app.js:4252`
 - `static/app.js:4273`
-- `static/js/chat.js:2472`
+- `static/js/chat.js:2473`
 - `static/js/fileHandler.js:223`
 - `static/js/fileHandler.js:258`
 - `static/js/sessions.js:545`
@@ -896,8 +896,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/app.js:4248`
 - `static/app.js:4250`
-- `static/js/chat.js:2698`
-- `static/js/chat.js:2724`
+- `static/js/chat.js:2699`
+- `static/js/chat.js:2725`
 
 ## `_showDropHighlight` — function, line 4285
 - **called from:**

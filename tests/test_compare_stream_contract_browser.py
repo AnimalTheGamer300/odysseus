@@ -21,6 +21,8 @@ CASES = [
     ("heartbeat", 'data: {"delta":"Hello"}\n\ndata: [DONE]\n\n', False, True, "Hello"),
     ("cr", 'data: {"delta":"Hello"}\r\rdata:[DONE]\r\r', False, True, "Hello"),
     ("invalid", 'data: not-json\n\ndata: [DONE]\n\n', False, False, "Invalid model stream data"),
+    ("fetch-image", 'data: {"type":"tool_start","tool":"fetch_image","command":"one.png"}\n\ndata: {"type":"tool_output","tool":"fetch_image","output":"Fetched one.png","image_url":"data:image/png;base64,iVBORw0KGgo=","exit_code":0}\n\ndata: [DONE]\n\n', False, True, "Image preview"),
+    ("generate-image", 'data: {"type":"tool_start","tool":"generate_image"}\n\ndata: {"type":"tool_output","tool":"generate_image","image_url":"data:image/png;base64,iVBORw0KGgo=","image_prompt":"Generated artwork","exit_code":0}\n\ndata: [DONE]\n\n', False, True, "Generated artwork"),
 ]
 
 
@@ -32,7 +34,7 @@ def test_compare_stream_contract(kind, wire, blind, success, text):
 const assert=require('node:assert/strict');
 let chromium;try{({chromium}=require('playwright'));}catch(e){if(e.code==='MODULE_NOT_FOUND')process.exit(77);throw e;}
 (async()=>{
- const browser=await chromium.launch({headless:true});
+ const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});
  try{
   const page=await browser.newPage();
   await page.goto(process.env.ODYSSEUS_TEST_STATIC_ORIGIN+'/static/js/storage.js');
@@ -51,10 +53,16 @@ let chromium;try{({chromium}=require('playwright'));}catch(e){if(e.code==='MODUL
    const message=document.querySelector('.msg-ai'),spinner=document.createElement('span');let spinnerDestroyed=false;spinner.textContent='Loading';message.querySelector('.body').appendChild(spinner);message._spinner={element:spinner,destroy(){spinnerDestroyed=true;spinner.remove();}};
    await Promise.race([streamToPane(0,'session','Prompt',message,{skipBadge:true}),new Promise((_,reject)=>setTimeout(()=>reject(Error('Consumer did not finish at DONE')),data.kind==='heartbeat'?6000:1500))]);
    const pane=document.querySelector('.compare-pane');
-   return {done:pane.classList.contains('is-done'),failed:pane.classList.contains('is-failed'),text:pane.innerText,images:pane.querySelectorAll('img').length,cancelled,spinnerDestroyed,spinnerOwned:!!message._spinner};
+   return {done:pane.classList.contains('is-done'),failed:pane.classList.contains('is-failed'),text:pane.innerText,rawOutput:pane.querySelector('.agent-tool-output pre')?.textContent||'',images:pane.querySelectorAll('img').length,artworkImages:pane.querySelectorAll('.compare-gen-image').length,previews:pane.querySelectorAll('.agent-tool-image-preview').length,closedCards:[...pane.querySelectorAll('.agent-thread-node')].every(node=>!node.classList.contains('open')),closedPreviews:[...pane.querySelectorAll('.agent-tool-image-preview')].every(node=>!node.open),nestedPreviews:[...pane.querySelectorAll('.agent-tool-image-preview')].every(node=>node.parentElement.classList.contains('agent-thread-content')),cancelled,spinnerDestroyed,spinnerOwned:!!message._spinner};
   },JSON.parse(process.argv[1]));
   const expected=JSON.parse(process.argv[1]);
-  assert.equal(result.done,expected.success);assert.equal(result.failed,!expected.success);assert(result.text.includes(expected.text),JSON.stringify(result));assert.equal(result.images,0);
+  assert.equal(result.done,expected.success);assert.equal(result.failed,!expected.success);assert(result.text.includes(expected.text),JSON.stringify(result));
+  if(expected.kind==='fetch-image'){
+   assert.equal(result.rawOutput,'Fetched one.png');assert(!result.text.includes(result.rawOutput));
+   assert.deepEqual({images:result.images,artwork:result.artworkImages,previews:result.previews,cards:result.closedCards,folds:result.closedPreviews,nested:result.nestedPreviews},{images:1,artwork:0,previews:1,cards:true,folds:true,nested:true});
+  }else if(expected.kind==='generate-image'){
+   assert.deepEqual({images:result.images,artwork:result.artworkImages,previews:result.previews},{images:1,artwork:1,previews:0});
+  }else assert.equal(result.images,0);
   assert(result.spinnerDestroyed);assert(!result.spinnerOwned);
   if(expected.blind)assert(!/Provider Z|private-model/.test(result.text),JSON.stringify(result));
   if(expected.kind==='done-open')assert(result.cancelled);

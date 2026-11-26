@@ -113,7 +113,7 @@
 - `tests/test_codeql_python_residual_closure.py:157`
 - `tests/test_daily_brief_local_calendar.py:56`
 - `tests/test_launcher.py:24`
-- `static/js/chat.js:4225`
+- `static/js/chat.js:4226`
 - `static/js/emailLibrary/bodyRender.js:746`
 - `static/js/emailLibrary/bodyRender.js:752`
 - `static/js/emailLibrary/bodyRender.js:757`

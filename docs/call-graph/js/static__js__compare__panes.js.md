@@ -171,7 +171,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `_autoPreviewHtml` — function, line 541
 - **called from:**
 - `static/js/compare/panes.js:541`
-- `static/js/compare/stream.js:713`
+- `static/js/compare/stream.js:719`
 
 ## `togglePanePreview` — function, line 560
 - **called from:**
@@ -199,8 +199,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -234,8 +234,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`

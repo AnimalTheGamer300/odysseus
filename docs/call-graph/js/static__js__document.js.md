@@ -446,8 +446,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -2235,13 +2235,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -2445,13 +2445,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -2574,8 +2574,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `openPanel` — function, line 7387
 - **called from:**
 - `static/app.js:1221`
-- `static/js/chat.js:9430`
-- `static/js/chat.js:9471`
+- `static/js/chat.js:9442`
+- `static/js/chat.js:9483`
 - `static/js/document.js:7387`
 - `static/js/document.js:11837`
 - `static/js/document.js:12046`
@@ -2669,11 +2669,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_close` — arrow, line 8133
 - **called from:**
-- `static/js/chat.js:7858`
-- `static/js/chat.js:7866`
-- `static/js/chat.js:7874`
-- `static/js/chat.js:7877`
-- `static/js/chatRenderer.js:659`
+- `static/js/chat.js:7870`
+- `static/js/chat.js:7878`
+- `static/js/chat.js:7886`
+- `static/js/chat.js:7889`
+- `static/js/chatRenderer.js:677`
 - `static/js/document.js:8109`
 - `static/js/document.js:8140`
 - `static/js/document.js:8147`
@@ -2818,8 +2818,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:362`
-- `src/agent_loop.py:26019`
-- `src/agent_loop.py:34027`
+- `src/agent_loop.py:26018`
+- `src/agent_loop.py:34030`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -2903,8 +2903,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:9015`
-- `static/js/chatRenderer.js:3181`
+- `static/js/chat.js:9027`
+- `static/js/chatRenderer.js:3199`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
 - `static/js/document.js:9452`
@@ -2940,8 +2940,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:362`
-- `src/agent_loop.py:26019`
-- `src/agent_loop.py:34027`
+- `src/agent_loop.py:26018`
+- `src/agent_loop.py:34030`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -3025,8 +3025,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:9015`
-- `static/js/chatRenderer.js:3181`
+- `static/js/chat.js:9027`
+- `static/js/chatRenderer.js:3199`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
 - `static/js/document.js:9452`
@@ -3062,8 +3062,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/research/research_handler.py:142`
 - `services/skills/job_coordinator.py:214`
 - `src/agent_jobs.py:362`
-- `src/agent_loop.py:26019`
-- `src/agent_loop.py:34027`
+- `src/agent_loop.py:26018`
+- `src/agent_loop.py:34030`
 - `src/agent_runs.py:85`
 - `src/agent_runs.py:140`
 - `src/agent_runs.py:169`
@@ -3147,8 +3147,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:9015`
-- `static/js/chatRenderer.js:3181`
+- `static/js/chat.js:9027`
+- `static/js/chatRenderer.js:3199`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
 - `static/js/document.js:9452`
@@ -3623,8 +3623,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `isVisible` — arrow, line 11463
 - **called from:**
-- `static/js/chat.js:6076`
-- `static/js/chat.js:6161`
+- `static/js/chat.js:6084`
+- `static/js/chat.js:6169`
 - `static/js/cookbook.js:3703`
 - `static/js/cookbook.js:3746`
 - `static/js/cookbook.js:3784`
@@ -3694,8 +3694,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -3796,7 +3796,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `injectFreshDoc` — function, line 12088
 - **called from:**
-- `static/js/chat.js:9472`
+- `static/js/chat.js:9484`
 - `static/js/document.js:12019`
 - `static/js/document.js:12088`
 - `static/js/emailInbox.js:1136`
@@ -3829,9 +3829,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `loadDocument` — function, line 12264
 - **called from:**
-- `static/js/chat.js:5787`
-- `static/js/chat.js:9431`
-- `static/js/chat.js:9473`
+- `static/js/chat.js:5795`
+- `static/js/chat.js:9443`
+- `static/js/chat.js:9485`
 - `static/js/chatStream.js:256`
 - `static/js/document.js:5015`
 - `static/js/document.js:12264`
@@ -4214,7 +4214,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `getSelectionContext` — function, line 13439
 - **called from:**
-- `static/js/chat.js:3015`
+- `static/js/chat.js:3016`
 - `static/js/document.js:13439`
 
 ## `restoreSelectionReference` — function, line 13459
@@ -4251,7 +4251,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `handleDocSuggestions` — function, line 13600
 - **called from:**
-- `static/js/chat.js:5843`
+- `static/js/chat.js:5851`
 - `static/js/document.js:13600`
 
 ## `_showCurrentSuggestion` — function, line 13665
@@ -4409,8 +4409,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`
@@ -4550,8 +4550,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `saveDocument` — function, line 14991
 - **called from:**
-- `static/js/chat.js:3222`
-- `static/js/chat.js:3293`
+- `static/js/chat.js:3223`
+- `static/js/chat.js:3294`
 - `static/js/document.js:3710`
 - `static/js/document.js:5221`
 - `static/js/document.js:5316`
@@ -4685,13 +4685,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -4874,9 +4874,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `isCurrent` — arrow, line 16228
 - **called from:**
-- `static/js/chat.js:3726`
-- `static/js/chat.js:3731`
-- `static/js/chat.js:3733`
+- `static/js/chat.js:3727`
+- `static/js/chat.js:3732`
+- `static/js/chat.js:3734`
 - `static/js/document.js:16246`
 - `static/js/document.js:16255`
 - `static/js/emailLibrary/index.js:2336`
@@ -5040,8 +5040,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `streamDocOpen` — function, line 16706
 - **called from:**
-- `static/js/chat.js:5817`
-- `static/js/chat.js:7497`
+- `static/js/chat.js:5825`
+- `static/js/chat.js:7509`
 - `static/js/document.js:16706`
 
 ## `_animateDocEdit` — function, line 16807
@@ -5073,8 +5073,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `streamDocDelta` — function, line 16885
 - **called from:**
-- `static/js/chat.js:5827`
-- `static/js/chat.js:7500`
+- `static/js/chat.js:5835`
+- `static/js/chat.js:7512`
 - `static/js/document.js:16885`
 
 ## `streamDocFinalize` — function, line 16921
@@ -5103,8 +5103,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `handleDocUpdate` — function, line 16981
 - **called from:**
-- `static/js/chat.js:5789`
-- `static/js/chat.js:5835`
+- `static/js/chat.js:5797`
+- `static/js/chat.js:5843`
 - `static/js/document.js:16981`
 
 ## `toggleVersionHistory` — function, line 17251
@@ -5236,14 +5236,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `getChatDocumentId` — function, line 17547
 - **called from:**
-- `static/js/chat.js:3209`
+- `static/js/chat.js:3210`
 - `static/js/document.js:14992`
 - `static/js/document.js:17547`
 - `static/js/document.js:17573`
 
 ## `getActiveEmailComposerContext` — function, line 17572
 - **called from:**
-- `static/js/chat.js:3206`
+- `static/js/chat.js:3207`
 - `static/js/chatStream.js:245`
 - `static/js/document.js:17572`
 

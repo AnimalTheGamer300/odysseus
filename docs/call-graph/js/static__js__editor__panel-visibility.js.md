@@ -34,8 +34,8 @@
 
 ## `isVisible` — function, line 61
 - **called from:**
-- `static/js/chat.js:6076`
-- `static/js/chat.js:6161`
+- `static/js/chat.js:6084`
+- `static/js/chat.js:6169`
 - `static/js/cookbook.js:3703`
 - `static/js/cookbook.js:3746`
 - `static/js/cookbook.js:3784`

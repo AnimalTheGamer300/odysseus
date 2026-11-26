@@ -91,8 +91,8 @@
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -200,8 +200,8 @@
 ## `openPanel` — function, line 238
 - **called from:**
 - `static/app.js:1221`
-- `static/js/chat.js:9430`
-- `static/js/chat.js:9471`
+- `static/js/chat.js:9442`
+- `static/js/chat.js:9483`
 - `static/js/document.js:7387`
 - `static/js/document.js:11837`
 - `static/js/document.js:12046`
@@ -1038,7 +1038,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
-- `static/js/chatRenderer.js:3863`
+- `static/js/chatRenderer.js:3885`
 - `static/js/chatStream.js:172`
 - `static/js/cookbookDownload.js:181`
 - `static/js/document.js:6424`
@@ -1132,8 +1132,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`

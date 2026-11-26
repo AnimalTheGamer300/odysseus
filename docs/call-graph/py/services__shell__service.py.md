@@ -171,7 +171,7 @@
 - `tests/test_shell_service.py:52`
 - `tests/test_web_fetch_size_caps.py:56`
 - `tests/test_web_fetch_size_caps.py:63`
-- `static/js/chat.js:1222`
+- `static/js/chat.js:1223`
 - `static/js/sessions.js:2564`
 - `static/js/sessions.js:3209`
 

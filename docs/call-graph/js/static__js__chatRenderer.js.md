@@ -1,160 +1,169 @@
 # `static/js/chatRenderer.js` — definitions & call sites
 
-107 definitions (regex-based, best-effort).
-**Exports:** `addMessage`, `appendReportButton`, `applyModelColor`, `buildAttachCards`, `buildFindingsBox`, `buildImageBubble`, `buildRagSourcesBox`, `buildSourcesBox`, `copyMessageText`, `createMsgFooter`, `createUserMsgFooter`, `default`, `displayMetrics`, `getImageCost`, `getModelCost`, `getModelInfo`, `getSessionCost`, `getToolActionTarget`, `getToolIcon`, `hideWelcomeScreen`, `isCostTrackedEndpoint`, `isLocalEndpoint`, `isSubscriptionEndpoint`, `modelColor`, `modelRouteLabel`, `recordSessionMetricsCost`, `removeAskUserCards`, `renderAskUserCard`, `renderToolIcon`, `replyModelPair`, `resetSessionCost`, `roleTimestamp`, `safeDisplayImageSrc`, `safeToolScreenshotSrc`, `sameModelName`, `setUserModePill`, `shortModel`, `showWelcomeScreen`, `stripToolBlocks`, `updateMessageAttachments`, `updateSessionCostUI`
+108 definitions (regex-based, best-effort).
+**Exports:** `addMessage`, `appendReportButton`, `applyModelColor`, `buildAttachCards`, `buildFetchedImagePreview`, `buildFindingsBox`, `buildImageBubble`, `buildRagSourcesBox`, `buildSourcesBox`, `copyMessageText`, `createMsgFooter`, `createUserMsgFooter`, `default`, `displayMetrics`, `getImageCost`, `getModelCost`, `getModelInfo`, `getSessionCost`, `getToolActionTarget`, `getToolIcon`, `hideWelcomeScreen`, `isCostTrackedEndpoint`, `isLocalEndpoint`, `isSubscriptionEndpoint`, `modelColor`, `modelRouteLabel`, `recordSessionMetricsCost`, `removeAskUserCards`, `renderAskUserCard`, `renderToolIcon`, `replyModelPair`, `resetSessionCost`, `roleTimestamp`, `safeDisplayImageSrc`, `safeToolScreenshotSrc`, `sameModelName`, `setUserModePill`, `shortModel`, `showWelcomeScreen`, `stripToolBlocks`, `updateMessageAttachments`, `updateSessionCostUI`
 
 ## `getToolIcon` — function, line 68
 - **called from:**
 - `static/js/chatRenderer.js:68`
-- `static/js/chatRenderer.js:329`
+- `static/js/chatRenderer.js:347`
 
 ## `_safeHref` — function, line 85
 - **called from:**
 - `static/js/chatRenderer.js:85`
-- `static/js/chatRenderer.js:333`
-- `static/js/chatRenderer.js:1602`
-- `static/js/chatRenderer.js:1658`
+- `static/js/chatRenderer.js:351`
+- `static/js/chatRenderer.js:1620`
+- `static/js/chatRenderer.js:1676`
 
 ## `safeToolScreenshotSrc` — function, line 94
 - **called from:**
-- `static/js/chat.js:435`
-- `static/js/chat.js:514`
-- `static/js/chat.js:5731`
+- `static/js/chat.js:436`
+- `static/js/chat.js:515`
+- `static/js/chat.js:5739`
 - `static/js/chatRenderer.js:94`
-- `static/js/chatRenderer.js:3424`
+- `static/js/chatRenderer.js:3442`
 
 ## `safeDisplayImageSrc` — function, line 102
 - **called from:**
 - `static/js/chatRenderer.js:102`
-- `static/js/chatRenderer.js:2023`
-- `static/js/compare/stream.js:608`
+- `static/js/chatRenderer.js:119`
+- `static/js/chatRenderer.js:2041`
+- `static/js/compare/stream.js:610`
 - `static/js/group.js:924`
 
-## `_isPrivateBrowserTool` — function, line 117
+## `buildFetchedImagePreview` — function, line 117
 - **called from:**
-- `static/js/chat.js:380`
-- `static/js/chat.js:501`
-- `static/js/chat.js:5556`
-- `static/js/chat.js:5557`
-- `static/js/chat.js:5562`
-- `static/js/chat.js:5702`
-- `static/js/chat.js:5732`
+- `static/js/chat.js:5729`
+- `static/js/chat.js:7445`
 - `static/js/chatRenderer.js:117`
-- `static/js/chatRenderer.js:3425`
-- `static/js/chatRenderer.js:3455`
+- `static/js/chatRenderer.js:3482`
+- `static/js/compare/stream.js:654`
 
-## `_privateBrowserActionLabel` — function, line 126
+## `_isPrivateBrowserTool` — function, line 135
 - **called from:**
-- `static/js/chat.js:389`
-- `static/js/chat.js:441`
-- `static/js/chat.js:486`
-- `static/js/chat.js:504`
-- `static/js/chatRenderer.js:126`
-- `static/js/chatRenderer.js:344`
+- `static/js/chat.js:381`
+- `static/js/chat.js:502`
+- `static/js/chat.js:5557`
+- `static/js/chat.js:5558`
+- `static/js/chat.js:5563`
+- `static/js/chat.js:5703`
+- `static/js/chat.js:5740`
+- `static/js/chatRenderer.js:135`
+- `static/js/chatRenderer.js:3443`
+- `static/js/chatRenderer.js:3473`
 
-## `_privateBrowserUrlFromCommand` — function, line 140
+## `_privateBrowserActionLabel` — function, line 144
 - **called from:**
-- `static/js/chat.js:403`
-- `static/js/chat.js:436`
+- `static/js/chat.js:390`
+- `static/js/chat.js:442`
 - `static/js/chat.js:487`
 - `static/js/chat.js:505`
-- `static/js/chatRenderer.js:140`
-- `static/js/chatRenderer.js:339`
-- `static/js/chatRenderer.js:3426`
+- `static/js/chatRenderer.js:144`
+- `static/js/chatRenderer.js:362`
 
-## `_safeExternalToolUrl` — function, line 155
+## `_privateBrowserUrlFromCommand` — function, line 158
 - **called from:**
-- `static/js/chat.js:3861`
-- `static/js/chat.js:3876`
-- `static/js/chat.js:3878`
+- `static/js/chat.js:404`
+- `static/js/chat.js:437`
+- `static/js/chat.js:488`
+- `static/js/chat.js:506`
+- `static/js/chatRenderer.js:158`
+- `static/js/chatRenderer.js:357`
+- `static/js/chatRenderer.js:3444`
+
+## `_safeExternalToolUrl` — function, line 173
+- **called from:**
+- `static/js/chat.js:3862`
+- `static/js/chat.js:3877`
+- `static/js/chat.js:3879`
+- `static/js/chat.js:3909`
+- `static/js/chatRenderer.js:173`
+- `static/js/chatRenderer.js:188`
+- `static/js/chatRenderer.js:190`
+- `static/js/chatRenderer.js:220`
+- `static/js/chatRenderer.js:290`
+
+## `_webFetchUrlFromCommand` — function, line 183
+- **called from:**
+- `static/js/chat.js:3872`
+- `static/js/chat.js:3955`
+- `static/js/chatRenderer.js:183`
+- `static/js/chatRenderer.js:290`
+- `static/js/chatRenderer.js:388`
+
+## `_webSearchQueryFromCommand` — function, line 194
+- **called from:**
+- `static/js/chat.js:3883`
+- `static/js/chat.js:3946`
+- `static/js/chatRenderer.js:194`
+- `static/js/chatRenderer.js:379`
+
+## `_searxngSearchUrl` — function, line 205
+- **called from:**
+- `static/js/chat.js:3894`
+- `static/js/chatRenderer.js:205`
+
+## `_toolHeaderLinkHtml` — function, line 219
+- **called from:**
 - `static/js/chat.js:3908`
-- `static/js/chatRenderer.js:155`
-- `static/js/chatRenderer.js:170`
-- `static/js/chatRenderer.js:172`
-- `static/js/chatRenderer.js:202`
-- `static/js/chatRenderer.js:272`
+- `static/js/chat.js:3958`
+- `static/js/chatRenderer.js:219`
+- `static/js/chatRenderer.js:391`
 
-## `_webFetchUrlFromCommand` — function, line 165
+## `_toolHeaderHashLinkHtml` — function, line 225
 - **called from:**
-- `static/js/chat.js:3871`
-- `static/js/chat.js:3954`
-- `static/js/chatRenderer.js:165`
-- `static/js/chatRenderer.js:272`
-- `static/js/chatRenderer.js:370`
+- `static/js/chat.js:3914`
+- `static/js/chat.js:3994`
+- `static/js/chatRenderer.js:225`
+- `static/js/chatRenderer.js:428`
 
-## `_webSearchQueryFromCommand` — function, line 176
+## `_calendarEventUidFromToolData` — function, line 232
 - **called from:**
-- `static/js/chat.js:3882`
-- `static/js/chat.js:3945`
-- `static/js/chatRenderer.js:176`
-- `static/js/chatRenderer.js:361`
+- `static/js/chat.js:3921`
+- `static/js/chat.js:3969`
+- `static/js/chatRenderer.js:232`
+- `static/js/chatRenderer.js:294`
+- `static/js/chatRenderer.js:402`
 
-## `_searxngSearchUrl` — function, line 187
-- **called from:**
-- `static/js/chat.js:3893`
-- `static/js/chatRenderer.js:187`
-
-## `_toolHeaderLinkHtml` — function, line 201
-- **called from:**
-- `static/js/chat.js:3907`
-- `static/js/chat.js:3957`
-- `static/js/chatRenderer.js:201`
-- `static/js/chatRenderer.js:373`
-
-## `_toolHeaderHashLinkHtml` — function, line 207
-- **called from:**
-- `static/js/chat.js:3913`
-- `static/js/chat.js:3993`
-- `static/js/chatRenderer.js:207`
-- `static/js/chatRenderer.js:410`
-
-## `_calendarEventUidFromToolData` — function, line 214
-- **called from:**
-- `static/js/chat.js:3920`
-- `static/js/chat.js:3968`
-- `static/js/chatRenderer.js:214`
-- `static/js/chatRenderer.js:276`
-- `static/js/chatRenderer.js:384`
-
-## `_safeToolTargetId` — function, line 224
-- **called from:**
-- `static/js/chatRenderer.js:224`
-- `static/js/chatRenderer.js:231`
-- `static/js/chatRenderer.js:243`
-
-## `_hashTargetFromText` — function, line 229
-- **called from:**
-- `static/js/chatRenderer.js:229`
-- `static/js/chatRenderer.js:299`
-- `static/js/chatRenderer.js:317`
-- `static/js/chatRenderer.js:323`
-
-## `_toolOutputText` — function, line 234
-- **called from:**
-- `static/js/chatRenderer.js:234`
-- `static/js/chatRenderer.js:263`
-
-## `_target` — function, line 242
+## `_safeToolTargetId` — function, line 242
 - **called from:**
 - `static/js/chatRenderer.js:242`
-- `static/js/chatRenderer.js:255`
-- `static/js/chatRenderer.js:277`
-- `static/js/chatRenderer.js:296`
-- `static/js/chatRenderer.js:300`
-- `static/js/chatRenderer.js:303`
-- `static/js/chatRenderer.js:307`
-- `static/js/chatRenderer.js:311`
-- `static/js/chatRenderer.js:317`
-- `static/js/chatRenderer.js:320`
-- `static/js/chatRenderer.js:323`
+- `static/js/chatRenderer.js:249`
+- `static/js/chatRenderer.js:261`
 
-## `_emailTarget` — function, line 247
+## `_hashTargetFromText` — function, line 247
 - **called from:**
 - `static/js/chatRenderer.js:247`
 - `static/js/chatRenderer.js:317`
-- `static/js/chatRenderer.js:406`
+- `static/js/chatRenderer.js:335`
+- `static/js/chatRenderer.js:341`
 
-## `clean` — arrow, line 254
+## `_toolOutputText` — function, line 252
+- **called from:**
+- `static/js/chatRenderer.js:252`
+- `static/js/chatRenderer.js:281`
+
+## `_target` — function, line 260
+- **called from:**
+- `static/js/chatRenderer.js:260`
+- `static/js/chatRenderer.js:273`
+- `static/js/chatRenderer.js:295`
+- `static/js/chatRenderer.js:314`
+- `static/js/chatRenderer.js:318`
+- `static/js/chatRenderer.js:321`
+- `static/js/chatRenderer.js:325`
+- `static/js/chatRenderer.js:329`
+- `static/js/chatRenderer.js:335`
+- `static/js/chatRenderer.js:338`
+- `static/js/chatRenderer.js:341`
+
+## `_emailTarget` — function, line 265
+- **called from:**
+- `static/js/chatRenderer.js:265`
+- `static/js/chatRenderer.js:335`
+- `static/js/chatRenderer.js:424`
+
+## `clean` — arrow, line 272
 - **called from:**
 - `routes/codex_routes.py:362`
 - `routes/codex_routes.py:363`
@@ -169,98 +178,98 @@
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:343`
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:344`
 - `src/visual_report.py:98`
-- `static/js/chat.js:3936`
-- `static/js/chat.js:3936`
-- `static/js/chatRenderer.js:255`
-- `static/js/chatRenderer.js:255`
+- `static/js/chat.js:3937`
+- `static/js/chat.js:3937`
+- `static/js/chatRenderer.js:273`
+- `static/js/chatRenderer.js:273`
 - `static/js/editor/nl-edit.js:203`
 
-## `getToolActionTarget` — function, line 259
+## `getToolActionTarget` — function, line 277
 - **called from:**
-- `static/js/chatRenderer.js:259`
-- `static/js/chatRenderer.js:331`
+- `static/js/chatRenderer.js:277`
+- `static/js/chatRenderer.js:349`
 
-## `renderToolIcon` — function, line 328
+## `renderToolIcon` — function, line 346
 - **called from:**
-- `static/js/chat.js:5553`
-- `static/js/chat.js:5704`
-- `static/js/chat.js:7407`
-- `static/js/chat.js:7426`
-- `static/js/chatRenderer.js:328`
-- `static/js/chatRenderer.js:3461`
+- `static/js/chat.js:5554`
+- `static/js/chat.js:5705`
+- `static/js/chat.js:7415`
+- `static/js/chat.js:7434`
+- `static/js/chatRenderer.js:346`
+- `static/js/chatRenderer.js:3479`
 
-## `_browserPreviewHtml` — function, line 338
+## `_browserPreviewHtml` — function, line 356
 - **called from:**
-- `static/js/chatRenderer.js:338`
-- `static/js/chatRenderer.js:3428`
+- `static/js/chatRenderer.js:356`
+- `static/js/chatRenderer.js:3446`
 
-## `_renderAssistantBody` — function, line 347
+## `_renderAssistantBody` — function, line 365
 - **called from:**
-- `static/js/chatRenderer.js:347`
-- `static/js/chatRenderer.js:3669`
+- `static/js/chatRenderer.js:365`
+- `static/js/chatRenderer.js:3691`
 
-## `_toolDisplayInfo` — function, line 355
+## `_toolDisplayInfo` — function, line 373
 - **called from:**
-- `static/js/chat.js:3939`
-- `static/js/chat.js:5551`
-- `static/js/chat.js:5701`
-- `static/js/chatRenderer.js:355`
-- `static/js/chatRenderer.js:3459`
+- `static/js/chat.js:3940`
+- `static/js/chat.js:5552`
+- `static/js/chat.js:5702`
+- `static/js/chatRenderer.js:373`
+- `static/js/chatRenderer.js:3477`
 
-## `_suppressRawToolOutput` — function, line 436
+## `_suppressRawToolOutput` — function, line 454
 - **called from:**
-- `static/js/chat.js:4019`
-- `static/js/chat.js:5672`
-- `static/js/chatRenderer.js:436`
-- `static/js/chatRenderer.js:3421`
+- `static/js/chat.js:4020`
+- `static/js/chat.js:5673`
+- `static/js/chatRenderer.js:454`
+- `static/js/chatRenderer.js:3439`
 
-## `_makeActionBtn` — function, line 453
+## `_makeActionBtn` — function, line 471
 - **called from:**
-- `static/js/chatRenderer.js:453`
-- `static/js/chatRenderer.js:2377`
-- `static/js/chatRenderer.js:2555`
+- `static/js/chatRenderer.js:471`
+- `static/js/chatRenderer.js:2395`
+- `static/js/chatRenderer.js:2573`
 
-## `_attachIcon` — function, line 465
+## `_attachIcon` — function, line 483
 - **called from:**
-- `static/js/chatRenderer.js:465`
-- `static/js/chatRenderer.js:604`
+- `static/js/chatRenderer.js:483`
+- `static/js/chatRenderer.js:622`
 
-## `_formatSize` — function, line 476
+## `_formatSize` — function, line 494
 - **called from:**
-- `static/js/chatRenderer.js:476`
-- `static/js/chatRenderer.js:613`
+- `static/js/chatRenderer.js:494`
+- `static/js/chatRenderer.js:631`
 
-## `buildAttachCards` — function, line 485
-- **called from:**
-- `static/js/chatRenderer.js:485`
-- `static/js/chatRenderer.js:630`
-- `static/js/chatRenderer.js:3721`
-
-## `_reveal` — arrow, line 538
-- **called from:**
-- `static/js/chatRenderer.js:550`
-
-## `updateMessageAttachments` — function, line 626
-- **called from:**
-- `static/js/chat.js:3150`
-- `static/js/chatRenderer.js:626`
-
-## `_openImageLightbox` — function, line 637
+## `buildAttachCards` — function, line 503
 - **called from:**
 - `static/js/chatRenderer.js:503`
-- `static/js/chatRenderer.js:637`
+- `static/js/chatRenderer.js:648`
+- `static/js/chatRenderer.js:3743`
 
-## `_onKey` — arrow, line 659
+## `_reveal` — arrow, line 556
+- **called from:**
+- `static/js/chatRenderer.js:568`
+
+## `updateMessageAttachments` — function, line 644
+- **called from:**
+- `static/js/chat.js:3151`
+- `static/js/chatRenderer.js:644`
+
+## `_openImageLightbox` — function, line 655
+- **called from:**
+- `static/js/chatRenderer.js:521`
+- `static/js/chatRenderer.js:655`
+
+## `_onKey` — arrow, line 677
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_close` — arrow, line 660
+## `_close` — arrow, line 678
 - **called from:**
-- `static/js/chat.js:7858`
-- `static/js/chat.js:7866`
-- `static/js/chat.js:7874`
-- `static/js/chat.js:7877`
-- `static/js/chatRenderer.js:659`
+- `static/js/chat.js:7870`
+- `static/js/chat.js:7878`
+- `static/js/chat.js:7886`
+- `static/js/chat.js:7889`
+- `static/js/chatRenderer.js:677`
 - `static/js/document.js:8109`
 - `static/js/document.js:8140`
 - `static/js/document.js:8147`
@@ -273,322 +282,322 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/settings.js:3493`
 - `static/js/settings.js:3502`
 
-## `_closeVisionEditor` — function, line 690
+## `_closeVisionEditor` — function, line 708
 - **called from:**
-- `static/js/chatRenderer.js:690`
-- `static/js/chatRenderer.js:696`
-- `static/js/chatRenderer.js:699`
-- `static/js/chatRenderer.js:745`
-- `static/js/chatRenderer.js:765`
-- `static/js/chatRenderer.js:787`
+- `static/js/chatRenderer.js:708`
+- `static/js/chatRenderer.js:714`
+- `static/js/chatRenderer.js:717`
+- `static/js/chatRenderer.js:763`
+- `static/js/chatRenderer.js:783`
+- `static/js/chatRenderer.js:805`
 
-## `_openVisionEditor` — function, line 694
+## `_openVisionEditor` — function, line 712
 - **called from:**
-- `static/js/chatRenderer.js:570`
-- `static/js/chatRenderer.js:694`
+- `static/js/chatRenderer.js:588`
+- `static/js/chatRenderer.js:712`
 
-## `_saveVisionText` — arrow, line 725
+## `_saveVisionText` — arrow, line 743
 - **called from:**
-- `static/js/chatRenderer.js:743`
-- `static/js/chatRenderer.js:764`
+- `static/js/chatRenderer.js:761`
+- `static/js/chatRenderer.js:782`
 
-## `escapeRegex` — function, line 829
+## `escapeRegex` — function, line 847
 - **called from:**
-- `static/js/chatRenderer.js:829`
+- `static/js/chatRenderer.js:847`
 
-## `stripExecutedFence` — function, line 833
+## `stripExecutedFence` — function, line 851
 - **called from:**
-- `static/js/chatRenderer.js:833`
+- `static/js/chatRenderer.js:851`
 
-## `loadExecFenceRegex` — function, line 846
+## `loadExecFenceRegex` — function, line 864
 - **called from:**
-- `static/js/chatRenderer.js:846`
-- `static/js/chatRenderer.js:872`
+- `static/js/chatRenderer.js:864`
+- `static/js/chatRenderer.js:890`
 
-## `shortModel` — function, line 990
+## `shortModel` — function, line 1008
 - **called from:**
-- `static/js/chatRenderer.js:990`
-- `static/js/chatRenderer.js:1019`
-- `static/js/chatRenderer.js:1019`
-- `static/js/chatRenderer.js:1046`
-- `static/js/chatRenderer.js:1052`
-- `static/js/chatRenderer.js:1052`
-- `static/js/chatRenderer.js:1141`
+- `static/js/chatRenderer.js:1008`
+- `static/js/chatRenderer.js:1037`
+- `static/js/chatRenderer.js:1037`
+- `static/js/chatRenderer.js:1064`
+- `static/js/chatRenderer.js:1070`
+- `static/js/chatRenderer.js:1070`
+- `static/js/chatRenderer.js:1159`
 - `static/js/group.js:736`
 
-## `modelValue` — function, line 1009
+## `modelValue` — function, line 1027
 - **called from:**
-- `static/js/chatRenderer.js:1009`
-- `static/js/chatRenderer.js:1015`
-- `static/js/chatRenderer.js:1016`
-- `static/js/chatRenderer.js:1023`
-- `static/js/chatRenderer.js:1036`
-- `static/js/chatRenderer.js:1037`
-- `static/js/chatRenderer.js:1038`
-- `static/js/chatRenderer.js:1039`
-- `static/js/chatRenderer.js:1057`
-- `static/js/chatRenderer.js:1058`
-- `static/js/chatRenderer.js:1060`
-- `static/js/chatRenderer.js:1071`
-
-## `sameModelName` — function, line 1014
-- **called from:**
-- `static/js/chatRenderer.js:1014`
-- `static/js/chatRenderer.js:1045`
-- `static/js/chatRenderer.js:3360`
-- `static/js/chatRenderer.js:3583`
-
-## `shortEndpointLabel` — function, line 1022
-- **called from:**
-- `static/js/chatRenderer.js:1022`
-- `static/js/chatRenderer.js:1048`
-- `static/js/chatRenderer.js:1049`
-
-## `modelRouteLabel` — function, line 1028
-- **called from:**
-- `static/js/chatRenderer.js:1028`
-- `static/js/chatRenderer.js:3348`
-- `static/js/chatRenderer.js:3556`
-
-## `replyModelPair` — function, line 1055
-- **called from:**
+- `static/js/chatRenderer.js:1027`
+- `static/js/chatRenderer.js:1033`
+- `static/js/chatRenderer.js:1034`
+- `static/js/chatRenderer.js:1041`
+- `static/js/chatRenderer.js:1054`
 - `static/js/chatRenderer.js:1055`
-- `static/js/chatRenderer.js:3340`
-- `static/js/chatRenderer.js:3554`
+- `static/js/chatRenderer.js:1056`
+- `static/js/chatRenderer.js:1057`
+- `static/js/chatRenderer.js:1075`
+- `static/js/chatRenderer.js:1076`
+- `static/js/chatRenderer.js:1078`
+- `static/js/chatRenderer.js:1089`
 
-## `modelColor` — function, line 1087
+## `sameModelName` — function, line 1032
 - **called from:**
-- `static/js/chatRenderer.js:1087`
-- `static/js/chatRenderer.js:1115`
+- `static/js/chatRenderer.js:1032`
+- `static/js/chatRenderer.js:1063`
+- `static/js/chatRenderer.js:3378`
+- `static/js/chatRenderer.js:3605`
+
+## `shortEndpointLabel` — function, line 1040
+- **called from:**
+- `static/js/chatRenderer.js:1040`
+- `static/js/chatRenderer.js:1066`
+- `static/js/chatRenderer.js:1067`
+
+## `modelRouteLabel` — function, line 1046
+- **called from:**
+- `static/js/chatRenderer.js:1046`
+- `static/js/chatRenderer.js:3366`
+- `static/js/chatRenderer.js:3578`
+
+## `replyModelPair` — function, line 1073
+- **called from:**
+- `static/js/chatRenderer.js:1073`
+- `static/js/chatRenderer.js:3358`
+- `static/js/chatRenderer.js:3576`
+
+## `modelColor` — function, line 1105
+- **called from:**
+- `static/js/chatRenderer.js:1105`
+- `static/js/chatRenderer.js:1133`
 - `static/js/cookbookServe.js:1182`
 - `static/js/models.js:104`
 
-## `getModelInfo` — function, line 1099
+## `getModelInfo` — function, line 1117
 - **called from:**
-- `static/js/chatRenderer.js:1099`
-- `static/js/chatRenderer.js:1140`
-
-## `_fmtCtx` — function, line 1105
-- **called from:**
-- `static/js/chatRenderer.js:1105`
+- `static/js/chatRenderer.js:1117`
 - `static/js/chatRenderer.js:1158`
-- `static/js/chatRenderer.js:1159`
-- `static/js/chatRenderer.js:1162`
-- `static/js/chatRenderer.js:1174`
-- `static/js/chatRenderer.js:1176`
 
-## `applyModelColor` — function, line 1113
+## `_fmtCtx` — function, line 1123
 - **called from:**
-- `static/js/chatRenderer.js:1113`
-- `static/js/chatRenderer.js:3367`
-- `static/js/chatRenderer.js:3587`
+- `static/js/chatRenderer.js:1123`
+- `static/js/chatRenderer.js:1176`
+- `static/js/chatRenderer.js:1177`
+- `static/js/chatRenderer.js:1180`
+- `static/js/chatRenderer.js:1192`
+- `static/js/chatRenderer.js:1194`
+
+## `applyModelColor` — function, line 1131
+- **called from:**
+- `static/js/chatRenderer.js:1131`
+- `static/js/chatRenderer.js:3385`
+- `static/js/chatRenderer.js:3609`
 - `static/js/group.js:739`
 
-## `getModelCost` — function, line 1210
+## `getModelCost` — function, line 1228
 - **called from:**
-- `static/js/chatRenderer.js:1210`
-- `static/js/chatRenderer.js:1282`
-- `static/js/compare/stream.js:820`
+- `static/js/chatRenderer.js:1228`
+- `static/js/chatRenderer.js:1300`
+- `static/js/compare/stream.js:826`
 - `static/js/compare/vote.js:111`
 
-## `isLocalEndpoint` — function, line 1227
+## `isLocalEndpoint` — function, line 1245
 - **called from:**
-- `static/js/chatRenderer.js:1227`
+- `static/js/chatRenderer.js:1245`
+- `static/js/chatRenderer.js:1285`
+
+## `isSubscriptionEndpoint` — function, line 1267
+- **called from:**
 - `static/js/chatRenderer.js:1267`
+- `static/js/chatRenderer.js:1285`
 
-## `isSubscriptionEndpoint` — function, line 1249
+## `_currentEndpointUrl` — function, line 1279
 - **called from:**
-- `static/js/chatRenderer.js:1249`
-- `static/js/chatRenderer.js:1267`
-
-## `_currentEndpointUrl` — function, line 1261
-- **called from:**
-- `static/js/chatRenderer.js:1261`
-- `static/js/chatRenderer.js:1277`
-
-## `isCostTrackedEndpoint` — function, line 1266
-- **called from:**
-- `static/js/chatRenderer.js:1192`
-- `static/js/chatRenderer.js:1266`
 - `static/js/chatRenderer.js:1279`
+- `static/js/chatRenderer.js:1295`
+
+## `isCostTrackedEndpoint` — function, line 1284
+- **called from:**
+- `static/js/chatRenderer.js:1210`
+- `static/js/chatRenderer.js:1284`
+- `static/js/chatRenderer.js:1297`
 - `static/js/slashCommands.js:2038`
 
-## `_billableCost` — function, line 1271
+## `_billableCost` — function, line 1289
 - **called from:**
-- `static/js/chatRenderer.js:1271`
 - `static/js/chatRenderer.js:1289`
-- `static/js/chatRenderer.js:1301`
+- `static/js/chatRenderer.js:1307`
+- `static/js/chatRenderer.js:1319`
 
-## `_metricsBillableCost` — function, line 1286
+## `_metricsBillableCost` — function, line 1304
 - **called from:**
-- `static/js/chatRenderer.js:1286`
-- `static/js/chatRenderer.js:1420`
-- `static/js/chatRenderer.js:2638`
+- `static/js/chatRenderer.js:1304`
+- `static/js/chatRenderer.js:1438`
+- `static/js/chatRenderer.js:2656`
 
-## `getImageCost` — function, line 1315
+## `getImageCost` — function, line 1333
 - **called from:**
-- `static/js/chatRenderer.js:1315`
-- `static/js/chatRenderer.js:2220`
+- `static/js/chatRenderer.js:1333`
+- `static/js/chatRenderer.js:2238`
 
-## `_readCostLedger` — function, line 1341
+## `_readCostLedger` — function, line 1359
 - **called from:**
-- `static/js/chatRenderer.js:1341`
-- `static/js/chatRenderer.js:1352`
-- `static/js/chatRenderer.js:1377`
-- `static/js/chatRenderer.js:1392`
-- `static/js/chatRenderer.js:1455`
-- `static/js/chatRenderer.js:1471`
-
-## `_writeCostLedger` — function, line 1347
-- **called from:**
-- `static/js/chatRenderer.js:1347`
-- `static/js/chatRenderer.js:1369`
-- `static/js/chatRenderer.js:1394`
-- `static/js/chatRenderer.js:1464`
-- `static/js/chatRenderer.js:1473`
-
-## `_readCostRunLedger` — function, line 1351
-- **called from:**
-- `static/js/chatRenderer.js:1351`
-- `static/js/chatRenderer.js:1378`
+- `static/js/chatRenderer.js:1359`
+- `static/js/chatRenderer.js:1370`
 - `static/js/chatRenderer.js:1395`
-- `static/js/chatRenderer.js:1446`
+- `static/js/chatRenderer.js:1410`
+- `static/js/chatRenderer.js:1473`
+- `static/js/chatRenderer.js:1489`
 
-## `_writeCostRunLedger` — function, line 1364
+## `_writeCostLedger` — function, line 1365
 - **called from:**
-- `static/js/chatRenderer.js:1364`
-- `static/js/chatRenderer.js:1397`
-- `static/js/chatRenderer.js:1467`
+- `static/js/chatRenderer.js:1365`
+- `static/js/chatRenderer.js:1387`
+- `static/js/chatRenderer.js:1412`
+- `static/js/chatRenderer.js:1482`
+- `static/js/chatRenderer.js:1491`
 
-## `getSessionCost` — function, line 1373
+## `_readCostRunLedger` — function, line 1369
 - **called from:**
-- `static/js/chatRenderer.js:1373`
-- `static/js/chatRenderer.js:1408`
-- `static/js/chatRenderer.js:2696`
-- `static/js/slashCommands.js:2039`
+- `static/js/chatRenderer.js:1369`
+- `static/js/chatRenderer.js:1396`
+- `static/js/chatRenderer.js:1413`
+- `static/js/chatRenderer.js:1464`
 
-## `resetSessionCost` — function, line 1388
+## `_writeCostRunLedger` — function, line 1382
 - **called from:**
-- `static/js/chatRenderer.js:1388`
-
-## `updateSessionCostUI` — function, line 1403
-- **called from:**
-- `static/js/chatRenderer.js:1399`
-- `static/js/chatRenderer.js:1403`
-- `static/js/chatRenderer.js:1479`
-- `static/js/sessions.js:2400`
-
-## `recordSessionMetricsCost` — function, line 1418
-- **called from:**
-- `static/js/chat.js:5415`
-- `static/js/chat.js:5438`
-- `static/js/chat.js:7507`
-- `static/js/chatRenderer.js:1418`
-- `static/js/chatRenderer.js:2650`
-
-## `writeCost` — arrow, line 1443
-- **called from:**
+- `static/js/chatRenderer.js:1382`
+- `static/js/chatRenderer.js:1415`
 - `static/js/chatRenderer.js:1485`
 
-## `guardedWrite` — arrow, line 1483
+## `getSessionCost` — function, line 1391
 - **called from:**
-- `static/js/chatRenderer.js:1496`
-- `static/js/chatRenderer.js:1500`
+- `static/js/chatRenderer.js:1391`
+- `static/js/chatRenderer.js:1426`
+- `static/js/chatRenderer.js:2714`
+- `static/js/slashCommands.js:2039`
+
+## `resetSessionCost` — function, line 1406
+- **called from:**
+- `static/js/chatRenderer.js:1406`
+
+## `updateSessionCostUI` — function, line 1421
+- **called from:**
+- `static/js/chatRenderer.js:1417`
+- `static/js/chatRenderer.js:1421`
+- `static/js/chatRenderer.js:1497`
+- `static/js/sessions.js:2400`
+
+## `recordSessionMetricsCost` — function, line 1436
+- **called from:**
+- `static/js/chat.js:5416`
+- `static/js/chat.js:5439`
+- `static/js/chat.js:7519`
+- `static/js/chatRenderer.js:1436`
+- `static/js/chatRenderer.js:2668`
+
+## `writeCost` — arrow, line 1461
+- **called from:**
 - `static/js/chatRenderer.js:1503`
 
-## `roleTimestamp` — function, line 1511
+## `guardedWrite` — arrow, line 1501
 - **called from:**
-- `static/js/chat.js:8829`
-- `static/js/chatRenderer.js:1511`
-- `static/js/chatRenderer.js:3368`
-- `static/js/chatRenderer.js:3588`
-- `static/js/chatRenderer.js:3870`
+- `static/js/chatRenderer.js:1514`
+- `static/js/chatRenderer.js:1518`
+- `static/js/chatRenderer.js:1521`
 
-## `userModePill` — function, line 1525
+## `roleTimestamp` — function, line 1529
 - **called from:**
-- `static/js/chatRenderer.js:1525`
-- `static/js/chatRenderer.js:1548`
-- `static/js/chatRenderer.js:3574`
+- `static/js/chat.js:8841`
+- `static/js/chatRenderer.js:1529`
+- `static/js/chatRenderer.js:3386`
+- `static/js/chatRenderer.js:3610`
+- `static/js/chatRenderer.js:3892`
 
-## `setUserModePill` — function, line 1543
+## `userModePill` — function, line 1543
 - **called from:**
-- `static/js/chat.js:4726`
 - `static/js/chatRenderer.js:1543`
-
-## `stripToolBlocks` — function, line 1558
-- **called from:**
-- `static/js/chat.js:1440`
-- `static/js/chatRenderer.js:1558`
-- `static/js/chatRenderer.js:1584`
-- `static/js/chatRenderer.js:3594`
-
-## `copyMessageText` — function, line 1582
-- **called from:**
-- `static/js/chatRenderer.js:1582`
-- `static/js/chatRenderer.js:2325`
-- `static/js/slashCommands.js:407`
-
-## `buildSourcesBox` — function, line 1591
-- **called from:**
-- `static/js/chat.js:7651`
-- `static/js/chatRenderer.js:1591`
-- `static/js/chatRenderer.js:3380`
-- `static/js/chatRenderer.js:3382`
-- `static/js/chatRenderer.js:3632`
-- `static/js/chatRenderer.js:3634`
-
-## `buildRagSourcesBox` — function, line 1627
-- **called from:**
-- `static/js/chat.js:7655`
-- `static/js/chatRenderer.js:1627`
-- `static/js/chatRenderer.js:3389`
-- `static/js/chatRenderer.js:3641`
-
-## `buildFindingsBox` — function, line 1646
-- **called from:**
-- `static/js/chat.js:3705`
-- `static/js/chat.js:6215`
-- `static/js/chat.js:6228`
-- `static/js/chat.js:7652`
-- `static/js/chat.js:8815`
-- `static/js/chat.js:8986`
-- `static/js/chatRenderer.js:1646`
-- `static/js/chatRenderer.js:3385`
-- `static/js/chatRenderer.js:3637`
-
-## `appendReportButton` — function, line 1682
-- **called from:**
-- `static/js/chat.js:1407`
-- `static/js/chatRenderer.js:1682`
-
-## `_appendContinuePrompt` — function, line 1687
-- **called from:**
-- `static/js/chatRenderer.js:1684`
-- `static/js/chatRenderer.js:1687`
-
-## `_appendReportButton` — function, line 1697
-- **called from:**
-- `static/js/chatRenderer.js:1683`
-- `static/js/chatRenderer.js:1697`
-- `static/js/chatRenderer.js:3683`
-
-## `resolveDocumentPlaceholderLinks` — function, line 1780
-- **called from:**
-- `static/js/chatRenderer.js:1780`
-- `static/js/chatRenderer.js:3319`
+- `static/js/chatRenderer.js:1566`
 - `static/js/chatRenderer.js:3596`
 
-## `_activateEntityAnchor` — function, line 1799
+## `setUserModePill` — function, line 1561
 - **called from:**
-- `static/js/chatRenderer.js:1799`
-- `static/js/chatRenderer.js:1984`
-- `static/js/chatRenderer.js:2001`
+- `static/js/chat.js:4727`
+- `static/js/chatRenderer.js:1561`
 
-## `fallback` — arrow, line 1866
+## `stripToolBlocks` — function, line 1576
 - **called from:**
-- `static/js/chat.js:6354`
-- `static/js/chatRenderer.js:1881`
-- `static/js/chatRenderer.js:1883`
+- `static/js/chat.js:1441`
+- `static/js/chatRenderer.js:1576`
+- `static/js/chatRenderer.js:1602`
+- `static/js/chatRenderer.js:3616`
+
+## `copyMessageText` — function, line 1600
+- **called from:**
+- `static/js/chatRenderer.js:1600`
+- `static/js/chatRenderer.js:2343`
+- `static/js/slashCommands.js:407`
+
+## `buildSourcesBox` — function, line 1609
+- **called from:**
+- `static/js/chat.js:7663`
+- `static/js/chatRenderer.js:1609`
+- `static/js/chatRenderer.js:3398`
+- `static/js/chatRenderer.js:3400`
+- `static/js/chatRenderer.js:3654`
+- `static/js/chatRenderer.js:3656`
+
+## `buildRagSourcesBox` — function, line 1645
+- **called from:**
+- `static/js/chat.js:7667`
+- `static/js/chatRenderer.js:1645`
+- `static/js/chatRenderer.js:3407`
+- `static/js/chatRenderer.js:3663`
+
+## `buildFindingsBox` — function, line 1664
+- **called from:**
+- `static/js/chat.js:3706`
+- `static/js/chat.js:6223`
+- `static/js/chat.js:6236`
+- `static/js/chat.js:7664`
+- `static/js/chat.js:8827`
+- `static/js/chat.js:8998`
+- `static/js/chatRenderer.js:1664`
+- `static/js/chatRenderer.js:3403`
+- `static/js/chatRenderer.js:3659`
+
+## `appendReportButton` — function, line 1700
+- **called from:**
+- `static/js/chat.js:1408`
+- `static/js/chatRenderer.js:1700`
+
+## `_appendContinuePrompt` — function, line 1705
+- **called from:**
+- `static/js/chatRenderer.js:1702`
+- `static/js/chatRenderer.js:1705`
+
+## `_appendReportButton` — function, line 1715
+- **called from:**
+- `static/js/chatRenderer.js:1701`
+- `static/js/chatRenderer.js:1715`
+- `static/js/chatRenderer.js:3705`
+
+## `resolveDocumentPlaceholderLinks` — function, line 1798
+- **called from:**
+- `static/js/chatRenderer.js:1798`
+- `static/js/chatRenderer.js:3337`
+- `static/js/chatRenderer.js:3618`
+
+## `_activateEntityAnchor` — function, line 1817
+- **called from:**
+- `static/js/chatRenderer.js:1817`
+- `static/js/chatRenderer.js:2002`
+- `static/js/chatRenderer.js:2019`
+
+## `fallback` — arrow, line 1884
+- **called from:**
+- `static/js/chat.js:6362`
+- `static/js/chatRenderer.js:1899`
+- `static/js/chatRenderer.js:1901`
 - `static/js/cookbook.js:1281`
 - `static/js/document.js:17487`
 - `static/js/galleryEditor.js:4553`
@@ -600,31 +609,31 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/tasks.js:470`
 - `static/js/tasks.js:472`
 
-## `_isEntityHref` — arrow, line 1970
+## `_isEntityHref` — arrow, line 1988
 - **called from:**
-- `static/js/chatRenderer.js:1974`
+- `static/js/chatRenderer.js:1992`
 
-## `buildImageBubble` — function, line 2007
+## `buildImageBubble` — function, line 2025
 - **called from:**
-- `static/js/chatRenderer.js:2007`
-- `static/js/chatRenderer.js:3475`
+- `static/js/chatRenderer.js:2025`
+- `static/js/chatRenderer.js:3497`
 
-## `hideWelcomeScreen` — function, line 2229
+## `hideWelcomeScreen` — function, line 2247
 - **called from:**
 - `static/app.js:1996`
 - `static/app.js:2618`
 - `static/app.js:3992`
 - `static/app.js:3999`
-- `static/js/chat.js:8818`
-- `static/js/chatRenderer.js:2229`
-- `static/js/chatRenderer.js:3215`
+- `static/js/chat.js:8830`
+- `static/js/chatRenderer.js:2247`
+- `static/js/chatRenderer.js:3233`
 - `static/js/sessions.js:214`
 - `static/js/sessions.js:3454`
 
-## `showWelcomeScreen` — function, line 2240
+## `showWelcomeScreen` — function, line 2258
 - **called from:**
 - `static/app.js:891`
-- `static/js/chatRenderer.js:2240`
+- `static/js/chatRenderer.js:2258`
 - `static/js/keyboard-shortcuts.js:217`
 - `static/js/sessions.js:536`
 - `static/js/sessions.js:2240`
@@ -632,28 +641,28 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/sessions.js:2506`
 - `static/js/sessions.js:2715`
 
-## `_hasAdjacentUserPrompt` — function, line 2290
+## `_hasAdjacentUserPrompt` — function, line 2308
 - **called from:**
-- `static/js/chatRenderer.js:2290`
-- `static/js/chatRenderer.js:2337`
+- `static/js/chatRenderer.js:2308`
+- `static/js/chatRenderer.js:2355`
 
-## `createMsgFooter` — function, line 2312
+## `createMsgFooter` — function, line 2330
 - **called from:**
-- `static/js/chat.js:2638`
-- `static/js/chat.js:6309`
-- `static/js/chat.js:6385`
-- `static/js/chat.js:6629`
-- `static/js/chat.js:6724`
-- `static/js/chat.js:7121`
-- `static/js/chat.js:7647`
-- `static/js/chat.js:8838`
-- `static/js/chatRenderer.js:2312`
-- `static/js/chatRenderer.js:2908`
-- `static/js/chatRenderer.js:3485`
-- `static/js/chatRenderer.js:3866`
+- `static/js/chat.js:2639`
+- `static/js/chat.js:6317`
+- `static/js/chat.js:6393`
+- `static/js/chat.js:6637`
+- `static/js/chat.js:6732`
+- `static/js/chat.js:7129`
+- `static/js/chat.js:7659`
+- `static/js/chat.js:8850`
+- `static/js/chatRenderer.js:2330`
+- `static/js/chatRenderer.js:2926`
+- `static/js/chatRenderer.js:3507`
+- `static/js/chatRenderer.js:3888`
 - `static/js/group.js:956`
 
-## `handler` — method?, line 2338
+## `handler` — method?, line 2356
 - **called from:**
 - `tests/process_resource_helpers.py:74`
 - `tests/process_resource_helpers.py:83`
@@ -672,23 +681,23 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_hwfit_gpu_count_nonnumeric.py:101`
 - `static/app.js:402`
 - `static/app.js:3980`
-- `static/js/chat.js:5559`
-- `static/js/chatRenderer.js:2322`
-- `static/js/chatRenderer.js:2329`
-- `static/js/chatRenderer.js:2338`
-- `static/js/chatRenderer.js:2342`
-- `static/js/chatRenderer.js:2349`
-- `static/js/chatRenderer.js:2353`
-- `static/js/chatRenderer.js:2357`
-- `static/js/chatRenderer.js:2361`
-- `static/js/chatRenderer.js:2378`
-- `static/js/chatRenderer.js:2415`
-- `static/js/chatRenderer.js:2528`
-- `static/js/chatRenderer.js:2532`
-- `static/js/chatRenderer.js:2536`
-- `static/js/chatRenderer.js:2543`
-- `static/js/chatRenderer.js:2556`
-- `static/js/chatRenderer.js:2593`
+- `static/js/chat.js:5560`
+- `static/js/chatRenderer.js:2340`
+- `static/js/chatRenderer.js:2347`
+- `static/js/chatRenderer.js:2356`
+- `static/js/chatRenderer.js:2360`
+- `static/js/chatRenderer.js:2367`
+- `static/js/chatRenderer.js:2371`
+- `static/js/chatRenderer.js:2375`
+- `static/js/chatRenderer.js:2379`
+- `static/js/chatRenderer.js:2396`
+- `static/js/chatRenderer.js:2433`
+- `static/js/chatRenderer.js:2546`
+- `static/js/chatRenderer.js:2550`
+- `static/js/chatRenderer.js:2554`
+- `static/js/chatRenderer.js:2561`
+- `static/js/chatRenderer.js:2574`
+- `static/js/chatRenderer.js:2611`
 - `static/js/compare/scoreboard.js:42`
 - `static/js/cookbook-hwfit.js:2750`
 - `static/js/editor/wire-extra-menus.js:131`
@@ -705,12 +714,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/slashCommands.js:6414`
 - `static/js/windowDrag.js:311`
 
-## `closeMenu` — arrow, line 2405
+## `closeMenu` — arrow, line 2423
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -725,21 +734,21 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/editor/wire-selection-controls.js:302`
 - `static/js/editor/wire-selection-controls.js:305`
 
-## `closeDetail` — arrow, line 2461
+## `closeDetail` — arrow, line 2479
 - **called from:**
-- `static/js/chatRenderer.js:2477`
+- `static/js/chatRenderer.js:2495`
 
-## `createUserMsgFooter` — function, line 2520
+## `createUserMsgFooter` — function, line 2538
 - **called from:**
-- `static/js/chatRenderer.js:2520`
-- `static/js/chatRenderer.js:3872`
+- `static/js/chatRenderer.js:2538`
+- `static/js/chatRenderer.js:3894`
 
-## `closeMenu` — arrow, line 2583
+## `closeMenu` — arrow, line 2601
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -754,60 +763,60 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/editor/wire-selection-controls.js:302`
 - `static/js/editor/wire-selection-controls.js:305`
 
-## `displayMetrics` — function, line 2622
+## `displayMetrics` — function, line 2640
 - **called from:**
-- `static/js/chat.js:5423`
-- `static/js/chat.js:5444`
-- `static/js/chat.js:6360`
-- `static/js/chat.js:7562`
-- `static/js/chat.js:7658`
-- `static/js/chatRenderer.js:2622`
-- `static/js/chatRenderer.js:3486`
-- `static/js/chatRenderer.js:3867`
+- `static/js/chat.js:5424`
+- `static/js/chat.js:5445`
+- `static/js/chat.js:6368`
+- `static/js/chat.js:7574`
+- `static/js/chat.js:7670`
+- `static/js/chatRenderer.js:2640`
+- `static/js/chatRenderer.js:3508`
+- `static/js/chatRenderer.js:3889`
 
-## `fmtNum` — arrow, line 2797
+## `fmtNum` — arrow, line 2815
 - **called from:**
-- `static/js/chatRenderer.js:2807`
-- `static/js/chatRenderer.js:2808`
-- `static/js/chatRenderer.js:2813`
+- `static/js/chatRenderer.js:2825`
+- `static/js/chatRenderer.js:2826`
+- `static/js/chatRenderer.js:2831`
 
-## `removeAskUserCards` — function, line 2943
+## `removeAskUserCards` — function, line 2961
 - **called from:**
-- `static/js/chatRenderer.js:2943`
-- `static/js/chatRenderer.js:3041`
+- `static/js/chatRenderer.js:2961`
+- `static/js/chatRenderer.js:3059`
 
-## `_markAskUserAnswered` — function, line 2958
+## `_markAskUserAnswered` — function, line 2976
 - **called from:**
-- `static/js/chatRenderer.js:2958`
-- `static/js/chatRenderer.js:2983`
-- `static/js/chatRenderer.js:3090`
-- `static/js/chatRenderer.js:3093`
-- `static/js/chatRenderer.js:3141`
-- `static/js/chatRenderer.js:3143`
+- `static/js/chatRenderer.js:2976`
+- `static/js/chatRenderer.js:3001`
+- `static/js/chatRenderer.js:3108`
+- `static/js/chatRenderer.js:3111`
+- `static/js/chatRenderer.js:3159`
+- `static/js/chatRenderer.js:3161`
 
-## `_answerAskUserCards` — function, line 2980
+## `_answerAskUserCards` — function, line 2998
 - **called from:**
-- `static/js/chatRenderer.js:2980`
-- `static/js/chatRenderer.js:3223`
+- `static/js/chatRenderer.js:2998`
+- `static/js/chatRenderer.js:3241`
 
-## `_handleAskUserShortcut` — function, line 2993
+## `_handleAskUserShortcut` — function, line 3011
 - **called from:**
-- `static/js/chatRenderer.js:2993`
+- `static/js/chatRenderer.js:3011`
 
-## `renderAskUserCard` — function, line 3030
+## `renderAskUserCard` — function, line 3048
 - **called from:**
-- `static/js/chat.js:5864`
-- `static/js/chatRenderer.js:3030`
-- `static/js/chatRenderer.js:3497`
-- `static/js/compare/stream.js:220`
+- `static/js/chat.js:5872`
+- `static/js/chatRenderer.js:3048`
+- `static/js/chatRenderer.js:3519`
+- `static/js/compare/stream.js:221`
 
-## `emojiText` — arrow, line 3050
+## `emojiText` — arrow, line 3068
 - **called from:**
-- `static/js/chatRenderer.js:3055`
-- `static/js/chatRenderer.js:3114`
-- `static/js/chatRenderer.js:3119`
+- `static/js/chatRenderer.js:3073`
+- `static/js/chatRenderer.js:3132`
+- `static/js/chatRenderer.js:3137`
 
-## `send` — arrow, line 3080
+## `send` — arrow, line 3098
 - **called from:**
 - `src/process_lifecycle.py:478`
 - `src/process_lifecycle.py:516`
@@ -820,14 +829,14 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:166`
 - `static/app.js:168`
 - `static/app.js:4199`
-- `static/js/chat.js:2615`
-- `static/js/chat.js:8643`
-- `static/js/chatRenderer.js:3147`
-- `static/js/chatRenderer.js:3172`
-- `static/js/chatRenderer.js:3174`
+- `static/js/chat.js:2616`
+- `static/js/chat.js:8655`
+- `static/js/chatRenderer.js:3165`
+- `static/js/chatRenderer.js:3190`
+- `static/js/chatRenderer.js:3192`
 - `static/js/document.js:3663`
 
-## `submit` — arrow, line 3167
+## `submit` — arrow, line 3185
 - **called from:**
 - `mcp_servers/email_server.py:1997`
 - `routes/model_routes.py:1637`
@@ -858,8 +867,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_upload_handler_cleanup.py:346`
 - `tests/test_upload_handler_cleanup.py:348`
 - `tests/test_worker_runtime.py:108`
-- `static/js/chat.js:9015`
-- `static/js/chatRenderer.js:3181`
+- `static/js/chat.js:9027`
+- `static/js/chatRenderer.js:3199`
 - `static/js/document.js:9393`
 - `static/js/document.js:9416`
 - `static/js/document.js:9452`
@@ -867,27 +876,27 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/document.js:9490`
 - `static/js/document.js:9497`
 
-## `addMessage` — function, line 3213
+## `addMessage` — function, line 3231
 - **called from:**
 - `static/app.js:3832`
 - `static/app.js:3993`
 - `static/js/backgroundToolJobs.js:119`
-- `static/js/chat.js:1825`
-- `static/js/chat.js:2827`
-- `static/js/chat.js:2838`
-- `static/js/chat.js:3063`
-- `static/js/chatRenderer.js:3213`
+- `static/js/chat.js:1826`
+- `static/js/chat.js:2828`
+- `static/js/chat.js:2839`
+- `static/js/chat.js:3064`
+- `static/js/chatRenderer.js:3231`
 - `static/js/sessions.js:296`
 - `static/js/sessions.js:2493`
 
-## `_renderVariant` — arrow, line 3772
+## `_renderVariant` — arrow, line 3794
 - **called from:**
-- `static/js/chatRenderer.js:3779`
-- `static/js/chatRenderer.js:3833`
+- `static/js/chatRenderer.js:3801`
+- `static/js/chatRenderer.js:3855`
 
-## `switchFn` — arrow, line 3829
+## `switchFn` — arrow, line 3851
 - **called from:**
-- `static/js/chatRenderer.js:3845`
-- `static/js/chatRenderer.js:3846`
-- `static/js/chatRenderer.js:3847`
-- `static/js/chatRenderer.js:3848`
+- `static/js/chatRenderer.js:3867`
+- `static/js/chatRenderer.js:3868`
+- `static/js/chatRenderer.js:3869`
+- `static/js/chatRenderer.js:3870`

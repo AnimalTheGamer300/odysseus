@@ -24,7 +24,7 @@
 ## `is_local_endpoint` — function, line 90
 - **called from:**
 - `src/agent_loop.py:15646`
-- `src/agent_loop.py:24979`
+- `src/agent_loop.py:24978`
 - `src/agent_runtime/context_resolution.py:430`
 - `src/llm_core.py:35`
 - `src/llm_core.py:121`
@@ -99,7 +99,7 @@
 
 ## `budget_context_for_model` — function, line 354
 - **called from:**
-- `src/agent_loop.py:24586`
+- `src/agent_loop.py:24585`
 - `tests/test_budget_auto_sentinel.py:93`
 - `tests/test_budget_auto_sentinel.py:96`
 - `tests/test_budget_auto_sentinel.py:99`
@@ -168,24 +168,24 @@
 - `scripts/dump_agent_prompt.py:458`
 - `scripts/dump_agent_prompt.py:528`
 - `src/agent_loop.py:16620`
-- `src/agent_loop.py:22092`
-- `src/agent_loop.py:22182`
-- `src/agent_loop.py:22306`
-- `src/agent_loop.py:22342`
-- `src/agent_loop.py:22517`
-- `src/agent_loop.py:22753`
-- `src/agent_loop.py:22967`
-- `src/agent_loop.py:22983`
-- `src/agent_loop.py:24611`
-- `src/agent_loop.py:24701`
-- `src/agent_loop.py:25356`
-- `src/agent_loop.py:26836`
-- `src/agent_loop.py:27116`
-- `src/agent_loop.py:27661`
-- `src/agent_loop.py:28546`
-- `src/agent_loop.py:30678`
-- `src/agent_loop.py:32429`
-- `src/agent_loop.py:38578`
+- `src/agent_loop.py:22091`
+- `src/agent_loop.py:22181`
+- `src/agent_loop.py:22305`
+- `src/agent_loop.py:22341`
+- `src/agent_loop.py:22516`
+- `src/agent_loop.py:22752`
+- `src/agent_loop.py:22966`
+- `src/agent_loop.py:22982`
+- `src/agent_loop.py:24610`
+- `src/agent_loop.py:24700`
+- `src/agent_loop.py:25355`
+- `src/agent_loop.py:26839`
+- `src/agent_loop.py:27119`
+- `src/agent_loop.py:27664`
+- `src/agent_loop.py:28549`
+- `src/agent_loop.py:30681`
+- `src/agent_loop.py:32432`
+- `src/agent_loop.py:38581`
 - `src/context_compactor.py:659`
 - `src/context_compactor.py:853`
 - `src/context_compactor.py:910`

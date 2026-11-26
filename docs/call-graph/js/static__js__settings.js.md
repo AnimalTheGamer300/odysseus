@@ -305,7 +305,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
-- `static/js/chatRenderer.js:3863`
+- `static/js/chatRenderer.js:3885`
 - `static/js/chatStream.js:172`
 - `static/js/cookbookDownload.js:181`
 - `static/js/document.js:6424`
@@ -436,12 +436,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_env_reference.py:179`
 - `static/js/calendar.js:1664`
 - `static/js/calendar.js:2653`
-- `static/js/chat.js:3712`
-- `static/js/chat.js:4812`
-- `static/js/chat.js:5173`
-- `static/js/chat.js:6073`
-- `static/js/chat.js:6217`
-- `static/js/chat.js:7371`
+- `static/js/chat.js:3713`
+- `static/js/chat.js:4813`
+- `static/js/chat.js:5174`
+- `static/js/chat.js:6081`
+- `static/js/chat.js:6225`
+- `static/js/chat.js:7379`
 - `static/js/documentLibrary.js:108`
 - `static/js/documentLibrary.js:124`
 - `static/js/editor/adjustments-worker.js:5`
@@ -608,11 +608,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `_registerAiEndpointRefresh` — method?, line 418
@@ -759,11 +759,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `_registerAiEndpointRefresh` — method?, line 577
@@ -892,11 +892,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `_registerAiEndpointRefresh` — method?, line 678
@@ -1187,11 +1187,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `initAppearance` — function, line 1313
@@ -1255,12 +1255,12 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_env_reference.py:179`
 - `static/js/calendar.js:1664`
 - `static/js/calendar.js:2653`
-- `static/js/chat.js:3712`
-- `static/js/chat.js:4812`
-- `static/js/chat.js:5173`
-- `static/js/chat.js:6073`
-- `static/js/chat.js:6217`
-- `static/js/chat.js:7371`
+- `static/js/chat.js:3713`
+- `static/js/chat.js:4813`
+- `static/js/chat.js:5174`
+- `static/js/chat.js:6081`
+- `static/js/chat.js:6225`
+- `static/js/chat.js:7379`
 - `static/js/documentLibrary.js:108`
 - `static/js/documentLibrary.js:124`
 - `static/js/editor/adjustments-worker.js:5`
@@ -1331,13 +1331,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -1416,8 +1416,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `openPanel` — method?, line 1913
 - **called from:**
 - `static/app.js:1221`
-- `static/js/chat.js:9430`
-- `static/js/chat.js:9471`
+- `static/js/chat.js:9442`
+- `static/js/chat.js:9483`
 - `static/js/document.js:7387`
 - `static/js/document.js:11837`
 - `static/js/document.js:12046`
@@ -1872,8 +1872,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`
@@ -2028,11 +2028,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_close` — arrow, line 3482
 - **called from:**
-- `static/js/chat.js:7858`
-- `static/js/chat.js:7866`
-- `static/js/chat.js:7874`
-- `static/js/chat.js:7877`
-- `static/js/chatRenderer.js:659`
+- `static/js/chat.js:7870`
+- `static/js/chat.js:7878`
+- `static/js/chat.js:7886`
+- `static/js/chat.js:7889`
+- `static/js/chatRenderer.js:677`
 - `static/js/document.js:8109`
 - `static/js/document.js:8140`
 - `static/js/document.js:8147`
@@ -2047,8 +2047,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `_open` — arrow, line 3483
 - **called from:**
-- `static/js/chat.js:7853`
-- `static/js/chat.js:7866`
+- `static/js/chat.js:7865`
+- `static/js/chat.js:7878`
 - `static/js/settings.js:3493`
 
 ## `_applyPreset` — arrow, line 3522

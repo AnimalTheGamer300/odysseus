@@ -5,6 +5,6 @@
 
 ## `matchModelKey` — function, line 10
 - **called from:**
-- `static/js/chatRenderer.js:1101`
-- `static/js/chatRenderer.js:1212`
+- `static/js/chatRenderer.js:1119`
+- `static/js/chatRenderer.js:1230`
 - `static/js/model/matchKey.js:10`

@@ -112,7 +112,7 @@
 - `src/agent_loop.py:1834`
 - `src/agent_loop.py:5588`
 - `src/agent_loop.py:5589`
-- `src/agent_loop.py:35479`
+- `src/agent_loop.py:35482`
 - `src/user_time.py:107`
 
 ## `now_user_local` — function, line 101

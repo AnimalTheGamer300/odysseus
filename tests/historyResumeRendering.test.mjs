@@ -8,13 +8,17 @@ import { chromium } from 'playwright';
 const renderer = await readFile(new URL('../static/js/chatRenderer.js', import.meta.url), 'utf8');
 const chat = await readFile(new URL('../static/js/chat.js', import.meta.url), 'utf8');
 const addMessage = renderer.slice(renderer.indexOf('export function addMessage('), renderer.indexOf('\nconst chatRenderer =')).replace('export ', '');
+const safeDisplayImageSrc = renderer.slice(renderer.indexOf('export function safeDisplayImageSrc('), renderer.indexOf('\nexport function buildFetchedImagePreview(')).replace('export ', '');
+const buildFetchedImagePreview = renderer.slice(renderer.indexOf('export function buildFetchedImagePreview('), renderer.indexOf('\nfunction _isPrivateBrowserTool')).replace('export ', '');
 const resume = chat.slice(chat.indexOf('export async function resumeStream('), chat.indexOf('\n  /**\n   * Check for background streams')).replace('export ', '');
+const FETCH_PIXEL = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=';
 let browser;
-before(async () => { browser = await chromium.launch({ headless: true }); });
+before(async () => { browser = await chromium.launch({ headless: true, ...(process.env.CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.CHROMIUM_EXECUTABLE_PATH } : {}) }); });
 after(async () => { await browser?.close(); });
 
 async function setup() {
   const page = await browser.newPage();
+  page.on('pageerror', error => console.error('resume rendering page error:', error));
   await page.route('http://render.test/**', async route => {
     const path = new URL(route.request().url()).pathname;
     if (path === '/') return route.fulfill({ contentType: 'text/html', body: '<main id="chat-history"></main><button class="send-btn">Send</button>' });
@@ -24,7 +28,7 @@ async function setup() {
     return route.fulfill({ contentType: 'text/javascript', body: source });
   });
   await page.goto('http://render.test/');
-  await page.evaluate(async ({ addMessage, resume }) => {
+  await page.evaluate(async ({ addMessage, resume, safeDisplayImageSrc, buildFetchedImagePreview }) => {
     const noop = () => {};
     const esc = value => { const node = document.createElement('div'); node.textContent = String(value ?? ''); return node.innerHTML; };
     Object.assign(window, {
@@ -41,8 +45,8 @@ async function setup() {
       buildFindingsBox: () => '<div class="sources-section">Findings</div>',
       buildRagSourcesBox: () => '<details class="rag-sources"><summary>Documents</summary></details>',
       API_BASE: '', hasActiveStream: () => false,
-      _streamRunIds: new Map(), _resumingStreams: new Set(), _backgroundStreams: new Map(),
-      updateSubmitButton: noop, _shortModel: x => x, _applyModelColor: noop,
+      _streamRunIds: new Map(), _resumingStreams: new Set(), _backgroundStreams: new Map(), _activeStreams: new Map(),
+      updateSubmitButton: noop, _tabSyncPost: noop, _shortModel: x => x, _applyModelColor: noop,
       _streamDisplayText: x => x, createTerminalStreamError: x => Error(x.message || 'Stream error'),
       _finishDocumentWritingStatus: noop,
       spinnerModule: { create: () => { const node = document.createElement('span'); return { createElement: () => node, start: noop, destroy: () => node.remove() }; } },
@@ -58,9 +62,12 @@ async function setup() {
     window.applyModelRouteEventState = (await import('/static/js/chatModelProvenance.js')).applyModelRouteEventState;
     window.createTerminalStreamError = (await import('/static/js/chatStreamErrors.js')).createTerminalStreamError;
     window.generatedImageResult = (await import('/static/js/generatedImageResult.js')).generatedImageResult;
+    window.fetchedImageResult = (await import('/static/js/generatedImageResult.js')).fetchedImageResult;
+    window.safeDisplayImageSrc = (0, eval)('(' + safeDisplayImageSrc + ')');
+    window.buildFetchedImagePreview = (0, eval)('(' + buildFetchedImagePreview + ')');
     window.addMessage = (0, eval)('(' + addMessage + ')');
     window.resumeStream = (0, eval)('(' + resume + ')');
-    window.chatRenderer = { addMessage: window.addMessage, recordSessionMetricsCost: noop, buildSourcesBox, buildFindingsBox, buildRagSourcesBox };
+    window.chatRenderer = { addMessage: window.addMessage, buildFetchedImagePreview: window.buildFetchedImagePreview, recordSessionMetricsCost: noop, buildSourcesBox, buildFindingsBox, buildRagSourcesBox };
     let controller;
     const stream = new ReadableStream({ start(value) { controller = value; } });
     window.send = event => controller.enqueue(new TextEncoder().encode('data: ' + (typeof event === 'string' ? event : JSON.stringify(event)) + '\n\n'));
@@ -68,9 +75,57 @@ async function setup() {
     window.fetch = async url => String(url).includes('/api/chat/resume/')
       ? new Response(stream, { headers: { 'X-Odysseus-Run-Id': 'run-1' } })
       : new Response(JSON.stringify({ history: window.savedHistory }));
-  }, { addMessage, resume });
+  }, { addMessage, resume, safeDisplayImageSrc, buildFetchedImagePreview });
   return page;
 }
+
+test('restored fetch_image cards contain multiple closed previews without artwork bubbles', async () => {
+  const page = await setup();
+  try {
+    const result = await page.evaluate(pixel => {
+      addMessage('assistant', 'Both images inspected.', 'test', {
+        _fromHistory: true,
+        round_texts: ['Both images inspected.'],
+        tool_events: ['one.png', 'two.png'].map((name, round) => ({
+          round: round + 1,
+          tool: 'fetch_image',
+          command: JSON.stringify({ path: `/tmp/${name}` }),
+          output: `Fetched image (${name}, 68 bytes)`,
+          image_name: name,
+          image_url: pixel,
+          exit_code: 0,
+        })),
+      });
+      const root = document.querySelector('#chat-history');
+      const nodes = [...root.querySelectorAll('.agent-thread-node')];
+      const previews = [...root.querySelectorAll('.agent-tool-image-preview')];
+      return {
+        cards: nodes.length,
+        cardsClosed: nodes.every(node => !node.classList.contains('open')),
+        labels: nodes.map(node => node.querySelector('.agent-thread-tool').textContent),
+        previews: previews.length,
+        previewsClosed: previews.every(preview => !preview.open),
+        nested: previews.every(preview => preview.parentElement.classList.contains('agent-thread-content')),
+        sources: previews.map(preview => preview.querySelector('img').getAttribute('src')),
+        lazy: previews.every(preview => preview.querySelector('img').loading === 'lazy'),
+        artworkBubbles: root.querySelectorAll('.generated-image-wrap, img.generated-image').length,
+        rawPixelsInText: root.textContent.includes(pixel),
+      };
+    }, FETCH_PIXEL);
+    assert.deepEqual(result, {
+      cards: 2,
+      cardsClosed: true,
+      labels: ['fetch_image', 'fetch_image'],
+      previews: 2,
+      previewsClosed: true,
+      nested: true,
+      sources: [FETCH_PIXEL, FETCH_PIXEL],
+      lazy: true,
+      artworkBubbles: 0,
+      rawPixelsInText: false,
+    });
+  } finally { await page.close(); }
+});
 
 test('history scoped ownership omits drafts for both owners, retains reasoning and tools, places answer last', async () => {
   const page = await setup();
@@ -109,6 +164,37 @@ async function startReplay(page) {
   await page.evaluate(() => { window.running = resumeStream('s'); });
   await page.waitForSelector('.msg-ai');
 }
+
+test('live fetch_image results stay folded inside each tool card', async () => {
+  const page = await setup();
+  try {
+    await startReplay(page);
+    await page.evaluate(pixel => {
+      for (const name of ['one.png', 'two.png']) {
+        send({ type: 'tool_start', tool: 'fetch_image', command: JSON.stringify({ path: `/tmp/${name}` }) });
+        send({
+          type: 'tool_output', tool: 'fetch_image', output: `Fetched image (${name}, 68 bytes)`,
+          image_name: name, image_url: pixel, exit_code: 0,
+        });
+      }
+    }, FETCH_PIXEL);
+    await page.waitForFunction(() => document.querySelectorAll('.agent-tool-image-preview').length === 2, null, { timeout: 5000 });
+    const result = await page.evaluate(() => {
+      const root = document.querySelector('#chat-history');
+      const nodes = [...root.querySelectorAll('.agent-thread-node')];
+      const previews = [...root.querySelectorAll('.agent-tool-image-preview')];
+      return {
+        cards: nodes.length,
+        cardsClosed: nodes.every(node => !node.classList.contains('open')),
+        previewsClosed: previews.every(preview => !preview.open),
+        nested: previews.every((preview, index) => preview.closest('.agent-thread-node') === nodes[index]),
+        artworkBubbles: root.querySelectorAll('.generated-image-wrap, img.generated-image').length,
+      };
+    });
+    assert.deepEqual(result, { cards: 2, cardsClosed: true, previewsClosed: true, nested: true, artworkBubbles: 0 });
+    await page.evaluate(async () => { send('[DONE]'); await running; });
+  } finally { await page.close(); }
+});
 
 test('resume tool-only final is visible, scoped, and keeps the open timeline at completion', async () => {
   const page = await setup();

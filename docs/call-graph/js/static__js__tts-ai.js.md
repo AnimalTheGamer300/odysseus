@@ -79,11 +79,11 @@
 - `tests/test_nested_invocation_ownership.py:77`
 - `tests/test_notes_native_cleanup.py:30`
 - `static/js/admin.js:1379`
-- `static/js/chat.js:6498`
-- `static/js/chat.js:6589`
-- `static/js/chatRenderer.js:543`
-- `static/js/compare/stream.js:306`
-- `static/js/compare/stream.js:343`
+- `static/js/chat.js:6506`
+- `static/js/chat.js:6597`
+- `static/js/chatRenderer.js:561`
+- `static/js/compare/stream.js:307`
+- `static/js/compare/stream.js:344`
 - `static/js/cookbookRunning.js:2951`
 - `static/js/documentLibrary.js:3346`
 - `static/js/documentLibrary.js:3499`
@@ -115,7 +115,7 @@
 
 ## `enqueue` — method?, line 256
 - **called from:**
-- `static/js/chat.js:6355`
+- `static/js/chat.js:6363`
 - `static/js/tts-ai.js:256`
 - `static/js/tts-ai.js:401`
 - `static/js/tts-ai.js:445`
@@ -138,13 +138,13 @@
 
 ## `streamingStart` — method?, line 347
 - **called from:**
-- `static/js/chat.js:3632`
+- `static/js/chat.js:3633`
 - `static/js/tts-ai.js:347`
 
 ## `streamingUpdate` — method?, line 354
 - **called from:**
-- `static/js/chat.js:4891`
-- `static/js/chat.js:5037`
+- `static/js/chat.js:4892`
+- `static/js/chat.js:5038`
 - `static/js/tts-ai.js:354`
 
 ## `_processStreamingSentences` — method?, line 363
@@ -160,12 +160,12 @@
 
 ## `streamingAttachButton` — method?, line 415
 - **called from:**
-- `static/js/chat.js:6345`
+- `static/js/chat.js:6353`
 - `static/js/tts-ai.js:415`
 
 ## `streamingEnd` — method?, line 426
 - **called from:**
-- `static/js/chat.js:6344`
+- `static/js/chat.js:6352`
 - `static/js/tts-ai.js:426`
 
 ## `clearCache` — method?, line 450
@@ -174,7 +174,7 @@
 
 ## `addAITTSButton` — function, line 462
 - **called from:**
-- `static/js/chat.js:6328`
+- `static/js/chat.js:6336`
 - `static/js/tts-ai.js:462`
 
 ## `resetButton` — function, line 491

@@ -2134,6 +2134,17 @@ body.fullwidth-chat .chat-history {
   word-break: break-all;
   line-height: 1.5;
 }
+.agent-tool-image-preview > img {
+  display: block;
+  box-sizing: border-box;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto;
+  padding: 10px;
+  object-fit: contain;
+}
 
 /* Mobile responsive styles */
 @media (max-width: 768px) {

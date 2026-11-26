@@ -6,7 +6,7 @@
 ## `normalize` — arrow, line 7
 - **called from:**
 - `scripts/generate_sft_environment_expansion.py:267`
-- `src/agent_loop.py:34563`
+- `src/agent_loop.py:34566`
 - `src/agent_runtime/authority.py:532`
 - `src/agent_runtime/authority.py:647`
 - `src/agent_runtime/authority.py:649`
@@ -69,8 +69,8 @@
 
 ## `startsContinuationRound` — function, line 9
 - **called from:**
-- `static/js/chat.js:5875`
-- `static/js/chat.js:7585`
+- `static/js/chat.js:5883`
+- `static/js/chat.js:7597`
 - `static/js/turnRendering.js:9`
 
 ## `signature` — function, line 18
@@ -118,8 +118,8 @@
 
 ## `createTurnRendering` — function, line 52
 - **called from:**
-- `static/js/chat.js:3699`
-- `static/js/chat.js:7288`
+- `static/js/chat.js:3700`
+- `static/js/chat.js:7296`
 - `static/js/turnRendering.js:52`
 
 ## `accepts` — function, line 58
@@ -130,14 +130,14 @@
 - `src/agent_runtime/effect_log.py:306`
 - `src/agent_runtime/effect_log.py:333`
 - `src/agent_runtime/effect_log.py:423`
-- `static/js/chat.js:3708`
-- `static/js/chat.js:4759`
-- `static/js/chat.js:4798`
-- `static/js/chat.js:5874`
-- `static/js/chat.js:5984`
-- `static/js/chat.js:7473`
-- `static/js/chat.js:7481`
-- `static/js/chat.js:7585`
+- `static/js/chat.js:3709`
+- `static/js/chat.js:4760`
+- `static/js/chat.js:4799`
+- `static/js/chat.js:5882`
+- `static/js/chat.js:5992`
+- `static/js/chat.js:7485`
+- `static/js/chat.js:7493`
+- `static/js/chat.js:7597`
 - `static/js/turnRendering.js:58`
 - `static/js/turnRendering.js:129`
 
@@ -162,13 +162,13 @@
 
 ## `settle` — function, line 104
 - **called from:**
-- `static/js/chat.js:3700`
-- `static/js/chat.js:3716`
-- `static/js/chat.js:6415`
-- `static/js/chat.js:7341`
-- `static/js/chat.js:7467`
+- `static/js/chat.js:3701`
+- `static/js/chat.js:3717`
+- `static/js/chat.js:6423`
+- `static/js/chat.js:7349`
 - `static/js/chat.js:7479`
-- `static/js/chat.js:7660`
+- `static/js/chat.js:7491`
+- `static/js/chat.js:7672`
 - `static/js/emailLibrary/index.js:5974`
 - `static/js/startupShell.js:136`
 - `static/js/startupShell.js:145`
@@ -186,8 +186,8 @@
 
 ## `isVisible` — function, line 121
 - **called from:**
-- `static/js/chat.js:6076`
-- `static/js/chat.js:6161`
+- `static/js/chat.js:6084`
+- `static/js/chat.js:6169`
 - `static/js/cookbook.js:3703`
 - `static/js/cookbook.js:3746`
 - `static/js/cookbook.js:3784`
@@ -224,12 +224,12 @@
 - `tests/test_env_reference.py:179`
 - `static/js/calendar.js:1664`
 - `static/js/calendar.js:2653`
-- `static/js/chat.js:3712`
-- `static/js/chat.js:4812`
-- `static/js/chat.js:5173`
-- `static/js/chat.js:6073`
-- `static/js/chat.js:6217`
-- `static/js/chat.js:7371`
+- `static/js/chat.js:3713`
+- `static/js/chat.js:4813`
+- `static/js/chat.js:5174`
+- `static/js/chat.js:6081`
+- `static/js/chat.js:6225`
+- `static/js/chat.js:7379`
 - `static/js/documentLibrary.js:108`
 - `static/js/documentLibrary.js:124`
 - `static/js/editor/adjustments-worker.js:5`

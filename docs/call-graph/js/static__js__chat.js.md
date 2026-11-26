@@ -3,252 +3,252 @@
 250 definitions (regex-based, best-effort).
 **Exports:** `_pendingRegenAttachmentIds`, `abortCurrentRequest`, `checkBackgroundStream`, `checkPendingResearch`, `compactCurrentChatContext`, `continueFrom`, `default`, `deleteMessage`, `detachCurrentStream`, `editAIMessage`, `editUserMessage`, `forkFrom`, `handleChatSubmit`, `init`, `initListeners`, `queueStreamingComposerRequest`, `refreshChatContextHeader`, `regenerateFrom`, `resendUserMessage`, `resumeStream`, `rewriteWith`, `setDisplayOverride`, `setHideUserBubble`, `setPendingContinue`
 
-## `_dbRowCountBefore` — function, line 44
+## `_dbRowCountBefore` — function, line 45
 - **called from:**
-- `static/js/chat.js:44`
-- `static/js/chat.js:8197`
-- `static/js/chat.js:8364`
+- `static/js/chat.js:45`
+- `static/js/chat.js:8209`
+- `static/js/chat.js:8376`
 
-## `_imageDimensionsAllowed` — function, line 85
+## `_imageDimensionsAllowed` — function, line 86
 - **called from:**
-- `static/js/chat.js:85`
+- `static/js/chat.js:86`
+- `static/js/chat.js:149`
+- `static/js/chat.js:177`
+
+## `_rasterDimensions` — function, line 91
+- **called from:**
+- `static/js/chat.js:91`
 - `static/js/chat.js:148`
-- `static/js/chat.js:176`
 
-## `_rasterDimensions` — function, line 90
+## `ascii` — arrow, line 93
 - **called from:**
-- `static/js/chat.js:90`
-- `static/js/chat.js:147`
-
-## `ascii` — arrow, line 92
-- **called from:**
-- `static/js/chat.js:94`
-- `static/js/chat.js:94`
-- `static/js/chat.js:97`
-- `static/js/chat.js:97`
-- `static/js/chat.js:117`
+- `static/js/chat.js:95`
+- `static/js/chat.js:95`
+- `static/js/chat.js:98`
+- `static/js/chat.js:98`
 - `static/js/chat.js:118`
 - `static/js/chat.js:119`
 - `static/js/chat.js:120`
 - `static/js/chat.js:121`
+- `static/js/chat.js:122`
 
-## `_inlineRaster` — function, line 126
+## `_inlineRaster` — function, line 127
 - **called from:**
-- `static/js/chat.js:126`
-- `static/js/chat.js:159`
-- `static/js/chat.js:170`
+- `static/js/chat.js:127`
+- `static/js/chat.js:160`
+- `static/js/chat.js:171`
 
-## `_isAuthorizedImageUrl` — function, line 156
+## `_isAuthorizedImageUrl` — function, line 157
 - **called from:**
-- `static/js/chat.js:156`
-- `static/js/chat.js:218`
-- `static/js/chat.js:233`
-- `static/js/chat.js:239`
-- `static/js/chat.js:280`
-
-## `_validateInlineImage` — function, line 169
-- **called from:**
-- `static/js/chat.js:169`
-- `static/js/chat.js:286`
-
-## `_findOriginatingUserMessage` — function, line 186
-- **called from:**
-- `static/js/chat.js:186`
-- `static/js/chat.js:220`
-
-## `_attachedImageForTurn` — function, line 212
-- **called from:**
-- `static/js/chat.js:212`
-- `static/js/chat.js:246`
-- `static/js/chat.js:273`
-
-## `_currentAttachedImageUrl` — function, line 245
-- **called from:**
-- `static/js/chat.js:245`
-
-## `_notifyError` — function, line 249
-- **called from:**
-- `static/js/chat.js:249`
-- `static/js/chat.js:275`
+- `static/js/chat.js:157`
+- `static/js/chat.js:219`
+- `static/js/chat.js:234`
+- `static/js/chat.js:240`
 - `static/js/chat.js:281`
+
+## `_validateInlineImage` — function, line 170
+- **called from:**
+- `static/js/chat.js:170`
 - `static/js/chat.js:287`
-- `static/js/chat.js:293`
-- `static/js/chat.js:298`
-- `static/js/chat.js:309`
-- `static/js/chat.js:311`
-- `static/js/chat.js:313`
-- `static/js/chat.js:319`
-- `static/js/chat.js:336`
 
-## `renderPhotoEditorApplyButton` — function, line 261
+## `_findOriginatingUserMessage` — function, line 187
 - **called from:**
-- `static/js/chat.js:261`
-- `static/js/chat.js:4792`
-- `static/js/chat.js:7478`
+- `static/js/chat.js:187`
+- `static/js/chat.js:221`
 
-## `_isPrivateBrowserTool` — function, line 380
+## `_attachedImageForTurn` — function, line 213
 - **called from:**
-- `static/js/chat.js:380`
-- `static/js/chat.js:501`
-- `static/js/chat.js:5556`
+- `static/js/chat.js:213`
+- `static/js/chat.js:247`
+- `static/js/chat.js:274`
+
+## `_currentAttachedImageUrl` — function, line 246
+- **called from:**
+- `static/js/chat.js:246`
+
+## `_notifyError` — function, line 250
+- **called from:**
+- `static/js/chat.js:250`
+- `static/js/chat.js:276`
+- `static/js/chat.js:282`
+- `static/js/chat.js:288`
+- `static/js/chat.js:294`
+- `static/js/chat.js:299`
+- `static/js/chat.js:310`
+- `static/js/chat.js:312`
+- `static/js/chat.js:314`
+- `static/js/chat.js:320`
+- `static/js/chat.js:337`
+
+## `renderPhotoEditorApplyButton` — function, line 262
+- **called from:**
+- `static/js/chat.js:262`
+- `static/js/chat.js:4793`
+- `static/js/chat.js:7490`
+
+## `_isPrivateBrowserTool` — function, line 381
+- **called from:**
+- `static/js/chat.js:381`
+- `static/js/chat.js:502`
 - `static/js/chat.js:5557`
-- `static/js/chat.js:5562`
-- `static/js/chat.js:5702`
-- `static/js/chat.js:5732`
-- `static/js/chatRenderer.js:117`
-- `static/js/chatRenderer.js:3425`
-- `static/js/chatRenderer.js:3455`
+- `static/js/chat.js:5558`
+- `static/js/chat.js:5563`
+- `static/js/chat.js:5703`
+- `static/js/chat.js:5740`
+- `static/js/chatRenderer.js:135`
+- `static/js/chatRenderer.js:3443`
+- `static/js/chatRenderer.js:3473`
 
-## `_privateBrowserActionLabel` — function, line 389
+## `_privateBrowserActionLabel` — function, line 390
 - **called from:**
-- `static/js/chat.js:389`
-- `static/js/chat.js:441`
-- `static/js/chat.js:486`
-- `static/js/chat.js:504`
-- `static/js/chatRenderer.js:126`
-- `static/js/chatRenderer.js:344`
-
-## `_privateBrowserUrlFromCommand` — function, line 403
-- **called from:**
-- `static/js/chat.js:403`
-- `static/js/chat.js:436`
+- `static/js/chat.js:390`
+- `static/js/chat.js:442`
 - `static/js/chat.js:487`
 - `static/js/chat.js:505`
-- `static/js/chatRenderer.js:140`
-- `static/js/chatRenderer.js:339`
-- `static/js/chatRenderer.js:3426`
+- `static/js/chatRenderer.js:144`
+- `static/js/chatRenderer.js:362`
 
-## `_mountPrivateBrowserSpinner` — function, line 418
+## `_privateBrowserUrlFromCommand` — function, line 404
 - **called from:**
-- `static/js/chat.js:418`
-- `static/js/chat.js:497`
+- `static/js/chat.js:404`
+- `static/js/chat.js:437`
+- `static/js/chat.js:488`
+- `static/js/chat.js:506`
+- `static/js/chatRenderer.js:158`
+- `static/js/chatRenderer.js:357`
+- `static/js/chatRenderer.js:3444`
 
-## `_mountPrivateBrowserSpinners` — function, line 430
+## `_mountPrivateBrowserSpinner` — function, line 419
 - **called from:**
-- `static/js/chat.js:430`
-- `static/js/chat.js:442`
-- `static/js/chat.js:474`
+- `static/js/chat.js:419`
+- `static/js/chat.js:498`
 
-## `_privateBrowserPreviewHtml` — function, line 434
+## `_mountPrivateBrowserSpinners` — function, line 431
 - **called from:**
-- `static/js/chat.js:434`
-- `static/js/chat.js:5712`
+- `static/js/chat.js:431`
+- `static/js/chat.js:443`
+- `static/js/chat.js:475`
 
-## `_ensurePrivateBrowserPreview` — function, line 446
+## `_privateBrowserPreviewHtml` — function, line 435
 - **called from:**
-- `static/js/chat.js:446`
+- `static/js/chat.js:435`
+- `static/js/chat.js:5713`
+
+## `_ensurePrivateBrowserPreview` — function, line 447
+- **called from:**
+- `static/js/chat.js:447`
+- `static/js/chat.js:485`
+- `static/js/chat.js:503`
+
+## `_showPrivateBrowserPreview` — function, line 484
+- **called from:**
 - `static/js/chat.js:484`
-- `static/js/chat.js:502`
+- `static/js/chat.js:5564`
 
-## `_showPrivateBrowserPreview` — function, line 483
+## `_updatePrivateBrowserPreview` — function, line 501
 - **called from:**
-- `static/js/chat.js:483`
-- `static/js/chat.js:5563`
+- `static/js/chat.js:501`
+- `static/js/chat.js:5738`
 
-## `_updatePrivateBrowserPreview` — function, line 500
+## `_submitToolApprovalWhenIdle` — function, line 526
 - **called from:**
-- `static/js/chat.js:500`
-- `static/js/chat.js:5730`
+- `static/js/chat.js:526`
+- `static/js/chat.js:532`
+- `static/js/chat.js:552`
 
-## `_submitToolApprovalWhenIdle` — function, line 525
+## `_fmtContextNumber` — function, line 595
 - **called from:**
-- `static/js/chat.js:525`
-- `static/js/chat.js:531`
-- `static/js/chat.js:551`
+- `static/js/chat.js:595`
+- `static/js/chat.js:766`
+- `static/js/chat.js:766`
 
-## `_fmtContextNumber` — function, line 594
+## `_contextColorClass` — function, line 600
 - **called from:**
-- `static/js/chat.js:594`
-- `static/js/chat.js:765`
-- `static/js/chat.js:765`
+- `static/js/chat.js:600`
+- `static/js/chat.js:747`
+- `static/js/chat.js:1196`
 
-## `_contextColorClass` — function, line 599
+## `_contextRingColor` — function, line 607
 - **called from:**
-- `static/js/chat.js:599`
-- `static/js/chat.js:746`
-- `static/js/chat.js:1195`
-
-## `_contextRingColor` — function, line 606
-- **called from:**
-- `static/js/chat.js:606`
-- `static/js/chat.js:631`
-
-## `_contextRingMarkup` — function, line 613
-- **called from:**
-- `static/js/chat.js:613`
+- `static/js/chat.js:607`
 - `static/js/chat.js:632`
 
-## `_renderContextHeaderRing` — function, line 629
+## `_contextRingMarkup` — function, line 614
 - **called from:**
-- `static/js/chat.js:629`
-- `static/js/chat.js:1192`
+- `static/js/chat.js:614`
+- `static/js/chat.js:633`
 
-## `_clampAutoCompactThreshold` — function, line 638
+## `_renderContextHeaderRing` — function, line 630
 - **called from:**
-- `static/js/chat.js:638`
-- `static/js/chat.js:906`
-- `static/js/chat.js:925`
-- `static/js/chat.js:928`
+- `static/js/chat.js:630`
+- `static/js/chat.js:1193`
 
-## `_renderSelectedNotesIndicator` — function, line 644
+## `_clampAutoCompactThreshold` — function, line 639
 - **called from:**
-- `static/js/chat.js:570`
-- `static/js/chat.js:579`
-- `static/js/chat.js:591`
-- `static/js/chat.js:644`
+- `static/js/chat.js:639`
+- `static/js/chat.js:907`
+- `static/js/chat.js:926`
+- `static/js/chat.js:929`
 
-## `_liveSessionModule` — function, line 664
+## `_renderSelectedNotesIndicator` — function, line 645
 - **called from:**
-- `static/js/chat.js:664`
-- `static/js/chat.js:671`
-- `static/js/chat.js:1136`
-- `static/js/chat.js:1147`
-- `static/js/chat.js:1172`
-- `static/js/chat.js:1188`
-- `static/js/chat.js:9517`
+- `static/js/chat.js:571`
+- `static/js/chat.js:580`
+- `static/js/chat.js:592`
+- `static/js/chat.js:645`
 
-## `_resolveCurrentSessionId` — function, line 670
+## `_liveSessionModule` — function, line 665
 - **called from:**
-- `static/js/chat.js:670`
-- `static/js/chat.js:1020`
-- `static/js/chat.js:1058`
-- `static/js/chat.js:1094`
-- `static/js/chat.js:1129`
+- `static/js/chat.js:665`
+- `static/js/chat.js:672`
+- `static/js/chat.js:1137`
 - `static/js/chat.js:1148`
 - `static/js/chat.js:1173`
+- `static/js/chat.js:1189`
+- `static/js/chat.js:9529`
 
-## `_closeContextHeaderPopup` — function, line 704
+## `_resolveCurrentSessionId` — function, line 671
 - **called from:**
-- `static/js/chat.js:704`
-- `static/js/chat.js:741`
-- `static/js/chat.js:992`
-- `static/js/chat.js:997`
-- `static/js/chat.js:1157`
-- `static/js/chat.js:1178`
-- `static/js/chat.js:1200`
-- `static/js/chat.js:1208`
+- `static/js/chat.js:671`
+- `static/js/chat.js:1021`
+- `static/js/chat.js:1059`
+- `static/js/chat.js:1095`
+- `static/js/chat.js:1130`
+- `static/js/chat.js:1149`
+- `static/js/chat.js:1174`
 
-## `_positionContextHeaderPopup` — function, line 722
+## `_closeContextHeaderPopup` — function, line 705
 - **called from:**
-- `static/js/chat.js:722`
-- `static/js/chat.js:985`
-
-## `_showContextHeaderPopup` — function, line 735
-- **called from:**
-- `static/js/chat.js:735`
-- `static/js/chat.js:1015`
+- `static/js/chat.js:705`
+- `static/js/chat.js:742`
+- `static/js/chat.js:993`
+- `static/js/chat.js:998`
+- `static/js/chat.js:1158`
+- `static/js/chat.js:1179`
 - `static/js/chat.js:1201`
+- `static/js/chat.js:1209`
 
-## `addGenerationSlider` — arrow, line 893
+## `_positionContextHeaderPopup` — function, line 723
 - **called from:**
-- `static/js/chat.js:903`
-- `static/js/chat.js:904`
+- `static/js/chat.js:723`
+- `static/js/chat.js:986`
 
-## `closeOnEscape` — arrow, line 988
+## `_showContextHeaderPopup` — function, line 736
+- **called from:**
+- `static/js/chat.js:736`
+- `static/js/chat.js:1016`
+- `static/js/chat.js:1202`
+
+## `addGenerationSlider` — arrow, line 894
+- **called from:**
+- `static/js/chat.js:904`
+- `static/js/chat.js:905`
+
+## `closeOnEscape` — arrow, line 989
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `close` — arrow, line 995
+## `close` — arrow, line 996
 - **called from:**
 - `app.py:394`
 - `app.py:512`
@@ -312,63 +312,63 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `core/session_manager.py:924`
 - … +1053 more (grep the name in repo)
 
-## `_bindContextHeaderPill` — function, line 1007
+## `_bindContextHeaderPill` — function, line 1008
 - **called from:**
-- `static/js/chat.js:1007`
+- `static/js/chat.js:1008`
+- `static/js/chat.js:1170`
+
+## `_setChatMemoryExtraction` — function, line 1020
+- **called from:**
+- `static/js/chat.js:804`
+- `static/js/chat.js:1020`
+
+## `_setChatSkillInjection` — function, line 1058
+- **called from:**
+- `static/js/chat.js:858`
+- `static/js/chat.js:1058`
+
+## `_setChatMemoryInjection` — function, line 1094
+- **called from:**
+- `static/js/chat.js:831`
+- `static/js/chat.js:1094`
+
+## `_saveChatGenerationSettings` — function, line 1129
+- **called from:**
+- `static/js/chat.js:879`
+- `static/js/chat.js:901`
+- `static/js/chat.js:1129`
+
+## `compactCurrentChatContext` — function, line 1147
+- **called from:**
+- `static/js/chat.js:975`
+- `static/js/chat.js:1147`
+
+## `refreshChatContextHeader` — function, line 1169
+- **called from:**
+- `static/js/chat.js:946`
+- `static/js/chat.js:1160`
 - `static/js/chat.js:1169`
-
-## `_setChatMemoryExtraction` — function, line 1019
-- **called from:**
-- `static/js/chat.js:803`
-- `static/js/chat.js:1019`
-
-## `_setChatSkillInjection` — function, line 1057
-- **called from:**
-- `static/js/chat.js:857`
-- `static/js/chat.js:1057`
-
-## `_setChatMemoryInjection` — function, line 1093
-- **called from:**
-- `static/js/chat.js:830`
-- `static/js/chat.js:1093`
-
-## `_saveChatGenerationSettings` — function, line 1128
-- **called from:**
-- `static/js/chat.js:878`
-- `static/js/chat.js:900`
-- `static/js/chat.js:1128`
-
-## `compactCurrentChatContext` — function, line 1146
-- **called from:**
-- `static/js/chat.js:974`
-- `static/js/chat.js:1146`
-
-## `refreshChatContextHeader` — function, line 1168
-- **called from:**
-- `static/js/chat.js:945`
-- `static/js/chat.js:1159`
-- `static/js/chat.js:1168`
-- `static/js/chat.js:5445`
-- `static/js/chat.js:9522`
+- `static/js/chat.js:5446`
+- `static/js/chat.js:9534`
 - `static/js/modelPicker.js:747`
 - `static/js/sessions.js:2397`
 - `static/js/sessions.js:2720`
 - `static/js/sessions.js:2813`
 
-## `_setForegroundChatBusy` — function, line 1214
+## `_setForegroundChatBusy` — function, line 1215
 - **called from:**
-- `static/js/chat.js:1214`
-- `static/js/chat.js:1899`
-- `static/js/chat.js:2141`
-- `static/js/chat.js:2149`
-- `static/js/chat.js:2664`
+- `static/js/chat.js:1215`
+- `static/js/chat.js:1900`
+- `static/js/chat.js:2142`
+- `static/js/chat.js:2150`
+- `static/js/chat.js:2665`
 
-## `_createChatSendPerf` — function, line 1225
+## `_createChatSendPerf` — function, line 1226
 - **called from:**
-- `static/js/chat.js:1225`
-- `static/js/chat.js:2660`
+- `static/js/chat.js:1226`
+- `static/js/chat.js:2661`
 
-## `now` — arrow, line 1230
+## `now` — arrow, line 1231
 - **called from:**
 - `app.py:1076`
 - `core/database.py:25`
@@ -432,318 +432,318 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:1746`
 - … +416 more (grep the name in repo)
 
-## `mark` — method?, line 1232
+## `mark` — method?, line 1233
 - **called from:**
-- `static/js/chat.js:1232`
-- `static/js/chat.js:2773`
-- `static/js/chat.js:2775`
-- `static/js/chat.js:2803`
-- `static/js/chat.js:2806`
-- `static/js/chat.js:2818`
-- `static/js/chat.js:2820`
-- `static/js/chat.js:2822`
-- `static/js/chat.js:3070`
-- `static/js/chat.js:3107`
-- `static/js/chat.js:3109`
-- `static/js/chat.js:3112`
-- `static/js/chat.js:3221`
-- `static/js/chat.js:3225`
-- `static/js/chat.js:3229`
-- `static/js/chat.js:3292`
-- `static/js/chat.js:3294`
-- `static/js/chat.js:3296`
-- `static/js/chat.js:3567`
-- `static/js/chat.js:3574`
-- `static/js/chat.js:3623`
-
-## `report` — method?, line 1237
-- **called from:**
-- `static/js/chat.js:1237`
+- `static/js/chat.js:1233`
+- `static/js/chat.js:2774`
+- `static/js/chat.js:2776`
+- `static/js/chat.js:2804`
+- `static/js/chat.js:2807`
+- `static/js/chat.js:2819`
+- `static/js/chat.js:2821`
+- `static/js/chat.js:2823`
+- `static/js/chat.js:3071`
+- `static/js/chat.js:3108`
+- `static/js/chat.js:3110`
+- `static/js/chat.js:3113`
+- `static/js/chat.js:3222`
+- `static/js/chat.js:3226`
+- `static/js/chat.js:3230`
+- `static/js/chat.js:3293`
+- `static/js/chat.js:3295`
+- `static/js/chat.js:3297`
+- `static/js/chat.js:3568`
 - `static/js/chat.js:3575`
 - `static/js/chat.js:3624`
 
-## `_hashSessionCandidate` — function, line 1269
+## `report` — method?, line 1238
 - **called from:**
-- `static/js/chat.js:675`
-- `static/js/chat.js:1269`
-- `static/js/chat.js:1298`
+- `static/js/chat.js:1238`
+- `static/js/chat.js:3576`
+- `static/js/chat.js:3625`
 
-## `_adoptOpenedSessionBeforeAutoCreate` — function, line 1280
+## `_hashSessionCandidate` — function, line 1270
+- **called from:**
+- `static/js/chat.js:676`
+- `static/js/chat.js:1270`
+- `static/js/chat.js:1299`
+
+## `_adoptOpenedSessionBeforeAutoCreate` — function, line 1281
 - **called from:**
 - `static/app.js:878`
 - `static/app.js:3426`
-- `static/js/chat.js:1280`
-- `static/js/chat.js:2735`
+- `static/js/chat.js:1281`
+- `static/js/chat.js:2736`
 
-## `_setRoleModelLabel` — function, line 1329
+## `_setRoleModelLabel` — function, line 1330
 - **called from:**
-- `static/js/chat.js:1329`
-- `static/js/chat.js:5209`
-- `static/js/chat.js:5237`
-- `static/js/chat.js:5290`
-- `static/js/chat.js:6101`
-- `static/js/chat.js:7518`
-- `static/js/chat.js:7540`
+- `static/js/chat.js:1330`
+- `static/js/chat.js:5210`
+- `static/js/chat.js:5238`
+- `static/js/chat.js:5291`
+- `static/js/chat.js:6109`
+- `static/js/chat.js:7530`
+- `static/js/chat.js:7552`
 
-## `_bestKnownStreamModel` — function, line 1362
+## `_bestKnownStreamModel` — function, line 1363
 - **called from:**
-- `static/js/chat.js:1362`
-- `static/js/chat.js:3495`
+- `static/js/chat.js:1363`
+- `static/js/chat.js:3496`
 
-## `_clearResearchTimer` — function, line 1389
+## `_clearResearchTimer` — function, line 1390
 - **called from:**
-- `static/js/chat.js:1389`
-- `static/js/chat.js:2531`
-- `static/js/chat.js:5125`
-- `static/js/chat.js:5147`
-- `static/js/chat.js:6820`
-- `static/js/chat.js:8942`
-- `static/js/chat.js:8956`
-- `static/js/chat.js:8972`
+- `static/js/chat.js:1390`
+- `static/js/chat.js:2532`
+- `static/js/chat.js:5126`
+- `static/js/chat.js:5148`
+- `static/js/chat.js:6828`
+- `static/js/chat.js:8954`
+- `static/js/chat.js:8968`
+- `static/js/chat.js:8984`
 
-## `_appendViewReportLink` — function, line 1405
+## `_appendViewReportLink` — function, line 1406
 - **called from:**
-- `static/js/chat.js:1405`
-- `static/js/chat.js:6316`
-- `static/js/chat.js:8839`
-- `static/js/chat.js:8991`
+- `static/js/chat.js:1406`
+- `static/js/chat.js:6324`
+- `static/js/chat.js:8851`
+- `static/js/chat.js:9003`
 
-## `_stripDocumentFenceForChat` — function, line 1410
+## `_stripDocumentFenceForChat` — function, line 1411
 - **called from:**
-- `static/js/chat.js:1410`
+- `static/js/chat.js:1411`
+- `static/js/chat.js:1441`
+
+## `_stripIncompleteRawToolJsonForChat` — function, line 1424
+- **called from:**
+- `static/js/chat.js:1424`
+- `static/js/chat.js:1441`
+
+## `_streamDisplayText` — function, line 1440
+- **called from:**
 - `static/js/chat.js:1440`
+- `static/js/chat.js:1622`
+- `static/js/chat.js:3705`
+- `static/js/chat.js:4145`
+- `static/js/chat.js:4153`
+- `static/js/chat.js:4369`
+- `static/js/chat.js:4443`
+- `static/js/chat.js:4453`
+- `static/js/chat.js:6164`
+- `static/js/chat.js:6267`
+- `static/js/chat.js:6271`
+- `static/js/chat.js:7371`
 
-## `_stripIncompleteRawToolJsonForChat` — function, line 1423
+## `_showDocumentWritingStatus` — function, line 1444
 - **called from:**
-- `static/js/chat.js:1423`
-- `static/js/chat.js:1440`
+- `static/js/chat.js:1444`
+- `static/js/chat.js:4537`
+- `static/js/chat.js:7373`
 
-## `_streamDisplayText` — function, line 1439
+## `_finishDocumentWritingStatus` — function, line 1495
 - **called from:**
-- `static/js/chat.js:1439`
-- `static/js/chat.js:1621`
-- `static/js/chat.js:3704`
-- `static/js/chat.js:4144`
-- `static/js/chat.js:4152`
-- `static/js/chat.js:4368`
-- `static/js/chat.js:4442`
-- `static/js/chat.js:4452`
-- `static/js/chat.js:6156`
-- `static/js/chat.js:6259`
-- `static/js/chat.js:6263`
-- `static/js/chat.js:7363`
+- `static/js/chat.js:1495`
+- `static/js/chat.js:6159`
+- `static/js/chat.js:7608`
 
-## `_showDocumentWritingStatus` — function, line 1443
+## `_tabSyncPost` — function, line 1556
 - **called from:**
-- `static/js/chat.js:1443`
-- `static/js/chat.js:4536`
-- `static/js/chat.js:7365`
+- `static/js/chat.js:1556`
+- `static/js/chat.js:1567`
+- `static/js/chat.js:3070`
+- `static/js/chat.js:4644`
+- `static/js/chat.js:5490`
+- `static/js/chat.js:6427`
+- `static/js/chat.js:6532`
+- `static/js/chat.js:6552`
+- `static/js/chat.js:6572`
+- `static/js/chat.js:6591`
+- `static/js/chat.js:6644`
+- `static/js/chat.js:6678`
+- `static/js/chat.js:7032`
+- `static/js/chat.js:7675`
+- `static/js/chat.js:9133`
+- `static/js/chat.js:9209`
 
-## `_finishDocumentWritingStatus` — function, line 1494
+## `_tabSyncPostDelta` — function, line 1563
 - **called from:**
-- `static/js/chat.js:1494`
-- `static/js/chat.js:6151`
-- `static/js/chat.js:7596`
+- `static/js/chat.js:1563`
+- `static/js/chat.js:4856`
+- `static/js/chat.js:7500`
 
-## `_tabSyncPost` — function, line 1555
+## `_tabSyncCurrentSession` — function, line 1571
 - **called from:**
-- `static/js/chat.js:1555`
-- `static/js/chat.js:1566`
-- `static/js/chat.js:3069`
-- `static/js/chat.js:4643`
-- `static/js/chat.js:5489`
-- `static/js/chat.js:6419`
-- `static/js/chat.js:6524`
-- `static/js/chat.js:6544`
-- `static/js/chat.js:6564`
-- `static/js/chat.js:6583`
-- `static/js/chat.js:6636`
-- `static/js/chat.js:6670`
-- `static/js/chat.js:7024`
-- `static/js/chat.js:7663`
-- `static/js/chat.js:9121`
-- `static/js/chat.js:9197`
-
-## `_tabSyncPostDelta` — function, line 1562
-- **called from:**
-- `static/js/chat.js:1562`
-- `static/js/chat.js:4855`
-- `static/js/chat.js:7488`
-
-## `_tabSyncCurrentSession` — function, line 1570
-- **called from:**
-- `static/js/chat.js:1570`
-- `static/js/chat.js:1676`
-- `static/js/chat.js:1696`
-- `static/js/chat.js:1709`
-- `static/js/chat.js:1740`
-- `static/js/chat.js:1748`
-- `static/js/chat.js:1813`
-- `static/js/chat.js:1832`
-- `static/js/chat.js:1837`
-- `static/js/chat.js:1842`
-- `static/js/chat.js:1847`
-- `static/js/chat.js:1852`
-- `static/js/chat.js:1857`
-
-## `_tabSyncEnsureBubble` — function, line 1576
-- **called from:**
-- `static/js/chat.js:1576`
-- `static/js/chat.js:1632`
-- `static/js/chat.js:1828`
-
-## `_tabSyncRenderDelta` — function, line 1609
-- **called from:**
-- `static/js/chat.js:1609`
-- `static/js/chat.js:1641`
-
-## `_tabSyncQueueDelta` — function, line 1631
-- **called from:**
-- `static/js/chat.js:1631`
-- `static/js/chat.js:1833`
-
-## `_tabSyncClearMirror` — function, line 1645
-- **called from:**
-- `static/js/chat.js:1645`
-- `static/js/chat.js:1664`
-- `static/js/chat.js:1715`
-- `static/js/chat.js:1820`
-
-## `_tabSyncReloadSession` — function, line 1663
-- **called from:**
-- `static/js/chat.js:1663`
-- `static/js/chat.js:1678`
-- `static/js/chat.js:1720`
-- `static/js/chat.js:1753`
-
-## `_tabSyncScheduleReload` — function, line 1672
-- **called from:**
-- `static/js/chat.js:1672`
-- `static/js/chat.js:1838`
-- `static/js/chat.js:1858`
-
-## `_tabSyncScheduleTakeover` — function, line 1685
-- **called from:**
-- `static/js/chat.js:1685`
-- `static/js/chat.js:1843`
-
-## `_tabSyncTakeover` — function, line 1695
-- **called from:**
-- `static/js/chat.js:1690`
-- `static/js/chat.js:1695`
-- `static/js/chat.js:1751`
-
-## `_tabSyncStaleSweep` — function, line 1730
-- **called from:**
-- `static/js/chat.js:1730`
-
-## `_tabSyncStampUserBubble` — function, line 1764
-- **called from:**
-- `static/js/chat.js:1764`
-- `static/js/chat.js:1853`
-
-## `_tabSyncApplyDelete` — function, line 1773
-- **called from:**
-- `static/js/chat.js:1773`
-- `static/js/chat.js:1848`
-
-## `_initTabSync` — function, line 1801
-- **called from:**
-- `static/js/chat.js:1801`
-- `static/js/chat.js:2063`
-
-## `hasActiveStream` — function, line 1873
-- **called from:**
+- `static/js/chat.js:1571`
 - `static/js/chat.js:1677`
 - `static/js/chat.js:1697`
 - `static/js/chat.js:1710`
-- `static/js/chat.js:1735`
+- `static/js/chat.js:1741`
 - `static/js/chat.js:1749`
-- `static/js/chat.js:1813`
-- `static/js/chat.js:1832`
-- `static/js/chat.js:1837`
-- `static/js/chat.js:1842`
-- `static/js/chat.js:1857`
-- `static/js/chat.js:1873`
-- `static/js/chat.js:7058`
-- `static/js/chat.js:7247`
+- `static/js/chat.js:1814`
+- `static/js/chat.js:1833`
+- `static/js/chat.js:1838`
+- `static/js/chat.js:1843`
+- `static/js/chat.js:1848`
+- `static/js/chat.js:1853`
+- `static/js/chat.js:1858`
+
+## `_tabSyncEnsureBubble` — function, line 1577
+- **called from:**
+- `static/js/chat.js:1577`
+- `static/js/chat.js:1633`
+- `static/js/chat.js:1829`
+
+## `_tabSyncRenderDelta` — function, line 1610
+- **called from:**
+- `static/js/chat.js:1610`
+- `static/js/chat.js:1642`
+
+## `_tabSyncQueueDelta` — function, line 1632
+- **called from:**
+- `static/js/chat.js:1632`
+- `static/js/chat.js:1834`
+
+## `_tabSyncClearMirror` — function, line 1646
+- **called from:**
+- `static/js/chat.js:1646`
+- `static/js/chat.js:1665`
+- `static/js/chat.js:1716`
+- `static/js/chat.js:1821`
+
+## `_tabSyncReloadSession` — function, line 1664
+- **called from:**
+- `static/js/chat.js:1664`
+- `static/js/chat.js:1679`
+- `static/js/chat.js:1721`
+- `static/js/chat.js:1754`
+
+## `_tabSyncScheduleReload` — function, line 1673
+- **called from:**
+- `static/js/chat.js:1673`
+- `static/js/chat.js:1839`
+- `static/js/chat.js:1859`
+
+## `_tabSyncScheduleTakeover` — function, line 1686
+- **called from:**
+- `static/js/chat.js:1686`
+- `static/js/chat.js:1844`
+
+## `_tabSyncTakeover` — function, line 1696
+- **called from:**
+- `static/js/chat.js:1691`
+- `static/js/chat.js:1696`
+- `static/js/chat.js:1752`
+
+## `_tabSyncStaleSweep` — function, line 1731
+- **called from:**
+- `static/js/chat.js:1731`
+
+## `_tabSyncStampUserBubble` — function, line 1765
+- **called from:**
+- `static/js/chat.js:1765`
+- `static/js/chat.js:1854`
+
+## `_tabSyncApplyDelete` — function, line 1774
+- **called from:**
+- `static/js/chat.js:1774`
+- `static/js/chat.js:1849`
+
+## `_initTabSync` — function, line 1802
+- **called from:**
+- `static/js/chat.js:1802`
+- `static/js/chat.js:2064`
+
+## `hasActiveStream` — function, line 1874
+- **called from:**
+- `static/js/chat.js:1678`
+- `static/js/chat.js:1698`
+- `static/js/chat.js:1711`
+- `static/js/chat.js:1736`
+- `static/js/chat.js:1750`
+- `static/js/chat.js:1814`
+- `static/js/chat.js:1833`
+- `static/js/chat.js:1838`
+- `static/js/chat.js:1843`
+- `static/js/chat.js:1858`
+- `static/js/chat.js:1874`
+- `static/js/chat.js:7066`
+- `static/js/chat.js:7255`
 - `static/js/sessions.js:3222`
 
-## `_getForegroundStreamState` — function, line 1878
+## `_getForegroundStreamState` — function, line 1879
 - **called from:**
-- `static/js/chat.js:1878`
+- `static/js/chat.js:1879`
+- `static/js/chat.js:1889`
+- `static/js/chat.js:2065`
+- `static/js/chat.js:2580`
+- `static/js/chat.js:6909`
+- `static/js/chat.js:7000`
+- `static/js/chat.js:7012`
+- `static/js/chat.js:7165`
+
+## `_syncForegroundStreamGlobals` — function, line 1888
+- **called from:**
 - `static/js/chat.js:1888`
-- `static/js/chat.js:2064`
-- `static/js/chat.js:2579`
-- `static/js/chat.js:6901`
-- `static/js/chat.js:6992`
-- `static/js/chat.js:7004`
-- `static/js/chat.js:7157`
+- `static/js/chat.js:2673`
+- `static/js/chat.js:3493`
+- `static/js/chat.js:4607`
+- `static/js/chat.js:4624`
+- `static/js/chat.js:6778`
+- `static/js/chat.js:7029`
+- `static/js/chat.js:7203`
+- `static/js/chat.js:7690`
+- `static/js/chat.js:7696`
+- `static/js/chat.js:7712`
 
-## `_syncForegroundStreamGlobals` — function, line 1887
+## `_touchStreamActivity` — function, line 1904
 - **called from:**
-- `static/js/chat.js:1887`
-- `static/js/chat.js:2672`
-- `static/js/chat.js:3492`
-- `static/js/chat.js:4606`
-- `static/js/chat.js:4623`
-- `static/js/chat.js:6770`
-- `static/js/chat.js:7021`
-- `static/js/chat.js:7195`
-- `static/js/chat.js:7678`
-- `static/js/chat.js:7684`
-- `static/js/chat.js:7700`
+- `static/js/chat.js:1904`
+- `static/js/chat.js:2904`
+- `static/js/chat.js:4566`
 
-## `_touchStreamActivity` — function, line 1903
+## `_metricsCostRecordId` — function, line 1913
 - **called from:**
-- `static/js/chat.js:1903`
-- `static/js/chat.js:2903`
-- `static/js/chat.js:4565`
+- `static/js/chat.js:1913`
+- `static/js/chat.js:5395`
+- `static/js/chat.js:5430`
+- `static/js/chat.js:7516`
+- `static/js/chat.js:7572`
 
-## `_metricsCostRecordId` — function, line 1912
+## `_postExactStop` — function, line 1919
 - **called from:**
-- `static/js/chat.js:1912`
-- `static/js/chat.js:5394`
-- `static/js/chat.js:5429`
-- `static/js/chat.js:7504`
-- `static/js/chat.js:7560`
+- `static/js/chat.js:1919`
+- `static/js/chat.js:1942`
+- `static/js/chat.js:1959`
 
-## `_postExactStop` — function, line 1918
+## `_stopExactRun` — function, line 1928
 - **called from:**
-- `static/js/chat.js:1918`
-- `static/js/chat.js:1941`
-- `static/js/chat.js:1958`
-
-## `_stopExactRun` — function, line 1927
-- **called from:**
-- `static/js/chat.js:1927`
-- `static/js/chat.js:3439`
+- `static/js/chat.js:1928`
 - `static/js/chat.js:3440`
-- `static/js/chat.js:6913`
+- `static/js/chat.js:3441`
+- `static/js/chat.js:6921`
 
-## `_rememberStreamRunId` — function, line 1945
+## `_rememberStreamRunId` — function, line 1946
 - **called from:**
-- `static/js/chat.js:1945`
-- `static/js/chat.js:3615`
+- `static/js/chat.js:1946`
+- `static/js/chat.js:3616`
 
-## `_appendGeneratedImageBubble` — function, line 1976
+## `_appendGeneratedImageBubble` — function, line 1977
 - **called from:**
-- `static/js/chat.js:1976`
-- `static/js/chat.js:4721`
-- `static/js/chat.js:5724`
-- `static/js/chat.js:6312`
+- `static/js/chat.js:1977`
+- `static/js/chat.js:4722`
+- `static/js/chat.js:5727`
+- `static/js/chat.js:6320`
 
-## `_normalizeEndpointForCompare` — function, line 2015
+## `_normalizeEndpointForCompare` — function, line 2016
 - **called from:**
-- `static/js/chat.js:2015`
+- `static/js/chat.js:2016`
+- `static/js/chat.js:2040`
+- `static/js/chat.js:2046`
+
+## `_probeCurrentEndpointStatus` — function, line 2039
+- **called from:**
 - `static/js/chat.js:2039`
-- `static/js/chat.js:2045`
 
-## `_probeCurrentEndpointStatus` — function, line 2038
-- **called from:**
-- `static/js/chat.js:2038`
-
-## `init` — function, line 2061
+## `init` — function, line 2062
 - **called from:**
 - `static/app.js:3824`
 - `static/app.js:3825`
@@ -761,8 +761,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -785,303 +785,303 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/tourHints.js:170`
 - `static/js/voiceRecorder.js:268`
 
-## `_wireHistoryRecall` — arrow, line 2080
+## `_wireHistoryRecall` — arrow, line 2081
 - **called from:**
-- `static/js/chat.js:2091`
-- `static/js/chat.js:2093`
+- `static/js/chat.js:2092`
 - `static/js/chat.js:2094`
+- `static/js/chat.js:2095`
 
-## `_wireArrowUpRecall` — arrow, line 2085
+## `_wireArrowUpRecall` — arrow, line 2086
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `updateSubmitButton` — function, line 2109
+## `updateSubmitButton` — function, line 2110
 - **called from:**
-- `static/js/chat.js:2109`
-- `static/js/chat.js:2570`
-- `static/js/chat.js:2645`
-- `static/js/chat.js:2864`
-- `static/js/chat.js:3120`
-- `static/js/chat.js:6794`
-- `static/js/chat.js:7031`
-- `static/js/chat.js:7198`
-- `static/js/chat.js:7270`
-- `static/js/chat.js:7312`
-- `static/js/chat.js:7345`
+- `static/js/chat.js:2110`
+- `static/js/chat.js:2571`
+- `static/js/chat.js:2646`
+- `static/js/chat.js:2865`
+- `static/js/chat.js:3121`
+- `static/js/chat.js:6802`
+- `static/js/chat.js:7039`
+- `static/js/chat.js:7206`
+- `static/js/chat.js:7278`
+- `static/js/chat.js:7320`
+- `static/js/chat.js:7353`
 
-## `_queuedSessionId` — function, line 2180
+## `_queuedSessionId` — function, line 2181
 - **called from:**
-- `static/js/chat.js:2180`
-- `static/js/chat.js:2194`
-- `static/js/chat.js:2207`
-- `static/js/chat.js:2379`
-- `static/js/chat.js:2451`
-- `static/js/chat.js:2479`
-- `static/js/chat.js:2484`
-
-## `_readPersistedQueuedRequests` — function, line 2184
-- **called from:**
-- `static/js/chat.js:2184`
-- `static/js/chat.js:2192`
-- `static/js/chat.js:2209`
-
-## `_persistQueuedRequests` — function, line 2191
-- **called from:**
-- `static/js/chat.js:2191`
-- `static/js/chat.js:2224`
-- `static/js/chat.js:2374`
-- `static/js/chat.js:2392`
-- `static/js/chat.js:2454`
-
-## `_restoreQueuedRequestsForCurrentSession` — function, line 2206
-- **called from:**
-- `static/js/chat.js:2206`
-- `static/js/chat.js:2478`
-- `static/js/chat.js:8042`
-
-## `_extractPlanText` — function, line 2227
-- **called from:**
-- `static/js/chat.js:2227`
-- `static/js/chat.js:2247`
-- `static/js/chat.js:2267`
-
-## `_getStoredPlan` — function, line 2242
-- **called from:**
-- `static/js/chat.js:2242`
-- `static/js/chat.js:2267`
-- `static/js/chat.js:2282`
-- `static/js/chat.js:2314`
-
-## `_setStoredPlan` — function, line 2246
-- **called from:**
-- `static/js/chat.js:2246`
-- `static/js/chat.js:5871`
-- `static/js/chat.js:6323`
-
-## `_clearStoredPlan` — function, line 2252
-- **called from:**
-- `static/js/chat.js:2252`
-- `static/js/chat.js:2275`
-- `static/js/chat.js:2310`
-
-## `_attachPlanActions` — function, line 2256
-- **called from:**
-- `static/js/chat.js:2256`
-- `static/js/chat.js:6324`
-
-## `_openPlanReview` — function, line 2281
-- **called from:**
-- `static/js/chat.js:2281`
-
-## `_escapeQueueText` — function, line 2333
-- **called from:**
-- `static/js/chat.js:2325`
-- `static/js/chat.js:2333`
-- `static/js/chat.js:2359`
-
-## `_ensureQueuedBubbleHost` — function, line 2337
-- **called from:**
-- `static/js/chat.js:2337`
-- `static/js/chat.js:2353`
-
-## `_createQueuedBubble` — function, line 2352
-- **called from:**
-- `static/js/chat.js:2221`
-- `static/js/chat.js:2352`
+- `static/js/chat.js:2181`
+- `static/js/chat.js:2195`
+- `static/js/chat.js:2208`
+- `static/js/chat.js:2380`
 - `static/js/chat.js:2452`
-
-## `_removeQueuedRequest` — function, line 2369
-- **called from:**
-- `static/js/chat.js:2369`
-
-## `_consumeQueuedRequestStack` — function, line 2378
-- **called from:**
-- `static/js/chat.js:2378`
-- `static/js/chat.js:2431`
+- `static/js/chat.js:2480`
 - `static/js/chat.js:2485`
 
-## `_setComposerAndSend` — function, line 2400
+## `_readPersistedQueuedRequests` — function, line 2185
 - **called from:**
-- `static/js/chat.js:2272`
-- `static/js/chat.js:2320`
-- `static/js/chat.js:2400`
-- `static/js/chat.js:2423`
-- `static/js/chat.js:2434`
-- `static/js/chat.js:2487`
+- `static/js/chat.js:2185`
+- `static/js/chat.js:2193`
+- `static/js/chat.js:2210`
 
-## `handleChatSubmit` — method?, line 2407
+## `_persistQueuedRequests` — function, line 2192
 - **called from:**
-- `static/js/chat.js:2407`
-- `static/js/chat.js:2495`
+- `static/js/chat.js:2192`
+- `static/js/chat.js:2225`
+- `static/js/chat.js:2375`
+- `static/js/chat.js:2393`
+- `static/js/chat.js:2455`
 
-## `_sendQueuedWhenIdle` — function, line 2415
+## `_restoreQueuedRequestsForCurrentSession` — function, line 2207
 - **called from:**
-- `static/js/chat.js:2415`
-- `static/js/chat.js:2445`
+- `static/js/chat.js:2207`
+- `static/js/chat.js:2479`
+- `static/js/chat.js:8054`
 
-## `trySend` — arrow, line 2417
+## `_extractPlanText` — function, line 2228
+- **called from:**
+- `static/js/chat.js:2228`
+- `static/js/chat.js:2248`
+- `static/js/chat.js:2268`
+
+## `_getStoredPlan` — function, line 2243
+- **called from:**
+- `static/js/chat.js:2243`
+- `static/js/chat.js:2268`
+- `static/js/chat.js:2283`
+- `static/js/chat.js:2315`
+
+## `_setStoredPlan` — function, line 2247
+- **called from:**
+- `static/js/chat.js:2247`
+- `static/js/chat.js:5879`
+- `static/js/chat.js:6331`
+
+## `_clearStoredPlan` — function, line 2253
+- **called from:**
+- `static/js/chat.js:2253`
+- `static/js/chat.js:2276`
+- `static/js/chat.js:2311`
+
+## `_attachPlanActions` — function, line 2257
+- **called from:**
+- `static/js/chat.js:2257`
+- `static/js/chat.js:6332`
+
+## `_openPlanReview` — function, line 2282
+- **called from:**
+- `static/js/chat.js:2282`
+
+## `_escapeQueueText` — function, line 2334
+- **called from:**
+- `static/js/chat.js:2326`
+- `static/js/chat.js:2334`
+- `static/js/chat.js:2360`
+
+## `_ensureQueuedBubbleHost` — function, line 2338
+- **called from:**
+- `static/js/chat.js:2338`
+- `static/js/chat.js:2354`
+
+## `_createQueuedBubble` — function, line 2353
+- **called from:**
+- `static/js/chat.js:2222`
+- `static/js/chat.js:2353`
+- `static/js/chat.js:2453`
+
+## `_removeQueuedRequest` — function, line 2370
+- **called from:**
+- `static/js/chat.js:2370`
+
+## `_consumeQueuedRequestStack` — function, line 2379
+- **called from:**
+- `static/js/chat.js:2379`
+- `static/js/chat.js:2432`
+- `static/js/chat.js:2486`
+
+## `_setComposerAndSend` — function, line 2401
+- **called from:**
+- `static/js/chat.js:2273`
+- `static/js/chat.js:2321`
+- `static/js/chat.js:2401`
+- `static/js/chat.js:2424`
+- `static/js/chat.js:2435`
+- `static/js/chat.js:2488`
+
+## `handleChatSubmit` — method?, line 2408
+- **called from:**
+- `static/js/chat.js:2408`
+- `static/js/chat.js:2496`
+
+## `_sendQueuedWhenIdle` — function, line 2416
+- **called from:**
+- `static/js/chat.js:2416`
+- `static/js/chat.js:2446`
+
+## `trySend` — arrow, line 2418
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_promoteQueuedRequest` — function, line 2429
+## `_promoteQueuedRequest` — function, line 2430
 - **called from:**
-- `static/js/chat.js:2362`
-- `static/js/chat.js:2429`
+- `static/js/chat.js:2363`
+- `static/js/chat.js:2430`
 
-## `_queueAgentRequest` — function, line 2448
+## `_queueAgentRequest` — function, line 2449
 - **called from:**
-- `static/js/chat.js:2448`
-- `static/js/chat.js:2468`
+- `static/js/chat.js:2449`
+- `static/js/chat.js:2469`
 
-## `queueStreamingComposerRequest` — function, line 2459
+## `queueStreamingComposerRequest` — function, line 2460
 - **called from:**
 - `static/app.js:120`
 - `static/app.js:3581`
 - `static/app.js:4222`
-- `static/js/chat.js:2459`
-- `static/js/chat.js:2520`
+- `static/js/chat.js:2460`
+- `static/js/chat.js:2521`
 
-## `_drainQueuedAgentRequests` — function, line 2477
+## `_drainQueuedAgentRequests` — function, line 2478
 - **called from:**
-- `static/js/chat.js:2477`
-- `static/js/chat.js:2574`
-- `static/js/chat.js:6878`
-- `static/js/chat.js:7034`
-- `static/js/chat.js:8044`
+- `static/js/chat.js:2478`
+- `static/js/chat.js:2575`
+- `static/js/chat.js:6886`
+- `static/js/chat.js:7042`
+- `static/js/chat.js:8056`
 
-## `handleChatSubmit` — function, line 2495
+## `handleChatSubmit` — function, line 2496
 - **called from:**
-- `static/js/chat.js:2407`
-- `static/js/chat.js:2495`
+- `static/js/chat.js:2408`
+- `static/js/chat.js:2496`
 
-## `_releaseSendFlag` — arrow, line 2670
+## `_releaseSendFlag` — arrow, line 2671
 - **called from:**
-- `static/js/chat.js:2705`
-- `static/js/chat.js:2717`
-- `static/js/chat.js:2726`
-- `static/js/chat.js:2776`
-- `static/js/chat.js:2786`
-- `static/js/chat.js:2823`
-- `static/js/chat.js:2832`
-- `static/js/chat.js:2843`
-- `static/js/chat.js:2851`
-- `static/js/chat.js:3121`
-- `static/js/chat.js:3233`
+- `static/js/chat.js:2706`
+- `static/js/chat.js:2718`
+- `static/js/chat.js:2727`
+- `static/js/chat.js:2777`
+- `static/js/chat.js:2787`
+- `static/js/chat.js:2824`
+- `static/js/chat.js:2833`
+- `static/js/chat.js:2844`
+- `static/js/chat.js:2852`
+- `static/js/chat.js:3122`
+- `static/js/chat.js:3234`
 
-## `selectedRouteForSend` — arrow, line 2738
+## `selectedRouteForSend` — arrow, line 2739
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_renderStream` — arrow, line 2927
+## `_renderStream` — arrow, line 2928
 - **called from:**
-- `static/js/chat.js:4314`
-- `static/js/chat.js:4349`
-- `static/js/chat.js:4887`
-- `static/js/chat.js:4889`
-- `static/js/chat.js:5032`
-- `static/js/chat.js:5034`
-- `static/js/chat.js:6076`
+- `static/js/chat.js:4315`
+- `static/js/chat.js:4350`
+- `static/js/chat.js:4888`
+- `static/js/chat.js:4890`
+- `static/js/chat.js:5033`
+- `static/js/chat.js:5035`
+- `static/js/chat.js:6084`
 
-## `_finalizeRoundRender` — arrow, line 2928
+## `_finalizeRoundRender` — arrow, line 2929
 - **called from:**
-- `static/js/chat.js:4388`
-- `static/js/chat.js:5511`
-- `static/js/chat.js:5889`
+- `static/js/chat.js:4389`
+- `static/js/chat.js:5512`
+- `static/js/chat.js:5897`
 
-## `_settleTurnRendering` — arrow, line 2929
+## `_settleTurnRendering` — arrow, line 2930
 - **called from:**
-- `static/js/chat.js:4698`
-- `static/js/chat.js:6733`
+- `static/js/chat.js:4699`
+- `static/js/chat.js:6741`
 
-## `_finalizeInterruptedView` — arrow, line 2930
+## `_finalizeInterruptedView` — arrow, line 2931
 - **called from:**
-- `static/js/chat.js:3484`
-- `static/js/chat.js:6459`
+- `static/js/chat.js:3485`
+- `static/js/chat.js:6467`
 
-## `_cancelThinkingTimer` — arrow, line 2931
+## `_cancelThinkingTimer` — arrow, line 2932
 - **called from:**
-- `static/js/chat.js:4614`
-- `static/js/chat.js:4696`
-- `static/js/chat.js:4732`
-- `static/js/chat.js:4740`
-- `static/js/chat.js:4760`
-- `static/js/chat.js:4815`
-- `static/js/chat.js:5503`
-- `static/js/chat.js:5862`
-- `static/js/chat.js:5882`
-- `static/js/chat.js:5959`
-- `static/js/chat.js:5969`
-- `static/js/chat.js:5986`
-- `static/js/chat.js:6069`
-- `static/js/chat.js:6078`
-- `static/js/chat.js:6493`
-
-## `_removeThinkingSpinner` — arrow, line 2932
-- **called from:**
-- `static/js/chat.js:4069`
 - `static/js/chat.js:4615`
 - `static/js/chat.js:4697`
+- `static/js/chat.js:4733`
 - `static/js/chat.js:4741`
 - `static/js/chat.js:4761`
 - `static/js/chat.js:4816`
 - `static/js/chat.js:5504`
-- `static/js/chat.js:5863`
-- `static/js/chat.js:5883`
-- `static/js/chat.js:5960`
-- `static/js/chat.js:5970`
-- `static/js/chat.js:5987`
-- `static/js/chat.js:6070`
-- `static/js/chat.js:6079`
-- `static/js/chat.js:6494`
+- `static/js/chat.js:5870`
+- `static/js/chat.js:5890`
+- `static/js/chat.js:5967`
+- `static/js/chat.js:5977`
+- `static/js/chat.js:5994`
+- `static/js/chat.js:6077`
+- `static/js/chat.js:6086`
+- `static/js/chat.js:6501`
 
-## `_flushLiveThinking` — arrow, line 2933
+## `_removeThinkingSpinner` — arrow, line 2933
 - **called from:**
-- `static/js/chat.js:4242`
-- `static/js/chat.js:4592`
-
-## `_cancelLiveThinkingWork` — arrow, line 2934
-- **called from:**
-- `static/js/chat.js:3483`
-- `static/js/chat.js:4243`
-- `static/js/chat.js:4270`
-- `static/js/chat.js:4593`
-- `static/js/chat.js:4766`
-- `static/js/chat.js:4996`
-- `static/js/chat.js:5887`
-- `static/js/chat.js:6067`
-- `static/js/chat.js:6445`
-- `static/js/chat.js:6734`
-
-## `_closeOpenThinkingMarkup` — arrow, line 2940
-- **called from:**
-- `static/js/chat.js:4386`
-- `static/js/chat.js:4618`
+- `static/js/chat.js:4070`
+- `static/js/chat.js:4616`
+- `static/js/chat.js:4698`
+- `static/js/chat.js:4742`
 - `static/js/chat.js:4762`
-- `static/js/chat.js:5501`
-- `static/js/chat.js:5880`
-- `static/js/chat.js:6443`
+- `static/js/chat.js:4817`
+- `static/js/chat.js:5505`
+- `static/js/chat.js:5871`
+- `static/js/chat.js:5891`
+- `static/js/chat.js:5968`
+- `static/js/chat.js:5978`
+- `static/js/chat.js:5995`
+- `static/js/chat.js:6078`
+- `static/js/chat.js:6087`
+- `static/js/chat.js:6502`
 
-## `_endThinkingOnTerminalPath` — arrow, line 2941
+## `_flushLiveThinking` — arrow, line 2934
+- **called from:**
+- `static/js/chat.js:4243`
+- `static/js/chat.js:4593`
+
+## `_cancelLiveThinkingWork` — arrow, line 2935
+- **called from:**
+- `static/js/chat.js:3484`
+- `static/js/chat.js:4244`
+- `static/js/chat.js:4271`
+- `static/js/chat.js:4594`
+- `static/js/chat.js:4767`
+- `static/js/chat.js:4997`
+- `static/js/chat.js:5895`
+- `static/js/chat.js:6075`
+- `static/js/chat.js:6453`
+- `static/js/chat.js:6742`
+
+## `_closeOpenThinkingMarkup` — arrow, line 2941
 - **called from:**
 - `static/js/chat.js:4387`
-- `static/js/chat.js:6463`
+- `static/js/chat.js:4619`
+- `static/js/chat.js:4763`
+- `static/js/chat.js:5502`
+- `static/js/chat.js:5888`
+- `static/js/chat.js:6451`
 
-## `clearResponseTimeout` — arrow, line 2944
+## `_endThinkingOnTerminalPath` — arrow, line 2942
 - **called from:**
-- `static/js/chat.js:3578`
-- `static/js/chat.js:4715`
-- `static/js/chat.js:6735`
+- `static/js/chat.js:4388`
+- `static/js/chat.js:6471`
 
-## `_ttftLabel` — arrow, line 2949
+## `clearResponseTimeout` — arrow, line 2945
 - **called from:**
-- `static/js/chat.js:2963`
+- `static/js/chat.js:3579`
+- `static/js/chat.js:4716`
+- `static/js/chat.js:6743`
 
-## `_startTtftDisplay` — arrow, line 2959
+## `_ttftLabel` — arrow, line 2950
 - **called from:**
-- `static/js/chat.js:3536`
-- `static/js/chat.js:5600`
+- `static/js/chat.js:2964`
 
-## `update` — arrow, line 2961
+## `_startTtftDisplay` — arrow, line 2960
+- **called from:**
+- `static/js/chat.js:3537`
+- `static/js/chat.js:5601`
+
+## `update` — arrow, line 2962
 - **called from:**
 - `app.py:507`
 - `app.py:1356`
@@ -1145,96 +1145,96 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `routes/email/email_routes.py:6640`
 - … +554 more (grep the name in repo)
 
-## `_stopTtftDisplay` — arrow, line 2968
+## `_stopTtftDisplay` — arrow, line 2969
 - **called from:**
-- `static/js/chat.js:4558`
-- `static/js/chat.js:6738`
-
-## `clearFirstTokenWaitTimers` — arrow, line 2972
-- **called from:**
-- `static/js/chat.js:2977`
 - `static/js/chat.js:4559`
-- `static/js/chat.js:4717`
-- `static/js/chat.js:6737`
+- `static/js/chat.js:6746`
 
-## `scheduleFirstTokenWaitMessages` — arrow, line 2976
+## `clearFirstTokenWaitTimers` — arrow, line 2973
+- **called from:**
+- `static/js/chat.js:2978`
+- `static/js/chat.js:4560`
+- `static/js/chat.js:4718`
+- `static/js/chat.js:6745`
+
+## `scheduleFirstTokenWaitMessages` — arrow, line 2977
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `clearProcessingProbe` — arrow, line 2989
+## `clearProcessingProbe` — arrow, line 2990
 - **called from:**
-- `static/js/chat.js:4716`
-- `static/js/chat.js:6736`
+- `static/js/chat.js:4717`
+- `static/js/chat.js:6744`
 
-## `_dropReadonly` — arrow, line 3084
+## `_dropReadonly` — arrow, line 3085
 - **called from:**
-- `static/js/chat.js:3098`
+- `static/js/chat.js:3099`
 - `static/js/compare/index.js:735`
 
-## `_idleTimeoutHandler` — arrow, line 3426
+## `_idleTimeoutHandler` — arrow, line 3427
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_armIdleTimeout` — arrow, line 3454
+## `_armIdleTimeout` — arrow, line 3455
 - **called from:**
-- `static/js/chat.js:3459`
-- `static/js/chat.js:4567`
+- `static/js/chat.js:3460`
+- `static/js/chat.js:4568`
 
-## `enableResearchBtn` — arrow, line 3547
+## `enableResearchBtn` — arrow, line 3548
 - **called from:**
-- `static/js/chat.js:3611`
+- `static/js/chat.js:3612`
 
-## `_tzName` — arrow, line 3563
+## `_tzName` — arrow, line 3564
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `clearFinishEditorButton` — arrow, line 3640
+## `clearFinishEditorButton` — arrow, line 3641
 - **called from:**
-- `static/js/chat.js:4749`
+- `static/js/chat.js:4750`
 
-## `offerFinishEditorTurn` — arrow, line 3644
+## `offerFinishEditorTurn` — arrow, line 3645
 - **called from:**
-- `static/js/chat.js:5837`
 - `static/js/chat.js:5845`
+- `static/js/chat.js:5853`
 
-## `_rememberGeneratedImage` — function, line 3682
+## `_rememberGeneratedImage` — function, line 3683
 - **called from:**
-- `static/js/chat.js:3682`
-- `static/js/chat.js:4720`
-- `static/js/chat.js:5723`
+- `static/js/chat.js:3683`
+- `static/js/chat.js:4721`
+- `static/js/chat.js:5726`
 
-## `_metricsTargetForTurn` — function, line 3690
+## `_metricsTargetForTurn` — function, line 3691
 - **called from:**
-- `static/js/chat.js:3690`
-- `static/js/chat.js:5422`
-- `static/js/chat.js:5443`
-- `static/js/chat.js:6360`
+- `static/js/chat.js:3691`
+- `static/js/chat.js:5423`
+- `static/js/chat.js:5444`
+- `static/js/chat.js:6368`
 
-## `_terminalAnswerHtml` — function, line 3701
+## `_terminalAnswerHtml` — function, line 3702
 - **called from:**
-- `static/js/chat.js:3701`
-- `static/js/chat.js:3713`
-- `static/js/chat.js:6076`
-- `static/js/chat.js:6161`
+- `static/js/chat.js:3702`
+- `static/js/chat.js:3714`
+- `static/js/chat.js:6084`
+- `static/js/chat.js:6169`
 
-## `_renderTerminalAnswer` — function, line 3707
+## `_renderTerminalAnswer` — function, line 3708
 - **called from:**
-- `static/js/chat.js:3707`
-- `static/js/chat.js:3744`
-- `static/js/chat.js:4791`
-- `static/js/chat.js:6160`
+- `static/js/chat.js:3708`
+- `static/js/chat.js:3745`
+- `static/js/chat.js:4792`
+- `static/js/chat.js:6168`
 
-## `_replaceLiveTurnWithSavedAssistantMessage` — function, line 3719
+## `_replaceLiveTurnWithSavedAssistantMessage` — function, line 3720
 - **called from:**
-- `static/js/chat.js:3719`
-- `static/js/chat.js:3740`
-- `static/js/chat.js:6412`
+- `static/js/chat.js:3720`
+- `static/js/chat.js:3741`
+- `static/js/chat.js:6420`
 
-## `isCurrent` — arrow, line 3721
+## `isCurrent` — arrow, line 3722
 - **called from:**
-- `static/js/chat.js:3726`
-- `static/js/chat.js:3731`
-- `static/js/chat.js:3733`
+- `static/js/chat.js:3727`
+- `static/js/chat.js:3732`
+- `static/js/chat.js:3734`
 - `static/js/document.js:16246`
 - `static/js/document.js:16255`
 - `static/js/emailLibrary/index.js:2336`
@@ -1248,81 +1248,81 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/galleryEditor.js:8427`
 - `static/js/galleryEditor.js:8438`
 
-## `_ensureStreamLayout` — function, line 3755
+## `_ensureStreamLayout` — function, line 3756
 - **called from:**
-- `static/js/chat.js:3755`
-- `static/js/chat.js:4376`
-- `static/js/chat.js:4445`
-- `static/js/chat.js:4973`
+- `static/js/chat.js:3756`
+- `static/js/chat.js:4377`
+- `static/js/chat.js:4446`
+- `static/js/chat.js:4974`
 
-## `_ensureVisibleRoundForDelta` — function, line 3767
+## `_ensureVisibleRoundForDelta` — function, line 3768
 - **called from:**
-- `static/js/chat.js:3709`
-- `static/js/chat.js:3767`
-- `static/js/chat.js:4776`
-- `static/js/chat.js:4811`
-- `static/js/chat.js:4858`
+- `static/js/chat.js:3710`
+- `static/js/chat.js:3768`
+- `static/js/chat.js:4777`
+- `static/js/chat.js:4812`
+- `static/js/chat.js:4859`
 
-## `_safeExternalToolUrl` — function, line 3861
+## `_safeExternalToolUrl` — function, line 3862
 - **called from:**
-- `static/js/chat.js:3861`
-- `static/js/chat.js:3876`
-- `static/js/chat.js:3878`
+- `static/js/chat.js:3862`
+- `static/js/chat.js:3877`
+- `static/js/chat.js:3879`
+- `static/js/chat.js:3909`
+- `static/js/chatRenderer.js:173`
+- `static/js/chatRenderer.js:188`
+- `static/js/chatRenderer.js:190`
+- `static/js/chatRenderer.js:220`
+- `static/js/chatRenderer.js:290`
+
+## `_webFetchUrlFromCommand` — function, line 3872
+- **called from:**
+- `static/js/chat.js:3872`
+- `static/js/chat.js:3955`
+- `static/js/chatRenderer.js:183`
+- `static/js/chatRenderer.js:290`
+- `static/js/chatRenderer.js:388`
+
+## `_webSearchQueryFromCommand` — function, line 3883
+- **called from:**
+- `static/js/chat.js:3883`
+- `static/js/chat.js:3946`
+- `static/js/chatRenderer.js:194`
+- `static/js/chatRenderer.js:379`
+
+## `_searxngSearchUrl` — function, line 3894
+- **called from:**
+- `static/js/chat.js:3894`
+- `static/js/chatRenderer.js:205`
+
+## `_toolHeaderLinkHtml` — function, line 3908
+- **called from:**
 - `static/js/chat.js:3908`
-- `static/js/chatRenderer.js:155`
-- `static/js/chatRenderer.js:170`
-- `static/js/chatRenderer.js:172`
-- `static/js/chatRenderer.js:202`
-- `static/js/chatRenderer.js:272`
+- `static/js/chat.js:3958`
+- `static/js/chatRenderer.js:219`
+- `static/js/chatRenderer.js:391`
 
-## `_webFetchUrlFromCommand` — function, line 3871
+## `_toolHeaderHashLinkHtml` — function, line 3914
 - **called from:**
-- `static/js/chat.js:3871`
-- `static/js/chat.js:3954`
-- `static/js/chatRenderer.js:165`
-- `static/js/chatRenderer.js:272`
-- `static/js/chatRenderer.js:370`
+- `static/js/chat.js:3914`
+- `static/js/chat.js:3994`
+- `static/js/chatRenderer.js:225`
+- `static/js/chatRenderer.js:428`
 
-## `_webSearchQueryFromCommand` — function, line 3882
+## `_calendarEventUidFromToolData` — function, line 3921
 - **called from:**
-- `static/js/chat.js:3882`
-- `static/js/chat.js:3945`
-- `static/js/chatRenderer.js:176`
-- `static/js/chatRenderer.js:361`
+- `static/js/chat.js:3921`
+- `static/js/chat.js:3969`
+- `static/js/chatRenderer.js:232`
+- `static/js/chatRenderer.js:294`
+- `static/js/chatRenderer.js:402`
 
-## `_searxngSearchUrl` — function, line 3893
+## `_emailToolHash` — function, line 3931
 - **called from:**
-- `static/js/chat.js:3893`
-- `static/js/chatRenderer.js:187`
+- `static/js/chat.js:3931`
+- `static/js/chat.js:3990`
 
-## `_toolHeaderLinkHtml` — function, line 3907
-- **called from:**
-- `static/js/chat.js:3907`
-- `static/js/chat.js:3957`
-- `static/js/chatRenderer.js:201`
-- `static/js/chatRenderer.js:373`
-
-## `_toolHeaderHashLinkHtml` — function, line 3913
-- **called from:**
-- `static/js/chat.js:3913`
-- `static/js/chat.js:3993`
-- `static/js/chatRenderer.js:207`
-- `static/js/chatRenderer.js:410`
-
-## `_calendarEventUidFromToolData` — function, line 3920
-- **called from:**
-- `static/js/chat.js:3920`
-- `static/js/chat.js:3968`
-- `static/js/chatRenderer.js:214`
-- `static/js/chatRenderer.js:276`
-- `static/js/chatRenderer.js:384`
-
-## `_emailToolHash` — function, line 3930
-- **called from:**
-- `static/js/chat.js:3930`
-- `static/js/chat.js:3989`
-
-## `clean` — arrow, line 3935
+## `clean` — arrow, line 3936
 - **called from:**
 - `routes/codex_routes.py:362`
 - `routes/codex_routes.py:363`
@@ -1337,273 +1337,273 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:343`
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:344`
 - `src/visual_report.py:98`
-- `static/js/chat.js:3936`
-- `static/js/chat.js:3936`
-- `static/js/chatRenderer.js:255`
-- `static/js/chatRenderer.js:255`
+- `static/js/chat.js:3937`
+- `static/js/chat.js:3937`
+- `static/js/chatRenderer.js:273`
+- `static/js/chatRenderer.js:273`
 - `static/js/editor/nl-edit.js:203`
 
-## `_toolDisplayInfo` — function, line 3939
+## `_toolDisplayInfo` — function, line 3940
 - **called from:**
-- `static/js/chat.js:3939`
-- `static/js/chat.js:5551`
-- `static/js/chat.js:5701`
-- `static/js/chatRenderer.js:355`
-- `static/js/chatRenderer.js:3459`
+- `static/js/chat.js:3940`
+- `static/js/chat.js:5552`
+- `static/js/chat.js:5702`
+- `static/js/chatRenderer.js:373`
+- `static/js/chatRenderer.js:3477`
 
-## `_suppressRawToolOutput` — function, line 4019
+## `_suppressRawToolOutput` — function, line 4020
 - **called from:**
-- `static/js/chat.js:4019`
-- `static/js/chat.js:5672`
-- `static/js/chatRenderer.js:436`
-- `static/js/chatRenderer.js:3421`
+- `static/js/chat.js:4020`
+- `static/js/chat.js:5673`
+- `static/js/chatRenderer.js:454`
+- `static/js/chatRenderer.js:3439`
 
-## `_thinkingLabel` — function, line 4036
+## `_thinkingLabel` — function, line 4037
 - **called from:**
-- `static/js/chat.js:4036`
-- `static/js/chat.js:4084`
+- `static/js/chat.js:4037`
+- `static/js/chat.js:4085`
 
-## `_showThinkingSpinner` — function, line 4049
+## `_showThinkingSpinner` — function, line 4050
 - **called from:**
-- `static/js/chat.js:4049`
-- `static/js/chat.js:4070`
-- `static/js/chat.js:4084`
+- `static/js/chat.js:4050`
+- `static/js/chat.js:4071`
+- `static/js/chat.js:4085`
 
-## `_replaceThinkingSpinner` — function, line 4068
+## `_replaceThinkingSpinner` — function, line 4069
 - **called from:**
-- `static/js/chat.js:4068`
-- `static/js/chat.js:4735`
+- `static/js/chat.js:4069`
+- `static/js/chat.js:4736`
 
-## `_scheduleToolWaitSpinner` — function, line 4076
+## `_scheduleToolWaitSpinner` — function, line 4077
 - **called from:**
-- `static/js/chat.js:4076`
-- `static/js/chat.js:5802`
+- `static/js/chat.js:4077`
+- `static/js/chat.js:5810`
 
-## `_estimateThinkingTokens` — function, line 4118
+## `_estimateThinkingTokens` — function, line 4119
 - **called from:**
-- `static/js/chat.js:4118`
-- `static/js/chat.js:4162`
+- `static/js/chat.js:4119`
+- `static/js/chat.js:4163`
 
-## `_formatThinkStats` — function, line 4124
+## `_formatThinkStats` — function, line 4125
 - **called from:**
-- `static/js/chat.js:4124`
-- `static/js/chat.js:4198`
-- `static/js/chat.js:4283`
-- `static/js/chat.js:4326`
-- `static/js/chat.js:4670`
+- `static/js/chat.js:4125`
+- `static/js/chat.js:4199`
+- `static/js/chat.js:4284`
+- `static/js/chat.js:4327`
+- `static/js/chat.js:4671`
 
-## `_stripThinkingWrappers` — function, line 4130
+## `_stripThinkingWrappers` — function, line 4131
 - **called from:**
-- `static/js/chat.js:4130`
-- `static/js/chat.js:4145`
-- `static/js/chat.js:4156`
-
-## `_liveThinkingText` — function, line 4143
-- **called from:**
-- `static/js/chat.js:4143`
+- `static/js/chat.js:4131`
+- `static/js/chat.js:4146`
 - `static/js/chat.js:4157`
-- `static/js/chat.js:4176`
 
-## `_closedThinkingText` — function, line 4151
+## `_liveThinkingText` — function, line 4144
 - **called from:**
-- `static/js/chat.js:4151`
-- `static/js/chat.js:4268`
-- `static/js/chat.js:4280`
-- `static/js/chat.js:4298`
-- `static/js/chat.js:4661`
+- `static/js/chat.js:4144`
+- `static/js/chat.js:4158`
+- `static/js/chat.js:4177`
 
-## `_commitLiveThinkingText` — function, line 4160
+## `_closedThinkingText` — function, line 4152
 - **called from:**
-- `static/js/chat.js:4160`
+- `static/js/chat.js:4152`
+- `static/js/chat.js:4269`
+- `static/js/chat.js:4281`
+- `static/js/chat.js:4299`
+- `static/js/chat.js:4662`
 
-## `_ensureLiveThinkingThrottle` — function, line 4173
+## `_commitLiveThinkingText` — function, line 4161
 - **called from:**
-- `static/js/chat.js:4173`
-- `static/js/chat.js:4203`
+- `static/js/chat.js:4161`
 
-## `_stopLiveThinkTimer` — function, line 4182
+## `_ensureLiveThinkingThrottle` — function, line 4174
 - **called from:**
-- `static/js/chat.js:4182`
-- `static/js/chat.js:4193`
-- `static/js/chat.js:4236`
-
-## `_startLiveThinkTimer` — function, line 4187
-- **called from:**
-- `static/js/chat.js:4187`
+- `static/js/chat.js:4174`
 - `static/js/chat.js:4204`
 
-## `_queueLiveThinking` — function, line 4202
+## `_stopLiveThinkTimer` — function, line 4183
 - **called from:**
-- `static/js/chat.js:4202`
-- `static/js/chat.js:4224`
-- `static/js/chat.js:4882`
-- `static/js/chat.js:4997`
-- `static/js/chat.js:5023`
-
-## `_removeLiveThinkingSpinner` — function, line 4207
-- **called from:**
-- `static/js/chat.js:4207`
-- `static/js/chat.js:4238`
-- `static/js/chat.js:4284`
-- `static/js/chat.js:4324`
-- `static/js/chat.js:4668`
-
-## `_finalizeLiveThinking` — function, line 4241
-- **called from:**
-- `static/js/chat.js:4241`
-- `static/js/chat.js:4268`
-- `static/js/chat.js:4280`
-- `static/js/chat.js:4300`
-- `static/js/chat.js:4661`
-
-## `_endLiveThinkingSection` — function, line 4276
-- **called from:**
-- `static/js/chat.js:4276`
-- `static/js/chat.js:4764`
-- `static/js/chat.js:5507`
-- `static/js/chat.js:5885`
-
-## `_cancelThinkingGrace` — function, line 4287
-- **called from:**
-- `static/js/chat.js:3806`
+- `static/js/chat.js:4183`
+- `static/js/chat.js:4194`
 - `static/js/chat.js:4237`
-- `static/js/chat.js:4287`
-- `static/js/chat.js:4297`
-- `static/js/chat.js:4957`
 
-## `_finishLiveThinkingTransition` — function, line 4293
+## `_startLiveThinkTimer` — function, line 4188
 - **called from:**
-- `static/js/chat.js:4293`
-- `static/js/chat.js:4358`
-- `static/js/chat.js:5026`
+- `static/js/chat.js:4188`
+- `static/js/chat.js:4205`
 
-## `_scheduleThinkingGrace` — function, line 4352
+## `_queueLiveThinking` — function, line 4203
 - **called from:**
-- `static/js/chat.js:4352`
-- `static/js/chat.js:4954`
-- `static/js/chat.js:5021`
+- `static/js/chat.js:4203`
+- `static/js/chat.js:4225`
+- `static/js/chat.js:4883`
+- `static/js/chat.js:4998`
+- `static/js/chat.js:5024`
 
-## `_replyAfterClosedThinking` — function, line 4398
+## `_removeLiveThinkingSpinner` — function, line 4208
 - **called from:**
-- `static/js/chat.js:4398`
-- `static/js/chat.js:4453`
+- `static/js/chat.js:4208`
+- `static/js/chat.js:4239`
+- `static/js/chat.js:4285`
+- `static/js/chat.js:4325`
+- `static/js/chat.js:4669`
 
-## `_isDirectEmailListingPrompt` — function, line 4408
+## `_finalizeLiveThinking` — function, line 4242
 - **called from:**
-- `static/js/chat.js:4408`
-- `static/js/chat.js:4755`
+- `static/js/chat.js:4242`
+- `static/js/chat.js:4269`
+- `static/js/chat.js:4281`
+- `static/js/chat.js:4301`
+- `static/js/chat.js:4662`
 
-## `_isIntermediateEmailListDump` — function, line 4419
+## `_endLiveThinkingSection` — function, line 4277
 - **called from:**
-- `static/js/chat.js:4419`
-- `static/js/chat.js:4755`
+- `static/js/chat.js:4277`
+- `static/js/chat.js:4765`
+- `static/js/chat.js:5508`
+- `static/js/chat.js:5893`
 
-## `_finishProcessingWhenVisible` — function, line 4427
+## `_cancelThinkingGrace` — function, line 4288
 - **called from:**
-- `static/js/chat.js:4427`
-- `static/js/chat.js:4499`
-- `static/js/chat.js:4523`
-- `static/js/chat.js:4537`
-- `static/js/chat.js:4547`
+- `static/js/chat.js:3807`
+- `static/js/chat.js:4238`
+- `static/js/chat.js:4288`
+- `static/js/chat.js:4298`
+- `static/js/chat.js:4958`
 
-## `markFirstVisibleOutput` — arrow, line 4554
+## `_finishLiveThinkingTransition` — function, line 4294
 - **called from:**
-- `static/js/chat.js:4704`
-- `static/js/chat.js:5500`
+- `static/js/chat.js:4294`
+- `static/js/chat.js:4359`
+- `static/js/chat.js:5027`
 
-## `resetFn` — arrow, line 6336
+## `_scheduleThinkingGrace` — function, line 4353
+- **called from:**
+- `static/js/chat.js:4353`
+- `static/js/chat.js:4955`
+- `static/js/chat.js:5022`
+
+## `_replyAfterClosedThinking` — function, line 4399
+- **called from:**
+- `static/js/chat.js:4399`
+- `static/js/chat.js:4454`
+
+## `_isDirectEmailListingPrompt` — function, line 4409
+- **called from:**
+- `static/js/chat.js:4409`
+- `static/js/chat.js:4756`
+
+## `_isIntermediateEmailListDump` — function, line 4420
+- **called from:**
+- `static/js/chat.js:4420`
+- `static/js/chat.js:4756`
+
+## `_finishProcessingWhenVisible` — function, line 4428
+- **called from:**
+- `static/js/chat.js:4428`
+- `static/js/chat.js:4500`
+- `static/js/chat.js:4524`
+- `static/js/chat.js:4538`
+- `static/js/chat.js:4548`
+
+## `markFirstVisibleOutput` — arrow, line 4555
+- **called from:**
+- `static/js/chat.js:4705`
+- `static/js/chat.js:5501`
+
+## `resetFn` — arrow, line 6344
 - **called from:**
 - `static/js/tts-ai.js:235`
 - `static/js/tts-ai.js:341`
 
-## `failures` — class, line 6655
+## `failures` — class, line 6663
 - **called from:**
-- `static/js/chat.js:6927`
+- `static/js/chat.js:6935`
 
-## `abortCurrentRequest` — function, line 6890
+## `abortCurrentRequest` — function, line 6898
 - **called from:**
 - `static/app.js:872`
-- `static/js/chat.js:2533`
-- `static/js/chat.js:6890`
-- `static/js/chat.js:6985`
-- `static/js/chat.js:7160`
+- `static/js/chat.js:2534`
+- `static/js/chat.js:6898`
+- `static/js/chat.js:6993`
+- `static/js/chat.js:7168`
 - `static/js/keyboard-shortcuts.js:248`
 - `static/js/sessions.js:1315`
 - `static/js/sessions.js:2337`
 - `static/js/sessions.js:2343`
 - `static/js/sessions.js:2942`
 
-## `failures` — class, line 6927
+## `failures` — class, line 6935
 - **called from:**
-- `static/js/chat.js:6927`
+- `static/js/chat.js:6935`
 
-## `_tryAutoRecover` — function, line 6931
+## `_tryAutoRecover` — function, line 6939
 - **called from:**
-- `static/js/chat.js:6658`
-- `static/js/chat.js:6931`
+- `static/js/chat.js:6666`
+- `static/js/chat.js:6939`
 
-## `_removeStallBanner` — function, line 6953
+## `_removeStallBanner` — function, line 6961
 - **called from:**
-- `static/js/chat.js:6953`
-- `static/js/chat.js:6974`
-- `static/js/chat.js:6985`
-- `static/js/chat.js:7091`
-- `static/js/chat.js:7096`
+- `static/js/chat.js:6961`
+- `static/js/chat.js:6982`
+- `static/js/chat.js:6993`
+- `static/js/chat.js:7099`
+- `static/js/chat.js:7104`
 
-## `_showStallBanner` — function, line 6958
+## `_showStallBanner` — function, line 6966
 - **called from:**
-- `static/js/chat.js:6958`
+- `static/js/chat.js:6966`
 
-## `_probeStaleLocalStream` — function, line 6991
+## `_probeStaleLocalStream` — function, line 6999
 - **called from:**
-- `static/js/chat.js:6991`
-- `static/js/chat.js:8043`
+- `static/js/chat.js:6999`
+- `static/js/chat.js:8055`
 
-## `_convergeAfterAbort` — function, line 7053
+## `_convergeAfterAbort` — function, line 7061
 - **called from:**
-- `static/js/chat.js:6525`
-- `static/js/chat.js:6545`
-- `static/js/chat.js:6565`
-- `static/js/chat.js:6584`
-- `static/js/chat.js:6671`
-- `static/js/chat.js:7053`
+- `static/js/chat.js:6533`
+- `static/js/chat.js:6553`
+- `static/js/chat.js:6573`
+- `static/js/chat.js:6592`
+- `static/js/chat.js:6679`
+- `static/js/chat.js:7061`
 
-## `_startStallWatchdog` — function, line 7087
+## `_startStallWatchdog` — function, line 7095
 - **called from:**
-- `static/js/chat.js:2143`
-- `static/js/chat.js:7087`
+- `static/js/chat.js:2144`
+- `static/js/chat.js:7095`
 
-## `_stopStallWatchdog` — function, line 7094
+## `_stopStallWatchdog` — function, line 7102
 - **called from:**
-- `static/js/chat.js:2151`
-- `static/js/chat.js:7094`
-
-## `_renderCancelledBubble` — function, line 7102
-- **called from:**
-- `static/js/chat.js:2568`
-- `static/js/chat.js:6593`
+- `static/js/chat.js:2152`
 - `static/js/chat.js:7102`
 
-## `detachCurrentStream` — function, line 7156
+## `_renderCancelledBubble` — function, line 7110
+- **called from:**
+- `static/js/chat.js:2569`
+- `static/js/chat.js:6601`
+- `static/js/chat.js:7110`
+
+## `detachCurrentStream` — function, line 7164
 - **called from:**
 - `static/app.js:871`
-- `static/js/chat.js:7156`
+- `static/js/chat.js:7164`
 - `static/js/sessions.js:2335`
 - `static/js/sessions.js:2673`
 
-## `resumeStream` — function, line 7245
+## `resumeStream` — function, line 7253
 - **called from:**
-- `static/js/chat.js:1524`
-- `static/js/chat.js:1717`
-- `static/js/chat.js:6944`
-- `static/js/chat.js:7048`
-- `static/js/chat.js:7075`
-- `static/js/chat.js:7245`
-- `static/js/chat.js:8034`
+- `static/js/chat.js:1525`
+- `static/js/chat.js:1718`
+- `static/js/chat.js:6952`
+- `static/js/chat.js:7056`
+- `static/js/chat.js:7083`
+- `static/js/chat.js:7253`
+- `static/js/chat.js:8046`
 - `static/js/sessions.js:3246`
 - `static/js/sessions.js:3279`
 
-## `cleanup` — arrow, line 7340
+## `cleanup` — arrow, line 7348
 - **called from:**
 - `tests/test_browser_producer_live_contract.py:41`
 - `tests/test_ca_trust.py:43`
@@ -1612,13 +1612,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -1667,103 +1667,103 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/galleryEditor.js:8375`
 - … +33 more (grep the name in repo)
 
-## `renderDelta` — arrow, line 7352
+## `renderDelta` — arrow, line 7360
 - **called from:**
-- `static/js/chat.js:7477`
-- `static/js/chat.js:7494`
-- `static/js/chat.js:7632`
+- `static/js/chat.js:7489`
+- `static/js/chat.js:7506`
+- `static/js/chat.js:7644`
 
-## `removeReplayNodes` — arrow, line 7377
+## `removeReplayNodes` — arrow, line 7385
 - **called from:**
+- `static/js/chat.js:7609`
+- `static/js/chat.js:7629`
+- `static/js/chat.js:7638`
+- `static/js/chat.js:7651`
+
+## `startReplayRound` — arrow, line 7390
+- **called from:**
+- `static/js/chat.js:7366`
 - `static/js/chat.js:7597`
-- `static/js/chat.js:7617`
-- `static/js/chat.js:7626`
-- `static/js/chat.js:7639`
 
-## `startReplayRound` — arrow, line 7382
+## `startReplayTool` — arrow, line 7406
 - **called from:**
-- `static/js/chat.js:7358`
-- `static/js/chat.js:7585`
+- `static/js/chat.js:7582`
 
-## `startReplayTool` — arrow, line 7398
+## `finishReplayTool` — arrow, line 7428
 - **called from:**
-- `static/js/chat.js:7570`
+- `static/js/chat.js:7584`
 
-## `finishReplayTool` — arrow, line 7420
+## `isReplayCurrent` — arrow, line 7626
 - **called from:**
-- `static/js/chat.js:7572`
+- `static/js/chat.js:7629`
+- `static/js/chat.js:7636`
+- `static/js/chat.js:7638`
+- `static/js/chat.js:7651`
 
-## `isReplayCurrent` — arrow, line 7614
+## `checkBackgroundStream` — function, line 7683
 - **called from:**
-- `static/js/chat.js:7617`
-- `static/js/chat.js:7624`
-- `static/js/chat.js:7626`
-- `static/js/chat.js:7639`
-
-## `checkBackgroundStream` — function, line 7671
-- **called from:**
-- `static/js/chat.js:7671`
+- `static/js/chat.js:7683`
 - `static/js/sessions.js:2559`
 
-## `_markCompactPre` — function, line 7707
+## `_markCompactPre` — function, line 7719
 - **called from:**
-- `static/js/chat.js:7707`
-- `static/js/chat.js:7733`
+- `static/js/chat.js:7719`
+- `static/js/chat.js:7745`
 
-## `_scanCompactPres` — function, line 7717
+## `_scanCompactPres` — function, line 7729
 - **called from:**
-- `static/js/chat.js:7717`
-- `static/js/chat.js:7728`
-- `static/js/chat.js:7734`
+- `static/js/chat.js:7729`
+- `static/js/chat.js:7740`
+- `static/js/chat.js:7746`
 
-## `_initCompactPreObserver` — function, line 7725
+## `_initCompactPreObserver` — function, line 7737
 - **called from:**
-- `static/js/chat.js:7725`
+- `static/js/chat.js:7737`
 
-## `_reasoningKey` — function, line 7748
-- **called from:**
-- `static/js/chat.js:7748`
-- `static/js/chat.js:7751`
-- `static/js/chat.js:7757`
-- `static/js/chat.js:7758`
-
-## `getReasoningLevel` — function, line 7749
-- **called from:**
-- `static/js/chat.js:3263`
-- `static/js/chat.js:7749`
-- `static/js/chat.js:7763`
-- `static/js/chat.js:7820`
-
-## `setReasoningLevel` — function, line 7755
-- **called from:**
-- `static/js/chat.js:7755`
-- `static/js/chat.js:7827`
-- `static/js/chat.js:7873`
-
-## `updateThinkingUI` — function, line 7762
+## `_reasoningKey` — function, line 7760
 - **called from:**
 - `static/js/chat.js:7760`
-- `static/js/chat.js:7762`
-- `static/js/chat.js:7829`
-- `static/js/chat.js:7881`
+- `static/js/chat.js:7763`
+- `static/js/chat.js:7769`
+- `static/js/chat.js:7770`
+
+## `getReasoningLevel` — function, line 7761
+- **called from:**
+- `static/js/chat.js:3264`
+- `static/js/chat.js:7761`
+- `static/js/chat.js:7775`
+- `static/js/chat.js:7832`
+
+## `setReasoningLevel` — function, line 7767
+- **called from:**
+- `static/js/chat.js:7767`
+- `static/js/chat.js:7839`
+- `static/js/chat.js:7885`
+
+## `updateThinkingUI` — function, line 7774
+- **called from:**
+- `static/js/chat.js:7772`
+- `static/js/chat.js:7774`
+- `static/js/chat.js:7841`
+- `static/js/chat.js:7893`
 - `static/js/sessions.js:2301`
 
-## `refreshThinkingControl` — function, line 7785
+## `refreshThinkingControl` — function, line 7797
 - **called from:**
-- `static/js/chat.js:7785`
-- `static/js/chat.js:7882`
+- `static/js/chat.js:7797`
+- `static/js/chat.js:7894`
 - `static/js/modelPicker.js:876`
 - `static/js/sessions.js:2302`
 
-## `_refreshThinkingControlNow` — function, line 7789
+## `_refreshThinkingControlNow` — function, line 7801
 - **called from:**
-- `static/js/chat.js:7789`
+- `static/js/chat.js:7801`
 
-## `mk` — arrow, line 7803
+## `mk` — arrow, line 7815
 - **called from:**
-- `static/js/chat.js:7814`
-- `static/js/chat.js:7815`
-- `static/js/chat.js:7816`
+- `static/js/chat.js:7826`
+- `static/js/chat.js:7827`
+- `static/js/chat.js:7828`
 - `static/js/cookbookServe.js:2781`
 - `static/js/cookbookServe.js:2789`
 - `static/js/cookbookServe.js:2794`
@@ -1779,40 +1779,40 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/skills.js:565`
 - `static/js/skills.js:574`
 
-## `initThinkingControl` — function, line 7834
+## `initThinkingControl` — function, line 7846
 - **called from:**
-- `static/js/chat.js:7834`
-- `static/js/chat.js:7889`
+- `static/js/chat.js:7846`
+- `static/js/chat.js:7901`
 
-## `_position` — function, line 7847
+## `_position` — function, line 7859
 - **called from:**
 - `src/agent_runtime/effects.py:306`
 - `src/agent_runtime/effects.py:471`
 - `src/agent_runtime/effects.py:555`
 - `src/agent_runtime/effects.py:819`
-- `static/js/chat.js:7847`
-- `static/js/chat.js:7856`
-- `static/js/chat.js:7879`
-- `static/js/chat.js:7880`
+- `static/js/chat.js:7859`
+- `static/js/chat.js:7868`
+- `static/js/chat.js:7891`
+- `static/js/chat.js:7892`
 - `static/js/modalSnap.js:1077`
 - `static/js/modalSnap.js:1116`
 - `static/js/slashAutocomplete.js:141`
 - `static/js/slashAutocomplete.js:211`
 - `static/js/slashAutocomplete.js:299`
 
-## `_open` — function, line 7853
+## `_open` — function, line 7865
 - **called from:**
-- `static/js/chat.js:7853`
-- `static/js/chat.js:7866`
+- `static/js/chat.js:7865`
+- `static/js/chat.js:7878`
 - `static/js/settings.js:3493`
 
-## `_close` — function, line 7858
+## `_close` — function, line 7870
 - **called from:**
-- `static/js/chat.js:7858`
-- `static/js/chat.js:7866`
-- `static/js/chat.js:7874`
-- `static/js/chat.js:7877`
-- `static/js/chatRenderer.js:659`
+- `static/js/chat.js:7870`
+- `static/js/chat.js:7878`
+- `static/js/chat.js:7886`
+- `static/js/chat.js:7889`
+- `static/js/chatRenderer.js:677`
 - `static/js/document.js:8109`
 - `static/js/document.js:8140`
 - `static/js/document.js:8147`
@@ -1825,126 +1825,126 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/settings.js:3493`
 - `static/js/settings.js:3502`
 
-## `initListeners` — function, line 7888
+## `initListeners` — function, line 7900
 - **called from:**
 - `static/app.js:3830`
-- `static/js/chat.js:7888`
+- `static/js/chat.js:7900`
 
-## `_observeChatHistory` — arrow, line 7910
+## `_observeChatHistory` — arrow, line 7922
 - **called from:**
-- `static/js/chat.js:7915`
+- `static/js/chat.js:7927`
 
-## `_userMessageAttachmentIds` — function, line 8094
+## `_userMessageAttachmentIds` — function, line 8106
 - **called from:**
-- `static/js/chat.js:8094`
-- `static/js/chat.js:8163`
-- `static/js/chat.js:8319`
+- `static/js/chat.js:8106`
+- `static/js/chat.js:8175`
+- `static/js/chat.js:8331`
 
-## `editUserMessage` — function, line 8116
+## `editUserMessage` — function, line 8128
 - **called from:**
-- `static/js/chat.js:8116`
-- `static/js/chatRenderer.js:2530`
+- `static/js/chat.js:8128`
+- `static/js/chatRenderer.js:2548`
 
-## `_confirmTruncateIfDestructive` — function, line 8249
+## `_confirmTruncateIfDestructive` — function, line 8261
 - **called from:**
-- `static/js/chat.js:8182`
-- `static/js/chat.js:8249`
-- `static/js/chat.js:8354`
-- `static/js/chat.js:8488`
+- `static/js/chat.js:8194`
+- `static/js/chat.js:8261`
+- `static/js/chat.js:8366`
+- `static/js/chat.js:8500`
 
-## `_forkSessionAt` — function, line 8267
+## `_forkSessionAt` — function, line 8279
 - **called from:**
-- `static/js/chat.js:8267`
-- `static/js/chat.js:8287`
-- `static/js/chat.js:8778`
+- `static/js/chat.js:8279`
+- `static/js/chat.js:8299`
+- `static/js/chat.js:8790`
 
-## `_forkAndSend` — function, line 8286
+## `_forkAndSend` — function, line 8298
 - **called from:**
-- `static/js/chat.js:8188`
-- `static/js/chat.js:8286`
-- `static/js/chat.js:8359`
-- `static/js/chat.js:8543`
-
-## `resendUserMessage` — function, line 8298
-- **called from:**
+- `static/js/chat.js:8200`
 - `static/js/chat.js:8298`
-- `static/js/chatRenderer.js:767`
-- `static/js/chatRenderer.js:2545`
+- `static/js/chat.js:8371`
+- `static/js/chat.js:8555`
 
-## `regenerateFrom` — function, line 8396
+## `resendUserMessage` — function, line 8310
 - **called from:**
-- `static/js/chat.js:8396`
-- `static/js/chatRenderer.js:2340`
+- `static/js/chat.js:8310`
+- `static/js/chatRenderer.js:785`
+- `static/js/chatRenderer.js:2563`
 
-## `_pendingRegenAttachmentIds` — function, line 8633
+## `regenerateFrom` — function, line 8408
 - **called from:**
-- `static/js/chat.js:8633`
+- `static/js/chat.js:8408`
+- `static/js/chatRenderer.js:2358`
 
-## `_attachVariantNav` — function, line 8645
+## `_pendingRegenAttachmentIds` — function, line 8645
 - **called from:**
-- `static/js/chat.js:6364`
 - `static/js/chat.js:8645`
 
-## `_variantTagText` — function, line 8671
+## `_attachVariantNav` — function, line 8657
 - **called from:**
-- `static/js/chat.js:8671`
-- `static/js/chat.js:8697`
-
-## `_renderVariantNav` — function, line 8675
-- **called from:**
+- `static/js/chat.js:6372`
 - `static/js/chat.js:8657`
-- `static/js/chat.js:8675`
-- `static/js/chat.js:8755`
-- `static/js/chat.js:9362`
 
-## `_switchVariant` — function, line 8745
+## `_variantTagText` — function, line 8683
 - **called from:**
-- `static/js/chat.js:8705`
-- `static/js/chat.js:8713`
+- `static/js/chat.js:8683`
+- `static/js/chat.js:8709`
+
+## `_renderVariantNav` — function, line 8687
+- **called from:**
+- `static/js/chat.js:8669`
+- `static/js/chat.js:8687`
+- `static/js/chat.js:8767`
+- `static/js/chat.js:9374`
+
+## `_switchVariant` — function, line 8757
+- **called from:**
+- `static/js/chat.js:8717`
 - `static/js/chat.js:8725`
-- `static/js/chat.js:8733`
+- `static/js/chat.js:8737`
 - `static/js/chat.js:8745`
+- `static/js/chat.js:8757`
 
-## `forkFrom` — function, line 8768
+## `forkFrom` — function, line 8780
 - **called from:**
-- `static/js/chat.js:8768`
-- `static/js/chatRenderer.js:2359`
+- `static/js/chat.js:8780`
+- `static/js/chatRenderer.js:2377`
 
-## `checkPendingResearch` — function, line 8790
+## `checkPendingResearch` — function, line 8802
 - **called from:**
-- `static/js/chat.js:8790`
+- `static/js/chat.js:8802`
 - `static/js/sessions.js:2539`
 
-## `updateSpinnerFromProgress` — function, line 8874
+## `updateSpinnerFromProgress` — function, line 8886
 - **called from:**
-- `static/js/chat.js:8874`
-- `static/js/chat.js:8894`
-- `static/js/chat.js:8962`
+- `static/js/chat.js:8886`
+- `static/js/chat.js:8906`
+- `static/js/chat.js:8974`
 
-## `setDisplayOverride` — function, line 9011
+## `setDisplayOverride` — function, line 9023
 - **called from:**
-- `static/js/chat.js:9011`
+- `static/js/chat.js:9023`
 
-## `setHideUserBubble` — function, line 9016
+## `setHideUserBubble` — function, line 9028
 - **called from:**
-- `static/js/chat.js:9016`
+- `static/js/chat.js:9028`
 
-## `setPendingContinue` — function, line 9021
+## `setPendingContinue` — function, line 9033
 - **called from:**
-- `static/js/chat.js:9021`
+- `static/js/chat.js:9033`
 
-## `deleteMessage` — function, line 9035
+## `deleteMessage` — function, line 9047
 - **called from:**
-- `static/js/chat.js:9035`
-- `static/js/chatRenderer.js:2363`
-- `static/js/chatRenderer.js:2534`
+- `static/js/chat.js:9047`
+- `static/js/chatRenderer.js:2381`
+- `static/js/chatRenderer.js:2552`
 
-## `editAIMessage` — function, line 9132
+## `editAIMessage` — function, line 9144
 - **called from:**
-- `static/js/chat.js:9132`
-- `static/js/chatRenderer.js:2331`
+- `static/js/chat.js:9144`
+- `static/js/chatRenderer.js:2349`
 
-## `cleanup` — function, line 9164
+## `cleanup` — function, line 9176
 - **called from:**
 - `tests/test_browser_producer_live_contract.py:41`
 - `tests/test_ca_trust.py:43`
@@ -1953,13 +1953,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`
@@ -2008,31 +2008,31 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/galleryEditor.js:8375`
 - … +33 more (grep the name in repo)
 
-## `rewriteWith` — function, line 9221
+## `rewriteWith` — function, line 9233
 - **called from:**
-- `static/js/chat.js:9221`
-- `static/js/chatRenderer.js:2351`
-- `static/js/chatRenderer.js:2355`
+- `static/js/chat.js:9233`
+- `static/js/chatRenderer.js:2369`
+- `static/js/chatRenderer.js:2373`
 
-## `_killRwSpin` — arrow, line 9258
+## `_killRwSpin` — arrow, line 9270
 - **called from:**
-- `static/js/chat.js:9304`
-- `static/js/chat.js:9369`
+- `static/js/chat.js:9316`
+- `static/js/chat.js:9381`
 
-## `_stripThink` — arrow, line 9323
+## `_stripThink` — arrow, line 9335
 - **called from:**
-- `static/js/chat.js:9329`
+- `static/js/chat.js:9341`
 
-## `continueFrom` — function, line 9379
+## `continueFrom` — function, line 9391
 - **called from:**
-- `static/js/chat.js:9379`
+- `static/js/chat.js:9391`
 
-## `_attachLang` — function, line 9396
+## `_attachLang` — function, line 9408
 - **called from:**
-- `static/js/chat.js:9396`
-- `static/js/chat.js:9464`
+- `static/js/chat.js:9408`
+- `static/js/chat.js:9476`
 
-## `openAttachment` — function, line 9406
+## `openAttachment` — function, line 9418
 - **called from:**
-- `static/js/chat.js:9406`
-- `static/js/chatRenderer.js:600`
+- `static/js/chat.js:9418`
+- `static/js/chatRenderer.js:618`

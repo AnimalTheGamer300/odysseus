@@ -21,8 +21,8 @@
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -57,8 +57,8 @@
 
 ## `getProviderLabel` — function, line 37
 - **called from:**
-- `static/js/chat.js:3500`
-- `static/js/chat.js:3530`
+- `static/js/chat.js:3501`
+- `static/js/chat.js:3531`
 - `static/js/search.js:37`
 
 ## `refresh` — function, line 42
@@ -98,7 +98,7 @@
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
-- `static/js/chatRenderer.js:3863`
+- `static/js/chatRenderer.js:3885`
 - `static/js/chatStream.js:172`
 - `static/js/cookbookDownload.js:181`
 - `static/js/document.js:6424`

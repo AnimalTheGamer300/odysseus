@@ -136,7 +136,7 @@
 - `src/agent_loop.py:18304`
 - `src/agent_loop.py:18306`
 - `src/agent_loop.py:18412`
-- `src/agent_loop.py:25739`
+- `src/agent_loop.py:25738`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

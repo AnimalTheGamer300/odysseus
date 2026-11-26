@@ -10,12 +10,12 @@
 
 ## `current` — arrow, line 7
 - **called from:**
-- `static/js/chat.js:1527`
-- `static/js/chat.js:4314`
-- `static/js/chat.js:4441`
-- `static/js/chat.js:4889`
-- `static/js/chat.js:5034`
-- `static/js/chatRenderer.js:1372`
+- `static/js/chat.js:1528`
+- `static/js/chat.js:4315`
+- `static/js/chat.js:4442`
+- `static/js/chat.js:4890`
+- `static/js/chat.js:5035`
+- `static/js/chatRenderer.js:1390`
 - `static/js/editor/tools/pen-selection.js:28`
 - `static/js/editor/tools/pen-selection.js:51`
 - `static/js/editor/tools/pen-selection.js:66`
@@ -45,8 +45,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26020`
-- `src/agent_loop.py:34028`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -288,7 +288,7 @@
 - `src/agent_loop.py:18304`
 - `src/agent_loop.py:18306`
 - `src/agent_loop.py:18412`
-- `src/agent_loop.py:25739`
+- `src/agent_loop.py:25738`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`
@@ -307,7 +307,7 @@
 ## `key` — method?, line 73
 - **called from:**
 - `static/app.js:697`
-- `static/js/chat.js:2077`
+- `static/js/chat.js:2078`
 - `static/js/composerHistoryRecall.js:7`
 - `static/js/editor/tools/pen-selection.js:73`
 - `static/js/emailLibrary/index.js:1653`

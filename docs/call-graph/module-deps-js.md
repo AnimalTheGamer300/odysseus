@@ -7,7 +7,7 @@
 - `static/js/assistant.js` → `static/js/modelSort.js`, `static/js/sessions.js`
 - `static/js/backgroundToolJobs.js` → `static/js/spinner.js`
 - `static/js/calendar.js` → `static/js/escMenuStack.js`, `static/js/modalManager.js`, `static/js/spinner.js`, `static/js/toolWindowZOrder.js`, `static/js/windowDrag.js`
-- `static/js/chat.js` → `static/js/appConfig.js`, `static/js/chatStreamErrors.js`, `static/js/composerHistoryRecall.js`, `static/js/markdown.js`, `static/js/search.js`, `static/js/sessions.js`, `static/js/spinner.js`, `static/js/storage.js`, `static/js/streamingRenderer.js`, `static/js/tts-ai.js`
+- `static/js/chat.js` → `static/js/appConfig.js`, `static/js/chatStreamErrors.js`, `static/js/composerHistoryRecall.js`, `static/js/generatedImageResult.js`, `static/js/markdown.js`, `static/js/search.js`, `static/js/sessions.js`, `static/js/spinner.js`, `static/js/storage.js`, `static/js/streamingRenderer.js`, `static/js/tts-ai.js`
 - `static/js/chatRenderer.js` → `static/js/appConfig.js`, `static/js/escMenuStack.js`, `static/js/generatedImageResult.js`, `static/js/markdown.js`, `static/js/model/matchKey.js`, `static/js/providers.js`, `static/js/spinner.js`, `static/js/tts-ai.js`
 - `static/js/chatStream.js` → `static/js/markdown.js`, `static/js/sessions.js`, `static/js/storage.js`
 - `static/js/colorPicker.js` → `static/js/toolWindowZOrder.js`
@@ -17,7 +17,7 @@
 - `static/js/compare/probe.js` → `static/js/compare/state.js`, `static/js/spinner.js`
 - `static/js/compare/scoreboard.js` → `static/js/compare/state.js`, `static/js/storage.js`
 - `static/js/compare/selector.js` → `static/js/compare/models.js`, `static/js/compare/probe.js`, `static/js/compare/state.js`, `static/js/spinner.js`, `static/js/storage.js`
-- `static/js/compare/stream.js` → `static/js/compare/sse.js`, `static/js/compare/state.js`, `static/js/markdown.js`, `static/js/spinner.js`
+- `static/js/compare/stream.js` → `static/js/compare/sse.js`, `static/js/compare/state.js`, `static/js/generatedImageResult.js`, `static/js/markdown.js`, `static/js/spinner.js`
 - `static/js/compare/vote.js` → `static/js/compare/models.js`, `static/js/compare/state.js`, `static/js/shared/ui/confetti.js`, `static/js/storage.js`
 - `static/js/cookbook-diagnosis.js` → `static/js/spinner.js`
 - `static/js/cookbook-hwfit.js` → `static/js/cookbook-diagnosis.js`, `static/js/cookbookRunning.js`, `static/js/spinner.js`
@@ -363,7 +363,7 @@
 - `static/js/features/notes/ui/text.js` ← `static/js/features/notes/index.js`
 - `static/js/features/notes/ui/toolbar.js` ← `static/js/features/notes/index.js`
 - `static/js/features/notes/ui/windowLayout.js` ← `static/js/features/notes/index.js`
-- `static/js/generatedImageResult.js` ← `static/js/chatRenderer.js`
+- `static/js/generatedImageResult.js` ← `static/js/chat.js`, `static/js/chatRenderer.js`, `static/js/compare/stream.js`
 - `static/js/group.js` ← `static/app.js`
 - `static/js/markdown.js` ← `static/app.js`, `static/js/chat.js`, `static/js/chatRenderer.js`, `static/js/chatStream.js`, `static/js/compare/index.js`, `static/js/compare/stream.js`, `static/js/document.js`, `static/js/documentLibrary.js`, `static/js/group.js`, `static/js/tasks.js`
 - `static/js/markdown/tableRow.js` ← `static/js/markdown.js`

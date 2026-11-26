@@ -5,9 +5,9 @@
 
 ## `createTerminalStreamError` — function, line 2
 - **called from:**
-- `static/js/chat.js:4709`
-- `static/js/chat.js:6059`
-- `static/js/chat.js:7469`
+- `static/js/chat.js:4710`
+- `static/js/chat.js:6067`
+- `static/js/chat.js:7481`
 - `static/js/chatStreamErrors.js:2`
 
 ## `stream` — class, line 16
@@ -61,11 +61,11 @@
 - `tests/test_shell_service.py:52`
 - `tests/test_web_fetch_size_caps.py:56`
 - `tests/test_web_fetch_size_caps.py:63`
-- `static/js/chat.js:1222`
+- `static/js/chat.js:1223`
 - `static/js/sessions.js:2564`
 - `static/js/sessions.js:3209`
 
 ## `isRecoverableStreamError` — function, line 17
 - **called from:**
-- `static/js/chat.js:6658`
+- `static/js/chat.js:6666`
 - `static/js/chatStreamErrors.js:17`

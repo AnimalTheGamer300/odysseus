@@ -68,10 +68,10 @@
 
 ## `finish` — arrow, line 60
 - **called from:**
-- `src/agent_loop.py:32683`
-- `src/agent_loop.py:32696`
-- `src/agent_loop.py:32704`
-- `src/agent_loop.py:34564`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -88,7 +88,7 @@
 - `static/js/calendar.js:42`
 - `static/js/calendar.js:43`
 - `static/js/calendar.js:45`
-- `static/js/chat.js:2122`
+- `static/js/chat.js:2123`
 - `static/js/colorPicker.js:237`
 - `static/js/colorPicker.js:243`
 - `static/js/editor/adjustment-layer.js:205`

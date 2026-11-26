@@ -92,8 +92,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26020`
-- `src/agent_loop.py:34028`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`
@@ -145,10 +145,10 @@
 
 ## `finish` — arrow, line 211
 - **called from:**
-- `src/agent_loop.py:32683`
-- `src/agent_loop.py:32696`
-- `src/agent_loop.py:32704`
-- `src/agent_loop.py:34564`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -165,7 +165,7 @@
 - `static/js/calendar.js:42`
 - `static/js/calendar.js:43`
 - `static/js/calendar.js:45`
-- `static/js/chat.js:2122`
+- `static/js/chat.js:2123`
 - `static/js/colorPicker.js:237`
 - `static/js/colorPicker.js:243`
 - `static/js/editor/adjustment-layer.js:205`
@@ -255,7 +255,7 @@
 - `src/agent_loop.py:18304`
 - `src/agent_loop.py:18306`
 - `src/agent_loop.py:18412`
-- `src/agent_loop.py:25739`
+- `src/agent_loop.py:25738`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

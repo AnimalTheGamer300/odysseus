@@ -43,10 +43,10 @@
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:343`
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:344`
 - `src/visual_report.py:98`
-- `static/js/chat.js:3936`
-- `static/js/chat.js:3936`
-- `static/js/chatRenderer.js:255`
-- `static/js/chatRenderer.js:255`
+- `static/js/chat.js:3937`
+- `static/js/chat.js:3937`
+- `static/js/chatRenderer.js:273`
+- `static/js/chatRenderer.js:273`
 - `static/js/editor/nl-edit.js:203`
 
 ## `tool_call` — function, line 46
@@ -141,7 +141,7 @@
 - `static/app.js:1252`
 - `static/js/a11y.js:142`
 - `static/js/calendar.js:2844`
-- `static/js/chat.js:3267`
+- `static/js/chat.js:3268`
 - `static/js/cookbook.js:1092`
 - `static/js/cookbook.js:1214`
 - `static/js/cookbook.js:3359`

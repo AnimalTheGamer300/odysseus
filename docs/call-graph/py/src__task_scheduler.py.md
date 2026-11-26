@@ -401,11 +401,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_nested_invocation_ownership.py:77`
 - `tests/test_notes_native_cleanup.py:30`
 - `static/js/admin.js:1379`
-- `static/js/chat.js:6498`
-- `static/js/chat.js:6589`
-- `static/js/chatRenderer.js:543`
-- `static/js/compare/stream.js:306`
-- `static/js/compare/stream.js:343`
+- `static/js/chat.js:6506`
+- `static/js/chat.js:6597`
+- `static/js/chatRenderer.js:561`
+- `static/js/compare/stream.js:307`
+- `static/js/compare/stream.js:344`
 - `static/js/cookbookRunning.js:2951`
 - `static/js/documentLibrary.js:3346`
 - `static/js/documentLibrary.js:3499`

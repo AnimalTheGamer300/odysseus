@@ -34,8 +34,8 @@
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -145,17 +145,17 @@
 
 ## `getSelectedPreset` — function, line 949
 - **called from:**
-- `static/js/chat.js:3383`
 - `static/js/chat.js:3384`
-- `static/js/chatRenderer.js:1185`
-- `static/js/compare/stream.js:464`
+- `static/js/chat.js:3385`
+- `static/js/chatRenderer.js:1203`
 - `static/js/compare/stream.js:465`
+- `static/js/compare/stream.js:466`
 - `static/js/presets.js:851`
 - `static/js/presets.js:949`
 
 ## `getPreset` — function, line 956
 - **called from:**
-- `static/js/chatRenderer.js:1186`
+- `static/js/chatRenderer.js:1204`
 - `static/js/presets.js:956`
 
 ## `getAllPresets` — function, line 963
@@ -170,19 +170,19 @@
 
 ## `getCharacterName` — function, line 977
 - **called from:**
-- `static/js/chat.js:3512`
-- `static/js/chat.js:5207`
-- `static/js/chat.js:6098`
+- `static/js/chat.js:3513`
+- `static/js/chat.js:5208`
+- `static/js/chat.js:6106`
 - `static/js/presets.js:977`
 
 ## `getShowPersonaName` — function, line 985
 - **called from:**
-- `static/js/chatRenderer.js:3569`
+- `static/js/chatRenderer.js:3591`
 - `static/js/presets.js:985`
 
 ## `getInject` — function, line 994
 - **called from:**
-- `static/js/chat.js:3255`
+- `static/js/chat.js:3256`
 - `static/js/presets.js:994`
 
 ## `getThinkingMode` — function, line 1008

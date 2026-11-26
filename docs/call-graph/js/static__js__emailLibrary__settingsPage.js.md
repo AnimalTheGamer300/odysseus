@@ -213,8 +213,8 @@
 - `tests/test_wave3_local_control.py:60`
 - `tests/test_wave3_local_control.py:63`
 - `tests/test_wave3_local_control.py:243`
-- `static/js/chat.js:2907`
-- `static/js/chatRenderer.js:1493`
+- `static/js/chat.js:2908`
+- `static/js/chatRenderer.js:1511`
 - `static/js/editor/nl-edit.js:78`
 - `static/js/editor/nl-edit.js:82`
 - `static/js/emailLibrary/settingsPage.js:196`

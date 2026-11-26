@@ -92,7 +92,7 @@
 ## `on` — class, line 129
 - **called from:**
 - `tests/test_editor_layer_scoped_actions_browser.py:851`
-- `static/js/chat.js:3092`
+- `static/js/chat.js:3093`
 - `static/js/compare/index.js:1050`
 - `static/js/cookbook-hwfit.js:2587`
 - `static/js/editor/tools/eyedropper.js:12`
@@ -160,7 +160,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:18304`
 - `src/agent_loop.py:18306`
 - `src/agent_loop.py:18412`
-- `src/agent_loop.py:25739`
+- `src/agent_loop.py:25738`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

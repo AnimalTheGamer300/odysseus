@@ -108,7 +108,7 @@
 - **called from:**
 - `src/containment.py:661`
 - `static/js/calendar.js:2743`
-- `static/js/chatRenderer.js:2368`
+- `static/js/chatRenderer.js:2386`
 - `static/js/sessions.js:2105`
 - `static/js/skills.js:1251`
 

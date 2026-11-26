@@ -5,9 +5,9 @@
 
 ## `createStreamRenderer` — function, line 29
 - **called from:**
-- `static/js/chat.js:1599`
-- `static/js/chat.js:4494`
-- `static/js/chat.js:4542`
+- `static/js/chat.js:1600`
+- `static/js/chat.js:4495`
+- `static/js/chat.js:4543`
 - `static/js/streamingRenderer.js:29`
 
 ## `start` — function, line 41
@@ -330,6 +330,6 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finalize` — function, line 262
 - **called from:**
-- `static/js/chat.js:1725`
+- `static/js/chat.js:1726`
 - `static/js/streamingRenderer.js:222`
 - `static/js/streamingRenderer.js:262`

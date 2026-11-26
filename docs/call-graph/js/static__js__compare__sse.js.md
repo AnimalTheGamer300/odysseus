@@ -12,4 +12,4 @@
 ## `consumeCompareEvents` — function, line 11
 - **called from:**
 - `static/js/compare/sse.js:11`
-- `static/js/compare/stream.js:476`
+- `static/js/compare/stream.js:477`

@@ -207,8 +207,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `strip_angle_tags` — function, line 1652
 - **called from:**
 - `src/agent_loop.py:6859`
-- `src/agent_loop.py:30733`
-- `src/agent_loop.py:33163`
+- `src/agent_loop.py:30736`
+- `src/agent_loop.py:33166`
 - `src/clean_agent_preview.py:4482`
 - `src/clean_agent_preview.py:4507`
 - `src/clean_agent_preview.py:4508`
@@ -270,7 +270,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/eval_qwen_tool_groups_stream.py:186`
 - `src/agent_loop.py:15799`
-- `src/agent_loop.py:37983`
+- `src/agent_loop.py:37986`
 - `src/clean_agent_preview.py:6815`
 - `tests/test_agent_external_tool_schemas.py:187`
 - `tests/test_agent_external_tool_schemas.py:188`
@@ -347,19 +347,19 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:19893`
 - `src/agent_loop.py:20288`
 - `src/agent_loop.py:20700`
-- `src/agent_loop.py:27989`
-- `src/agent_loop.py:28311`
-- `src/agent_loop.py:30499`
-- `src/agent_loop.py:30602`
-- `src/agent_loop.py:30611`
-- `src/agent_loop.py:30765`
-- `src/agent_loop.py:35075`
-- `src/agent_loop.py:35132`
-- `src/agent_loop.py:35218`
-- `src/agent_loop.py:37793`
-- `src/agent_loop.py:37874`
-- `src/agent_loop.py:38159`
-- `src/agent_loop.py:38242`
+- `src/agent_loop.py:27992`
+- `src/agent_loop.py:28314`
+- `src/agent_loop.py:30502`
+- `src/agent_loop.py:30605`
+- `src/agent_loop.py:30614`
+- `src/agent_loop.py:30768`
+- `src/agent_loop.py:35078`
+- `src/agent_loop.py:35135`
+- `src/agent_loop.py:35221`
+- `src/agent_loop.py:37796`
+- `src/agent_loop.py:37877`
+- `src/agent_loop.py:38162`
+- `src/agent_loop.py:38245`
 - `src/clean_agent_preview.py:2508`
 - `src/clean_agent_preview.py:6843`
 - `src/clean_agent_preview.py:6904`

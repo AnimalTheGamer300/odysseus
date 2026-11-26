@@ -26325,7 +26325,7 @@ async def stream_agent_loop(
             )
             _approved_read_completed = True
             _approved_result_injected = True
-        if approved_result.get("image_url"):
+        if approved.tool_name in {"generate_image", "edit_image"} and approved_result.get("image_url"):
             yield (
                 "data: "
                 + json.dumps(
@@ -34673,7 +34673,7 @@ async def stream_agent_loop(
                     ),
                 })
                 break
-            if result.get("image_url"):
+            if block.tool_type in {"generate_image", "edit_image"} and result.get("image_url"):
                 generated_image_data = {"type": "generated_image", "url": result.get("image_url")}
                 for k in ("image_url", "image_id", "image_prompt", "image_model", "image_size", "image_quality"):
                     if k in result:

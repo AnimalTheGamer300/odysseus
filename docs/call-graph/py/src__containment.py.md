@@ -123,26 +123,26 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `services/memory/skills.py:453`
 - `services/memory/skills.py:501`
 - `src/agent_evidence.py:1270`
-- `src/agent_loop.py:28799`
-- `src/agent_loop.py:31367`
-- `src/agent_loop.py:31628`
-- `src/agent_loop.py:31893`
-- `src/agent_loop.py:31933`
-- `src/agent_loop.py:31964`
-- `src/agent_loop.py:32017`
-- `src/agent_loop.py:32350`
-- `src/agent_loop.py:34565`
-- `src/agent_loop.py:36600`
-- `src/agent_loop.py:36923`
-- `src/agent_loop.py:37136`
-- `src/agent_loop.py:37191`
-- `src/agent_loop.py:37248`
-- `src/agent_loop.py:37582`
-- `src/agent_loop.py:37594`
-- `src/agent_loop.py:37700`
-- `src/agent_loop.py:38678`
-- `src/agent_loop.py:38679`
-- `src/agent_loop.py:38684`
+- `src/agent_loop.py:28802`
+- `src/agent_loop.py:31370`
+- `src/agent_loop.py:31631`
+- `src/agent_loop.py:31896`
+- `src/agent_loop.py:31936`
+- `src/agent_loop.py:31967`
+- `src/agent_loop.py:32020`
+- `src/agent_loop.py:32353`
+- `src/agent_loop.py:34568`
+- `src/agent_loop.py:36603`
+- `src/agent_loop.py:36926`
+- `src/agent_loop.py:37139`
+- `src/agent_loop.py:37194`
+- `src/agent_loop.py:37251`
+- `src/agent_loop.py:37585`
+- `src/agent_loop.py:37597`
+- `src/agent_loop.py:37703`
+- `src/agent_loop.py:38681`
+- `src/agent_loop.py:38682`
+- `src/agent_loop.py:38687`
 - `src/agent_runtime/authority.py:282`
 - `src/agent_runtime/authority.py:283`
 - `src/agent_runtime/authority.py:284`
@@ -785,10 +785,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `finish` — function, line 1499
 - **called from:**
-- `src/agent_loop.py:32683`
-- `src/agent_loop.py:32696`
-- `src/agent_loop.py:32704`
-- `src/agent_loop.py:34564`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -805,7 +805,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:42`
 - `static/js/calendar.js:43`
 - `static/js/calendar.js:45`
-- `static/js/chat.js:2122`
+- `static/js/chat.js:2123`
 - `static/js/colorPicker.js:237`
 - `static/js/colorPicker.js:243`
 - `static/js/editor/adjustment-layer.js:205`
@@ -858,8 +858,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_containment_process_tree.py:107`
 - `tests/test_containment_process_tree.py:122`
 - `tests/test_containment_process_tree.py:141`
-- `static/js/chat.js:5482`
-- `static/js/chatRenderer.js:2334`
+- `static/js/chat.js:5483`
+- `static/js/chatRenderer.js:2352`
 - `static/js/cookbook.js:3186`
 
 ## `send` — function, line 1532
@@ -875,11 +875,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:166`
 - `static/app.js:168`
 - `static/app.js:4199`
-- `static/js/chat.js:2615`
-- `static/js/chat.js:8643`
-- `static/js/chatRenderer.js:3147`
-- `static/js/chatRenderer.js:3172`
-- `static/js/chatRenderer.js:3174`
+- `static/js/chat.js:2616`
+- `static/js/chat.js:8655`
+- `static/js/chatRenderer.js:3165`
+- `static/js/chatRenderer.js:3190`
+- `static/js/chatRenderer.js:3192`
 - `static/js/document.js:3663`
 
 ## `regate` — function, line 1558
@@ -932,8 +932,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `tests/test_containment_process_tree.py:107`
 - `tests/test_containment_process_tree.py:122`
 - `tests/test_containment_process_tree.py:141`
-- `static/js/chat.js:5482`
-- `static/js/chatRenderer.js:2334`
+- `static/js/chat.js:5483`
+- `static/js/chatRenderer.js:2352`
 - `static/js/cookbook.js:3186`
 
 ## `send` — function, line 1693
@@ -949,11 +949,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:166`
 - `static/app.js:168`
 - `static/app.js:4199`
-- `static/js/chat.js:2615`
-- `static/js/chat.js:8643`
-- `static/js/chatRenderer.js:3147`
-- `static/js/chatRenderer.js:3172`
-- `static/js/chatRenderer.js:3174`
+- `static/js/chat.js:2616`
+- `static/js/chat.js:8655`
+- `static/js/chatRenderer.js:3165`
+- `static/js/chatRenderer.js:3190`
+- `static/js/chatRenderer.js:3192`
 - `static/js/document.js:3663`
 
 ## `_finish_release` — function, line 1715

@@ -36,7 +36,7 @@
 - **called from:**
 - `static/app.js:3638`
 - `static/app.js:3687`
-- `static/js/chat.js:3136`
+- `static/js/chat.js:3137`
 - `static/js/editor/build/dock.js:84`
 - `static/js/editor/wire-extra-menus.js:178`
 - `static/js/editor/workspaces.js:32`
@@ -155,7 +155,7 @@
 - `src/agent_loop.py:18304`
 - `src/agent_loop.py:18306`
 - `src/agent_loop.py:18412`
-- `src/agent_loop.py:25739`
+- `src/agent_loop.py:25738`
 - `src/agent_runtime/completion.py:91`
 - `src/agent_tools/document_tools.py:384`
 - `src/agent_tools/document_tools.py:438`

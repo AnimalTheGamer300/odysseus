@@ -208,8 +208,8 @@
 - `static/js/assistant.js:302`
 - `static/js/assistant.js:311`
 - `static/js/assistant.js:311`
-- `static/js/chat.js:6293`
-- `static/js/chat.js:6293`
+- `static/js/chat.js:6301`
+- `static/js/chat.js:6301`
 - `static/js/cookbookServe.js:4108`
 - `static/js/cookbookServe.js:4110`
 - `static/js/document.js:1225`
@@ -327,8 +327,8 @@
 ## `openPanel` — function, line 134
 - **called from:**
 - `static/app.js:1221`
-- `static/js/chat.js:9430`
-- `static/js/chat.js:9471`
+- `static/js/chat.js:9442`
+- `static/js/chat.js:9483`
 - `static/js/document.js:7387`
 - `static/js/document.js:11837`
 - `static/js/document.js:12046`

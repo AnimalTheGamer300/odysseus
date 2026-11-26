@@ -37,7 +37,7 @@
 
 ## `setWorkspace` — function, line 61
 - **called from:**
-- `static/js/chat.js:5187`
+- `static/js/chat.js:5188`
 - `static/js/slashCommands.js:1282`
 - `static/js/slashCommands.js:1294`
 - `static/js/workspace.js:61`

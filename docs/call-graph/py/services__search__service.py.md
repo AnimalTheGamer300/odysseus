@@ -79,6 +79,7 @@
 - `routes/chat_helpers.py:1379`
 - `routes/chat_helpers.py:1771`
 - `routes/chat_helpers.py:1799`
+- `routes/chat_helpers.py:1939`
 - `routes/chat_routes.py:247`
 - `routes/chat_routes.py:256`
 - `routes/chat_routes.py:266`
@@ -121,8 +122,7 @@
 - `routes/cookbook_routes.py:792`
 - `routes/cookbook_routes.py:864`
 - `routes/cookbook_routes.py:1423`
-- `routes/cookbook_routes.py:1716`
-- … +2636 more (grep the name in repo)
+- … +2637 more (grep the name in repo)
 
 ## `SearchService.fetch_content` — method (async), line 96
 - **called from:**

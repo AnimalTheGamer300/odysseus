@@ -107,7 +107,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - **called from:**
 - `scripts/eval_odysseus_everyday_live_hard.py:55`
 - `scripts/eval_odysseus_live_hard_direct.py:241`
-- `static/js/chat.js:3075`
+- `static/js/chat.js:3076`
 
 ## `run_case` — function, line 143
 - **called from:**

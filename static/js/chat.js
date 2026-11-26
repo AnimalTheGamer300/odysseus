@@ -8,7 +8,7 @@
 import Storage from './storage.js';
 import uiModule from './ui.js?v=20261104modfix1';
 import sessionModule from './sessions.js';
-import chatRenderer, { renderToolIcon } from './chatRenderer.js?v=20261106roundfix1';
+import chatRenderer, { renderToolIcon } from './chatRenderer.js?v=20261126fetchfold1';
 import chatStream from './chatStream.js?v=20261026devsync1';
 import { addAITTSButton } from './tts-ai.js';
 import markdownModule from './markdown.js';
@@ -40,6 +40,7 @@ import { createTerminalStreamError, isRecoverableStreamError } from './chatStrea
 import { loadPanel } from './panels.js?v=20260909movepicklayer1';
 import { invalidateSettings } from './appConfig.js';
 import { setFaviconBusy } from './theme.js?v=20260911organsrain1';
+import { generatedImageResult } from './generatedImageResult.js?v=20261126fetchfold1';
 
 function _dbRowCountBefore(box, element) {
   const allMsgs = Array.from(box.querySelectorAll('.msg'));
@@ -5718,10 +5719,17 @@ function _dbRowCountBefore(box, element) {
                   _lastToolName = '';
                   uiModule.scrollHistory();
                 }
-                // --- Render generated images inline ---
-                if (json.image_url) {
-                  _rememberGeneratedImage(json);
-                  _appendGeneratedImageBubble(json, streamSessionId);
+                // Only artwork tools get standalone bubbles. fetch_image's
+                // data URL is vision input and stays folded in its tool card.
+                const generatedImage = generatedImageResult(json);
+                if (generatedImage) {
+                  _rememberGeneratedImage(generatedImage);
+                  _appendGeneratedImageBubble(generatedImage, streamSessionId);
+                }
+                const fetchedImagePreview = chatRenderer.buildFetchedImagePreview(json);
+                if (fetchedImagePreview && currentToolBubble) {
+                  const contentEl = currentToolBubble.querySelector('.agent-thread-content');
+                  if (contentEl) contentEl.appendChild(fetchedImagePreview);
                 }
                 // --- Render browser screenshots in tool output ---
                 if (json.screenshot && currentToolBubble) {
@@ -7434,6 +7442,10 @@ function _dbRowCountBefore(box, element) {
         (command ? '<pre class="agent-thread-cmd">' + uiModule.esc(command) + '</pre>' : '') +
         (output ? '<details class="agent-tool-output"><summary>Output</summary><pre>' + uiModule.esc(output) + '</pre></details>' : '') +
         '</div>';
+      const fetchedImagePreview = chatRenderer.buildFetchedImagePreview(json);
+      if (fetchedImagePreview) {
+        currentToolBubble.querySelector('.agent-thread-content').appendChild(fetchedImagePreview);
+      }
       if (currentToolThread) currentToolThread.classList.remove('streaming');
     };
 

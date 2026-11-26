@@ -5,7 +5,7 @@ Caveat: dynamic dispatch (getattr, registries, decorators, `eval`, JS `window.x`
 
 234 candidates:
 
-- `scheduleFirstTokenWaitMessages` (arrow) — `static/js/chat.js:2976` [js]
+- `scheduleFirstTokenWaitMessages` (arrow) — `static/js/chat.js:2977` [js]
 - `updateJob` (arrow) — `static/js/galleryEditor.js:3063` [js]
 - `setEndpoints` (objfn) — `static/js/settings.js:219` [js]
 - `$` (arrow) — `static/js/subagents.js:18` [js]

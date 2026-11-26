@@ -110,7 +110,7 @@
 - `static/app.js:1252`
 - `static/js/a11y.js:142`
 - `static/js/calendar.js:2844`
-- `static/js/chat.js:3267`
+- `static/js/chat.js:3268`
 - `static/js/cookbook.js:1092`
 - `static/js/cookbook.js:1214`
 - `static/js/cookbook.js:3359`

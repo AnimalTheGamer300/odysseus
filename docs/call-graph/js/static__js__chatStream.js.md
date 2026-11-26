@@ -9,8 +9,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `handleUIControl` — function, line 45
 - **called from:**
-- `static/js/chat.js:5768`
-- `static/js/chat.js:5855`
+- `static/js/chat.js:5776`
+- `static/js/chat.js:5863`
 - `static/js/chatStream.js:45`
 
 ## `notifyStreamComplete` — function, line 279
@@ -74,11 +74,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)
 
 ## `insertStreamDoneToast` — function, line 302
@@ -146,9 +146,9 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4405`
 - `static/js/censor.js:120`
 - `static/js/censor.js:122`
-- `static/js/chat.js:442`
-- `static/js/chat.js:531`
-- `static/js/chat.js:986`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1675`
+- `static/js/chat.js:443`
+- `static/js/chat.js:532`
+- `static/js/chat.js:987`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1676`
 - … +628 more (grep the name in repo)

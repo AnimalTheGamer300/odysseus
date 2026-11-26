@@ -166,8 +166,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `launcher.py:121`
 - `routes/chat_helpers.py:821`
 - `routes/chat_helpers.py:825`
-- `routes/chat_helpers.py:2028`
-- `routes/chat_helpers.py:2036`
+- `routes/chat_helpers.py:2043`
+- `routes/chat_helpers.py:2051`
 - `routes/chat_routes.py:4255`
 - `routes/cookbook_routes.py:1593`
 - `routes/email/email_pollers.py:1514`

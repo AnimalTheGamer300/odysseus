@@ -203,10 +203,10 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:343`
 - `scripts/build_odysseus_v56_broad_web_teacher_sft.py:344`
 - `src/visual_report.py:98`
-- `static/js/chat.js:3936`
-- `static/js/chat.js:3936`
-- `static/js/chatRenderer.js:255`
-- `static/js/chatRenderer.js:255`
+- `static/js/chat.js:3937`
+- `static/js/chat.js:3937`
+- `static/js/chatRenderer.js:273`
+- `static/js/chatRenderer.js:273`
 - `static/js/editor/nl-edit.js:203`
 
 ## `codex_email_draft_document` — function (async), line 385

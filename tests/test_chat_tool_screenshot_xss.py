@@ -77,7 +77,7 @@ def test_generated_image_urls_are_vetted_before_assignment_or_open():
     assert "img.src = safeImageUrl" in renderer
     assert "window.open(safeImageUrl, '_blank', 'noopener,noreferrer')" in renderer
     assert "safeDisplayImageSrc," in renderer
-    assert "safeDisplayImageSrc(json.image_url)" in compare
+    assert "safeDisplayImageSrc(generatedImage.image_url)" in compare
     assert "img.src = json.image_url" not in compare
     assert "chatRenderer.safeDisplayImageSrc(json.url)" in group
     assert "img.src = json.url" not in group

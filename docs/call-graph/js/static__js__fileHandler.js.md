@@ -51,10 +51,10 @@
 
 ## `finish` — function, line 96
 - **called from:**
-- `src/agent_loop.py:32683`
-- `src/agent_loop.py:32696`
-- `src/agent_loop.py:32704`
-- `src/agent_loop.py:34564`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -71,7 +71,7 @@
 - `static/js/calendar.js:42`
 - `static/js/calendar.js:43`
 - `static/js/calendar.js:45`
-- `static/js/chat.js:2122`
+- `static/js/chat.js:2123`
 - `static/js/colorPicker.js:237`
 - `static/js/colorPicker.js:243`
 - `static/js/editor/adjustment-layer.js:205`
@@ -144,8 +144,8 @@
 - `static/js/a11y.js:174`
 - `static/js/a11y.js:223`
 - `static/js/censor.js:44`
-- `static/js/chat.js:2061`
-- `static/js/chat.js:2066`
+- `static/js/chat.js:2062`
+- `static/js/chat.js:2067`
 - `static/js/compare/index.js:57`
 - `static/js/cookbookDownload.js:10`
 - `static/js/cookbookRunning.js:337`
@@ -195,9 +195,9 @@
 
 ## `uploadPending` — function, line 312
 - **called from:**
-- `static/js/chat.js:3108`
-- `static/js/chat.js:3129`
-- `static/js/chatRenderer.js:624`
+- `static/js/chat.js:3109`
+- `static/js/chat.js:3130`
+- `static/js/chatRenderer.js:642`
 - `static/js/fileHandler.js:13`
 - `static/js/fileHandler.js:14`
 - `static/js/fileHandler.js:312`
@@ -211,7 +211,7 @@
 - `static/app.js:4318`
 - `static/app.js:4341`
 - `static/app.js:4415`
-- `static/js/chatRenderer.js:2110`
+- `static/js/chatRenderer.js:2128`
 - `static/js/fileHandler.js:401`
 - `static/js/gallery.js:1755`
 - `static/js/gallery.js:1798`
@@ -233,19 +233,19 @@
 ## `getPendingCount` — function, line 449
 - **called from:**
 - `static/app.js:4028`
-- `static/js/chat.js:2464`
-- `static/js/chat.js:2717`
-- `static/js/chat.js:3038`
+- `static/js/chat.js:2465`
+- `static/js/chat.js:2718`
+- `static/js/chat.js:3039`
 - `static/js/fileHandler.js:449`
 
 ## `getPendingRaw` — function, line 456
 - **called from:**
-- `static/js/chat.js:3045`
+- `static/js/chat.js:3046`
 - `static/js/fileHandler.js:456`
 
 ## `getPendingInfo` — function, line 463
 - **called from:**
-- `static/js/chat.js:3039`
+- `static/js/chat.js:3040`
 - `static/js/fileHandler.js:463`
 
 ## `clearPending` — function, line 478
@@ -260,17 +260,17 @@
 
 ## `isUploading` — function, line 490
 - **called from:**
-- `static/js/chat.js:2523`
+- `static/js/chat.js:2524`
 - `static/js/fileHandler.js:490`
 
 ## `wasLastUploadCancelled` — function, line 494
 - **called from:**
-- `static/js/chat.js:3117`
+- `static/js/chat.js:3118`
 - `static/js/fileHandler.js:494`
 
 ## `cancelUpload` — function, line 498
 - **called from:**
-- `static/js/chat.js:2524`
+- `static/js/chat.js:2525`
 - `static/js/fileHandler.js:303`
 - `static/js/fileHandler.js:479`
 - `static/js/fileHandler.js:498`

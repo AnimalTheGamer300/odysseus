@@ -33,8 +33,8 @@
 
 ## `createResearchSynapse` — function, line 24
 - **called from:**
-- `static/js/chat.js:5077`
-- `static/js/chat.js:8921`
+- `static/js/chat.js:5078`
+- `static/js/chat.js:8933`
 - `static/js/research/panel.js:1230`
 - `static/js/researchSynapse.js:24`
 
@@ -113,25 +113,25 @@
 
 ## `setPhase` — method?, line 301
 - **called from:**
-- `static/js/chat.js:5088`
-- `static/js/chat.js:8929`
-- `static/js/chat.js:8964`
+- `static/js/chat.js:5089`
+- `static/js/chat.js:8941`
+- `static/js/chat.js:8976`
 - `static/js/research/panel.js:1243`
 - `static/js/researchSynapse.js:301`
 
 ## `setRound` — method?, line 327
 - **called from:**
-- `static/js/chat.js:5089`
-- `static/js/chat.js:8930`
-- `static/js/chat.js:8965`
+- `static/js/chat.js:5090`
+- `static/js/chat.js:8942`
+- `static/js/chat.js:8977`
 - `static/js/research/panel.js:1244`
 - `static/js/researchSynapse.js:327`
 
 ## `setSourceCount` — method?, line 342
 - **called from:**
-- `static/js/chat.js:5090`
-- `static/js/chat.js:8931`
-- `static/js/chat.js:8966`
+- `static/js/chat.js:5091`
+- `static/js/chat.js:8943`
+- `static/js/chat.js:8978`
 - `static/js/research/panel.js:1245`
 - `static/js/researchSynapse.js:342`
 
@@ -147,8 +147,8 @@
 - `tests/test_background_tool_jobs.py:109`
 - `tests/test_background_tool_jobs.py:203`
 - `tests/test_background_tool_jobs.py:218`
-- `static/js/chat.js:1395`
-- `static/js/chat.js:5091`
+- `static/js/chat.js:1396`
+- `static/js/chat.js:5092`
 - `static/js/cookbook-hwfit.js:2772`
 - `static/js/research/panel.js:1047`
 - `static/js/research/panel.js:1055`
@@ -162,43 +162,43 @@
 - `static/js/admin.js:2618`
 - `static/js/backgroundToolJobs.js:6`
 - `static/js/calendar.js:2640`
-- `static/js/chat.js:1398`
-- `static/js/chat.js:1617`
-- `static/js/chat.js:1650`
-- `static/js/chat.js:2559`
-- `static/js/chat.js:2564`
-- `static/js/chat.js:3818`
-- `static/js/chat.js:4212`
-- `static/js/chat.js:4214`
-- `static/js/chat.js:4429`
-- `static/js/chat.js:4711`
-- `static/js/chat.js:4742`
-- `static/js/chat.js:4775`
-- `static/js/chat.js:4969`
-- `static/js/chat.js:5510`
-- `static/js/chat.js:5948`
-- `static/js/chat.js:5990`
-- `static/js/chat.js:6033`
-- `static/js/chat.js:6068`
-- `static/js/chat.js:6077`
-- `static/js/chat.js:6492`
-- `static/js/chat.js:7342`
-- `static/js/chat.js:7399`
-- `static/js/chat.js:7476`
-- `static/js/chat.js:7493`
-- `static/js/chat.js:8941`
-- `static/js/chat.js:8955`
-- `static/js/chat.js:8971`
-- `static/js/chat.js:9258`
+- `static/js/chat.js:1399`
+- `static/js/chat.js:1618`
+- `static/js/chat.js:1651`
+- `static/js/chat.js:2560`
+- `static/js/chat.js:2565`
+- `static/js/chat.js:3819`
+- `static/js/chat.js:4213`
+- `static/js/chat.js:4215`
+- `static/js/chat.js:4430`
+- `static/js/chat.js:4712`
+- `static/js/chat.js:4743`
+- `static/js/chat.js:4776`
+- `static/js/chat.js:4970`
+- `static/js/chat.js:5511`
+- `static/js/chat.js:5956`
+- `static/js/chat.js:5998`
+- `static/js/chat.js:6041`
+- `static/js/chat.js:6076`
+- `static/js/chat.js:6085`
+- `static/js/chat.js:6500`
+- `static/js/chat.js:7350`
+- `static/js/chat.js:7407`
+- `static/js/chat.js:7488`
+- `static/js/chat.js:7505`
+- `static/js/chat.js:8953`
+- `static/js/chat.js:8967`
+- `static/js/chat.js:8983`
+- `static/js/chat.js:9270`
 - `static/js/codeRunner.js:236`
 - `static/js/compare/panes.js:407`
-- `static/js/compare/stream.js:217`
-- `static/js/compare/stream.js:541`
-- `static/js/compare/stream.js:566`
-- `static/js/compare/stream.js:607`
-- `static/js/compare/stream.js:665`
-- `static/js/compare/stream.js:693`
-- `static/js/compare/stream.js:893`
+- `static/js/compare/stream.js:218`
+- `static/js/compare/stream.js:542`
+- `static/js/compare/stream.js:567`
+- `static/js/compare/stream.js:609`
+- `static/js/compare/stream.js:671`
+- `static/js/compare/stream.js:699`
+- `static/js/compare/stream.js:899`
 - `static/js/cookbook-diagnosis.js:1020`
 - `static/js/cookbook-hwfit.js:743`
 - `static/js/cookbook-hwfit.js:792`

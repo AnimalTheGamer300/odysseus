@@ -220,7 +220,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `extract_and_store` — function (async), line 584
 - **called from:**
-- `routes/chat_helpers.py:2097`
+- `routes/chat_helpers.py:2112`
 - `tests/test_memory_extractor_vector_cross_tenant.py:125`
 - `tests/test_memory_extractor_vector_cross_tenant.py:155`
 - `tests/test_memory_extractor_vector_cross_tenant.py:180`
@@ -234,7 +234,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 
 ## `update_persona_memory` — function (async), line 882
 - **called from:**
-- `routes/chat_helpers.py:2117`
+- `routes/chat_helpers.py:2132`
 - `services/memory/memory_extractor.py:966`
 - `tests/test_preset_atomic_save.py:73`
 - `tests/test_preset_prompt_file.py:306`

@@ -10,10 +10,10 @@
 
 ## `finish` — arrow, line 31
 - **called from:**
-- `src/agent_loop.py:32683`
-- `src/agent_loop.py:32696`
-- `src/agent_loop.py:32704`
-- `src/agent_loop.py:34564`
+- `src/agent_loop.py:32686`
+- `src/agent_loop.py:32699`
+- `src/agent_loop.py:32707`
+- `src/agent_loop.py:34567`
 - `src/agent_runtime/journal.py:267`
 - `src/agent_runtime/journal.py:269`
 - `src/containment.py:1540`
@@ -30,7 +30,7 @@
 - `static/js/calendar.js:42`
 - `static/js/calendar.js:43`
 - `static/js/calendar.js:45`
-- `static/js/chat.js:2122`
+- `static/js/chat.js:2123`
 - `static/js/colorPicker.js:237`
 - `static/js/colorPicker.js:243`
 - `static/js/editor/adjustment-layer.js:205`
@@ -403,8 +403,8 @@
 - **called from:**
 - `static/js/calendar.js:643`
 - `static/js/calendar.js:648`
-- `static/js/chatRenderer.js:2414`
-- `static/js/chatRenderer.js:2592`
+- `static/js/chatRenderer.js:2432`
+- `static/js/chatRenderer.js:2610`
 - `static/js/compare/panes.js:674`
 - `static/js/compare/panes.js:923`
 - `static/js/cookbookServe.js:2647`
@@ -1044,7 +1044,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 ## `on` — class, line 2772
 - **called from:**
 - `tests/test_editor_layer_scoped_actions_browser.py:851`
-- `static/js/chat.js:3092`
+- `static/js/chat.js:3093`
 - `static/js/compare/index.js:1050`
 - `static/js/cookbook-hwfit.js:2587`
 - `static/js/editor/tools/eyedropper.js:12`
@@ -1106,13 +1106,13 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:3239`
 - `static/js/calendar.js:3369`
 - `static/js/calendar.js:3378`
-- `static/js/chat.js:7595`
-- `static/js/chat.js:9164`
-- `static/js/chat.js:9172`
-- `static/js/chat.js:9178`
-- `static/js/chat.js:9181`
+- `static/js/chat.js:7607`
+- `static/js/chat.js:9176`
 - `static/js/chat.js:9184`
-- `static/js/chat.js:9207`
+- `static/js/chat.js:9190`
+- `static/js/chat.js:9193`
+- `static/js/chat.js:9196`
+- `static/js/chat.js:9219`
 - `static/js/codeRunner.js:273`
 - `static/js/codeRunner.js:294`
 - `static/js/compare/selector.js:102`

@@ -82,14 +82,14 @@
 - `static/js/calendar.js:4309`
 - `static/js/calendar.js:4310`
 - `static/js/calendar.js:4311`
-- `static/js/chat.js:539`
-- `static/js/chat.js:2444`
-- `static/js/chat.js:2625`
-- `static/js/chat.js:5280`
-- `static/js/chat.js:6137`
-- `static/js/chat.js:6618`
-- `static/js/chat.js:6979`
-- `static/js/chat.js:8221`
+- `static/js/chat.js:540`
+- `static/js/chat.js:2445`
+- `static/js/chat.js:2626`
+- `static/js/chat.js:5281`
+- `static/js/chat.js:6145`
+- `static/js/chat.js:6626`
+- `static/js/chat.js:6987`
+- `static/js/chat.js:8233`
 - … +338 more (grep the name in repo)
 
 ## `closeWindowMenu` — arrow, line 99

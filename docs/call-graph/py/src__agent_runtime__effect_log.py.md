@@ -106,14 +106,14 @@
 - `src/agent_runtime/effect_log.py:306`
 - `src/agent_runtime/effect_log.py:333`
 - `src/agent_runtime/effect_log.py:423`
-- `static/js/chat.js:3708`
-- `static/js/chat.js:4759`
-- `static/js/chat.js:4798`
-- `static/js/chat.js:5874`
-- `static/js/chat.js:5984`
-- `static/js/chat.js:7473`
-- `static/js/chat.js:7481`
-- `static/js/chat.js:7585`
+- `static/js/chat.js:3709`
+- `static/js/chat.js:4760`
+- `static/js/chat.js:4799`
+- `static/js/chat.js:5882`
+- `static/js/chat.js:5992`
+- `static/js/chat.js:7485`
+- `static/js/chat.js:7493`
+- `static/js/chat.js:7597`
 - `static/js/turnRendering.js:58`
 - `static/js/turnRendering.js:129`
 
@@ -585,7 +585,7 @@
 - `tests/test_background_resource_identity.py:106`
 - `tests/test_background_resource_identity.py:245`
 - `tests/test_runtime_resource_integration.py:251`
-- `static/js/chatRenderer.js:3863`
+- `static/js/chatRenderer.js:3885`
 - `static/js/chatStream.js:172`
 - `static/js/cookbookDownload.js:181`
 - `static/js/document.js:6424`

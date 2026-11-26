@@ -2,7 +2,8 @@
 import state from './state.js';
 import { consumeCompareEvents } from './sse.js';
 import { addFinishBadge } from './vote.js?v=20260828resendcaldrag1';
-import { getModelCost, renderAskUserCard, safeDisplayImageSrc } from '../chatRenderer.js?v=20261106roundfix1';
+import { buildFetchedImagePreview, getModelCost, renderAskUserCard, safeDisplayImageSrc } from '../chatRenderer.js?v=20261126fetchfold1';
+import { generatedImageResult } from '../generatedImageResult.js?v=20261126fetchfold1';
 import markdownModule from '../markdown.js';
 import spinnerModule from '../spinner.js';
 import uiModule from '../ui.js?v=20261104modfix1';
@@ -602,10 +603,11 @@ async function streamToPane(paneIdx, sessionId, message, aiMsgEl, opts) {
 
           // ── Tool output (image or non-image) ──
           } else if (json.type === 'tool_output') {
-            if (json.image_url) {
+            const generatedImage = generatedImageResult(json);
+            if (generatedImage) {
               // Stop image spinner and render generated image in pane
               if (aiMsgEl._imgSpinner) { aiMsgEl._imgSpinner.destroy(); aiMsgEl._imgSpinner = null; }
-              const safeImageUrl = safeDisplayImageSrc(json.image_url);
+              const safeImageUrl = safeDisplayImageSrc(generatedImage.image_url);
               aiBody.innerHTML = '';
               if (!safeImageUrl) {
                 aiBody.textContent = '[Image unavailable]';
@@ -613,24 +615,24 @@ async function streamToPane(paneIdx, sessionId, message, aiMsgEl, opts) {
                 const img = document.createElement('img');
                 img.className = 'compare-gen-image';
                 img.src = safeImageUrl;
-                img.alt = json.image_prompt || '';
-                img.title = json.image_prompt || '';
+                img.alt = generatedImage.image_prompt || '';
+                img.title = generatedImage.image_prompt || '';
                 img.addEventListener('click', () => window.open(safeImageUrl, '_blank', 'noopener,noreferrer'));
                 aiBody.appendChild(img);
-                if (json.image_prompt) {
+                if (generatedImage.image_prompt) {
                   const caption = document.createElement('div');
                   caption.style.cssText = 'font-size:0.82em;color:color-mix(in srgb, var(--fg) 55%, transparent);margin-top:6px;line-height:1.4;';
-                  caption.textContent = json.image_prompt;
+                  caption.textContent = generatedImage.image_prompt;
                   aiBody.appendChild(caption);
                 }
                 // Show model name below image (hidden in blind mode until vote)
-                if (json.image_model && !state._blindMode) {
+                if (generatedImage.image_model && !state._blindMode) {
                   const modelLabel = document.createElement('div');
                   modelLabel.style.cssText = 'font-size:0.75em;color:color-mix(in srgb, var(--fg) 40%, transparent);margin-top:4px;';
-                  modelLabel.textContent = json.image_model;
+                  modelLabel.textContent = generatedImage.image_model;
                   aiBody.appendChild(modelLabel);
                 }
-                aiMsgEl._imageData = { url: safeImageUrl, prompt: json.image_prompt, model: json.image_model, size: json.image_size, quality: json.image_quality };
+                aiMsgEl._imageData = { url: safeImageUrl, prompt: generatedImage.image_prompt, model: generatedImage.image_model, size: generatedImage.image_size, quality: generatedImage.image_quality };
               }
             } else if (currentToolBlock) {
               // Stop wave animation
@@ -649,6 +651,10 @@ async function streamToPane(paneIdx, sessionId, message, aiMsgEl, opts) {
               // two arrows in the completed tool rows.
               currentToolBlock.innerHTML = `<div class="agent-thread-dot"></div><div class="agent-thread-header"><span class="agent-thread-icon">${ok ? '\u2713' : '\u2717'}</span><span class="agent-thread-tool">${escapeHtml(tLabel)}</span><span class="agent-thread-status">${ok ? 'done' : 'failed'}</span><span class="agent-thread-chevron"></span></div><div class="agent-thread-content">${cmdHtml}${outHtml}</div>`;
               currentToolBlock.querySelector('.agent-thread-header').addEventListener('click', () => currentToolBlock.classList.toggle('open'));
+              const fetchedImagePreview = buildFetchedImagePreview(json);
+              if (fetchedImagePreview) {
+                currentToolBlock.querySelector('.agent-thread-content').appendChild(fetchedImagePreview);
+              }
               currentToolBlock = null;
               // Reset text element so next deltas create a fresh container
               aiMsgEl._textEl = null;

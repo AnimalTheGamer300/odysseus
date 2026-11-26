@@ -95,11 +95,11 @@
 
 ## `_close` — function, line 210
 - **called from:**
-- `static/js/chat.js:7858`
-- `static/js/chat.js:7866`
-- `static/js/chat.js:7874`
-- `static/js/chat.js:7877`
-- `static/js/chatRenderer.js:659`
+- `static/js/chat.js:7870`
+- `static/js/chat.js:7878`
+- `static/js/chat.js:7886`
+- `static/js/chat.js:7889`
+- `static/js/chatRenderer.js:677`
 - `static/js/document.js:8109`
 - `static/js/document.js:8140`
 - `static/js/document.js:8147`

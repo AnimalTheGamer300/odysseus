@@ -12,7 +12,7 @@
 ## `is_local_endpoint` — function, line 119
 - **called from:**
 - `src/agent_loop.py:15646`
-- `src/agent_loop.py:24979`
+- `src/agent_loop.py:24978`
 - `src/agent_runtime/context_resolution.py:430`
 - `src/llm_core.py:35`
 - `src/llm_core.py:121`
@@ -56,7 +56,7 @@
 - **called from:**
 - `routes/chat_routes.py:1271`
 - `src/agent_loop.py:16660`
-- `src/agent_loop.py:23002`
+- `src/agent_loop.py:23001`
 - `tests/test_cost_tracking.py:35`
 - `tests/test_cost_tracking.py:39`
 - `tests/test_cost_tracking.py:40`

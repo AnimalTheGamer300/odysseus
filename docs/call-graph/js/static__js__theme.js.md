@@ -195,8 +195,8 @@
 
 ## `setFaviconBusy` — function, line 530
 - **called from:**
-- `static/js/chat.js:2142`
-- `static/js/chat.js:2150`
+- `static/js/chat.js:2143`
+- `static/js/chat.js:2151`
 - `static/js/theme.js:530`
 
 ## `_injectFontFace` — function, line 551
@@ -1532,17 +1532,17 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/app.js:4385`
 - `static/js/admin.js:3411`
 - `static/js/calendar.js:630`
-- `static/js/chat.js:268`
-- `static/js/chat.js:5640`
-- `static/js/chat.js:5994`
-- `static/js/chat.js:6013`
-- `static/js/chat.js:6023`
+- `static/js/chat.js:269`
+- `static/js/chat.js:5641`
+- `static/js/chat.js:6002`
+- `static/js/chat.js:6021`
+- `static/js/chat.js:6031`
 - `static/js/colorPicker.js:226`
 - `static/js/compare/index.js:1193`
 - `static/js/compare/selector.js:518`
-- `static/js/compare/stream.js:876`
-- `static/js/compare/stream.js:877`
-- `static/js/compare/stream.js:878`
+- `static/js/compare/stream.js:882`
+- `static/js/compare/stream.js:883`
+- `static/js/compare/stream.js:884`
 - `static/js/cookbook.js:1287`
 - `static/js/cookbook.js:1297`
 - `static/js/cookbook.js:1856`

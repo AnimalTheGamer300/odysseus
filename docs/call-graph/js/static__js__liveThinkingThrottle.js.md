@@ -5,7 +5,7 @@
 
 ## `stripLiveThinkingTags` — function, line 25
 - **called from:**
-- `static/js/chat.js:4145`
+- `static/js/chat.js:4146`
 - `static/js/liveThinkingThrottle.js:25`
 
 ## `hasFreshMatch` — function, line 46
@@ -17,7 +17,7 @@
 
 ## `createThinkingAnalysisGate` — function, line 60
 - **called from:**
-- `static/js/chat.js:4094`
+- `static/js/chat.js:4095`
 - `static/js/liveThinkingThrottle.js:60`
 
 ## `reset` — method?, line 116
@@ -86,8 +86,8 @@
 
 ## `createIncrementalDisplayProjector` — function, line 127
 - **called from:**
-- `static/js/chat.js:4097`
 - `static/js/chat.js:4098`
+- `static/js/chat.js:4099`
 - `static/js/liveThinkingThrottle.js:127`
 
 ## `append` — method?, line 134
@@ -156,12 +156,12 @@
 
 ## `current` — method?, line 155
 - **called from:**
-- `static/js/chat.js:1527`
-- `static/js/chat.js:4314`
-- `static/js/chat.js:4441`
-- `static/js/chat.js:4889`
-- `static/js/chat.js:5034`
-- `static/js/chatRenderer.js:1372`
+- `static/js/chat.js:1528`
+- `static/js/chat.js:4315`
+- `static/js/chat.js:4442`
+- `static/js/chat.js:4890`
+- `static/js/chat.js:5035`
+- `static/js/chatRenderer.js:1390`
 - `static/js/editor/tools/pen-selection.js:28`
 - `static/js/editor/tools/pen-selection.js:51`
 - `static/js/editor/tools/pen-selection.js:66`
@@ -236,7 +236,7 @@
 
 ## `createLiveThinkingThrottle` — function, line 167
 - **called from:**
-- `static/js/chat.js:4175`
+- `static/js/chat.js:4176`
 - `static/js/liveThinkingThrottle.js:13`
 - `static/js/liveThinkingThrottle.js:167`
 
@@ -351,7 +351,7 @@
 - `tests/test_codeql_python_residual_closure.py:157`
 - `tests/test_daily_brief_local_calendar.py:56`
 - `tests/test_launcher.py:24`
-- `static/js/chat.js:4225`
+- `static/js/chat.js:4226`
 - `static/js/emailLibrary/bodyRender.js:746`
 - `static/js/emailLibrary/bodyRender.js:752`
 - `static/js/emailLibrary/bodyRender.js:757`
@@ -371,8 +371,8 @@
 - `services/research/research_handler.py:143`
 - `services/shell/service.py:163`
 - `services/skills/job_coordinator.py:215`
-- `src/agent_loop.py:26020`
-- `src/agent_loop.py:34028`
+- `src/agent_loop.py:26019`
+- `src/agent_loop.py:34031`
 - `src/agent_runs.py:86`
 - `src/agent_runs.py:207`
 - `src/agent_runs.py:210`

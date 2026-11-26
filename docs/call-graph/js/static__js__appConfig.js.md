@@ -59,7 +59,7 @@
 - `static/js/admin.js:2777`
 - `static/js/admin.js:2857`
 - `static/js/appConfig.js:74`
-- `static/js/chatRenderer.js:853`
+- `static/js/chatRenderer.js:871`
 
 ## `invalidateSettings` — function, line 79
 - **called from:**
@@ -68,7 +68,7 @@
 - `static/js/appConfig.js:19`
 - `static/js/appConfig.js:20`
 - `static/js/appConfig.js:79`
-- `static/js/chat.js:940`
+- `static/js/chat.js:941`
 - `static/js/search.js:45`
 - `static/js/settings/api.js:24`
 - `static/js/settings/imagePreferences.js:32`

@@ -7,7 +7,7 @@
 - `scripts/build_sft_expansion_splits.py:41`
 - `scripts/build_sft_expansion_splits.py:54`
 - `static/js/calendar.js:1199`
-- `static/js/chat.js:56`
+- `static/js/chat.js:57`
 - `static/js/editor/build/options-bar.js:176`
 - `static/js/editor/layer-panel.js:7`
 - `static/js/editor/transform-frame-geometry.js:194`

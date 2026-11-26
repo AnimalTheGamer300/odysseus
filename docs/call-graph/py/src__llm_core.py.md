@@ -9,8 +9,8 @@
 
 ## `_normalize_usage_counts` — function, line 49
 - **called from:**
-- `src/agent_loop.py:22828`
-- `src/agent_loop.py:28087`
+- `src/agent_loop.py:22827`
+- `src/agent_loop.py:28090`
 - `src/llm_core.py:3643`
 - `src/llm_core.py:3754`
 - `src/llm_core.py:3925`
@@ -27,8 +27,8 @@
 - **called from:**
 - `routes/chat_routes.py:1292`
 - `routes/chat_routes.py:5238`
-- `src/agent_loop.py:22906`
-- `src/agent_loop.py:27778`
+- `src/agent_loop.py:22905`
+- `src/agent_loop.py:27781`
 - `src/llm_core.py:2987`
 - `src/llm_core.py:4487`
 - `src/llm_core.py:4941`
@@ -107,7 +107,7 @@
 
 ## `_strip_visible_chat_template_artifacts` — function, line 360
 - **called from:**
-- `src/agent_loop.py:22882`
+- `src/agent_loop.py:22881`
 - `src/llm_core.py:4251`
 
 ## `_harmony_suffix_hold_len` — function, line 364
@@ -216,7 +216,7 @@
 - `tests/test_codeql_python_residual_closure.py:157`
 - `tests/test_daily_brief_local_calendar.py:56`
 - `tests/test_launcher.py:24`
-- `static/js/chat.js:4225`
+- `static/js/chat.js:4226`
 - `static/js/emailLibrary/bodyRender.js:746`
 - `static/js/emailLibrary/bodyRender.js:752`
 - `static/js/emailLibrary/bodyRender.js:757`
@@ -1360,7 +1360,7 @@
 
 ## `dedupe_model_candidates` — function, line 2888
 - **called from:**
-- `src/agent_loop.py:26880`
+- `src/agent_loop.py:26883`
 - `src/llm_core.py:2912`
 - `src/llm_core.py:2957`
 - `src/llm_core.py:3015`
@@ -1435,12 +1435,12 @@
 - `services/memory/memory_extractor.py:1028`
 - `services/memory/skill_extractor.py:199`
 - `src/agent_loop.py:17216`
-- `src/agent_loop.py:28521`
-- `src/agent_loop.py:30639`
-- `src/agent_loop.py:32398`
-- `src/agent_loop.py:37862`
-- `src/agent_loop.py:38149`
-- `src/agent_loop.py:38213`
+- `src/agent_loop.py:28524`
+- `src/agent_loop.py:30642`
+- `src/agent_loop.py:32401`
+- `src/agent_loop.py:37865`
+- `src/agent_loop.py:38152`
+- `src/agent_loop.py:38216`
 - `src/agent_tools/model_interaction_tools.py:55`
 - `src/agent_tools/model_interaction_tools.py:102`
 - `src/agent_tools/session_tools.py:243`
@@ -1598,8 +1598,8 @@
 ## `stream_llm_with_fallback` — function (async), line 4974
 - **called from:**
 - `routes/chat_routes.py:4533`
-- `src/agent_loop.py:22795`
-- `src/agent_loop.py:27695`
+- `src/agent_loop.py:22794`
+- `src/agent_loop.py:27698`
 - `tests/test_generation_budget.py:182`
 - `tests/test_generation_budget.py:211`
 - `tests/test_generation_budget.py:262`

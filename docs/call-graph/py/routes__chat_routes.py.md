@@ -182,7 +182,7 @@
 - `tests/test_nested_invocation_ownership.py:304`
 - `tests/test_nested_invocation_ownership.py:306`
 - `tests/test_nested_invocation_ownership.py:544`
-- `static/js/chatRenderer.js:3643`
+- `static/js/chatRenderer.js:3665`
 - `static/js/fileHandler.js:461`
 
 ## `_AgentRenderState.message_saved` — method, line 229

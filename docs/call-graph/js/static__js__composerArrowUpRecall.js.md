@@ -5,8 +5,8 @@
 
 ## `getUserMessagesFromChatHistory` — function, line 12
 - **called from:**
-- `static/js/chat.js:2081`
-- `static/js/chat.js:2086`
+- `static/js/chat.js:2082`
+- `static/js/chat.js:2087`
 - `static/js/composerArrowUpRecall.js:12`
 - `static/js/composerArrowUpRecall.js:37`
 - `static/js/composerHistoryRecall.js:21`
@@ -19,7 +19,7 @@
 
 ## `wireArrowUpRecall` — function, line 46
 - **called from:**
-- `static/js/chat.js:2086`
+- `static/js/chat.js:2087`
 - `static/js/composerArrowUpRecall.js:46`
 
 ## `readHistory` — arrow, line 57
@@ -34,8 +34,8 @@
 - `src/embeddings.py:219`
 - `src/tool_parsing.py:1703`
 - `src/tool_parsing.py:1709`
-- `static/js/compare/stream.js:972`
-- `static/js/compare/stream.js:973`
+- `static/js/compare/stream.js:978`
+- `static/js/compare/stream.js:979`
 - `static/js/composerArrowUpRecall.js:73`
 - `static/js/composerArrowUpRecall.js:73`
 - `static/js/composerArrowUpRecall.js:95`
@@ -80,8 +80,8 @@
 - `routes/chat_helpers.py:1540`
 - `routes/chat_helpers.py:1548`
 - `routes/chat_helpers.py:1592`
-- `routes/chat_helpers.py:2131`
-- `routes/chat_helpers.py:2160`
+- `routes/chat_helpers.py:2146`
+- `routes/chat_helpers.py:2175`
 - `routes/chat_routes.py:1553`
 - `routes/chat_routes.py:2963`
 - `routes/chat_routes.py:2975`

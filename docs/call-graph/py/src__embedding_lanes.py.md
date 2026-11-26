@@ -134,8 +134,8 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `src/agent_loop.py:19495`
 - `src/agent_loop.py:19495`
 - `src/agent_loop.py:19495`
-- `src/agent_loop.py:26496`
-- `src/agent_loop.py:30755`
+- `src/agent_loop.py:26499`
+- `src/agent_loop.py:30758`
 - `src/agent_tools/document_tools.py:740`
 - `src/agent_tools/document_tools.py:892`
 - `src/agent_tools/document_tools.py:1030`
