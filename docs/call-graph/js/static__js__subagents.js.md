@@ -1,25 +1,55 @@
 # `static/js/subagents.js` — definitions & call sites
 
-5 definitions (regex-based, best-effort).
+9 definitions (regex-based, best-effort).
 **Exports:** `default`
 
-## `$` — arrow, line 18
+## `$` — arrow, line 14
 - **called from:**
 _no local callers found (framework-called, dynamic, or dead — check before deleting)_
 
-## `_closeMenu` — function, line 20
+## `_isOpen` — arrow, line 15
+- **called from:**
+- `static/js/subagents.js:30`
+- `static/js/subagents.js:145`
+- `static/js/subagents.js:189`
+- `static/js/subagents.js:195`
+- `static/js/subagents.js:217`
+- `static/js/subagents.js:221`
+
+## `_closeMenu` — function, line 17
 - **called from:**
 - `static/js/settings.js:4245`
 - `static/js/settings.js:4254`
 - `static/js/settings.js:5311`
 - `static/js/settings.js:5335`
-- `static/js/subagents.js:20`
-- `static/js/subagents.js:33`
-- `static/js/subagents.js:63`
-- `static/js/subagents.js:107`
-- `static/js/subagents.js:118`
+- `static/js/subagents.js:17`
+- `static/js/subagents.js:98`
+- `static/js/subagents.js:139`
+- `static/js/subagents.js:189`
+- `static/js/subagents.js:218`
+- `static/js/subagents.js:223`
+- `static/js/subagents.js:229`
 
-## `_render` — function, line 25
+## `_positionMenu` — function, line 27
+- **called from:**
+- `static/js/subagents.js:27`
+- `static/js/subagents.js:73`
+- `static/js/subagents.js:145`
+
+## `_openMenu` — function, line 64
+- **called from:**
+- `static/js/settings.js:4245`
+- `static/js/subagents.js:64`
+- `static/js/subagents.js:190`
+- `static/js/subagents.js:195`
+
+## `_menuItems` — function, line 80
+- **called from:**
+- `static/js/subagents.js:80`
+- `static/js/subagents.js:196`
+- `static/js/subagents.js:201`
+
+## `_render` — function, line 84
 - **called from:**
 - `tests/test_codeql_python_residual_closure.py:583`
 - `tests/test_codeql_python_residual_closure.py:586`
@@ -83,7 +113,7 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/calendar.js:4570`
 - … +15 more (grep the name in repo)
 
-## `refresh` — function, line 77
+## `refresh` — function, line 155
 - **called from:**
 - `routes/calendar_routes.py:1395`
 - `routes/calendar_routes.py:1470`
@@ -143,11 +173,11 @@ _no local callers found (framework-called, dynamic, or dead — check before del
 - `static/js/slashAutocomplete.js:253`
 - `static/js/slashAutocomplete.js:266`
 - `static/js/subagents.js:77`
-- `static/js/subagents.js:111`
-- `static/js/subagents.js:121`
+- `static/js/subagents.js:155`
+- `static/js/subagents.js:230`
 
-## `_init` — function, line 100
+## `_init` — function, line 178
 - **called from:**
 - `services/tts/tts_service.py:291`
-- `static/js/subagents.js:100`
-- `static/js/subagents.js:128`
+- `static/js/subagents.js:178`
+- `static/js/subagents.js:237`

@@ -154,6 +154,7 @@
   var DISCLOSURE_MAP = [
     { button: 'session-sort-btn', menu: 'session-sort-dropdown' },
     { button: 'export-dl-btn', menu: 'export-dropdown-menu' },
+    { button: 'subagents-btn', menu: 'subagents-menu' },
     { button: 'overflow-plus-btn', menu: 'overflow-menu' }
   ];
 

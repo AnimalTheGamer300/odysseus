@@ -5,41 +5,41 @@
 ## `enhanceRow` — function, line 36
 - **called from:**
 - `static/js/a11y.js:36`
-- `static/js/a11y.js:195`
+- `static/js/a11y.js:196`
 
 ## `enhanceAll` — function, line 60
 - **called from:**
 - `static/js/a11y.js:60`
-- `static/js/a11y.js:175`
-- `static/js/a11y.js:196`
+- `static/js/a11y.js:176`
+- `static/js/a11y.js:197`
 
 ## `associateSettingsLabels` — function, line 69
 - **called from:**
 - `static/js/a11y.js:69`
-- `static/js/a11y.js:177`
+- `static/js/a11y.js:178`
 
 ## `enhanceModal` — function, line 109
 - **called from:**
 - `static/js/a11y.js:109`
 - `static/js/a11y.js:130`
-- `static/js/a11y.js:212`
+- `static/js/a11y.js:213`
 
 ## `enhanceModals` — function, line 127
 - **called from:**
 - `static/js/a11y.js:127`
-- `static/js/a11y.js:176`
-- `static/js/a11y.js:213`
+- `static/js/a11y.js:177`
+- `static/js/a11y.js:214`
 
 ## `headingSelFor` — function, line 134
 - **called from:**
 - `static/js/a11y.js:134`
-- `static/js/a11y.js:212`
+- `static/js/a11y.js:213`
 
-## `syncDisclosures` — function, line 160
+## `syncDisclosures` — function, line 161
 - **called from:**
-- `static/js/a11y.js:160`
+- `static/js/a11y.js:161`
 
-## `init` — function, line 174
+## `init` — function, line 175
 - **called from:**
 - `static/app.js:3824`
 - `static/app.js:3825`
@@ -54,8 +54,8 @@
 - `static/app.js:3850`
 - `static/app.js:4486`
 - `static/app.js:4487`
-- `static/js/a11y.js:174`
-- `static/js/a11y.js:223`
+- `static/js/a11y.js:175`
+- `static/js/a11y.js:224`
 - `static/js/censor.js:44`
 - `static/js/chat.js:2062`
 - `static/js/chat.js:2067`
