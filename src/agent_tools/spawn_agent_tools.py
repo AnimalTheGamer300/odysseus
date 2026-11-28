@@ -198,6 +198,7 @@ async def run_subagent(
     )
 
     from src.agent_loop import stream_agent_loop  # lazy: avoids import cycle
+    from src.agent_runtime.authority import bind_request_continuation
 
     full_text = ""
     tool_counts: Dict[str, int] = {}
@@ -212,57 +213,67 @@ async def run_subagent(
     async with _SUBAGENT_SEM:
         try:
             async with asyncio.timeout(timeout_s):
-                async for event_str in stream_agent_loop(
-                    endpoint_url=url,
-                    model=model,
-                    messages=messages,
-                    headers=headers,
-                    max_rounds=max_rounds,
-                    session_id=sub_session_id,
-                    owner=owner,
-                    # ask_user too: a headless run cannot answer approval
-                    # cards, and an unanswered card silently ends the run
-                    # mid-task (gate-initiated or model-initiated alike).
-                    disabled_tools={"spawn_agent", "ask_user"},
-                    workload="background",
-                    _is_teacher_run=True,  # reuse the existing "not the primary chat" flag
-                    _subagent_depth=subagent_depth + 1,
-                ):
-                    if not event_str.startswith("data: ") or event_str.startswith("data: [DONE]"):
-                        continue
-                    try:
-                        data = json.loads(event_str[6:])
-                    except json.JSONDecodeError:
-                        continue
-                    if "delta" in data:
-                        if data.get("thinking"):
+                # The parent authority is bound to the parent chat id. Keep
+                # its permission ceiling, but rebind that identity to this
+                # synthetic child session before entering the nested loop;
+                # otherwise every dispatcher bound_to() check fails. This
+                # also covers background tasks, which inherit a copy of the
+                # parent's context when asyncio.create_task launches them.
+                with bind_request_continuation(
+                    owner=owner, session_id=sub_session_id,
+                ) as subagent_authority:
+                    async for event_str in stream_agent_loop(
+                        endpoint_url=url,
+                        model=model,
+                        messages=messages,
+                        headers=headers,
+                        max_rounds=max_rounds,
+                        session_id=sub_session_id,
+                        owner=owner,
+                        workspace=subagent_authority.workspace,
+                        # ask_user too: a headless run cannot answer approval
+                        # cards, and an unanswered card silently ends the run
+                        # mid-task (gate-initiated or model-initiated alike).
+                        disabled_tools={"spawn_agent", "ask_user"},
+                        workload="background",
+                        _is_teacher_run=True,  # reuse the existing "not the primary chat" flag
+                        _subagent_depth=subagent_depth + 1,
+                    ):
+                        if not event_str.startswith("data: ") or event_str.startswith("data: [DONE]"):
                             continue
-                        full_text += data["delta"]
-                        while len(transcript_rounds) < current_round_no:
-                            transcript_rounds.append({"text": "", "tool_events": []})
-                        transcript_rounds[current_round_no - 1]["text"] += data["delta"]
-                    elif data.get("type") == "tool_output":
-                        t = data.get("tool", "?")
-                        tool_counts[t] = tool_counts.get(t, 0) + 1
-                        sample = (
-                            data.get("stdout") or data.get("output")
-                            or data.get("result") or data.get("response") or ""
-                        )
-                        if isinstance(sample, str) and sample.strip():
-                            tool_samples.append(f"[{t}] {sample.strip()[:300]}")
-                        while len(transcript_rounds) < current_round_no:
-                            transcript_rounds.append({"text": "", "tool_events": []})
-                        transcript_rounds[current_round_no - 1]["tool_events"].append(
-                            _sa_sessions.normalize_tool_event(data, current_round_no)
-                        )
-                    elif data.get("type") == "agent_step":
                         try:
-                            rounds = max(rounds, int(data.get("round", 0)))
-                            # agent_step announces the NEXT round — following
-                            # deltas/tool events belong to it.
-                            current_round_no = max(1, int(data.get("round", 1)))
-                        except (TypeError, ValueError):
-                            pass
+                            data = json.loads(event_str[6:])
+                        except json.JSONDecodeError:
+                            continue
+                        if "delta" in data:
+                            if data.get("thinking"):
+                                continue
+                            full_text += data["delta"]
+                            while len(transcript_rounds) < current_round_no:
+                                transcript_rounds.append({"text": "", "tool_events": []})
+                            transcript_rounds[current_round_no - 1]["text"] += data["delta"]
+                        elif data.get("type") == "tool_output":
+                            t = data.get("tool", "?")
+                            tool_counts[t] = tool_counts.get(t, 0) + 1
+                            sample = (
+                                data.get("stdout") or data.get("output")
+                                or data.get("result") or data.get("response") or ""
+                            )
+                            if isinstance(sample, str) and sample.strip():
+                                tool_samples.append(f"[{t}] {sample.strip()[:300]}")
+                            while len(transcript_rounds) < current_round_no:
+                                transcript_rounds.append({"text": "", "tool_events": []})
+                            transcript_rounds[current_round_no - 1]["tool_events"].append(
+                                _sa_sessions.normalize_tool_event(data, current_round_no)
+                            )
+                        elif data.get("type") == "agent_step":
+                            try:
+                                rounds = max(rounds, int(data.get("round", 0)))
+                                # agent_step announces the NEXT round — following
+                                # deltas/tool events belong to it.
+                                current_round_no = max(1, int(data.get("round", 1)))
+                            except (TypeError, ValueError):
+                                pass
         except TimeoutError:
             truncated = True
             _sa_status = "timeout"

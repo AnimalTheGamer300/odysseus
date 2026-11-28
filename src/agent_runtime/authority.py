@@ -582,6 +582,28 @@ def bind_request_authority(authority):
         _ACTIVE.reset(token)
 
 
+@contextmanager
+def bind_request_continuation(*, owner=None, session_id=None):
+    """Rebind the active server authority to a server-created child session.
+
+    Unlike ``bind_request_authority``, this does not intersect authorities
+    whose session ids differ: that operation deliberately removes every grant
+    and would make a child session unusable. ``RequestAuthority.continuation``
+    preserves the parent's grant/policy/resource ceiling, marks it inherited,
+    and returns an empty authority if the owner changes. No caller-supplied
+    authority or grants are accepted here.
+    """
+    parent = _ACTIVE.get()
+    authority = (parent.continuation(owner=owner, session_id=session_id)
+                 if parent is not None
+                 else RequestAuthority.empty(owner=owner, session_id=session_id))
+    token = _ACTIVE.set(authority)
+    try:
+        yield authority
+    finally:
+        _ACTIVE.reset(token)
+
+
 def _request_text(messages):
     for message in reversed(messages or ()):
         metadata = message.get("metadata") or {}

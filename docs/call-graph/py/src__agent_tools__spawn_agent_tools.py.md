@@ -4,7 +4,7 @@
 
 ## `_parse_args` — function, line 61
 - **called from:**
-- `src/agent_tools/spawn_agent_tools.py:313`
+- `src/agent_tools/spawn_agent_tools.py:324`
 - `src/agent_tools/web_tools.py:1950`
 - `src/agent_tools/web_tools_prewave3.py:1954`
 - `src/agent_tools/web_tools_prewave3.py:2825`
@@ -24,20 +24,21 @@
 ## `run_subagent` — function (async), line 121
 - **called from:**
 - `src/agent_jobs.py:214`
-- `src/agent_tools/spawn_agent_tools.py:337`
+- `src/agent_tools/spawn_agent_tools.py:348`
 - `tests/test_spawn_agent.py:72`
 - `tests/test_spawn_agent.py:87`
 - `tests/test_spawn_agent.py:132`
+- `tests/test_subagent_authority.py:64`
 - `tests/test_subagent_sessions.py:186`
 - `tests/test_subagent_sessions.py:218`
 
-## `SpawnAgentTool` — class, line 311
+## `SpawnAgentTool` — class, line 322
 - **called from:**
 - `src/agent_tools/__init__.py:72`
 - `tests/test_spawn_agent.py:182`
 - `tests/test_spawn_agent.py:200`
 
-## `SpawnAgentTool.execute` — method (async), line 312
+## `SpawnAgentTool.execute` — method (async), line 323
 - **called from:**
 - `core/database.py:146`
 - `core/database.py:151`
@@ -101,13 +102,13 @@
 - `core/database.py:1472`
 - … +728 more (grep the name in repo)
 
-## `CheckAgentsTool` — class, line 352
+## `CheckAgentsTool` — class, line 363
 - **called from:**
 - `src/agent_tools/__init__.py:73`
 - `tests/test_spawn_agent.py:212`
 - `tests/test_spawn_agent.py:215`
 
-## `CheckAgentsTool.execute` — method (async), line 355
+## `CheckAgentsTool.execute` — method (async), line 366
 - **called from:**
 - `core/database.py:146`
 - `core/database.py:151`
