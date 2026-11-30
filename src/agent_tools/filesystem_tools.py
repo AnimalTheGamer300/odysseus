@@ -92,6 +92,84 @@ def _glob_to_regex(pat: str) -> "re.Pattern":
     return re.compile("".join(out))
 
 
+def _rg_policy_globs(base: str, snapshot) -> List[str]:
+    """Prefix-based state denials translated into rg traversal globs.
+
+    The rg fast path lets ripgrep walk the tree itself, so positional denials
+    (application state under DATA_DIR, control-plane effect/job directories)
+    are expressed as globs instead of a pre-enumerated whitelist. Every glob
+    emitted here is a pure exclusion: an inclusion glob would flip rg's glob
+    set into whitelist mode and hide everything outside the re-included
+    carve-outs. DATA_DIR is therefore denied by excluding each direct child
+    that is not an agent-readable carve-out, and snapshot effect/job
+    directories are excluded by their own prefix. Name-based denials
+    (sensitive basenames and patterns, code-nav skip dirs) are passed
+    separately by the caller; the per-match output gate in GrepTool re-checks
+    every path against the full deny policy regardless of what these
+    traversal globs allow through, which also covers state created after
+    this glob list was computed.
+    """
+
+    def _escape_glob(rel: str) -> str:
+        return re.sub(r"([\[\]{}*?\\])", r"[\1]", rel)
+
+    def _rel_within_base(path) -> Optional[str]:
+        try:
+            rel = os.path.relpath(os.path.realpath(str(path)), base)
+        except (OSError, ValueError):
+            return None
+        if rel in (os.curdir, os.pardir) or rel.startswith(os.pardir + os.sep):
+            return None
+        return _escape_glob(rel.replace(os.sep, "/"))
+
+    globs: List[str] = []
+    directories = snapshot[0] if snapshot else frozenset()
+    for directory in sorted(directories):
+        rel = _rel_within_base(directory)
+        if rel:
+            globs.append(f"!{rel}")
+            globs.append(f"!{rel}/**")
+    from src.constants import DATA_DIR
+    from src.tool_execution import _agent_readable_data_subdirs
+    data_real = os.path.realpath(str(DATA_DIR))
+    try:
+        data_children = list(os.scandir(data_real))
+    except OSError:
+        data_children = []
+    carve_outs = set()
+    for readable in _agent_readable_data_subdirs():
+        try:
+            carve_outs.add(os.path.realpath(str(readable)))
+        except OSError:
+            continue
+    for child in data_children:
+        try:
+            real_child = os.path.realpath(child.path)
+        except OSError:
+            continue
+        if any(_path_descends(real_child, carve) for carve in carve_outs):
+            continue
+        rel = _rel_within_base(real_child)
+        if rel:
+            globs.append(f"!{rel}")
+            globs.append(f"!{rel}/**")
+    # Protected state FILES (databases, key material, uploads manifest) are
+    # denied per-match by _control_plane_path instead of by glob: escaping
+    # arbitrary file paths into glob syntax buys little when the output gate
+    # re-checks each match against the complete policy anyway.
+    return globs
+
+
+def _path_descends(path: str, ancestor: str) -> bool:
+    """True when *path* equals or sits underneath *ancestor*."""
+    if path == ancestor:
+        return True
+    try:
+        return not os.path.relpath(path, ancestor).startswith(os.pardir + os.sep)
+    except ValueError:
+        return False
+
+
 def _validate_grep_descriptor(descriptor):
     """Revalidate an inert parent snapshot without inherited ContextVars."""
     path, identity, ancestors = descriptor
@@ -1039,42 +1117,23 @@ class GrepTool:
                 if os.path.islink(root):
                     raise ValueError("grep: symlink search root is not allowed")
                 if os.path.isfile(real_root):
-                    observe_file(real_root)
+                    root_is_file = True
                 elif os.path.isdir(real_root):
-                    pending_directories = [real_root]
-                    enumerated = 0
-                    while pending_directories:
-                        check_deadline()
-                        directory = pending_directories.pop()
-                        if not _can_traverse_tool_path(directory, snapshot=snapshot):
-                            continue
-                        with os.scandir(directory) as entries:
-                            for entry in entries:
-                                check_deadline()
-                                enumerated += 1
-                                if enumerated > 100_000:
-                                    raise ValueError("grep: enumeration limit exceeded; scan incomplete")
-                                if entry.is_symlink():
-                                    continue
-                                canonical = os.path.realpath(entry.path)
-                                if not _path_within(canonical, base):
-                                    raise ValueError("grep: directory identity changed during enumeration")
-                                if entry.is_dir(follow_symlinks=False):
-                                    if (entry.name not in _CODENAV_SKIP_DIRS
-                                            and _can_traverse_tool_path(canonical, snapshot=snapshot)
-                                            and (bound is None or _is_denied_tool_path(canonical, snapshot=snapshot)
-                                                 or _visible_bound_resource(canonical))):
-                                        pending_directories.append(canonical)
-                                else:
-                                    observe_file(entry.path)
+                    root_is_file = False
                 else:
                     raise FileNotFoundError(f"grep: {root}: not found")
-                check_deadline()
             except (OSError, ValueError) as error:
                 return None, str(error) if str(error).startswith("grep:") else f"grep: {error}"
-            descriptors = {record[0]: record for record in files}
-            targets = list(descriptors)
             lines: list[str] = []
+            # Compiled once for the rg fast path's output-side glob filter.
+            # None when the user glob is not valid Python glob syntax; rg
+            # still applies the raw --glob during traversal.
+            glob_regex = None
+            if glob_pat:
+                try:
+                    glob_regex = _glob_to_regex(glob_pat.replace("\\", "/"))
+                except re.error:
+                    glob_regex = None
 
             def parse_rg_result(raw: str) -> Optional[str]:
                 try:
@@ -1091,9 +1150,20 @@ class GrepTool:
                     return None
                 absolute = path if os.path.isabs(path) else os.path.join(base, path)
                 canonical = os.path.realpath(absolute)
-                if canonical not in descriptors:
-                    raise ValueError("grep: producer returned an undeclared resource")
-                _validate_grep_descriptor(descriptors[canonical])
+                # rg picked its own files, so every match is re-checked at the
+                # output boundary: only canonical paths inside the search root
+                # that pass the full deny policy (sensitive names and
+                # subpaths, application state, hardlink aliases, control-plane
+                # state) may reach the model.
+                if not _path_within(canonical, base):
+                    return None
+                if _is_denied_tool_path(canonical, snapshot=snapshot):
+                    return None
+                if glob_regex is not None:
+                    relative = os.path.relpath(canonical, base).replace(os.sep, "/")
+                    if not (glob_regex.fullmatch(relative)
+                            or glob_regex.fullmatch(os.path.basename(relative))):
+                        return None
                 if bound is not None:
                     bound.resolve_path(canonical)
                 return f"{_display_tool_path(canonical)}:{number}:{text_value.rstrip()[:_CODENAV_MAX_LINE]}"
@@ -1191,55 +1261,77 @@ class GrepTool:
                 return None
 
             if rg:
+                # ripgrep walks the tree itself: a single process instead of a
+                # full Python enumeration pass plus one spawn per 128 files.
+                # The model-facing policy is preserved in two layers.
+                # Traversal globs exclude denied names and state prefixes
+                # before rg reads anything; parse_rg_result then re-checks
+                # every match against the full deny policy at the output
+                # boundary, so nothing the globs miss can reach the model.
+                cmd = [
+                    rg, "--json", "--no-config", "--no-follow",
+                    "--hidden", "--no-ignore",
+                    "--max-count", str(max_hits),
+                    "--max-columns", str(_CODENAV_MAX_LINE),
+                    "--max-columns-preview",
+                ]
+                if ignore_case:
+                    cmd.append("--ignore-case")
                 if glob_pat:
-                    try:
-                        glob_regex = _glob_to_regex(glob_pat.replace("\\", "/"))
-                        targets = [
-                            target for target in targets
-                            if glob_regex.fullmatch(os.path.relpath(target, base).replace(os.sep, "/"))
-                            or glob_regex.fullmatch(os.path.basename(target))
-                        ]
-                    except re.error:
-                        pass
-                # Validate even when policy filtering leaves no search targets.
-                if not targets:
-                    cmd_probe = [rg, "--json", "--no-config"]
-                    if glob_pat:
-                        cmd_probe += ["--glob", glob_pat]
-                    cmd_probe += ["--regexp", pattern, "--", "-"]
-                    error = run_rg(cmd_probe)
-                    return (None, error) if error else ([], None)
-                relative_targets = [os.path.relpath(target, base) for target in targets]
-                for offset in range(0, len(relative_targets), 128):
-                    if len(lines) >= max_hits:
-                        break
-                    cmd = [
-                        rg, "--json", "--no-config", "--no-follow",
-                        "--max-count", str(max_hits - len(lines)),
-                        "--max-columns", str(_CODENAV_MAX_LINE),
-                        "--max-columns-preview",
-                    ]
-                    if ignore_case:
-                        cmd.append("--ignore-case")
-                    if glob_pat:
-                        cmd += ["--glob", glob_pat]
-                    for sensitive_pattern in _SENSITIVE_FILE_PATTERNS:
-                        cmd += ["--iglob", f"!{sensitive_pattern}"]
-                    for skipped_dir in _CODENAV_SKIP_DIRS:
-                        cmd += ["--glob", f"!**/{skipped_dir}/**"]
-                    cmd += ["--regexp", pattern, "--", *relative_targets[offset:offset + 128]]
-                    try:
-                        for path in targets[offset:offset + 128]:
-                            check_deadline()
-                            _validate_grep_descriptor(descriptors[path])
-                            if bound is not None:
-                                bound.resolve_path(path)
-                        error = run_rg(cmd)
-                    except (OSError, ValueError) as exc:
-                        return None, f"grep: {exc}"
-                    if error:
-                        return None, error
-                return lines, None
+                    cmd += ["--glob", glob_pat]
+                for sensitive_pattern in _SENSITIVE_FILE_PATTERNS:
+                    cmd += ["--iglob", f"!{sensitive_pattern}"]
+                for sensitive_name in sorted(_SENSITIVE_BASENAMES):
+                    if sensitive_name:
+                        cmd += ["--iglob", f"!{sensitive_name}"]
+                for skipped_dir in sorted(_CODENAV_SKIP_DIRS):
+                    cmd += ["--glob", f"!**/{skipped_dir}/**"]
+                for policy_glob in _rg_policy_globs(base, snapshot):
+                    cmd += ["--glob", policy_glob]
+                cmd += ["--regexp", pattern, "--",
+                        os.path.relpath(real_root, base) if root_is_file else "."]
+                try:
+                    return lines, run_rg(cmd)
+                except (OSError, ValueError) as exc:
+                    return None, f"grep: {exc}"
+
+            # Fallback engines still pre-enumerate the tree: the Python grep
+            # worker needs the declared-file whitelist with inert identities.
+            try:
+                if root_is_file:
+                    observe_file(real_root)
+                else:
+                    pending_directories = [real_root]
+                    enumerated = 0
+                    while pending_directories:
+                        check_deadline()
+                        directory = pending_directories.pop()
+                        if not _can_traverse_tool_path(directory, snapshot=snapshot):
+                            continue
+                        with os.scandir(directory) as entries:
+                            for entry in entries:
+                                check_deadline()
+                                enumerated += 1
+                                if enumerated > 100_000:
+                                    raise ValueError("grep: enumeration limit exceeded; scan incomplete")
+                                if entry.is_symlink():
+                                    continue
+                                canonical = os.path.realpath(entry.path)
+                                if not _path_within(canonical, base):
+                                    raise ValueError("grep: directory identity changed during enumeration")
+                                if entry.is_dir(follow_symlinks=False):
+                                    if (entry.name not in _CODENAV_SKIP_DIRS
+                                            and _can_traverse_tool_path(canonical, snapshot=snapshot)
+                                            and (bound is None or _is_denied_tool_path(canonical, snapshot=snapshot)
+                                                 or _visible_bound_resource(canonical))):
+                                        pending_directories.append(canonical)
+                                else:
+                                    observe_file(entry.path)
+                check_deadline()
+            except (OSError, ValueError) as error:
+                return None, str(error) if str(error).startswith("grep:") else f"grep: {error}"
+            descriptors = {record[0]: record for record in files}
+            targets = list(descriptors)
 
             # This runs inside asyncio.to_thread(), so forking would clone a
             # multithreaded process and can deadlock. Spawn is platform-safe and
